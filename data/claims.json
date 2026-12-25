@@ -246,11 +246,6 @@
   "issue": 149,
   "since": "2026-12-24"
  },
- "19-cell-block-building/wall-vent-ducts": {
-  "by": "Bowling4Kleers",
-  "issue": 187,
-  "since": "2026-12-24"
- },
  "2-ward-equipment/air-supply": {
   "by": "genesisdone and Claude",
   "since": "2026-12-21"
@@ -662,11 +657,6 @@
  "8-cell-block/ceiling-light-box": {
   "by": "Bowling4Kleers",
   "issue": 54,
-  "since": "2026-12-23"
- },
- "8-cell-block/cell-bunk-bed": {
-  "by": "Bowling4Kleers",
-  "issue": 52,
   "since": "2026-12-23"
  }
 }
