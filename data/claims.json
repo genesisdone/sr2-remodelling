@@ -166,35 +166,10 @@
   "issue": 201,
   "since": "2026-12-25"
  },
- "14-docks/fuel-dispenser": {
-  "by": "Bowling4Kleers",
-  "issue": 196,
-  "since": "2026-12-25"
- },
- "14-docks/guard-booth-radio-and-mini-tv": {
-  "by": "Bowling4Kleers",
-  "issue": 205,
-  "since": "2026-12-25"
- },
- "15-warden-garden/estate-iron-gate": {
-  "by": "Bowling4Kleers",
-  "issue": 195,
-  "since": "2026-12-25"
- },
  "15-warden-garden/garden-wall-and-post": {
   "by": "Bowling4Kleers",
   "issue": 210,
   "since": "2026-12-25"
- },
- "15-warden-garden/patio-table-with-umbrella": {
-  "by": "Bowling4Kleers",
-  "issue": 183,
-  "since": "2026-12-24"
- },
- "15-warden-garden/stone-gargoyle": {
-  "by": "Bowling4Kleers",
-  "issue": 186,
-  "since": "2026-12-24"
  },
  "2-ward-equipment/air-supply": {
   "by": "genesisdone and Claude",
