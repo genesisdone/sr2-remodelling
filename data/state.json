@@ -4355,8 +4355,9 @@
   "status": "finished"
  },
  "2-ward-equipment/hospital-bed": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "New side rail arms, brake pedal, lift arms and motor drive after the maker's manual and photos; sheet and enamel no longer read flat; every part measured against its own photo",
+  "scripts": "remakes/2-ward-equipment/hospital-bed",
+  "status": "finished"
  },
  "2-ward-equipment/iv-stand": {
   "note": "Rebuilt with every piece at every distance; hooks, collar and feet stay up to the farthest version",
