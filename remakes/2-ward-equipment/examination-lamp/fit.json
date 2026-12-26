@@ -1,0 +1,492 @@
+{
+ "loose": [],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "finish": {
+  "Head": {
+   "is": "smooth",
+   "why": "enamelled spun aluminium"
+  },
+  "Shell": {
+   "is": "smooth",
+   "why": "enamelled spun aluminium"
+  },
+  "Frame": {
+   "is": "smooth",
+   "why": "enamelled steel tube and castings"
+  },
+  "Lamp": {
+   "plain": "lit lamp behind its cover"
+  },
+  "Clear": {
+   "plain": "clear plastic or glass"
+  }
+ },
+ "plugged": [],
+ "facets": [
+  {
+   "at": [
+    -0.9595,
+    2.541,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.9595,
+    2.628,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7065,
+    2.541,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7065,
+    2.628,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.9595,
+    2.763,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.9595,
+    2.85,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7065,
+    2.763,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7065,
+    2.85,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.9595,
+    2.981,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.9595,
+    3.068,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7065,
+    2.981,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7065,
+    3.068,
+    -0.314
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8804,
+    3.194,
+    -0.1967
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8804,
+    3.281,
+    -0.1967
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7856,
+    3.194,
+    -0.4313
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7856,
+    3.281,
+    -0.4313
+   ],
+   "within": 0.0072,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8767,
+    3.206,
+    0.4533
+   ],
+   "within": 0.0056,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8767,
+    3.287,
+    0.4533
+   ],
+   "within": 0.0056,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.9303,
+    3.206,
+    0.3207
+   ],
+   "within": 0.0056,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.9303,
+    3.287,
+    0.3207
+   ],
+   "within": 0.0056,
+   "photo": "g2-suspension-canopy-flange",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "prints": [
+  {
+   "name": "maker on the joint",
+   "at": [
+    0.8795,
+    -0.4331,
+    2.013
+   ],
+   "normal": [
+    -0.461,
+    -0.887,
+    0
+   ],
+   "up": [
+    -0.887,
+    0.461,
+    0
+   ],
+   "size": [
+    0.092,
+    0.013
+   ],
+   "why": "name of the maker along the knuckle, a brand of the game"
+  },
+  {
+   "name": "rating plate",
+   "at": [
+    1.127,
+    -0.2742,
+    2.2094
+   ],
+   "normal": [
+    0,
+    -0.5455,
+    0.838
+   ],
+   "up": [
+    0.924,
+    -0.321,
+    -0.209
+   ],
+   "size": [
+    0.052,
+    0.028
+   ],
+   "why": "voltage and lamp type on the back of the head, as on g2-or-lamp-five-back-close"
+  },
+  {
+   "name": "warning sticker",
+   "at": [
+    1.1293,
+    -0.6078,
+    1.9914
+   ],
+   "normal": [
+    0,
+    -0.5455,
+    0.838
+   ],
+   "up": [
+    -0.924,
+    -0.321,
+    -0.209
+   ],
+   "size": [
+    0.026,
+    0.023
+   ],
+   "why": "yellow triangle on the back, instructions printed page 3"
+  },
+  {
+   "name": "dimmer film, left of the knob",
+   "at": [
+    2.1944,
+    -0.1647,
+    2.0376
+   ],
+   "normal": [
+    0.676,
+    0.559,
+    -0.48
+   ],
+   "up": [
+    -0.676,
+    0.212,
+    -0.705
+   ],
+   "size": [
+    0.018,
+    0.027
+   ],
+   "why": "blue film with arcs round the knob, g2-examination-lamp-twelve"
+  },
+  {
+   "name": "dimmer film, right of the knob",
+   "at": [
+    2.2061,
+    -0.1967,
+    2.0168
+   ],
+   "normal": [
+    0.676,
+    0.559,
+    -0.48
+   ],
+   "up": [
+    -0.676,
+    0.212,
+    -0.705
+   ],
+   "size": [
+    0.018,
+    0.027
+   ],
+   "why": "blue film with arcs round the knob, g2-examination-lamp-twelve"
+  }
+ ],
+ "still": {
+  "dial": "turns on the spot on its axle, 1 mm of air to the film",
+  "knob": "turns on the spot on the axle"
+ },
+ "lit": [
+  {
+   "name": "bulb",
+   "at": [
+    2.043,
+    -0.3558,
+    1.9665
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.9168,
+    -0.1004,
+    2.1328
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.612,
+    0.0054,
+    2.2017
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.3072,
+    -0.1004,
+    2.1328
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.181,
+    -0.3558,
+    1.9665
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.3072,
+    -0.6112,
+    1.8003
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.612,
+    -0.717,
+    1.7314
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.9168,
+    -0.6112,
+    1.8003
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.6993,
+    -0.1908,
+    2.1091
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.3931,
+    -0.3051,
+    2.0347
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.5439,
+    -0.5586,
+    1.8697
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  },
+  {
+   "name": "bulb",
+   "at": [
+    1.828,
+    -0.445,
+    1.9436
+   ],
+   "within": 0.02,
+   "why": "halogen bulb burns, SR2 shows the lamp switched on"
+  }
+ ]
+}
