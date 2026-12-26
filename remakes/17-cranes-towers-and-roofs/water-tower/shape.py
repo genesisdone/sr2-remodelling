@@ -18,7 +18,7 @@ def cap(name,kind,R,z,fr,dens,n):
 UP=Fr((0,0,0),(1,0,0),(0,1,0));DOWN=Fr((0,0,0),(1,0,0),(0,-1,0))
 def head(name,fr,w,h,share,upto=1):
  with part(name,upto,share=share):
-  a=np.linspace(0,2*pi,5)+pi/4;R=w/2/cos(pi/4);plate('n','bolt',np.stack([R*np.cos(a),R*np.sin(a)],1),h,fr,0)
+  a=np.linspace(0,2*pi,5)+pi/4;R=w/2/cos(pi/4);plate('n','bolt',np.stack([R*np.cos(a),R*np.sin(a)],1),h,fr,0,tol=.01)
 def tank():
  with part('shell'):lathe('s','zinc',[(2026,3050),(2026,3087),(2026,3657),(2034,3657),(2034,5668),(2042,5668),(2042,6349)],.7)
  d=dish()
