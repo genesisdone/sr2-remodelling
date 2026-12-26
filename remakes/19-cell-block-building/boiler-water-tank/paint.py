@@ -12,6 +12,13 @@ def grain(p,seed,mm):
  o=np.zeros(p.shape,'f')
  for ax in range(3):a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*soft(seed+1000*ax,a/mm,b/mm)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def turn_(p):return (np.arctan2(p.y,p.x)/TAU)%1.
 def quarter(p):return (turn_(p)*4)%1.
 def loop(p,seed,mm,mz=None):mz=mz or mm;return ring_(seed,quarter(p),p.z,max(3,round(ARC/mm)),mz,max(4,round(3200/mz)))
