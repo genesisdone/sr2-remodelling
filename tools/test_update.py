@@ -1,6 +1,6 @@
 """python tools/test_update.py"""
 import datetime as dt
-from update import settle,targets,count
+from update import settle,targets,count,notes
 T=dt.date(2027,1,30);plans={'8-a/lamp':dict(plan='draft',models=[1,2]),'8-a/bed':dict(plan='draft',models=[3]),'1-o/chair':dict(plan='ready',models=[4],ours=1)};ids=set(range(1,10))
 def I(n,t,u='amy',up='2027-01-29',b=''):return dict(number=n,title=t,body=b,user=dict(login=u),updated_at=up+'T00:00:00Z',created_at=up+'T00:00:00Z',labels=[])
 def run(L,P={}):
@@ -18,4 +18,10 @@ C,A=run([I(1,'Claim: 8-a/bed')],{'8-a/bed':dict(status='finished')});assert A[1]
 assert targets('x; $(rm) `8-a/lamp` SR2-7',plans,ids)==(['8-a/lamp','SR2-00007'],[])
 rows=[[i,'n',0] for i in range(1,9)]+[[9,'far',1]];s=count(rows,{1},plans,{'8-a/lamp':dict(status='finished'),'SR2-00009':dict(status='finished')},{'8-a/bed':{}})
 assert s==dict(models=8,finished=2,built=2,planned=4,claimed=1,percent=25.0),s
-print('all claim tests pass')
+def note(n,t,b,u='amy',state='open',why=None):return dict(I(n,t,u,b=b),state=state,state_reason=why)
+B='### Which model?\r\n\r\n8-a/lamp\r\n\r\n### What should be changed?\r\n\r\nThe switch is\nupside down <b>\r\n\r\n### Seen in\r\n\r\n_No response_'
+N,A=notes([note(1,'Note: 8-a/lamp',B),note(2,'Note: SR2-3','too dark','bob'),note(3,'Note: 8-a/lamp',B,state='closed',why='completed'),note(4,'Note: 8-a/lamp','spam',state='closed',why='not_planned'),note(5,'Note: that lamp','x')],plans,ids,'bob')
+assert [q['issue'] for q in N['8-a/lamp']]==[3,1] and [q['open'] for q in N['8-a/lamp']]==[False,True] and N['8-a/lamp'][1]['text']=='The switch is\nupside down <b>' and 'seen' not in N['8-a/lamp'][1]
+assert N['SR2-00003'][0]['owner'] and N['SR2-00003'][0]['text']=='too dark' and 'owner' not in N['8-a/lamp'][0] and len(N)==2
+assert {i['number']:w for i,w,_ in A}=={1:'note',2:'note',5:'unclear'}
+print('all claim and note tests pass')

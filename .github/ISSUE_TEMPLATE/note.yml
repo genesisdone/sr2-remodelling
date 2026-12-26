@@ -1,0 +1,24 @@
+name: Note on a model
+description: Say what looks wrong on a model or what should be changed.
+title: "Note: "
+body:
+  - type: input
+    id: what
+    attributes:
+      label: Which model?
+      description: The plan name or model number from the page.
+      placeholder: 32-police-station/desk-lamp, SR2-00123
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What should be changed?
+      description: You can also paste a picture here.
+    validations:
+      required: true
+  - type: input
+    id: seen
+    attributes:
+      label: Seen in
+      description: Which picture on the page shows it. Optional, the page fills it in.

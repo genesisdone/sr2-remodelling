@@ -58,6 +58,8 @@ dialog{color:var(--text);background:var(--ground);border:1px solid #565a57;borde
 .sw label:hover span{border-color:var(--soft)}.sw input:checked+span{background:var(--text);border-color:var(--text);color:var(--ground)}.sw input:checked+span small{color:#4a4d4a}.sw input:focus-visible+span{outline:3px solid var(--enamel);outline-offset:2px}.sw input:disabled{cursor:default}.sw input:disabled+span{opacity:.45;border-color:var(--line)}
 dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:7px 22px;margin:0}dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
 .note{border:1px solid var(--fixes);border-radius:4px;padding:10px 14px;margin:14px 0}
+.nl{list-style:none;padding:0;margin:0}.nl li{border-left:4px solid var(--fixes);background:var(--raised);border-radius:0 4px 4px 0;padding:10px 14px;margin:8px 0;max-width:none}.nl li.ok{border-color:var(--line);color:var(--soft)}.nl p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;max-width:80ch}.nl small{display:block;color:var(--soft);font-size:.88rem;margin-top:4px}
+.nw label{display:block;margin:16px 0 6px}.nw textarea{display:block;width:100%;font:inherit;color:var(--text);background:var(--raised);border:1px solid #565a57;border-radius:4px;padding:10px 12px;min-height:104px;resize:vertical}.nw .acts{align-items:center;margin:10px 0 0}.nw .acts span{flex:1 1 240px}
 details{border-top:1px solid var(--line);padding:11px 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}details>*:not(summary){margin-top:9px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font:.88rem/1 var(--mono);color:var(--text);background:var(--raised);border:1px solid var(--line);border-radius:3px;padding:8px 9px;cursor:pointer}.chips button:hover{border-color:var(--soft)}
 [hidden]{display:none!important}
@@ -75,7 +77,7 @@ details{border-top:1px solid var(--line);padding:11px 0}details:last-of-type{bor
  <div class="key" id="key"></div>
  <p id="over">One square is one model. Point at one or tap it to see which.</p>
 </header>
-<nav><div class="wrap"><a href="#plans">Plans</a><a href="#models">Every model</a><a href="#kinds">Progress</a><a href="#claims">Claims</a><a href="#join">Join</a></div></nav>
+<nav><div class="wrap"><a href="#plans">Plans</a><a href="#models">Every model</a><a href="#kinds">Progress</a><a href="#claims">Claims</a><a href="#notes">Notes</a><a href="#join">Join</a></div></nav>
 <main class="wrap">
  <section id="v-plans">
   <div class="tools"><input type="search" id="pq" placeholder="Search plans: lamp, chair, crane…" aria-label="Search plans"><select id="pg" aria-label="Place"></select><select id="ps" aria-label="Status"></select></div>
@@ -87,6 +89,7 @@ details{border-top:1px solid var(--line);padding:11px 0}details:last-of-type{bor
  </section>
  <section id="v-kinds" hidden><h2>Progress by kind</h2><p class="soft" style="margin-top:8px">Each model counts once, however often the game uses it.</p><div class="scroll"><table><thead><tr><th>Kind</th><th class="r">Models</th><th class="r">With a plan</th><th class="r">Claimed</th><th class="r">Built</th><th class="r">Finished</th><th class="r">Done</th></tr></thead><tbody id="kl"></tbody></table></div><p class="soft" style="margin-top:18px">“Built” includes models that still have open fixes. “Finished” means every check passes today. Far-away copies and invisible helpers are not counted. <a href="https://github.com/genesisdone/sr2-remodelling#how-the-count-works">How the count works</a></p></section>
  <section id="v-claims" hidden><h2>Who works on what</h2><p class="soft" id="cn" style="margin-top:8px"></p><div class="scroll"><table><thead><tr><th>What</th><th>Held by</th><th class="hide">Since</th><th>Status</th></tr></thead><tbody id="cl"></tbody></table></div></section>
+ <section id="v-notes" hidden><h2>Notes on models</h2><p class="soft" id="nn" style="margin-top:8px"></p><div class="scroll"><table><thead><tr><th>Model</th><th>What should be changed</th><th class="hide">By</th><th class="hide">Since</th></tr></thead><tbody id="nt"></tbody></table></div></section>
  <section id="v-join" hidden>
   <div class="two">
    <div><h2>With an AI agent</h2><p style="margin-top:12px">Paste this into Claude Code, Codex or another agent that can run commands and look at pictures. It needs Blender 5.2, Python 3.12, git and a GitHub account.</p>
@@ -105,16 +108,19 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const KIND={prop:'Props',building:'Buildings and rooms',ground:'Ground, roads and rock',mark:'Marks, stains and light pools',plant:'Plants',weapon:'Weapons',vehicle:'Vehicles',person:'People',clothing:'Clothes, hair and tattoos',far:'Far-away copy',helper:'Invisible helper'};
 const ST={finished:['Finished','--enamel'],fixes:['Built, fixes open','--fixes'],older:['Earlier remake','--older'],claimed:['Claimed','--claimed'],planned:['Planned','--planned'],none:['No plan yet','--none']},ORDER=Object.keys(ST);
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-let M,P,C={},S={},rows=[],byId=new Map,byModel=new Map,skip,wall=[],cols=1,pitch=3,shownP=48,shownM=100,PL=[],ML=[];
+let M,P,C={},S={},N={},rows=[],byId=new Map,byModel=new Map,skip,wall=[],cols=1,pitch=3,shownP=48,shownM=100,PL=[],ML=[];
 const groupName=g=>{const s=g.replace(/^\d+-/,'').replace(/-/g,' ');return s[0].toUpperCase()+s.slice(1)};
 function planStatus(k){const s=S[k]?.status;if(s==='finished'||s==='fixes')return s;if(C[k]&&C[k].issue)return'claimed';return s||(P[k].plan==='none'?'none':'planned')}
 function modelStatus(id){const own=S[sr(id)]?.status;let best=own||(C[sr(id)]?'claimed':'none');for(const k of byModel.get(id)||[]){const s=planStatus(k);if(ORDER.indexOf(s)<ORDER.indexOf(best))best=s}return best}
+// Notes on a plan belong to the models it covers, and the other way round.
+const notesOf=k=>{const L=P[k]?[k,...P[k].models.map(sr)]:[k,...(byModel.get(+k.slice(4))||[])],seen=new Set;return L.flatMap(q=>N[q]||[]).filter(n=>!seen.has(n.issue)&&seen.add(n.issue)).sort((a,b)=>b.issue-a.issue)};
+const openNotes=k=>{const n=notesOf(k).filter(n=>n.open).length;return n?` · ${n} ${n===1?'note':'notes'}`:''};
 function holder(k,id){if(C[k])return C[k];if(id)for(const q of byModel.get(id)||[])if(C[q])return C[q]}
 const badge=(s,h)=>`<i class="d" style="--c:var(${ST[s][1]})"></i>${ST[s][0]}${h?' · '+esc(h.by):''}`;
 const claimUrl=k=>`https://github.com/${REPO}/issues/new?template=claim.yml&title=${encodeURIComponent('Claim: '+k)}&what=${encodeURIComponent(k)}`;
 async function json(u){const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u+' '+r.status);return r.json()}
 const live=n=>json(LIVE+n+'?t='+Math.floor(Date.now()/6e4)).catch(()=>json('data/'+n));
-async function refresh(){[C,S]=await Promise.all([live('claims.json'),live('state.json')]);for(const r of rows)r.st=modelStatus(r.id);totals();drawWall();lists()}
+async function refresh(){[C,S,N]=await Promise.all([live('claims.json'),live('state.json'),live('notes.json').catch(()=>N)]);for(const r of rows)r.st=modelStatus(r.id);totals();drawWall();lists();const x=$('ntext');if(x&&$('dlg').open)$('nlist').innerHTML=noteList(x.dataset.k)}
 function totals(){
  const T={},K={};let n=0,done=0;for(const r of rows){if(skip.has(r.k))continue;n++;T[r.st]=(T[r.st]||0)+1;const k=K[r.k]??={n:0,plan:0,cl:0,built:0,fin:0};k.n++;if(r.st!=='none'&&(r.st!=='claimed'||byModel.has(r.id)))k.plan++;if(r.st!=='finished'&&holder(sr(r.id),r.id))k.cl++;if(r.st==='finished'||r.st==='fixes')k.built++;if(r.st==='finished'){k.fin++;done++}}
  const p=100*done/n;$('pct').textContent=(p<1?p.toFixed(3):p.toFixed(1))+' %';$('cnt').textContent=`finished: ${nf(done)} of ${nf(n)} models`;
@@ -138,7 +144,7 @@ function lists(reset){
  const q=$('pq').value.trim().toLowerCase(),g=$('pg').value,s=$('ps').value;
  PL=Object.keys(P).filter(k=>(!g||k.startsWith(g+'/'))&&(!s||planStatus(k)===s)&&(!q||(k+' '+P[k].name+' '+P[k].real).toLowerCase().includes(q))).sort((a,b)=>ORDER.indexOf(planStatus(a))-ORDER.indexOf(planStatus(b))||parseInt(a)-parseInt(b)||a.localeCompare(b));
  $('pn').textContent=PL.length?`${nf(PL.length)} ${PL.length===1?'plan':'plans'}`:'Nothing found. Try a shorter word or all places.';
- $('pl').innerHTML=PL.slice(0,shownP).map(k=>{const p=P[k],n=p.pics?.[0]?.latest,i=n||p.pic,st=planStatus(k);return`<button class="card" data-p="${esc(k)}"><span class="im${i?'':' no'}">${i?`<img${n?' class="f"':''} src="${esc(i)}" alt="" loading="lazy" decoding="async">`:'No picture'}</span><b>${esc(p.name)}</b><span class="st">${badge(st)}</span></button>`}).join('');
+ $('pl').innerHTML=PL.slice(0,shownP).map(k=>{const p=P[k],n=p.pics?.[0]?.latest,i=n||p.pic,st=planStatus(k);return`<button class="card" data-p="${esc(k)}"><span class="im${i?'':' no'}">${i?`<img${n?' class="f"':''} src="${esc(i)}" alt="" loading="lazy" decoding="async">`:'No picture'}</span><b>${esc(p.name)}</b><span class="st">${badge(st)}${openNotes(k)}</span></button>`}).join('');
  $('pm').hidden=PL.length<=shownP;
  const t=$('mq').value.trim().toLowerCase(),id=/^(sr2-)?0*(\d+)$/.exec(t),k=$('mk').value,a=$('ma').value,m=$('ms').value;
  ML=rows.filter(r=>(k?r.k===k:!skip.has(r.k)||t)&&(!a||r.a.includes(+a))&&(!m||r.st===m)&&(!t||(id&&r.id===+id[2])||r.low.includes(t)));
@@ -148,6 +154,9 @@ function lists(reset){
  const cl=Object.entries(C).sort((x,y)=>(y[1].issue||0)-(x[1].issue||0)||parseInt(x[0])-parseInt(y[0])||x[0].localeCompare(y[0])),others=cl.filter(x=>x[1].issue).length;
  $('cn').textContent=`${nf(cl.length)} plans or models are held right now, ${nf(others)} of them claimed through GitHub.`;
  $('cl').innerHTML=cl.map(([k,v])=>`<tr><td><button ${P[k]?`data-p="${esc(k)}"`:`data-m="${+k.slice(4)}"`}>${esc(P[k]?P[k].name:k+' '+(byId.get(+k.slice(4))?.n||''))}</button></td><td>${v.issue?`<a href="https://github.com/${REPO}/issues/${+v.issue}">${esc(v.by)}</a>`:esc(v.by)}</td><td class="hide num">${esc(v.since)}</td><td><span class="st">${badge(P[k]?planStatus(k):modelStatus(+k.slice(4)))}</span></td></tr>`).join('');
+ const no=Object.entries(N).flatMap(([k,L])=>L.filter(n=>n.open).map(n=>[k,n])).sort((a,b)=>b[1].issue-a[1].issue);
+ $('nn').textContent=no.length?`${nf(no.length)} open. Open a model to add another.`:'No open notes. Open any model or plan to write one.';
+ $('nt').innerHTML=no.map(([k,n])=>`<tr><td><button ${P[k]?`data-p="${esc(k)}"`:`data-m="${+k.slice(4)}"`}>${esc(P[k]?P[k].name:k+' '+(byId.get(+k.slice(4))?.n||''))}</button></td><td style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(n.text)}</td><td class="hide"><a href="https://github.com/${REPO}/issues/${+n.issue}">${esc(n.by)}</a></td><td class="hide num">${esc(n.since)}</td></tr>`).join('');
 }
 $('pm').onclick=()=>{shownP+=96;lists()};$('mm').onclick=()=>{shownM+=300;lists()};
 let tm;for(const i of['pq','mq'])$(i).oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>lists(1),140)};for(const i of['pg','ps','mk','ma','ms'])$(i).onchange=()=>lists(1);
@@ -160,6 +169,13 @@ function claimBox(k,st,h){
  if(st==='finished')return'';
  if(h)return`<p>Held by ${h.issue?`<a href="https://github.com/${REPO}/issues/${+h.issue}">${esc(h.by)}</a>`:esc(h.by)} since ${esc(h.since)}.</p>`;
  return`<div class="acts"><a class="b main" href="${esc(claimUrl(k))}" target="_blank" rel="noopener">Claim this</a></div>`}
+// Writing a note: the words stay in this browser until the note shows up here, GitHub keeps the sent ones.
+const draft={get(k){try{return localStorage.getItem('note '+k)||''}catch{return''}},set(k,t){try{t?localStorage.setItem('note '+k,t):localStorage.removeItem('note '+k)}catch{}}};
+const noteItem=n=>`<li${n.open?'':' class="ok"'}><p>${esc(n.text)}</p><small>${n.open?'':'Done · '}<a href="https://github.com/${REPO}/issues/${+n.issue}">${esc(n.by)}</a>, ${esc(n.since)}${n.seen?' · '+esc(n.seen):''}</small></li>`;
+function noteList(k){const L=notesOf(k),a=L.filter(n=>n.open),b=L.filter(n=>!n.open);return(a.length?`<ul class="nl">${a.map(noteItem).join('')}</ul>`:'')+(b.length?`<details><summary>${b.length} done</summary><ul class="nl">${b.map(noteItem).join('')}</ul></details>`:'')}
+function noteBox(k){
+ const t=draft.get(k);if(t&&notesOf(k).some(n=>n.text.trim()===t.trim()))draft.set(k,'');
+ return`<section class="nw"><h3>Notes</h3><div id="nlist">${noteList(k)}</div><label for="ntext">What should be changed?</label><textarea id="ntext" data-k="${esc(k)}" maxlength="2000" placeholder="For example: the handle sits too low">${esc(draft.get(k))}</textarea><div class="acts"><a class="b" id="nsend" href="https://github.com/${REPO}/issues/new?template=note.yml" target="_blank" rel="noopener">Send note</a><span class="soft" id="nhint">Opens GitHub with your note filled in. Press Create there. It shows up here a minute or two later.</span></div></section>`}
 const VN={original:'In the game',first:'Earlier remake',latest:'Now'},cap=t=>t[0].toUpperCase()+t.slice(1);
 let VS;
 // One picture for a model. sets: version -> view -> address. lods: triangle counts when every detail level has pictures.
@@ -177,6 +193,9 @@ function draw(){
  if($('wire')){$('wire').checked=!!now&&q.wire;$('wire').disabled=!q.lods.v.includes(q.view)}
  const n=new Image;q.want=u;n.src=u;n.decode().catch(()=>{}).then(()=>{if(VS===q&&q.want===u){im.src=u;im.alt=`${q.names[q.ver]}, ${q.view}${now?`, LOD${q.lod}${q.wire?', triangles':''}`:''}`}
   if(q.warm!==q.view+q.wire){q.warm=q.view+q.wire;for(const v of q.vers)if(q.sets[v][q.view])new Image().src=q.sets[v][q.view];if(q.lods?.v.includes(q.view))for(let l=0;l<4;l++)new Image().src=lodPic(q.sets.latest[q.view],l,q.wire)}})}
+$('dbody').addEventListener('input',e=>{if(e.target.id==='ntext')draft.set(e.target.dataset.k,e.target.value)});
+$('dbody').addEventListener('click',e=>{const a=e.target.closest('#nsend');if(!a)return;const x=$('ntext'),k=x.dataset.k,t=x.value.trim();if(!t){e.preventDefault();$('nhint').textContent='Write your note first.';return x.focus()}
+ const seen=VS?`${VS.names[VS.ver]}, ${VS.view}${VS.ver==='latest'&&VS.lods?.v.includes(VS.view)?`, LOD${VS.lod}`:''}`:'';a.href=`https://github.com/${REPO}/issues/new?template=note.yml&`+new URLSearchParams({title:'Note: '+k,what:k,text:t,seen}).toString().replace(/\+/g,'%20')});
 $('dbody').addEventListener('change',e=>{const i=e.target;if(!VS||!i.closest('.sw'))return;if(i.id==='wire'){VS.wire=i.checked;VS.ver='latest'}else if(i.name==='lod'){VS.lod=+i.value;VS.ver='latest'}else VS[i.name]=i.value;draw()});
 $('dbody').addEventListener('click',e=>{if(!VS||!e.target.closest('#stage')||VS.vers.length<2)return;const a=VS.vers[0],z=VS.vers.at(-1);VS.ver=VS.ver===a?z:a;draw()});
 // A folder in remakes/: original_front, first_front, latest_front, lod1_front, wire0_front and so on. Anything else is a close-up.
@@ -191,7 +210,7 @@ function openPlan(k){
  const lv=(p.pics||[]).filter(v=>v.lods).map(v=>v.view),lods=own?own.lods:p.tris&&lv.length?{n:p.tris,v:lv}:null,pics=viewer(sets,{...VN,...(st==='older'?{latest:'Earlier remake'}:{})},lods);
  $('dt').textContent=p.name;$('ds').innerHTML=badge(st)+' · '+esc(groupName(k.split('/')[0]));
  $('dbody').innerHTML=`${s.note?`<div class="note">${st==='older'?'':'Open: '}${esc(s.note)}</div>`:''}${p.text?`<p>${esc(p.text)}</p>`:''}${p.added?'<p class="soft">Added by us. It is not one of the game’s own models.</p>':''}${claimBox(k,st,h)}${pics}
- ${p.tris&&!lods?`<p class="soft num" style="margin-top:14px">Triangles from near to far: ${p.tris.map(nf).join(', ')}${p.lods?`. Limit in the plan: ${p.lods.map(x=>typeof x==='number'?nf(x):esc(x)).join(', ')}`:''}</p>`:''}
+ ${p.tris&&!lods?`<p class="soft num" style="margin-top:14px">Triangles from near to far: ${p.tris.map(nf).join(', ')}${p.lods?`. Limit in the plan: ${p.lods.map(x=>typeof x==='number'?nf(x):esc(x)).join(', ')}`:''}</p>`:''}${noteBox(k)}
  ${sec('Models it covers',p.models.length?`<div class="chips">${p.models.map(m=>`<button data-m="${m}" title="${esc(byId.get(m)?.n)}">${sr(m)}</button>`).join('')}</div>`:p.added?'':'<p class="soft">Not matched to a number in the list yet.</p>')}<div id="full">${p.plan==='none'?'':'<p class="soft">Loading the plan…</p>'}</div>`;
  show();draw();if(p.plan!=='none')json(`plans/${k}.json`).then(d=>{if(location.hash.slice(1)!=='plan/'+k)return;const o=d.original||{},c=d.counterpart||{};
   $('full').innerHTML=(p.plan==='draft'?'<div class="note">Draft. Measured and researched, but written before the newest rules. Correct it before building.</div>':'')+sec('The original',dl({'size in mm':o.size_mm,features:o.features,places:o.places}))+sec('The real object',typeof c==='object'?dl(c):`<p>${esc(c)}</p>`)+
@@ -202,12 +221,12 @@ function openPlan(k){
 function openModel(id){
  const r=byId.get(id);if(!r)return close();const ks=byModel.get(id)||[],k=sr(id),h=holder(k,id),s=S[k]||{};$('dt').textContent=r.n;$('ds').innerHTML=badge(r.st)+' · '+k;
  $('dbody').innerHTML=(s.note?`<div class="note">Open: ${esc(s.note)}</div>`:'')+(skip.has(r.k)?'<p>Not counted: this is '+(r.k==='far'?'a coarse copy shown from far away.':'an invisible helper.')+'</p>':ks.length?'':claimBox(k,r.st,h))+
- (s.folder?viewer(shots(s).sets,VN,shots(s).lods):(VS=null,''))+
+ (s.folder?viewer(shots(s).sets,VN,shots(s).lods):(VS=null,''))+noteBox(k)+
  (ks.length?`<section><h3>${ks.length>1?'Plans for it':'Plan for it'}</h3><div class="grid">${ks.map(q=>`<button class="card" data-p="${esc(q)}">${P[q].pic?`<span class="im"><img src="${esc(P[q].pic)}" alt="" loading="lazy"></span>`:''}<b>${esc(P[q].name)}</b><span class="st">${badge(planStatus(q))}</span></button>`).join('')}</div></section>`:'')+
  sec('About it',dl({kind:KIND[r.k],'size in mm':r.s,triangles:r.t?nf(r.t):'','placed in the game':nf(r.u)+(r.u===1?' time':' times')+(r.o?', only online':''),'parts of the map':r.a.map(a=>M.areas[a]).join(', '),'also called':r.x.join(', ')}));show();draw()}
 const show=()=>{$('dbody').parentElement.open||$('dlg').showModal();$('dlg').scrollTop=0},close=()=>$('dlg').open&&$('dlg').close();
-let tab='plans';$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{if(/^#(plan|model)\//.test(location.hash))history.replaceState(null,'','#'+tab)};$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
-function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('plan/'))return openPlan(h.slice(5));if(h.startsWith('model/'))return openModel(+h.slice(6));close();if(['plans','models','kinds','claims','join'].includes(h))tab=h;for(const t of['plans','models','kinds','claims','join'])$('v-'+t).hidden=t!==tab;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+const TABS=['plans','models','kinds','claims','notes','join'];let tab='plans';$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{if(/^#(plan|model)\//.test(location.hash))history.replaceState(null,'','#'+tab)};$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('plan/'))return openPlan(h.slice(5));if(h.startsWith('model/'))return openModel(+h.slice(6));close();if(TABS.includes(h))tab=h;for(const t of TABS)$('v-'+t).hidden=t!==tab;document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
 addEventListener('hashchange',route);let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(drawWall,150)});
 $('copy').onclick=async()=>{const p=$('prompt');try{await navigator.clipboard.writeText(p.textContent);$('copy').textContent='Copied'}catch{getSelection().selectAllChildren(p);$('copy').textContent='Selected, press Ctrl+C'}setTimeout(()=>$('copy').textContent='Copy',2500)};
 fetch('prompt.txt').then(r=>r.text()).then(t=>$('prompt').textContent=t.trim());

@@ -10,6 +10,7 @@ Every model of Saints Row 2, remade as the real thing. This is where the plans, 
 
 - **With an AI agent:** paste [prompt.txt](prompt.txt) into Claude Code, Codex or similar.
 - **By hand:** pick something on the page, press *Claim*, and read [AGENTS.md](AGENTS.md).
+- **Something looks wrong?** Open the model on the page and write a note.
 
 The tools we build with are in [realistic-model-remaster](https://github.com/genesisdone/realistic-model-remaster).
 

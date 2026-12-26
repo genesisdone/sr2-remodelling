@@ -4,7 +4,7 @@
 """
 import datetime as dt,json,os,re,sys,urllib.request
 from pathlib import Path
-R=Path(__file__).resolve().parent.parent;D=R/'data';DAYS=21;MOST=5
+R=Path(__file__).resolve().parent.parent;D=R/'data';DAYS=21;MOST=5;LONG=2000
 OWNER='genesisdone and Claude'
 def load(n,e):
     p=D/n;return json.loads(p.read_text(encoding='utf8')) if p.is_file() else e
@@ -71,8 +71,31 @@ def count(rows,skip,plans,P,C):
     cl|={int(k[4:]) for k in C if k.startswith('SR2-')}
     n=[r[0] for r in rows if r[2] not in skip];f=lambda v:sum(st[m]>=v for m in n)
     s=dict(models=len(n),finished=f(4),built=f(3),planned=f(1),claimed=sum(m in cl and st[m]<4 for m in n));s['percent']=round(100*s['finished']/s['models'],3);return s
+def form(body):
+    """The fields of a filled-in issue form: heading -> text. Text without headings comes back under ''."""
+    t=re.split(r'^### +(.+?)\s*$',(body or '').replace('\r\n','\n'),flags=re.M);q={'':t[0].strip()}
+    for h,x in zip(t[1::2],t[2::2]):q[h.strip().lower()]='' if x.strip()=='_No response_' else x.strip()
+    return q
+def notes(issues,plans,ids,owner):
+    """Issues called "Note: NAME", newest first, under every plan or model they name. Notes closed as not planned are left out."""
+    N,A={},[]
+    for i in sorted(issues,key=lambda i:-i['number']):
+        q=form(i['body']);ok,bad=targets(i['title']+'\n'+q.get('which model?',''),plans,ids)
+        if not ok:
+            if i['state']=='open':A.append((i,'unclear','I found no plan or model number here'+(' that exists: '+', '.join(f'`{b}`' for b in bad[:10]) if bad else '')+'. Edit this issue and write a plan name such as `32-police-station/desk-lamp` or a number such as `SR2-00123`.'))
+            continue
+        if i['state']=='open':A.append((i,'note',None))
+        elif i.get('state_reason')!='completed':continue
+        text=(q.get('what should be changed?') or q['']).strip()
+        if not text:continue
+        n=dict(issue=i['number'],by=i['user']['login'],since=i['created_at'][:10],text=text[:LONG]+(' …' if len(text)>LONG else ''),open=i['state']=='open')
+        if q.get('seen in'):n['seen']=q['seen in'][:120]
+        if i['user']['login']==owner:n['owner']=True
+        for k in ok[:MOST]:N.setdefault(k,[]).append(n)
+    return N,A
 def main():
     M=load('models.json',{});plans=load('plans.json',{});rows=M['models'];ids={r[0] for r in rows};skip={M['kinds'].index(k) for k in M['not_counted']};today=dt.datetime.now(dt.timezone.utc).date();P=progress(plans)
+    N=None;B=[]
     if '--offline' in sys.argv:issues=[];api=None
     else:
         repo=os.environ['GITHUB_REPOSITORY'];tok=os.environ['GH_TOKEN']
@@ -82,16 +105,22 @@ def main():
         issues=[];p=1
         while True:
             L=api(f'issues?state=open&per_page=100&page={p}');issues+=[i for i in L if 'pull_request' not in i and re.match(r'\s*claim',i['title'],re.I)];p+=1
+            B+=[i for i in L if 'pull_request' not in i and re.match(r'\s*note\b',i['title'],re.I)]
             if len(L)<100:break
+        for p in range(1,11): # notes that are done
+            L=api(f'issues?state=closed&labels=note&per_page=100&page={p}');B+=[i for i in L if 'pull_request' not in i]
+            if len(L)<100:break
+        N,NA=notes(B,plans,ids,repo.split('/')[0])
     C,A=settle(issues,plans,ids,P,today)
-    for i,what,text in A:
+    for i,what,text in A+(NA if N is not None else []):
         has={l['name'] for l in i['labels']}
         if what in has and what!='stale':continue
         n=i['number']
-        for l in has&{'claimed','taken','unclear','stale'}:api(f'issues/{n}/labels/{l}',method='DELETE')
-        api(f'issues/{n}/labels',{'labels':[what]});api(f'issues/{n}/comments',{'body':text})
+        for l in has&{'claimed','taken','unclear','stale','note'}:api(f'issues/{n}/labels/{l}',method='DELETE')
+        api(f'issues/{n}/labels',{'labels':[what]});text and api(f'issues/{n}/comments',{'body':text})
         if what in('taken','stale'):api(f'issues/{n}',{'state':'closed','state_reason':'not_planned'},'PATCH')
         print(n,what)
+    if N is not None:save('notes.json',N)
     s=count(rows,skip,plans,P,C);save('claims.json',C);save('state.json',P);save('summary.json',s)
     f=R/'README.md'
     if f.is_file():

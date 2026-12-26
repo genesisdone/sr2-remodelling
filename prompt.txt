@@ -8,7 +8,7 @@ Set up once:
 Then repeat, one model at a time:
 1. In sr2-remodelling run `git pull` and `python tools/pick.py` to see what is free. Tell me which one you suggest and why. Start with small hard props, not buildings, plants or people.
 2. Claim it with the command pick.py prints, then wait until the issue is labelled "claimed". If it says "taken", pick another. Never build something that is not claimed for us.
-3. Start the prop and bring in its plan as AGENTS.md shows. Then bring the plan up to the rules: open the linked photos, find missing ones, fix everything `python remaster.py plan NAME` lists.
+3. Read the open notes on it (`python tools/notes.py NAME`). Start the prop and bring in its plan as AGENTS.md shows. Then bring the plan up to the rules: open the linked photos, find missing ones, fix everything `python remaster.py plan NAME` lists.
 4. Build the grey shape, look at it beside the original picture and the photos, correct it, then paint and build all four levels.
 5. Every check must pass. Then look at every picture yourself, front, back, below and close up. A passed check does not mean it looks real.
 6. Show me the original beside yours from the same angle and say what is still weak. Hand it in only after I agree.
