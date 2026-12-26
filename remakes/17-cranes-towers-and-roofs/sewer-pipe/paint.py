@@ -14,6 +14,13 @@ def grain(p,seed,mm):
  for ax,(a,b) in enumerate(((p.y,p.z),(p.x,p.z),(p.x,p.y))):
   t=g.standard_normal((512,512),dtype='f');t=cv.GaussianBlur(np.pad(t,8,'wrap'),(0,0),1.1)[8:-8,8:-8];t=np.pad(t/t.std(),(0,1),'wrap');o+=np.abs(p.N[...,ax])*cv.remap(t,np.float32((a/mm*2+256)%512),np.float32((b/mm*2+256)%512),cv.INTER_LINEAR)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def folds(p,H):
  gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.6));return np.stack([-gx,gy],-1)*p.s
 def shell(p,w):
