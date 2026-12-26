@@ -7,5 +7,5 @@ NAME=CFG['name'];(OUT/'game').mkdir(parents=True,exist_ok=True);(OUT/'art').mkdi
 for l in range(4):
  bpy.ops.wm.read_factory_settings(use_empty=True);lod=l;TABLE=json.loads((D/'art/islands.json').read_text());o=build(l,f'{NAME}_LOD{l}',[bpy.data.materials.new(q) for q in SHEETS])
  bpy.ops.export_scene.gltf(filepath=str(OUT/f'game/{NAME}_LOD{l}.glb'),export_format='GLB',export_tangents=False,export_skins=False,export_animations=False)
-for f in[D/'fit.json',D/'model.json',*D.glob('art/*.json')]:shutil.copy(f,OUT/f.relative_to(D))
+for f in[D/'fit.json',D/'model.json',*D.glob('art/*.json'),*(q for q in(D/'fasteners.json',D/'plan.json',D/'pieces.json',D/'drawings.json',D/'match.json',D/'art/clay0.npz') if q.is_file())]:shutil.copy(f,OUT/f.relative_to(D))
 print('PRE made',flush=True)
