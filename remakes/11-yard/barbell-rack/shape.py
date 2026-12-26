@@ -63,7 +63,7 @@ def model():
     with part(f'crosscap{k}{i}',1,share='crosscap'):plate('e','tube',np.asarray(rounded([(-72,-46),(72,-46),(72,46),(-72,46)],[7.]*4,2 if lod<1 else 1),float),8.4,Fr((s*615.4,y,z),(0,-s,0),(0,0,1)),b=1.)
    if lod<3:
     for a in(-60,60):
-     for b in(-33,33):bolt(f'bolt{k}{i}{a}{b}',Fr((s*607.,y+a,z+b),(0,-s,0),(0,0,1)).at(0,0,0,(a*7+b*5)%60),af=18.,h=8.,washer=False,kind='bolt',upto=0);bolt(f'nut{k}{i}{a}{b}',Fr((s*715.,y+a,z+b),(0,s,0),(0,0,1)).at(0,0,0,(a*11+b*3)%60),af=18.,h=10.,washer=False,kind='bolt',upto=0)
+     for b in(-23,23):bolt(f'bolt{k}{i}{a}{b}',Fr((s*607.,y+a,z+b),(0,-s,0),(0,0,1)).at(0,0,0,(a*7+b*5)%60),af=18.,h=8.,washer=False,kind='bolt',upto=0);bolt(f'nut{k}{i}{a}{b}',Fr((s*715.,y+a,z+b),(0,s,0),(0,0,1)).at(0,0,0,(a*11+b*3)%60),af=18.,h=10.,washer=False,kind='bolt',upto=0)
  E=607.5 if lod<2 else 616.
  with part('crosslow'):along('t','tube',sec(100,100),[(-E,PY,64.),(E,PY,64.)],(0,1,0),tol=.8,dens=.9)
  with part('crosstop'):along('t','tube',sec(100,100),[(-E,-665.,2003.),(E,-665.,2003.)],(0,1,0),tol=.8,dens=.9)
