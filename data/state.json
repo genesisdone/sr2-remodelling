@@ -4372,8 +4372,9 @@
   "status": "finished"
  },
  "2-ward-equipment/oxygen-trolley": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "Rebuilt after the standard for the valve and the maker's parts page: valve, clips, wheels, grip and wrench, real parts list, far levels keep their parts",
+  "scripts": "remakes/2-ward-equipment/oxygen-trolley",
+  "status": "finished"
  },
  "2-ward-equipment/privacy-screen": {
   "note": "Half the triangles: sewn cloth rolls sit round their tubes, hinge straps clear the rails, laundry marks lie flat",
