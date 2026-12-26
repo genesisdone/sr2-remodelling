@@ -4295,8 +4295,9 @@
   "status": "finished"
  },
  "2-ward-equipment/bed-curtain-a04": {
-  "note": "staining is too yellow and blue next to the game’s plain white.",
-  "status": "fixes"
+  "note": "Rebuilt after the maker's data book: rail, lead post, hinge and handle to its sizes, real parts list and fasteners, cleaner far levels",
+  "scripts": "remakes/2-ward-equipment/bed-curtain-a04",
+  "status": "finished"
  },
  "2-ward-equipment/bed-curtain-a05": {
   "note": "staining is too yellow and blue next to the game’s plain white.",
