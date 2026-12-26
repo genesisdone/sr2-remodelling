@@ -1,4 +1,4 @@
-"""Old brown wooden chair: flat sawn grain, varnish worn through on seat, slats and front stretcher, dark cracks and dirt in the joints. See guide/paint.md."""
+"""Old wooden chair in pale pink paint as in the game: the paint has cracked and flaked off along the grain, dark wood shows at edges, on the seat and where feet rest. See guide/paint.md."""
 from painter import *
 ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
@@ -10,6 +10,9 @@ def grain(p,seed,mm):
  for ax in range(3):
   t=cv.GaussianBlur(g.standard_normal((256,256),dtype='f'),(0,0),1.1);t/=t.std();a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*cv.remap(t,np.float32((a/mm*2+130)%255),np.float32((b/mm*2+130)%255),cv.INTER_LINEAR)
  return o
+def folds(p,H):
+ "Relief of a height field in millimetres."
+ gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.7));return np.stack([-gx,gy],-1)*p.s
 def place(p):
  "Along the grain, two directions across it, and where the end grain shows."
  k=p.key.split('/')[0];ax=0 if k.startswith(('board','strx','aprx')) else 1 if k.startswith(('stry','apry','slat')) else 2
@@ -38,6 +41,10 @@ def wood(p,w):
  if k.startswith(('leg','post')):worn=worn+.75*step(75-p.z,0,60)+.6*step(p.z,955,995)
  e=worn+.45*G1+.35*G2+.30*G3+.45*L+1.15*p.crest;bare=step(e,.30,.95);c=mix(c,.72*bare,(163,132,107));c=mix(c,.4*bare*step(late,.25,.8),(120,82,58));r=r+.30*bare;h=h-.03*bare*(1-late)
  grey=bare*step(G0+.6*G2,.1,1.6);c=mix(c,.4*grey,(142,126,110))
+ # the paint: thin, pale pink, gone in flakes that follow the grain
+ c=mix(c,.45*np.ones(p.shape,'f'),(74,52,42));F1,F2,F3,F4=soft(sd+41,u/90,s_/8),soft(sd+42,u/30,s_/3.2),soft(sd+43,u/11,s_/1.6),soft(sd+44,u/300,s_/45);fl=.55*F1+.5*F2+.32*F3+.30*F4+.28*G2+.42*np.maximum(worn,-.2)+.75*p.crest+.25*step(late,.3,.8)+.5*end
+ gone=step(fl,.86,.98);rim=sat(cv.GaussianBlur(gone,(0,0),max(1.,.7*p.s))*1.8)*(1-gone);pt=full(p,(190,164,151))*(1+.035*G1+.03*F2+.02*fine)[...,None];pt=mix(pt,.35*step(-G1+.6*F4+.4*G2,.2,1.7),(160,130,116));pt=mix(pt,.30*step(G0+.5*G1,.4,1.8),(204,184,170))
+ cc=step(np.abs(soft(sd+45,u/26,s_/9)),.05,.0)*step(fl,.05,.7);pt=mix(pt,.7*cc,(92,64,52));pt=mix(pt,.45*rim,(122,90,76));c=c*gone[...,None]+pt*(1-gone)[...,None];r=r*gone+(.66+.03*G2)*(1-gone);h=h+.05*(1-gone);s=s*(.45+.55*gone)[...,None]+folds(p,.16*(1-gone)-.08*cc+.04*F3*(1-gone))
  # splits along the grain
  cr=step(np.abs(soft(sd+14,u/300,s_/(11 if flatf else 7))),.045,.0)*step(soft(sd+15,u/150,s_/18)+.9*np.exp(-np.minimum(u-lo,hi-u)/55),.85,1.5)*(1-end);c=mix(c,.85*cr,(34,22,16));h=h-.2*cr
  # dents and dark stains
@@ -52,7 +59,7 @@ def wood(p,w):
   zc=(414.,438.) if k.startswith('leg') else (955.,);xc=-198. if k.startswith('legf') else 182. if k.startswith('leg') else 192.;peg=np.zeros(p.shape,'f')
   for z in zc:
    for A2,ax in((p.y-np.sign(a0)*215,0),(p.x-xc,1)):peg=np.maximum(peg,step(-(np.maximum(np.abs(A2),np.abs(p.z-z))),-4.4,-3.6)*step(np.abs(p.N[...,ax]),.8,.95))
-  c=mix(c,.5*peg,(82,52,35));h=h+.05*peg;ed=sat(cv.GaussianBlur(peg,(0,0),max(1.,1.*p.s))*1.8)*(1-peg);c=mix(c,.6*ed,(40,26,18));h=h-.05*ed
+  c=mix(c,.2*peg,(82,52,35));h=h+.05*peg;ed=sat(cv.GaussianBlur(peg,(0,0),max(1.,1.*p.s))*1.8)*(1-peg);c=mix(c,.6*ed,(40,26,18));h=h-.05*ed
  k2=step(48-p.z+14*G2+6*G3,0,44)*k.startswith('leg');c=mix(c,.55*k2,(56,42,33));r=r+.12*k2
  if end.any() and k.startswith('post'):c=mix(c,.4*end*step(np.abs(soft(sd+30,np.arctan2(p.y-np.sign(a0)*215,p.x-193)*1.6,u*0)),.25,0.),(36,24,18))
  return dirt(p,G,c,sat(np.clip(r,.28,.95)),m,h,s,grime=(44,32,25),dust=(146,130,114))
