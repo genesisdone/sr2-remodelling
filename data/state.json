@@ -1424,9 +1424,9 @@
   "status": "finished",
   "tris": [
    2178,
-   1066,
-   361,
-   292
+   906,
+   345,
+   308
   ]
  },
  "12-staff-and-kitchen/large-plant": {
@@ -5708,9 +5708,9 @@
   "scripts": "remakes/9-security-and-visitors/main-power-door",
   "status": "finished",
   "tris": [
-   11066,
-   4587,
-   1783,
+   11802,
+   4747,
+   2199,
    668
   ]
  },
