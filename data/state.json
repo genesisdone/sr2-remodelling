@@ -2170,7 +2170,7 @@
    11676,
    4822,
    2148,
-   600
+   624
   ]
  },
  "14-docks/ground-light-inset": {
@@ -4410,8 +4410,9 @@
   "status": "finished"
  },
  "2-ward-equipment/wheelchair": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "wheels cast as one piece with ribs, brake, hinges and clamps shaped after the maker's drawings, all checks passed",
+  "scripts": "remakes/2-ward-equipment/wheelchair",
+  "status": "finished"
  },
  "2-ward-equipment/x-ray-illuminator": {
   "note": "Films, switches, grips and screws show at the first three levels, and all levels wear the same paint in the same place.",
