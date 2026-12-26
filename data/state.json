@@ -4335,8 +4335,9 @@
   "status": "finished"
  },
  "2-ward-equipment/diagnostic-station": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "Rebuilt from the maker's manual and parts list: real coiled cords that stay coiled farther away, cleaner chrome, readable labels, parts measured against their own photos",
+  "scripts": "remakes/2-ward-equipment/diagnostic-station",
+  "status": "finished"
  },
  "2-ward-equipment/examination-lamp": {
   "note": "More triangles than today’s limit.",
