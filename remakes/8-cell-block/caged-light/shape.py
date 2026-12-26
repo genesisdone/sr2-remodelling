@@ -34,7 +34,7 @@ def dish(r):
  q=np.array(PLATE[8:15]);return float(np.interp(-r,-q[:,0],q[:,1]))
 def bulb():
  global M0
- R,h0=39.,185.;a=np.linspace(56,-90,(16,12,9,4)[lod]);ball=[(R*cos(radians(t)),h0-R*sin(radians(t))) for t in a];neck=[(16.6,100.5),(16.6,113.),(16.9,120.),(17.7,130.),(19.3,142.)]
+ R,h0=39.,185.;a=np.linspace(56,-90,16);ball=[(R*cos(radians(t)),h0-R*sin(radians(t))) for t in a];neck=[(16.6,100.5),(16.6,113.),(16.9,120.),(17.7,130.),(19.3,142.)]
  M0='Bulb'
  with part('bulb'):turn('b','glass',neck+ball[1:-1]+[(0.,224.)],DOWN,32,tol=(.9,1.2,.5,.5)[lod],dens=1.4)
  M0='Body'
