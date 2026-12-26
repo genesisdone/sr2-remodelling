@@ -60,7 +60,7 @@ def small():
 def curl(name,kind,pts,r):
  "Loose wire through the given points."
  P=np.array(pts,float);t=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P,axis=0),axis=1))];q=np.linspace(0,t[-1],(15,8,5,4)[LV()]);m=np.gradient(P,t,axis=0);i=np.clip(np.searchsorted(t,q)-1,0,len(t)-2);h=(t[i+1]-t[i])[:,None];u=((q-t[i])[:,None])/h
- C_=P[i]*(1+2*u)*(1-u)**2+m[i]*h*u*(1-u)**2+P[i+1]*u*u*(3-2*u)+m[i+1]*h*u*u*(u-1);s=np.array([(r*cos(a),r*sin(a)) for a in np.linspace(0,2*pi,(6,4,4,4)[LV()])])
+ C_=P[i]*(1+2*u)*(1-u)**2+m[i]*h*u*(1-u)**2+P[i+1]*u*u*(3-2*u)+m[i+1]*h*u*u*(u-1);s=np.array([(r*cos(a),r*sin(a)) for a in np.linspace(0,2*pi,9 if lod<1 else (6,4,4,4)[LV()])])
  with part(name,3 if name=='red' else 2):along('w',kind,s,[tuple(p) for p in C_],(1,0,0),tol=.01,least=(2,3),dens=1.2)
 def mount():
  R2=.5**.5;x,y=(R2,R2,0),(-R2,R2,0)
