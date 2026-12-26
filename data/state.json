@@ -525,10 +525,10 @@
   "scripts": "remakes/10-prison-services/valve-wheel",
   "status": "finished",
   "tris": [
-   1494,
-   816,
-   436,
-   264
+   4770,
+   1362,
+   424,
+   276
   ]
  },
  "10-prison-services/ventilation-fan": {
@@ -5653,7 +5653,7 @@
   "status": "finished",
   "tris": [
    6602,
-   1772,
+   1773,
    767,
    380
   ]
