@@ -20,7 +20,7 @@ def pad(nm,y0,y1,hollows):
  q=[(CX-260,y0),(CX+260,y0),(CX+260,y1),(CX-260,y1)];L=np.asarray(rounded(q,[24.]*4,(6,2)[lod]),float) if lod<2 else square(q);R=[(22.,PZ+1.5),(20.,PZ),(5.,PZ),(0.,PZ+5),(0.,PZ+35)] if lod<2 else [(3.,PZ),(0.,PZ+35)]
  I=[inset(L,a) if a else L for a,_ in R]
  with part(nm+'_band'):_,c=sheet('band','band',np.array([np.stack([i[:,0],i[:,1],np.full(len(i),z)],1) for i,(_,z) in zip(I,R)]),M0,1.2,'u',1.,(len(R),4),split=corners(L),even=False);w=I[0][c[:-1]];poly('board','board',np.stack([w[:,0],w[:,1],np.full(len(w),R[0][1])],1),w,dens=.6)
- cushion(nm+'_top',L,lambda a,b,z:np.stack(np.broadcast_arrays(a,b,z),-1),PZ+35,15.,30.,crown(hollows,y0,y1),(16,14,12,12)[lod],((44,32) if y1-y0<800 else (44,42))[min(lod,1)] if lod<2 else (18,18)[lod-2],(1.25,.8,2.,1.2)[lod],1.15,'vinyl',M0,back=False)
+ cushion(nm+'_top',L,lambda a,b,z:np.stack(np.broadcast_arrays(a,b,z),-1),PZ+35,15.,30.,crown(hollows,y0,y1),(28,14,12,12)[lod],((44,32) if y1-y0<800 else (44,42))[min(lod,1)] if lod<2 else (18,18)[lod-2],(1.55,.8,2.,1.2)[lod],1.15,'vinyl',M0,back=False)
  if lod<3:
   Q=np.stack([L[:,0],L[:,1],np.full(len(L),PZ+35.4)],1);n=L-inset(L,1);
   with part(nm+'_welt',1):along('p','welt',ring(6.,6.,2.99,(2,1,1,1)[lod]),Q,[A(*v,0) for v in n],caps=False,tol=.8,least=(8,5),dens=1.)
