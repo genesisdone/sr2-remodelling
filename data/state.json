@@ -4367,8 +4367,9 @@
   "status": "finished"
  },
  "2-ward-equipment/overbed-table": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "Rebuilt after the maker's parts sheets: lever, lock block, casters and screws as listed, round shapes tidied, laminate and wear redone",
+  "scripts": "remakes/2-ward-equipment/overbed-table",
+  "status": "finished"
  },
  "2-ward-equipment/oxygen-trolley": {
   "note": "More triangles than today’s limit.",
