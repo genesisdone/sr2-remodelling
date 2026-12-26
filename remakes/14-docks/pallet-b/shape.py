@@ -49,10 +49,10 @@ def nails():
   with part(f'nail{i}',2,share='nail'):turn('n','nail',[(6.4,-1.5),(5.8,1.4),(0,2.6)] if lod<1 else [(6.4,-1.5),(0,2.6)],f,(8,6,4)[min(lod,2)])
  for i,(x,y,d,l) in enumerate(PIN):
   d,l=radians(d),radians(l);z=A(sin(l)*cos(d),sin(l)*sin(d),cos(l));f=Fr((x,y,178.),np.cross((-sin(d),cos(d),0),z),(-sin(d),cos(d),0))
-  with part(f'pin{i}',2,share='pin'):
-   m=(6,4,3)[min(lod,2)];an=np.linspace(0,2*pi,m+1);R=3.4 if lod<2 else 4.;c=[(0,0,-6),(0,0,26),(5,0,40),(15,0,52)] if lod<1 else [(0,0,-6),(0,0,28),(15,0,52)] if lod<2 else [(0,0,-6),(9,0,52)]
+  with part(f'pin{i}',1,share='pin'):
+   m=(6,4,4)[min(lod,2)];an=np.linspace(0,2*pi,m+1);R=3.4;c=[(0,0,-6),(0,0,26),(5,0,40),(15,0,52)] if lod<1 else [(0,0,-6),(0,0,28),(15,0,52)] if lod<3 else [(0,0,-6),(9,0,52)]
    along('s','nail',np.column_stack([R*np.cos(an),R*np.sin(an)]),np.array([f(*map(float,q)) for q in c]),f.y,tol=.001,least=(len(c),m+1));e=unit(f(10,0,12)-f.o)
-   if lod<2:turn('h','nail',[(0,-1.),(6.6,-1.),(6.6,1.4),(0,1.8)] if lod<1 else [(0,-1.),(6.6,0.),(0,1.8)],Fr(f(15.,0.,52.),np.cross(f.y,e),f.y),(8,5)[lod])
+   if lod<3:turn('h','nail',[(0,-1.),(6.6,-1.),(6.6,1.4),(0,1.8)] if lod<1 else [(0,-1.),(6.6,0.),(0,1.8)],Fr(f(15.,0.,52.),np.cross(f.y,e),f.y),(8,5,4)[lod])
 def model():
  for i,(b,q,z) in enumerate(TOP):lumber(f'top{i}',b,q,177.5,z,1880)
  for i,(b,q) in enumerate(BAR):lumber(f'bar{i}',b,q,37,178,2145)
