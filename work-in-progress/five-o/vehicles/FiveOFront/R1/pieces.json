@@ -1,0 +1,262 @@
+{
+ "rotorF[LR]": {
+  "photo": "@PHOTOS@/single/front_disc.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-disc",
+  "shows": "brake disc: slides over the five studs of the hub and is held by the wheel"
+ },
+ "caliperF[LR]house": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake caliper with its pistons: slides on two pins in the anchor, reaches over the disc"
+ },
+ "caliperF[LR]finger": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake caliper with its pistons: slides on two pins in the anchor, reaches over the disc"
+ },
+ "caliperF[LR]bridge": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake caliper with its pistons: slides on two pins in the anchor, reaches over the disc"
+ },
+ "caliperF[LR]piston*": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake caliper with its pistons: slides on two pins in the anchor, reaches over the disc"
+ },
+ "caliperF[LR]bleed": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake caliper with its pistons: slides on two pins in the anchor, reaches over the disc"
+ },
+ "caliperF[LR]pin*": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake caliper with its pistons: slides on two pins in the anchor, reaches over the disc"
+ },
+ "caliperF[LR]anchor": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "caliper anchor: two bolts from behind into the ears of the knuckle"
+ },
+ "caliperF[LR]bolt*": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "caliper anchor: two bolts from behind into the ears of the knuckle"
+ },
+ "caliperF[LR]pad*": {
+  "photo": "@PHOTOS@/single/front_pad.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-pads",
+  "shows": "brake pads: stand in the anchor on both sides of the disc"
+ },
+ "hoseF[LR]": {
+  "photo": "@PHOTOS@/single/brake_hose.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-hydraulic-hose",
+  "shows": "brake hose: from the caliper up to the bracket on the frame"
+ },
+ "hub[LR]": {
+  "photo": "@PHOTOS@/single/wheel_hub.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-wheel-hub",
+  "shows": "hub with studs: bolted into the knuckle, five studs pressed in from behind"
+ },
+ "hubcarrier[LR]": {
+  "photo": "@PHOTOS@/single/wheel_hub.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-wheel-hub",
+  "shows": "hub with studs: bolted into the knuckle, five studs pressed in from behind"
+ },
+ "studF[LR]*": {
+  "photo": "@PHOTOS@/single/wheel_hub.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-wheel-hub",
+  "shows": "hub with studs: bolted into the knuckle, five studs pressed in from behind"
+ },
+ "sensorwire[LR]": {
+  "photo": "@PHOTOS@/single/abs_sensor_front.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-abs-sensor",
+  "shows": "front wheel sensor lead: plugged into the hub from behind, clipped along the hose"
+ },
+ "dust[LR]*": {
+  "photo": "@PHOTOS@/single/front_shield.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-backing-plate",
+  "shows": "splash shield: screwed to the knuckle behind the disc"
+ },
+ "knuckle[LR]": {
+  "photo": "@PHOTOS@/single/knuckle.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-steering-knuckle",
+  "shows": "knuckle: stands between upper and lower ball joint, steering arm reaches forward to the tie rod"
+ },
+ "steerarm[LR]": {
+  "photo": "@PHOTOS@/single/knuckle.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-steering-knuckle",
+  "shows": "knuckle: stands between upper and lower ball joint, steering arm reaches forward to the tie rod"
+ },
+ "ear[LR]*": {
+  "photo": "@PHOTOS@/single/knuckle.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-steering-knuckle",
+  "shows": "knuckle: stands between upper and lower ball joint, steering arm reaches forward to the tie rod"
+ },
+ "armup[LR]*": {
+  "photo": "@PHOTOS@/single/upper_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-control-arm",
+  "shows": "upper control arm: two bushes on the frame tower, ball joint into the top of the knuckle"
+ },
+ "ballup[LR]": {
+  "photo": "@PHOTOS@/single/upper_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-control-arm",
+  "shows": "upper control arm: two bushes on the frame tower, ball joint into the top of the knuckle"
+ },
+ "ballupcup[LR]": {
+  "photo": "@PHOTOS@/single/upper_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-control-arm",
+  "shows": "upper control arm: two bushes on the frame tower, ball joint into the top of the knuckle"
+ },
+ "bushup[LR]*": {
+  "photo": "@PHOTOS@/single/upper_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-control-arm",
+  "shows": "upper control arm: two bushes on the frame tower, ball joint into the top of the knuckle"
+ },
+ "armlow[LR]": {
+  "photo": "@PHOTOS@/single/lower_balljoint.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+  "shows": "lower control arm: one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside"
+ },
+ "armrib[LR]*": {
+  "photo": "@PHOTOS@/single/lower_balljoint.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+  "shows": "lower control arm: one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside"
+ },
+ "balllow[LR]": {
+  "photo": "@PHOTOS@/single/lower_balljoint.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+  "shows": "lower control arm: one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside"
+ },
+ "balllowboot[LR]": {
+  "photo": "@PHOTOS@/single/lower_balljoint.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+  "shows": "lower control arm: one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside"
+ },
+ "bushlow[LR]": {
+  "photo": "@PHOTOS@/single/lower_balljoint.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+  "shows": "lower control arm: one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside"
+ },
+ "bump[LR]": {
+  "photo": "@PHOTOS@/single/lower_balljoint.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+  "shows": "lower control arm: one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside"
+ },
+ "bushbig[LR]": {
+  "photo": "undercarriage PICT9142",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "rear bush of the lower arm: pushed on the rear pin of the arm, its plate bolted up against the frame"
+ },
+ "bushplate[LR]": {
+  "photo": "undercarriage PICT9142",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "rear bush of the lower arm: pushed on the rear pin of the arm, its plate bolted up against the frame"
+ },
+ "bushplatebolt[LR]*": {
+  "photo": "undercarriage PICT9142",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "rear bush of the lower arm: pushed on the rear pin of the arm, its plate bolted up against the frame"
+ },
+ "shockF[LR]": {
+  "photo": "@PHOTOS@/single/shock.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-shock-absorber",
+  "shows": "shock absorber: stands inside the spring, eye bolted to the lower arm"
+ },
+ "shockeye[LR]": {
+  "photo": "@PHOTOS@/single/shock.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-shock-absorber",
+  "shows": "shock absorber: stands inside the spring, eye bolted to the lower arm"
+ },
+ "springF[LR]": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "coil spring: sits on the collar of the shock absorber, its top against the mounting bracket"
+ },
+ "springseat[LR]": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "coil spring: sits on the collar of the shock absorber, its top against the mounting bracket"
+ },
+ "topmount[LR]": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock mounting bracket: three studs up through the frame tower"
+ },
+ "topstud[LR]*": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock mounting bracket: three studs up through the frame tower"
+ },
+ "swayF": {
+  "photo": "@PHOTOS@/single/swaybar_bush_front.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+  "shows": "front stabilizer bar: runs across in front of the crossmember in two rubber bushes"
+ },
+ "swaybush[LR]": {
+  "photo": "@PHOTOS@/single/swaybar_bush_front.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+  "shows": "front stabilizer bar: runs across in front of the crossmember in two rubber bushes"
+ },
+ "swaylink[LR]": {
+  "photo": "@PHOTOS@/single/swaybar_link.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-link",
+  "shows": "stabilizer link: from the end of the bar down to the lower arm"
+ },
+ "racktube": {
+  "photo": "@PHOTOS@/single/steering_rack.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion",
+  "shows": "steering gear: bolted to the front of the crossmember in two rubber clamps"
+ },
+ "racktower": {
+  "photo": "@PHOTOS@/single/steering_rack.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion",
+  "shows": "steering gear: bolted to the front of the crossmember in two rubber clamps"
+ },
+ "rackinput": {
+  "photo": "@PHOTOS@/single/steering_rack.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion",
+  "shows": "steering gear: bolted to the front of the crossmember in two rubber clamps"
+ },
+ "rackclamp[LR]": {
+  "photo": "@PHOTOS@/single/steering_rack.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion",
+  "shows": "steering gear: bolted to the front of the crossmember in two rubber clamps"
+ },
+ "rackline*": {
+  "photo": "@PHOTOS@/single/steering_rack.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion",
+  "shows": "steering gear: bolted to the front of the crossmember in two rubber clamps"
+ },
+ "rackboot[LR]": {
+  "photo": "@PHOTOS@/single/rack_boot.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion-boot",
+  "shows": "dust boot of the steering gear: clamped on the end of the gear and on the inner rod"
+ },
+ "tierod[LR]": {
+  "photo": "@PHOTOS@/single/inner_tierod.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-tie-rod",
+  "shows": "inner tie rod: screwed into the end of the rack inside the boot"
+ },
+ "tieend[LR]": {
+  "photo": "@PHOTOS@/single/tierod_end.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-tie-rod-end",
+  "shows": "outer tie rod: screwed on the inner rod with a lock nut, its ball joint into the steering arm"
+ },
+ "tieadjust[LR]": {
+  "photo": "@PHOTOS@/single/tierod_end.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-tie-rod-end",
+  "shows": "outer tie rod: screwed on the inner rod with a lock nut, its ball joint into the steering arm"
+ },
+ "coltube": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lower steering column shaft: clamped on the input of the steering gear, goes up to the firewall"
+ },
+ "coupling": {
+  "photo": "undercarriage PICT9133",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lower steering column shaft: clamped on the input of the steering gear, goes up to the firewall"
+ }
+}

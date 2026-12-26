@@ -1,0 +1,79 @@
+[
+ {
+  "id": "mount-nut-top",
+  "pieces": [
+   "hatnut#"
+  ],
+  "type": "flange nut M8, class from 30 Nm",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   9
+  ],
+  "count": 6,
+  "where": "tops of the front spring towers, three each",
+  "photos": [
+   "five-o-photos/parts/cradle.jpg",
+   "five-o-photos/parts/coilover.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "body-mount-bolt",
+  "pieces": [
+   "mountbolt#"
+  ],
+  "type": "flange bolt M12",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   10
+  ],
+  "count": 16,
+  "where": "under the frame, one through each body mount",
+  "photos": [
+   "five-o-photos/parts/bodymount.jpg"
+  ],
+  "known": "photo",
+  "source": [],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "crossmember-bolt",
+  "pieces": [
+   "gearbolt#"
+  ],
+  "type": "flange bolt M10, class from 70 Nm",
+  "head": "hex flange",
+  "drive": "hex 15 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   15,
+   15,
+   10
+  ],
+  "count": 4,
+  "where": "gearbox crossmember to frame",
+  "photos": [
+   "five-o-photos/parts/gearmount.jpg",
+   "five-o-photos/parts/framebare.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 21.6
+ }
+]

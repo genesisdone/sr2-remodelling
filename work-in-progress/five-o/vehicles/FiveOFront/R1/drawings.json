@@ -1,0 +1,514 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts list, running gear",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 4, 5 and 6 of the file",
+   "shows": "front suspension, front brakes, steering gear"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 exploded drawings on the same pages",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 4, 5 and 6 of the file",
+   "shows": "every part beside its neighbours, in the order they go together"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Underside of a 2008 police car",
+   "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+   "page": "PICT9106 to PICT9185",
+   "shows": "where every part sits, what it is bolted to, routing of pipes and hoses"
+  },
+  {
+   "kind": "service manual",
+   "title": "2005 workshop manual, reading only",
+   "source": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/",
+   "page": "suspension, brakes, steering, frame",
+   "shows": "order of taking apart, tightening figures, wear limits"
+  }
+ ],
+ "parts": [
+  {
+   "part": "brake disc",
+   "number": "3W1Z-1125-AA",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "rotorF[LR]"
+   ],
+   "joins": "slides over the five studs of the hub and is held by the wheel",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-disc",
+    "shows": "YW7Z-1V125-D, shop photo of the part alone",
+    "file": "@PHOTOS@/single/front_disc.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/front_disc.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "brake caliper with its pistons",
+   "number": "6W1Z-2B120-AA right, 6W1Z-2B121-AA left (police)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "caliperF[LR]house",
+    "caliperF[LR]finger",
+    "caliperF[LR]bridge",
+    "caliperF[LR]piston*",
+    "caliperF[LR]bleed",
+    "caliperF[LR]pin*"
+   ],
+   "joins": "slides on two pins in the anchor, reaches over the disc",
+   "seen_in": "undercarriage PICT9133"
+  },
+  {
+   "part": "caliper anchor",
+   "number": "6W1Z-2B292-AA right, 6W1Z-2B293-AA left",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "caliperF[LR]anchor",
+    "caliperF[LR]bolt*"
+   ],
+   "joins": "two bolts from behind into the ears of the knuckle",
+   "seen_in": "undercarriage PICT9133"
+  },
+  {
+   "part": "brake pads",
+   "number": "3W1Z-2001-BA (police)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "caliperF[LR]pad*"
+   ],
+   "joins": "stand in the anchor on both sides of the disc",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-pads",
+    "shows": "3U2Z-2V001-BB, shop photo of the part alone",
+    "file": "@PHOTOS@/single/front_pad.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/front_pad.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "brake hose",
+   "number": "6W1Z-2078-AA, 6W1Z-2078-BA",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "hoseF[LR]"
+   ],
+   "joins": "from the caliper up to the bracket on the frame",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-hydraulic-hose",
+    "shows": "3W1Z-2A442-BA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/brake_hose.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/brake_hose.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "hub with studs",
+   "number": "5W1Z-1104-B, studs 5W1Z-1107-A",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "hub[LR]",
+    "hubcarrier[LR]",
+    "studF[LR]*"
+   ],
+   "joins": "bolted into the knuckle, five studs pressed in from behind",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-wheel-hub",
+    "shows": "5W1Z-1104-B, shop photo of the part alone",
+    "file": "@PHOTOS@/single/wheel_hub.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/wheel_hub.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "front wheel sensor lead",
+   "number": "3W1Z-2C204-BB",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "sensorwire[LR]"
+   ],
+   "joins": "plugged into the hub from behind, clipped along the hose",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-abs-sensor",
+    "shows": "3W1Z-2C190-AB, shop photo of the part alone",
+    "file": "@PHOTOS@/single/abs_sensor_front.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/abs_sensor_front.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "splash shield",
+   "number": "3W1Z-2K004-AA right, 3W1Z-2K005-AA left",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "dust[LR]*"
+   ],
+   "joins": "screwed to the knuckle behind the disc",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-backing-plate",
+    "shows": "3W1Z-2K004-AA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/front_shield.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/front_shield.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "knuckle",
+   "number": "5W1Z-3K185-A right, 5W1Z-3K186-A left",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "knuckle[LR]",
+    "steerarm[LR]",
+    "ear[LR]*"
+   ],
+   "joins": "stands between upper and lower ball joint, steering arm reaches forward to the tie rod",
+   "seen_in": "undercarriage PICT9128",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-steering-knuckle",
+    "shows": "5W1Z-3K185-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/knuckle.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/knuckle.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "upper control arm",
+   "number": "6W1Z-3084-S right, 6W1Z-3085-M left",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "armup[LR]*",
+    "ballup[LR]",
+    "ballupcup[LR]",
+    "bushup[LR]*"
+   ],
+   "joins": "two bushes on the frame tower, ball joint into the top of the knuckle",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-control-arm",
+    "shows": "6W1Z-3084-U, shop photo of the part alone",
+    "file": "@PHOTOS@/single/upper_arm.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/upper_arm.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "lower control arm",
+   "number": "5W7Z-3078-AB right, 5W7Z-3079-AB left (heavy duty)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "armlow[LR]",
+    "armrib[LR]*",
+    "balllow[LR]",
+    "balllowboot[LR]",
+    "bushlow[LR]",
+    "bump[LR]"
+   ],
+   "joins": "one aluminium forging: front bush bolted into the crossmember, big bush behind in its bracket, ball joint outside",
+   "seen_in": "undercarriage PICT9128 and PICT9142",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-ball-joint",
+    "shows": "6W1Z-3050-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/lower_balljoint.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/lower_balljoint.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "rear bush of the lower arm",
+   "number": "4W7Z-5A486-AB, 4W7Z-5A486-AA (police)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "bushbig[LR]",
+    "bushplate[LR]",
+    "bushplatebolt[LR]*"
+   ],
+   "joins": "pushed on the rear pin of the arm, its plate bolted up against the frame",
+   "seen_in": "undercarriage PICT9142"
+  },
+  {
+   "part": "shock absorber",
+   "number": "4W7Z-18124-CA (police)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "shockF[LR]",
+    "shockeye[LR]"
+   ],
+   "joins": "stands inside the spring, eye bolted to the lower arm",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-shock-absorber",
+    "shows": "XW7Z-18125-B, shop photo of the part alone",
+    "file": "@PHOTOS@/single/shock.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shock.png",
+    "box": [
+     0,
+     0,
+     241,
+     212
+    ]
+   }
+  },
+  {
+   "part": "coil spring",
+   "number": "3W7Z-5310-AA (police)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "springF[LR]",
+    "springseat[LR]"
+   ],
+   "joins": "sits on the collar of the shock absorber, its top against the mounting bracket",
+   "seen_in": "undercarriage PICT9133"
+  },
+  {
+   "part": "shock mounting bracket",
+   "number": "3W1Z-18183-AA",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "topmount[LR]",
+    "topstud[LR]*"
+   ],
+   "joins": "three studs up through the frame tower",
+   "seen_in": "undercarriage PICT9133"
+  },
+  {
+   "part": "front stabilizer bar",
+   "number": "6W1Z-5482-E (police)",
+   "drawing": "parts list, page 5",
+   "pieces": [
+    "swayF",
+    "swaybush[LR]"
+   ],
+   "joins": "runs across in front of the crossmember in two rubber bushes",
+   "seen_in": "undercarriage PICT9128 and PICT9139",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+    "shows": "4W1Z-5493-BA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/swaybar_bush_front.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/swaybar_bush_front.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "stabilizer link",
+   "number": "6W1Z-5K484-AA",
+   "drawing": "parts list, page 6",
+   "pieces": [
+    "swaylink[LR]"
+   ],
+   "joins": "from the end of the bar down to the lower arm",
+   "seen_in": "undercarriage PICT9133",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-link",
+    "shows": "6W1Z-5K484-AA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/swaybar_link.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/swaybar_link.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "steering gear",
+   "number": "7W1Z-3504-B",
+   "drawing": "parts list, page 6",
+   "pieces": [
+    "racktube",
+    "racktower",
+    "rackinput",
+    "rackclamp[LR]",
+    "rackline*"
+   ],
+   "joins": "bolted to the front of the crossmember in two rubber clamps",
+   "seen_in": "undercarriage PICT9128 and PICT9139",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion",
+    "shows": "3W1Z-3504-FARM, shop photo of the part alone",
+    "file": "@PHOTOS@/single/steering_rack.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/steering_rack.png",
+    "box": [
+     0,
+     0,
+     241,
+     212
+    ]
+   }
+  },
+  {
+   "part": "dust boot of the steering gear",
+   "number": "3W1Z-3K661-AA",
+   "drawing": "parts list, page 6",
+   "pieces": [
+    "rackboot[LR]"
+   ],
+   "joins": "clamped on the end of the gear and on the inner rod",
+   "seen_in": "undercarriage PICT9139",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-rack-and-pinion-boot",
+    "shows": "3W1Z-3K661-AA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/rack_boot.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rack_boot.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "inner tie rod",
+   "number": "3W1Z-3280-BA",
+   "drawing": "parts list, page 6",
+   "pieces": [
+    "tierod[LR]"
+   ],
+   "joins": "screwed into the end of the rack inside the boot",
+   "seen_in": "undercarriage PICT9139",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-tie-rod",
+    "shows": "8W7Z-3280-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/inner_tierod.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/inner_tierod.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "outer tie rod",
+   "number": "3W1Z-3A130-BA, 3W1Z-3A130-BB",
+   "drawing": "parts list, page 6",
+   "pieces": [
+    "tieend[LR]",
+    "tieadjust[LR]"
+   ],
+   "joins": "screwed on the inner rod with a lock nut, its ball joint into the steering arm",
+   "seen_in": "undercarriage PICT9139",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-tie-rod-end",
+    "shows": "3W1Z-3A130-BB, shop photo of the part alone",
+    "file": "@PHOTOS@/single/tierod_end.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/tierod_end.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "lower steering column shaft",
+   "number": "5W1Z-3B676-AA",
+   "drawing": "parts list, page 7",
+   "pieces": [
+    "coltube",
+    "coupling"
+   ],
+   "joins": "clamped on the input of the steering gear, goes up to the firewall",
+   "seen_in": "undercarriage PICT9133"
+  },
+  {
+   "part": "grease cap and retainer nut",
+   "number": "F1VY-1N135-A, F3LY-3B477-A",
+   "drawing": "parts list, page 5",
+   "left_out": "covered by the wheel's centre cap, inside the hub"
+  }
+ ]
+}

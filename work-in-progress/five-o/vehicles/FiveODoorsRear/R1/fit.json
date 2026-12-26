@@ -1,0 +1,360 @@
+{
+ "loose": [
+  {
+   "at": [
+    0.862,
+    0.75,
+    0.847
+   ],
+   "within": 0.12,
+   "why": "left and right door are two parts of the car, each hung on its own hinges"
+  },
+  {
+   "at": [
+    -0.862,
+    0.75,
+    0.847
+   ],
+   "within": 0.12,
+   "why": "left and right door are two parts of the car, each hung on its own hinges"
+  }
+ ],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "plugged": [],
+ "prints": [],
+ "tucked": [],
+ "facets": [
+  {
+   "at": [
+    0.896,
+    0.481,
+    -0.2996
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.896,
+    0.379,
+    -0.2996
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.896,
+    0.826,
+    -0.3103
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.896,
+    0.724,
+    -0.3103
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8318,
+    0.486,
+    -0.3866
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8317,
+    0.4792,
+    -0.5237
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8316,
+    0.4714,
+    -0.6761
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8315,
+    0.4627,
+    -0.8272
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8309,
+    0.4043,
+    -0.8306
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8306,
+    0.3773,
+    -0.6492
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8306,
+    0.3783,
+    -0.5001
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.831,
+    0.4127,
+    -0.4055
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8125,
+    0.905,
+    -0.555
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8125,
+    0.905,
+    -0.77
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8125,
+    0.905,
+    -0.985
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.896,
+    0.481,
+    -0.2996
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.896,
+    0.379,
+    -0.2996
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.896,
+    0.826,
+    -0.3103
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.896,
+    0.724,
+    -0.3103
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8318,
+    0.486,
+    -0.3866
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8317,
+    0.4792,
+    -0.5237
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8316,
+    0.4714,
+    -0.6761
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8315,
+    0.4627,
+    -0.8272
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8309,
+    0.4043,
+    -0.8306
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8306,
+    0.3773,
+    -0.6492
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8306,
+    0.3783,
+    -0.5001
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.831,
+    0.4127,
+    -0.4055
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8125,
+    0.905,
+    -0.555
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8125,
+    0.905,
+    -0.77
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8125,
+    0.905,
+    -0.985
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ]
+}

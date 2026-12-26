@@ -1,0 +1,90 @@
+"""Writes partsizes.json: for every part of the engine group the published sizes it is built to, each with the words copied from the catalogue page (catalog_sizes.json, read off RockAuto's own pages for the 2005 police car), or the places where a size was looked for and what it was measured against."""
+import json
+C=json.load(open('catalog_sizes.json',encoding='utf8'));IN=25.4
+C['2721760']=dict(name='DORMAN 697507',says=['Flange Outside Diameter: 5.04 IN','Flange Thickness: 0.531 IN','Mounting Hole Diameter: 0.472 IN']);C['3270462']=dict(name='DORMAN 090053',says=['Head Tool Size: 16 mm','Length: 0.857 IN; 21.8 mm','Thread Size: M14-1.50 mm'])
+def s(on,span,mm,pk,word,**k):
+ w=[x for x in C[str(pk)]['says'] if x.startswith(word)];assert w,(pk,word,C[str(pk)]['says'])
+ return dict(on=on,span=span,mm=round(mm,1),source=f'https://www.rockauto.com/en/moreinfo.php?pk={pk}',says=f"{C[str(pk)]['name']}, {w[0]}",**k)
+P=lambda *a:dict(sizes=list(a))
+def no(rock,ref,third='Ford service parts book 2003 (parts2003.pdf), exploded view: drawn without sizes'):return dict(no_size=dict(looked=['RockAuto catalogue, 2005 Crown Victoria police: '+rock,'fordpartsgiant.com, page of the Ford part number: only carton sizes given',third],measured=ref))
+SH='Ford Performance engine dimension sheet: only the outside sizes of the whole engine'
+Z=dict(
+V8Engine={
+'engine block':no('blocks not listed with sizes','photo of the bare left side, scaled by the published bore spacing 3.937 in and deck height 8.937 in',SH),
+'cylinder heads':no('heads not listed with sizes','engine front photo, scaled by the published damper diameter 179.0 mm',SH),
+'cam covers':no('valve cover, no size listed','photo from straight above, scaled by the published bore spacing 3.937 in',SH),
+'oil filler neck and cap':no('oil filler cap, no size listed','shop photos of the cap, scaled on the engine by the cam cover beside it'),
+'crankcase breather':no('breather valve and grommet, no size listed','full-size photo PICT8734, scaled by the cover bolts and the rib spacing of the cam cover'),
+'ignition coils':no('coil, no size listed','shop photos, scaled by the M6 flange bolt in its ear and the coil spacing 3.937 in'),
+'timing cover':no('timing cover, no size listed','engine front photo, scaled by the published damper diameter 179.0 mm',SH),
+'crankshaft position sensor':no('sensor, no size listed','four shop photos turned onto the model, scaled by its M6 mounting bush'),
+'camshaft position sensor':no('sensor, no size listed','four shop photos turned onto the model, scaled by its M6 mounting bush'),
+'oil pan':P(s(['pan','panflange','pantab*'],'y',540,2165400,'Length',tol=.03),s(['pan','panflange'],'x',279,2165400,'Maximum Width',tol=.05),s(['pan'],'z',163,2165400,'Maximum Depth')),
+'dipstick with its tube':no('dipstick tube, no size listed','shop photo of the tube, scaled on the engine by the manifold and block beside it'),
+'exhaust manifolds':no('exhaust manifold, no size listed','shop photos, scaled by the port spacing, which is the published bore spacing 3.937 in'),
+'engine mounts':no('Anchor 3024 lists only its hole 12.2 mm and stud M12-1.75, both used','two shop photos turned onto the model, scaled by the published stud M12-1.75'),
+'crankshaft damper':P(s('crankpulley','round',179,5431515,'Overall Outside Diameter'),s('crankpulley','y',46.79,5431515,'Ring Width')),
+'flexplate':P(s('flexplate','round',14.23*IN,5899566,'Outside Diameter')),
+'oil pressure switch':no('oil pressure switch, no size listed','shop photos turned onto the model, scaled by its 1/4 in pipe thread'),
+'oil filter with its adapter':P(s('oilfilter','round',3.668*IN,13771905,'Outer Diameter Top',tol=.03)),
+'starter motor':P(s(['starter*','sol*'],'y',11.3*IN,1517082,'Length',tol=.05)),
+'starter solenoid':no('starter listed whole, solenoid without its own size','full-size photo PICT9149, scaled by the starter it sits on, published length 11.3 in'),
+'oil drain plug':P(s('drainplug_hex','short',16,3270462,'Head Tool Size')),
+},
+V8Drive={
+'drive belt':P(s('belt','y',.807*IN,4305,'Top Width',tol=.05)),
+'belt tensioner':no('tensioners list their pulley only, 76 x 30.5 mm','four shop photos turned onto the model, scaled by the published pulley of 76 mm'),
+'belt tensioner bolt':no('bolt not listed','engine front photo, scaled by the published pulley of 76 mm beside it'),
+'tensioner pulley':P(s('tensioner','round',76,393705,'Outside Diameter 1 (mm)'),s('tensioner','y',30.5,393705,'Width 1 (mm)')),
+'idler pulley':P(s('idler','round',81.5,12031901,'Outside Diameter'),s('idler','y',29.5,12031901,'Width')),
+'water pump':P(s('pumpflange','round',2.91*IN,3096537,'Hub Diameter')),
+'water pump pulley':no('pulley, no size listed','shop photos, scaled by the published hub of 2.91 in and checked by the published belt length 2304 mm'),
+'alternator':no('alternators list no body size','shop photos turned onto the model, scaled by its published pulley of 61 mm'),
+'alternator pulley':P(s('altpulley','round',61,1295337,'Outside Pulley Diameter:')),
+**{'alternator '+w:no('alternators list no body size','rear and side photos of the 200 A alternator, scaled by its published pulley of 61 mm') for w in('rear shell','regulator grille','plug seat','cable boot','blocks and hooks')},
+'alternator bracket with heat shield':no('bracket, no size listed','shop photo of the plate, scaled by the alternator bolts it holds'),
+'power steering pump':P(s('steerpulley','round',143,13068097,'Outside Diameter')),
+'air conditioning compressor':P(s('acpulley','round',106,9794796,'Pulley Outside Diameter')),
+'compressor clutch':P(s('acpulley','round',106,9794796,'Pulley Outside Diameter')),
+},
+V8Intake={
+'intake manifold':no('intake manifold, no size listed','photos from above, scaled by the port spacing, which is the published bore spacing 3.937 in',SH),
+'water crossover':no('sold with the manifold, no size listed','photo from the front, scaled by the published outlet neck of 1.6 in'),
+'coolant temperature sensor':no('sensor, no size listed','shop photos turned onto the model, scaled by its 19 mm hexagon'),
+'thermostat housing and neck':P(s('neck','short',1.6*IN,6892292,'Outside Diameter',tol=.05)),
+'cast intake head':no('sold with the manifold, no size listed','close-up photos, scaled by the throttle bolts and the manifold port spacing'),
+'throttle cable bracket':no('bracket, not listed','close-up photo, scaled by the M6 bolts that hold it'),
+'throttle body':no('throttle body, no size listed','shop photos, scaled by its four M8 bolts'),
+'throttle position sensor':no('sensor, no size listed','shop photos turned onto the model, scaled by its two screws'),
+'idle control valve':no('idle valve, no size listed','shop photos turned onto the model, scaled by its two M6 bolts'),
+'exhaust gas return valve':no('return valve, no size listed','shop photos turned onto the model, scaled by its two M8 bolts'),
+'fuel rails':no('fuel rail, no size listed','shop photos, scaled by the injector spacing, which is the published bore spacing 3.937 in'),
+'fuel rail hose':no('sold with the rail, no size listed','photo of the hose on the engine, scaled by the rail tubes it joins'),
+'fuel pressure sensor':no('pressure sensor, no size listed','shop photos turned onto the model, scaled by its two screws'),
+'fuel injectors':no('injectors, no size listed','shop photos turned onto the model, scaled by the 14 mm sealing ring of this injector family'),
+'injector plugs':no('plug, no size listed','photo on the engine, scaled by the injector body it sits on'),
+'engine wiring loom':no('loom, not listed','photos of the engine bay, scaled by the coil spacing 3.937 in'),
+},
+AutoGearbox={
+'bell housing':no('bell housing cast on the case, no size listed','photo of the mouth, scaled by the published flexplate of 14.23 in that turns in it','gearstar.com 4R70W page: only the whole length 32.5 in and the mount at 23.5 in, both used'),
+'inspection plug':no('plug, not listed','full-size photo from below, scaled by the bell bolts beside it'),
+'torque converter':P(s('converter','round',12.75*IN,4996956,'Converter Diameter')),
+'gearbox case':no('case, no size listed','full-size photos of both sides, scaled by the published fluid pan of 14.5 in','gearstar.com 4R70W page: whole length 32.5 in and mount at 23.5 in, both used'),
+**{w:no('not listed','full-size photo of the side of the case, scaled by the published fluid pan of 14.5 in below it') for w in('pressure taps','cast eyes on the case','case label','wiring socket and loom','gear lever arm')},
+'fluid pan':P(s(['gpan'],'x',13.5*IN,4502505,'Width'),s(['gpan'],'y',14.5*IN,4502505,'Length')),
+'rear housing':P(dict(on=['tail'],span='y',mm=285.8,source='https://globaltransmissionparts.com/aode-4r70w-4r75e-ready-to-install-extension-housing-w-gasket-11-25',says='extension housing, 11.25 in',tol=.03)),
+'gearbox mount':no('Anchor 3038 lists height 51.5 mm, holes 141.22 mm and studs 68.83 mm apart, all three used','shop photo turned onto the model, scaled by the published stud spacing 68.83 mm'),
+'speed sensor':no('sensor, no size listed','shop photos turned onto the model, scaled by its M6 bolt'),
+'output shaft sensor':no('sensor, no size listed','shop photos turned onto the model, scaled by its M6 bolt'),
+'gear position sensor':no('range sensor, no size listed','shop photos turned onto the model, scaled by its two M6 bolts'),
+'shift cable end':no('cable, no size listed','shop photos of the cable end, scaled by the ball stud eye'),
+'shift cable bracket':no('bracket, no size listed','three shop photos turned onto the model, scaled by its M8 bolt holes'),
+'cooler lines':no('lines, no size listed','full-size photo at the case, scaled by the 3/8 in tube of the lines'),
+'fluid dipstick and filler tube':no('dipstick, no size listed','engine photos, scaled by the published fluid pan of 14.5 in'),
+'drive shaft':P(s(['slip','tube','fork*','forkhub*','cross*','flange'],'y',64.87*IN,11724797,'Compressed Length',tol=.02,other='the replacement is a steel tube of 3.5 in; the original aluminium tube is thicker and is taken from the photos')),
+'slip joint':no('yoke, listed with the shaft only','shop photo turned onto the model, scaled by the published joint caps of 30.175 mm'),
+'shaft joints':P(s(['jointcap00-1','jointcap001'],'x',3.625*IN,7587956,'Length A (IN)')),
+'bearing caps of the joints':P(s('jointcap001','round',30.175,7587956,'Bearing Cap Diameter A (mm)')),
+'shaft flange':P(s('flange','y',13.5,2721760,'Flange Thickness')),
+})
+if __name__=='__main__':json.dump(Z,open('partsizes.json','w',encoding='utf8'),indent=1,ensure_ascii=False)

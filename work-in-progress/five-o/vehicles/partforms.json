@@ -1,0 +1,2159 @@
+{
+ "V8Block": {
+  "engine block": {
+   "own": "block_left",
+   "shown": {
+    "share": 0.95,
+    "covered": "the starter side is free, only the oil filter flange and the front cover edge touch it",
+    "marks": "none",
+    "edge": "the front cover and the head above are cut, not the block"
+   },
+   "sides": [
+    "block_right",
+    "longblock_rear",
+    "longblock_front",
+    "longblock_under"
+   ],
+   "made": {
+    "block": "cast",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "block",
+     "mm": 21.1,
+     "seen": "raised ring round a core plug"
+    },
+    {
+     "on": "block",
+     "mm": 52.5,
+     "seen": "cylinder wall bulging out between the columns"
+    },
+    {
+     "on": "block",
+     "mm": 10.2,
+     "seen": "turned seat of the side bolts"
+    }
+   ]
+  },
+  "rear seal carrier": {
+   "own": "longblock_rear",
+   "shown": {
+    "share": 0.95,
+    "covered": "only the flange of the crankshaft in its middle",
+    "marks": "none"
+   },
+   "sides": [
+    "longblock_under",
+    "block_left"
+   ],
+   "made": {
+    "sealplate": "cast",
+    "*": "turned"
+   },
+   "flat": {
+    "sealplate": "a flat aluminium plate with rounded outline, ribs and bolt eyes"
+   },
+   "curves": [
+    {
+     "on": "sealplate",
+     "mm": 56.2,
+     "seen": "opening for the crank seal"
+    },
+    {
+     "on": "sealplate",
+     "mm": 9.4,
+     "seen": "eye round a bolt"
+    },
+    {
+     "on": "sealplate",
+     "mm": 21.2,
+     "seen": "waist at the side"
+    }
+   ]
+  },
+  "oil pan": {
+   "own": "oil_pan1",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w7z6675bb_1",
+    "shop_3w7z6675bb_2",
+    "shop_3w7z6675bc_1",
+    "shop_3w7z6675bc_4"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "pan",
+     "mm": 24.0,
+     "seen": "corner of the deep sump"
+    },
+    {
+     "on": "pan",
+     "mm": 9.6,
+     "seen": "eye round every bolt of the rim"
+    },
+    {
+     "on": "pan",
+     "mm": 6.2,
+     "seen": "bend from wall to rim"
+    }
+   ]
+  },
+  "oil drain plug": {
+   "own": "oil_drain_plug0",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [],
+   "made": "turned",
+   "curves": []
+  },
+  "engine mounts": {
+   "own": "shop_3w1z6038ba_4",
+   "shown": {
+    "share": 0.9,
+    "covered": "its own lower bracket behind it",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w1z6038ba_2",
+    "shop_3w1z6038ba_3",
+    "engine_mount0"
+   ],
+   "made": {
+    "mountbody*": "pressed",
+    "mountrubber*": "moulded"
+   },
+   "flat": {
+    "mountrubber*": "only the straight edge of the rubber shows in the gap between the two steel shells"
+   },
+   "curves": [
+    {
+     "on": "mountbody*",
+     "mm": 12.9,
+     "seen": "round end of the plate at a bolt"
+    },
+    {
+     "on": "mountbody*",
+     "mm": 3.7,
+     "seen": "folded edge of the shell"
+    },
+    {
+     "on": "mountbody*",
+     "mm": 6.5,
+     "seen": "upper corners of the shell"
+    }
+   ]
+  },
+  "crankshaft damper": {
+   "own": "harmonic_balancer2",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_1w7z6312aa_2",
+    "shop_1w7z6312aa_3"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "flexplate": {
+   "own": "flywheel0",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_4w7z6375aa_2"
+   ],
+   "made": "pressed",
+   "flat": {
+    "flexplate": "a flat pressed steel disc, with one step round the middle and a toothed rim"
+   },
+   "curves": [
+    {
+     "on": "flexplate",
+     "mm": 181.0,
+     "seen": "round plate"
+    },
+    {
+     "on": "flexplate",
+     "mm": 63.9,
+     "seen": "pressed step round the middle"
+    }
+   ]
+  },
+  "oil filter with its adapter": {
+   "own": "ford_fl820s",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing, the adapter stands on block_left and in the police adapter drawing",
+    "marks": "the maker's print, which is the part's own"
+   },
+   "sides": [
+    "oil_filter1",
+    "full_oilfilter"
+   ],
+   "made": {
+    "oilfilter*": "pressed",
+    "filterbase": "cast",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "oilfilter",
+     "mm": 46.7,
+     "seen": "round can of the filter"
+    },
+    {
+     "on": "oilfilter",
+     "mm": 8.0,
+     "seen": "soft edge of the can"
+    },
+    {
+     "on": "filterbase",
+     "mm": 20.5,
+     "seen": "round neck of the adapter (police adapter drawing)"
+    }
+   ]
+  },
+  "oil pressure switch": {
+   "own": "shop_6u5z9278d_2",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_6u5z9278d_1",
+    "shop_6u5z9278d_3"
+   ],
+   "made": {
+    "oilsensorbody": "moulded",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "oilsensor*",
+     "mm": 11.9,
+     "seen": "collar on the hexagon"
+    },
+    {
+     "on": "oilsensorbody",
+     "mm": 2.3,
+     "seen": "soft corners of the socket"
+    },
+    {
+     "on": "oilsensorbody",
+     "mm": 5.7,
+     "seen": "round root of the socket"
+    }
+   ]
+  },
+  "starter motor": {
+   "own": "full_starter2007",
+   "shown": {
+    "share": 0.97,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "starter1",
+    "full_starter",
+    "starter0"
+   ],
+   "made": {
+    "startercase": "cast",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "startercase",
+     "mm": 39.0,
+     "seen": "round barrel"
+    },
+    {
+     "on": "startercase",
+     "mm": 28.3,
+     "seen": "cone that carries the shaft"
+    },
+    {
+     "on": "startercase",
+     "mm": 8.2,
+     "seen": "corner of the seat for the solenoid"
+    }
+   ]
+  },
+  "starter solenoid": {
+   "own": "full_solenoid",
+   "shown": {
+    "share": 0.9,
+    "covered": "the cable shoe at its end",
+    "marks": "none",
+    "edge": "the starter body below is cut"
+   },
+   "sides": [
+    "full_starter2007",
+    "starter0"
+   ],
+   "made": {
+    "solenoid": "pressed",
+    "solcap": "moulded",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "solenoid",
+     "mm": 25.3,
+     "seen": "round can of the solenoid"
+    },
+    {
+     "on": "solboot*",
+     "mm": 8.7,
+     "seen": "soft corners of the rubber boot"
+    },
+    {
+     "on": "solcap",
+     "mm": 21.6,
+     "seen": "round cap with the studs"
+    }
+   ]
+  }
+ },
+ "V8Engine": {
+  "cylinder heads": {
+   "own": "longblock_left",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "nothing of the head is cut, the bars at the sides come from the viewer"
+   },
+   "sides": [
+    "longblock_right",
+    "longblock_rear",
+    "longblock_top"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "head*",
+     "mm": 17.4,
+     "seen": "round exhaust port in the side"
+    },
+    {
+     "on": "head*",
+     "mm": 8.7,
+     "seen": "turned seat of a stud beside the ports"
+    },
+    {
+     "on": "head*",
+     "mm": 34.8,
+     "seen": "long scallop of the casting between two ports"
+    }
+   ]
+  },
+  "cam covers": {
+   "own": "camcover_top",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "camcover",
+    "covergaskets"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "cover*",
+     "mm": 24.0,
+     "seen": "seat of the filler hole"
+    },
+    {
+     "on": "cover*",
+     "mm": 14.0,
+     "seen": "pocket round every bolt"
+    },
+    {
+     "on": "cover*",
+     "mm": 10.0,
+     "seen": "soft long edge where the top turns into the side"
+    }
+   ]
+  },
+  "oil filler neck and cap": {
+   "own": "oil_filler_cap0",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "the yellow print is the cap's own"
+   },
+   "sides": [
+    "shop_1f1z6766aa_1",
+    "shop_8f1z6766a_1"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "oilcap*",
+     "mm": 39.5,
+     "seen": "round rim of the cap"
+    },
+    {
+     "on": "oilcap*",
+     "mm": 5.8,
+     "seen": "rounded ears for the fingers"
+    },
+    {
+     "on": "oilcap*",
+     "mm": 2.4,
+     "seen": "soft edge between face and skirt"
+    }
+   ]
+  },
+  "crankcase breather": {
+   "own": "full_breather",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "the cover round it goes on, the breather is whole"
+   },
+   "sides": [
+    "pcv_valve0",
+    "shop_4l2z6762aa_1"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "breather*",
+     "mm": 24.1,
+     "seen": "round base in the cover"
+    },
+    {
+     "on": "breather*",
+     "mm": 7.7,
+     "seen": "round elbow pipe"
+    },
+    {
+     "on": "breather*",
+     "mm": 2.6,
+     "seen": "soft rim of the base"
+    }
+   ]
+  },
+  "ignition coils": {
+   "own": "shop_3w7z12029aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w7z12029aa_2",
+    "shop_3w7z12029aa_3",
+    "shop_3w7z12029aa_4",
+    "coil_on"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "coil[0-9]*",
+     "mm": 20.0,
+     "seen": "round can of the coil"
+    },
+    {
+     "on": "coil[0-9]*",
+     "mm": 9.0,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "coilneck*",
+     "mm": 8.0,
+     "seen": "rubber neck into the well"
+    }
+   ]
+  },
+  "timing cover": {
+   "own": "longblock_front",
+   "shown": {
+    "share": 0.9,
+    "covered": "the water pump in its middle and the damper hub",
+    "marks": "none",
+    "edge": "nothing of the cover is cut, the bars at the sides come from the viewer"
+   },
+   "sides": [
+    "timing_cover0",
+    "timing_cover1",
+    "longblock_left"
+   ],
+   "made": {
+    "timing": "cast",
+    "*": "turned"
+   },
+   "flat": {
+    "timing": "the whole front is one broad flat plate, only its rim, the bosses, two pockets at the bottom and the pads stand out of it (longblock_front.png)"
+   },
+   "curves": [
+    {
+     "on": "timing",
+     "mm": 40.3,
+     "seen": "collar round the seal of the crank"
+    },
+    {
+     "on": "timing",
+     "mm": 11.7,
+     "seen": "round boss at every bolt"
+    },
+    {
+     "on": "timing",
+     "mm": 16.9,
+     "seen": "bottom corner"
+    }
+   ]
+  },
+  "crankshaft position sensor": {
+   "own": "crankshaft_position_sensor0",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "crankshaft_position_sensor1"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "cranksensor",
+     "mm": 5.6,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "cranksensor",
+     "mm": 6.1,
+     "seen": "collar over the hole"
+    },
+    {
+     "on": "cranksensor",
+     "mm": 1.8,
+     "seen": "soft edges of the socket"
+    }
+   ]
+  },
+  "camshaft position sensor": {
+   "own": "camshaft_position_sensor0",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "camshaft_position_sensor1",
+    "camshaft_position_sensor2"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "camsensor",
+     "mm": 5.5,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "camsensor",
+     "mm": 7.3,
+     "seen": "collar over the hole"
+    },
+    {
+     "on": "camsensor",
+     "mm": 1.6,
+     "seen": "soft edges of the socket"
+    }
+   ]
+  },
+  "dipstick with its tube": {
+   "own": "shop_3w7z6754ea_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w7z6754ea_4",
+    "dipstick1",
+    "engineside_left"
+   ],
+   "made": {
+    "diptube": "tube",
+    "diphandle*": "moulded",
+    "*": "pressed"
+   },
+   "curves": [
+    {
+     "on": "diphandle",
+     "mm": 10.5,
+     "seen": "ring for the finger"
+    },
+    {
+     "on": "diphandle",
+     "mm": 2.5,
+     "seen": "rounded section of the ring"
+    },
+    {
+     "on": "diptube",
+     "mm": 4.3,
+     "seen": "round tube"
+    }
+   ]
+  },
+  "exhaust manifolds": {
+   "own": "exhaust_manifold1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_4w7z9430aa_2",
+    "shop_4w7z9430aa_3",
+    "shop_4w7z9431aa_1"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "manifold*",
+     "mm": 31.0,
+     "seen": "fat pipe that collects the gas (shop_4w7z9430aa_2, by the 64 mm between two studs)"
+    },
+    {
+     "on": "manifold*",
+     "mm": 11.0,
+     "seen": "eye round every stud"
+    },
+    {
+     "on": "manifold*",
+     "mm": 6.0,
+     "seen": "fillet where the flanges run into the branches"
+    }
+   ]
+  }
+ },
+ "V8Intake": {
+  "intake manifold": {
+   "own": "manifold_new",
+   "shown": {
+    "share": 0.9,
+    "covered": "the water crossover in front of its first pipe",
+    "marks": "red seal of the mouth, its own"
+   },
+   "sides": [
+    "manifold_corner",
+    "manifold_mouth",
+    "manifold_rear",
+    "manifold_new_c"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "intakebody",
+     "mm": 15.6,
+     "seen": "pipe to a cylinder"
+    },
+    {
+     "on": "intakebody",
+     "mm": 45.8,
+     "seen": "long bend of a pipe"
+    },
+    {
+     "on": "intakebody",
+     "mm": 8.8,
+     "seen": "post round a brass bush"
+    }
+   ]
+  },
+  "water crossover": {
+   "own": "crossover_new",
+   "shown": {
+    "share": 0.97,
+    "covered": "nothing, it lies on the manifold",
+    "marks": "none",
+    "edge": "the manifold behind it is cut"
+   },
+   "sides": [
+    "manifold_new",
+    "intake_bare"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "crossover",
+     "mm": 12.9,
+     "seen": "round water pipe"
+    },
+    {
+     "on": "crossover",
+     "mm": 32.2,
+     "seen": "cup of the thermostat"
+    },
+    {
+     "on": "crossover",
+     "mm": 7.3,
+     "seen": "ear of a bolt"
+    },
+    {
+     "on": "crossover",
+     "mm": 8.0,
+     "seen": "post for the bracket"
+    }
+   ]
+  },
+  "coolant temperature sensor": {
+   "own": "shop_e1az12a648a_3",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_e1az12a648a_1",
+    "shop_e1az12a648a_2"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "thermostat housing and neck": {
+   "own": "thermostat_housing2",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "thermostat_housing0",
+    "thermostat_housing1"
+   ],
+   "made": {
+    "neck": "turned",
+    "*": "cast"
+   },
+   "curves": [
+    {
+     "on": "neckdome",
+     "mm": 21.6,
+     "seen": "round dome"
+    },
+    {
+     "on": "neckflange",
+     "mm": 10.6,
+     "seen": "round end of the flange"
+    },
+    {
+     "on": "neckarm",
+     "mm": 18.2,
+     "seen": "arm that holds the pipe"
+    }
+   ]
+  },
+  "cast intake head": {
+   "own": "plenum_4611",
+   "shown": {
+    "share": 0.85,
+    "covered": "the valve and the throttle at its two ends",
+    "marks": "none",
+    "edge": "nothing of the head is cut"
+   },
+   "sides": [
+    "plenum_4613",
+    "plenum_4635",
+    "plenum_4638",
+    "plenum_4640",
+    "plenum_4644"
+   ],
+   "made": {
+    "intakehead": "cast",
+    "hosesleeve": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "intakehead",
+     "mm": 42.0,
+     "seen": "round bore"
+    },
+    {
+     "on": "intakehead",
+     "mm": 8.3,
+     "seen": "round top of an upright boss"
+    },
+    {
+     "on": "intakehead",
+     "mm": 11.4,
+     "seen": "tapered neck of a hose"
+    },
+    {
+     "on": "hosesleeve",
+     "mm": 10.4,
+     "seen": "rubber sleeve on the neck"
+    }
+   ]
+  },
+  "throttle cable bracket": {
+   "own": "head_in_car",
+   "shown": {
+    "share": 0.85,
+    "covered": "the throttle cable in front of it",
+    "marks": "none",
+    "edge": "nothing of the bracket is cut"
+   },
+   "sides": [
+    "head_in_car_left",
+    "front_top_in_car"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "cablebracket",
+     "mm": 4.6,
+     "seen": "round top of the ear"
+    },
+    {
+     "on": "cablebracket",
+     "mm": 3.6,
+     "seen": "round corners of the flange"
+    }
+   ]
+  },
+  "fuel rail guard": {
+   "own": "crash_bracket_top",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "crash_bracket_side",
+    "crash_bracket_on",
+    "crash_bracket_rear_on"
+   ],
+   "made": {
+    "crashbracket": "pressed",
+    "crashclip*": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "crashbracket",
+     "mm": 12.7,
+     "seen": "large hole"
+    },
+    {
+     "on": "crashbracket",
+     "mm": 3.0,
+     "seen": "soft fold along the edges"
+    }
+   ]
+  },
+  "throttle body": {
+   "own": "plenum_4647",
+   "shown": {
+    "share": 0.95,
+    "covered": "its own shaft and lever",
+    "marks": "none",
+    "edge": "nothing is cut"
+   },
+   "sides": [
+    "plenum_4652",
+    "plenum_4617",
+    "shop_9w7z9e926a_2",
+    "shop_9w7z9e926a_3"
+   ],
+   "made": {
+    "throttle": "cast",
+    "butterfly": "cut",
+    "leverspring": "tube",
+    "lever*": "pressed",
+    "*": "turned"
+   },
+   "flat": {
+    "butterfly": "the flap is a flat brass disc, only its outline is round"
+   },
+   "made_seen": "the flap is a flat disc cut from brass sheet, two screws through it",
+   "curves": [
+    {
+     "on": "throttle",
+     "mm": 39.7,
+     "seen": "round bell"
+    },
+    {
+     "on": "throttle",
+     "mm": 15.4,
+     "seen": "corner of the square plate"
+    },
+    {
+     "on": "throttle",
+     "mm": 2.6,
+     "seen": "rolled bead at the mouth"
+    }
+   ]
+  },
+  "throttle position sensor": {
+   "own": "shop_f4sz9b989aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_f4sz9b989aa_2",
+    "shop_f4sz9b989aa_4",
+    "throttle_sensor"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "sensorbody",
+     "mm": 5.3,
+     "seen": "ear round a screw"
+    },
+    {
+     "on": "sensorbody",
+     "mm": 13.9,
+     "seen": "round end of the body"
+    },
+    {
+     "on": "sensorbody",
+     "mm": 7.1,
+     "seen": "round sides of the open plug"
+    }
+   ]
+  },
+  "idle control valve": {
+   "own": "shop_2w7z9f715ba_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "idle_valve_on",
+    "idle_control_valve0"
+   ],
+   "made": {
+    "idlebody": "cast",
+    "idlepipe": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "idlebody",
+     "mm": 13.5,
+     "seen": "round stub for the hose tube"
+    },
+    {
+     "on": "idlebody",
+     "mm": 2.4,
+     "seen": "soft edges of the block"
+    },
+    {
+     "on": "idlebody",
+     "mm": 20.4,
+     "seen": "collar the can is rolled on to"
+    }
+   ]
+  },
+  "exhaust gas return valve": {
+   "own": "egrvalve_side",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "egrvalve_below",
+    "egrvalve_front",
+    "egrvalve_top"
+   ],
+   "made": {
+    "canister": "pressed",
+    "canistercrimp": "cut",
+    "canisterferrule": "pressed",
+    "canisterpipe": "tube",
+    "canisterhose": "tube",
+    "return*": "cast",
+    "*": "moulded"
+   },
+   "flat": {
+    "canistercrimp": "fourteen flat tabs of the rim, folded over the black cup"
+   },
+   "made_seen": "fourteen tabs with square cut ends round the rim, bent flat over the cup (egrvalve_top.png)",
+   "curves": [
+    {
+     "on": "returnbody",
+     "mm": 16.8,
+     "seen": "round socket of the pipe"
+    },
+    {
+     "on": "canisterhose",
+     "mm": 6.3,
+     "seen": "round rubber hose"
+    },
+    {
+     "on": "canister",
+     "mm": 42.8,
+     "seen": "round spring can"
+    },
+    {
+     "on": "canisterport*",
+     "mm": 2.5,
+     "seen": "round hose nipples"
+    }
+   ]
+  },
+  "exhaust return pipe": {
+   "own": "egr_ford_a",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "egr_ford_b",
+    "egr_tube",
+    "egr_tube_b",
+    "egr_tube_fitting",
+    "egr_tube_nut"
+   ],
+   "made": {
+    "returnpipe*": "tube",
+    "returnsleeve": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "returnpipe*",
+     "mm": 7.1,
+     "seen": "round pipe"
+    },
+    {
+     "on": "returnsleeve",
+     "mm": 14.4,
+     "seen": "round braided sleeve"
+    }
+   ]
+  },
+  "fuel rails": {
+   "own": "shop_5w7z9f792ac_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "fuel_rail0",
+    "coils_fitted"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "railcup*",
+     "mm": 8.7,
+     "seen": "round cup over an injector"
+    },
+    {
+     "on": "rail[01]",
+     "mm": 3.0,
+     "seen": "soft edge of the pressing"
+    }
+   ]
+  },
+  "fuel rail hose": {
+   "own": "rail_hose_on",
+   "shown": {
+    "share": 0.9,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "the pipes beside it go on"
+   },
+   "sides": [
+    "fuel_rail0",
+    "shop_5w7z9f792ac_1"
+   ],
+   "made": "tube",
+   "curves": []
+  },
+  "fuel pressure sensor": {
+   "own": "ford_cm5229",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "ford_cm5229_b",
+    "ford_cm5229_c",
+    "ford_cm5229_d"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "regulator",
+     "mm": 7.9,
+     "seen": "round end at a bolt"
+    },
+    {
+     "on": "regnozzle",
+     "mm": 3.8,
+     "seen": "hose nozzle"
+    },
+    {
+     "on": "regcap",
+     "mm": 7.5,
+     "seen": "round chamber in the middle"
+    }
+   ]
+  },
+  "fuel injectors": {
+   "own": "shop_5w7z9f593aa_2",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "blue and green sealing rings, its own"
+   },
+   "sides": [
+    "shop_5w7z9f593aa_1",
+    "fuel_injector0"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "injector*",
+     "mm": 7.6,
+     "seen": "thick collar above the tip"
+    },
+    {
+     "on": "injector*",
+     "mm": 5.9,
+     "seen": "long round body"
+    },
+    {
+     "on": "injector*",
+     "mm": 6.6,
+     "seen": "collar behind the blue ring"
+    }
+   ]
+  },
+  "injector plugs": {
+   "own": "injplug_side",
+   "shown": {
+    "share": 0.9,
+    "covered": "its own wires at the back",
+    "marks": "none",
+    "edge": "only the wires are cut"
+   },
+   "sides": [
+    "injplug_front",
+    "injplug_rear"
+   ],
+   "made": {
+    "injwire*": "tube",
+    "*": "moulded"
+   },
+   "curves": [
+    {
+     "on": "injsocket*",
+     "mm": 2.5,
+     "seen": "round wire barrels"
+    },
+    {
+     "on": "injsocket*",
+     "mm": 3.4,
+     "seen": "soft corners of the housing"
+    },
+    {
+     "on": "injseal*",
+     "mm": 2.2,
+     "seen": "round blue seals"
+    }
+   ]
+  },
+  "engine wiring loom": {
+   "own": "engine_loom",
+   "shown": {
+    "share": 0.7,
+    "covered": "wires and hoses over it",
+    "marks": "none"
+   },
+   "sides": [
+    "coil_plugs"
+   ],
+   "made": "tube",
+   "curves": []
+  }
+ },
+ "V8Drive": {
+  "drive belt": {
+   "own": "drive_belt0",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "belt_side"
+   ],
+   "made": "tube",
+   "curves": []
+  },
+  "belt tensioner": {
+   "own": "tensioner2_front",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "tensioner2_back",
+    "tensioner2_back2",
+    "tensioner2_side"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "tensionarm",
+     "mm": 42.0,
+     "seen": "round drum"
+    },
+    {
+     "on": "tensionarm",
+     "mm": 20.7,
+     "seen": "boss of the pulley behind the arm"
+    },
+    {
+     "on": "tensionarm",
+     "mm": 4.7,
+     "seen": "corners of the pockets between the ribs"
+    }
+   ]
+  },
+  "belt tensioner bolt": {
+   "own": "enginefront",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "the engine round the bolt goes on, the bolt is whole"
+   },
+   "sides": [],
+   "made": "turned",
+   "curves": []
+  },
+  "tensioner pulley": {
+   "own": "tensioner2_back2",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "tensioner2_side"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "idler pulley": {
+   "own": "shop_yw7z8678aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_yw7z8678aa_2",
+    "shop_yw7z8678aa_4"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "water pump": {
+   "own": "waterpump_new",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "water_pump1",
+    "water_pump2",
+    "water_pump0"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "pump",
+     "mm": 54.1,
+     "seen": "round housing"
+    },
+    {
+     "on": "pump",
+     "mm": 8.8,
+     "seen": "eye round a bolt"
+    },
+    {
+     "on": "pumpflange",
+     "mm": 36.9,
+     "seen": "flange of the pulley"
+    }
+   ]
+  },
+  "water pump pulley": {
+   "own": "water_pump_pulley1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w7z8509aa_1",
+    "water_pump_pulley2"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "alternator": {
+   "own": "alternator200_front",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "only the edge of a second alternator is cut"
+   },
+   "sides": [
+    "alternator200_side",
+    "alternator200_back",
+    "alternator200_hooks",
+    "alternator200_ears"
+   ],
+   "made": {
+    "altcore": "cut",
+    "altdark": "cut",
+    "*": "cast"
+   },
+   "made_seen": "ribbed dark core of stacked sheets between the housings",
+   "curves": [
+    {
+     "on": "alternator",
+     "mm": 69.0,
+     "seen": "edge of the front shell"
+    },
+    {
+     "on": "alternator",
+     "mm": 8.4,
+     "seen": "eye of a long bolt"
+    },
+    {
+     "on": "alternator",
+     "mm": 2.3,
+     "seen": "soft edges of the spokes"
+    },
+    {
+     "on": "alternator",
+     "mm": 14.0,
+     "seen": "round hook"
+    }
+   ]
+  },
+  "alternator pulley": {
+   "own": "alternator200_side",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "alternator200_front"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "alternator rear shell": {
+   "own": "alternator200_back",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "alternator200_plug",
+    "alternator200_side"
+   ],
+   "made": {
+    "altwind": "woven",
+    "altsink*": "cut",
+    "altpit": "cut",
+    "*": "cast"
+   },
+   "made_seen": "rows of thin stamped cooling fins stand in the windows on a dark floor",
+   "curves": [
+    {
+     "on": "altshell",
+     "mm": 88.6,
+     "seen": "round rear shell"
+    },
+    {
+     "on": "altshell",
+     "mm": 11.4,
+     "seen": "round seat of a bolt"
+    },
+    {
+     "on": "altshell",
+     "mm": 5.3,
+     "seen": "rounded corners of the windows"
+    }
+   ]
+  },
+  "alternator regulator grille": {
+   "own": "alternator200_grille",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [],
+   "made": {
+    "altgrille*": "cut",
+    "altregpit": "cut",
+    "altreghole": "cut"
+   },
+   "flat": {
+    "altreghole": "the dark bottom of a small round hole, only its floor shows"
+   },
+   "made_seen": "bright flat cooling fins behind the window; the rivet hole is a round hole with a flat dark floor",
+   "curves": [
+    {
+     "on": "altreghole",
+     "mm": 1.0,
+     "seen": "round hole of the rivet"
+    }
+   ]
+  },
+  "alternator plug seat": {
+   "own": "alternator200_plug",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "altplug",
+     "mm": 4.0,
+     "seen": "corner of the seat"
+    },
+    {
+     "on": "altplug",
+     "mm": 2.8,
+     "seen": "corner of the mouth"
+    },
+    {
+     "on": "altplug",
+     "mm": 1.6,
+     "seen": "soft edge of the socket"
+    }
+   ]
+  },
+  "alternator cable boot": {
+   "own": "alternator200_boot",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "the shell it stands on goes on"
+   },
+   "sides": [
+    "alternator200_side",
+    "alternator200_plug"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "altboot",
+     "mm": 11.4,
+     "seen": "round foot of the boot"
+    },
+    {
+     "on": "altboot",
+     "mm": 14.1,
+     "seen": "thick collar"
+    },
+    {
+     "on": "altboot",
+     "mm": 2.3,
+     "seen": "cross ridges of the neck"
+    }
+   ]
+  },
+  "alternator bracket with heat shield": {
+   "own": "alt_brackets_oem",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "front_top_in_car",
+    "alternator_bracket_drawing"
+   ],
+   "made": {
+    "altbracket": "pressed",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "altbracket",
+     "mm": 11.5,
+     "seen": "round end at the bolts"
+    },
+    {
+     "on": "altbracket",
+     "mm": 20.5,
+     "seen": "round hump of the shield"
+    }
+   ]
+  },
+  "power steering pump": {
+   "own": "shop_5w1z3a674aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "nothing of the pump is cut"
+   },
+   "sides": [
+    "shop_5w1z3a674aa_2",
+    "shop_5w1z3a674aa_3"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "steerpump",
+     "mm": 21.0,
+     "seen": "round nose of the shaft"
+    },
+    {
+     "on": "steerpump",
+     "mm": 6.7,
+     "seen": "bolt barrel at the side"
+    },
+    {
+     "on": "steerpump",
+     "mm": 37.8,
+     "seen": "round body behind the nose"
+    }
+   ]
+  },
+  "air conditioning compressor": {
+   "own": "shop_5w1z19v703aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "a_c_compressor1",
+    "enginefront"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "compressor",
+     "mm": 51.1,
+     "seen": "round barrel"
+    },
+    {
+     "on": "compressor",
+     "mm": 11.0,
+     "seen": "ear of a long bolt"
+    },
+    {
+     "on": "compressor",
+     "mm": 6.9,
+     "seen": "boss of a joint screw"
+    }
+   ]
+  },
+  "compressor clutch": {
+   "own": "shop_2l2z19d786aa_3",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_2l2z19d786aa_2",
+    "shop_8l2z19d784b_1",
+    "shop_1l2z19d798aa_3"
+   ],
+   "made": "turned",
+   "curves": []
+  }
+ },
+ "AutoGearbox": {
+  "inspection plug": {
+   "own": "gear_plug_under",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "inspectplug",
+     "mm": 32.4,
+     "seen": "round plug"
+    },
+    {
+     "on": "inspectplug",
+     "mm": 26.8,
+     "seen": "sunk middle"
+    },
+    {
+     "on": "inspectplug",
+     "mm": 2.8,
+     "seen": "soft rim of the plug"
+    },
+    {
+     "on": "inspectplug",
+     "mm": 5.6,
+     "seen": "edge of the sunk middle"
+    }
+   ]
+  },
+  "torque converter": {
+   "own": "ford_converter_front",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "nothing of the converter is cut"
+   },
+   "sides": [
+    "ford_converter_rear",
+    "converter"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "converter",
+     "mm": 162.0,
+     "seen": "round shell"
+    },
+    {
+     "on": "converter",
+     "mm": 109.2,
+     "seen": "pressed step on the front"
+    }
+   ]
+  },
+  "gearbox case": {
+   "own": "case_left",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "case_right",
+    "case_front3",
+    "case_left_up",
+    "case_under",
+    "case_rear"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "case",
+     "mm": 153.1,
+     "seen": "round bell"
+    },
+    {
+     "on": "case",
+     "mm": 81.3,
+     "seen": "barrel round the drums"
+    },
+    {
+     "on": "case",
+     "mm": 10.5,
+     "seen": "eye of a bolt"
+    }
+   ]
+  },
+  "pressure taps": {
+   "own": "gearbox_right",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "red dust plugs, put in by the shop for shipping"
+   },
+   "sides": [],
+   "made": {
+    "tap*_hex": "cut",
+    "*": "turned"
+   },
+   "made_seen": "plain hexagon heads of the plugs",
+   "curves": []
+  },
+  "case label": {
+   "own": "full_label",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing",
+    "marks": "blue web address over its lower edge"
+   },
+   "sides": [],
+   "made": "cut",
+   "made_seen": "thin aluminium plate, corner torn off, held by one rivet",
+   "curves": []
+  },
+  "fluid pan": {
+   "own": "shop_6l3z7a194a_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "nothing of the pan is cut, the shop trimmed the picture along its rim"
+   },
+   "sides": [
+    "shop_6l3z7a194a_4",
+    "gear_pan_under"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "gpan",
+     "mm": 26.2,
+     "seen": "corner of the rim"
+    },
+    {
+     "on": "gpan",
+     "mm": 9.5,
+     "seen": "bend from wall to floor"
+    }
+   ]
+  },
+  "rear housing": {
+   "own": "tail_side",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "tail_top",
+    "tail_end"
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "tail",
+     "mm": 33.8,
+     "seen": "collar round the seal"
+    },
+    {
+     "on": "tail",
+     "mm": 57.2,
+     "seen": "cone behind the flange"
+    },
+    {
+     "on": "tail",
+     "mm": 11.4,
+     "seen": "eye round a bolt"
+    }
+   ]
+  },
+  "gearbox mount": {
+   "own": "shop_3w1z6068ba_1",
+   "shown": {
+    "share": 0.85,
+    "covered": "a paper label round its middle",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w1z6068ba_2"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "tailplate",
+     "mm": 8.9,
+     "seen": "round corner of the plate"
+    },
+    {
+     "on": "tailcup",
+     "mm": 5.6,
+     "seen": "bend of the channel"
+    }
+   ]
+  },
+  "speed sensor": {
+   "own": "gear_speed_sensor",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_e9lz9e731a_1",
+    "shop_e9lz9e731a_4"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "speedsensor",
+     "mm": 14.4,
+     "seen": "round barrel"
+    },
+    {
+     "on": "speedplug",
+     "mm": 1.5,
+     "seen": "soft corners of the socket"
+    },
+    {
+     "on": "speedsensor",
+     "mm": 11.0,
+     "seen": "thinner middle"
+    }
+   ]
+  },
+  "output shaft sensor": {
+   "own": "shop_3l3z7h103aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3l3z7h103aa_2",
+    "full_outsensor"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "outsensor",
+     "mm": 11.4,
+     "seen": "round stem"
+    },
+    {
+     "on": "outear",
+     "mm": 6.6,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "outplug",
+     "mm": 2.0,
+     "seen": "soft corners of the socket"
+    }
+   ]
+  },
+  "gear position sensor": {
+   "own": "shop_f8az7f293aa_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "full_rangesensor",
+    "range_sensor"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "rangering",
+     "mm": 16.5,
+     "seen": "round collar of the shaft"
+    },
+    {
+     "on": "rangesensor",
+     "mm": 11.0,
+     "seen": "round end at a bolt"
+    },
+    {
+     "on": "rangecover",
+     "mm": 6.6,
+     "seen": "soft corners of the cover"
+    }
+   ]
+  },
+  "gear lever arm": {
+   "own": "full_lever",
+   "shown": {
+    "share": 0.9,
+    "covered": "the nut on its shaft",
+    "marks": "red words above the lever, not on it",
+    "edge": "the case goes on behind it"
+   },
+   "sides": [
+    "gear_lever"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "levereye*",
+     "mm": 13.5,
+     "seen": "round eye on the shaft"
+    },
+    {
+     "on": "leverarm",
+     "mm": 9.0,
+     "seen": "round end of the arm"
+    }
+   ]
+  },
+  "shift cable end": {
+   "own": "shop_6w1z7e395b_3",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_6w1z7e395b_4",
+    "gear_cable_under"
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "cablebellows",
+     "mm": 9.5,
+     "seen": "round bellows"
+    },
+    {
+     "on": "cableferrule",
+     "mm": 6.2,
+     "seen": "round sleeve"
+    },
+    {
+     "on": "cableend",
+     "mm": 6.7,
+     "seen": "loop pushed over the pin"
+    }
+   ]
+  },
+  "shift cable bracket": {
+   "own": "shop_f4az7b229a_1",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_f4az7b229a_2",
+    "shop_f4az7b229a_3"
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "cableplate",
+     "mm": 9.8,
+     "seen": "round end at the upper bolt"
+    },
+    {
+     "on": "cableplate",
+     "mm": 4.5,
+     "seen": "bend of the arm"
+    }
+   ]
+  },
+  "cooler lines": {
+   "own": "shop_3w1z7a031aa_2",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "full_cooler"
+   ],
+   "made": "tube",
+   "curves": []
+  },
+  "wiring socket and loom": {
+   "own": "full_bulkhead",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing",
+    "marks": "red and blue words beside it, not on it",
+    "edge": "the case goes on around it"
+   },
+   "sides": [],
+   "made": {
+    "gplug": "moulded",
+    "*": "tube"
+   },
+   "curves": [
+    {
+     "on": "gplug",
+     "mm": 24.0,
+     "seen": "large round end"
+    },
+    {
+     "on": "gplug",
+     "mm": 16.5,
+     "seen": "smaller end"
+    },
+    {
+     "on": "gplug",
+     "mm": 4.5,
+     "seen": "soft edge of the face"
+    }
+   ]
+  },
+  "fluid dipstick and filler tube": {
+   "own": "gear_dipstick",
+   "shown": {
+    "share": 0.9,
+    "covered": "nothing",
+    "marks": "blue web address below the tube"
+   },
+   "sides": [],
+   "made": "tube",
+   "curves": []
+  },
+  "drive shaft": {
+   "own": "driveshaft",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shaft_rear_end"
+   ],
+   "made": "tube",
+   "curves": []
+  },
+  "slip joint": {
+   "own": "driveshaft_yoke",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "the shaft tube goes on"
+   },
+   "sides": [
+    "shop_5w7z4602a_3"
+   ],
+   "made": {
+    "slip": "turned",
+    "*": "forged"
+   },
+   "curves": [
+    {
+     "on": "slip",
+     "mm": 25.0,
+     "seen": "smooth barrel"
+    },
+    {
+     "on": "fork0*",
+     "mm": 22.0,
+     "seen": "eye of the fork"
+    },
+    {
+     "on": "forkhub*",
+     "mm": 40.0,
+     "seen": "round shoulder behind the fork"
+    }
+   ]
+  },
+  "shaft joints": {
+   "own": "joint_cross",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_3w1z4635aa_1",
+    "shop_3w1z4635aa_2"
+   ],
+   "made": "forged",
+   "curves": [
+    {
+     "on": "cross*",
+     "mm": 7.7,
+     "seen": "pin of the cross"
+    },
+    {
+     "on": "crosshub*",
+     "mm": 15.0,
+     "seen": "round middle"
+    },
+    {
+     "on": "fork*",
+     "mm": 21.0,
+     "seen": "eye of a fork"
+    }
+   ]
+  },
+  "bearing caps of the joints": {
+   "own": "joint_caps",
+   "shown": {
+    "share": 1.0,
+    "covered": "nothing",
+    "marks": "none"
+   },
+   "sides": [
+    "shop_f2az4635c_1"
+   ],
+   "made": "turned",
+   "curves": []
+  },
+  "shaft flange": {
+   "own": "shaft_flange",
+   "shown": {
+    "share": 0.95,
+    "covered": "nothing",
+    "marks": "none",
+    "edge": "the axle and the wheels of the hoist go on, the flange is whole"
+   },
+   "sides": [
+    "shop_5w7z4602a_4",
+    "shaft_rear_end"
+   ],
+   "made": "forged",
+   "curves": [
+    {
+     "on": "flange",
+     "mm": 63.9,
+     "seen": "round flange"
+    },
+    {
+     "on": "flangehub",
+     "mm": 27.7,
+     "seen": "round middle"
+    },
+    {
+     "on": "flange",
+     "mm": 9.6,
+     "seen": "dished step"
+    }
+   ]
+  }
+ }
+}

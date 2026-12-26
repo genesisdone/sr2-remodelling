@@ -1,0 +1,117 @@
+{
+ "block": {
+  "photo": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+  "shows": "engine block: one iron casting: V of four and four cylinders, open crankcase below with a flange for the pan, bell flange behind; core plugs pressed in, bolts of the bearing caps in from the sides"
+ },
+ "plug*": {
+  "photo": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+  "shows": "engine block: one iron casting: V of four and four cylinders, open crankcase below with a flange for the pan, bell flange behind; core plugs pressed in, bolts of the bearing caps in from the sides"
+ },
+ "sidebolt*": {
+  "photo": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+  "shows": "engine block: one iron casting: V of four and four cylinders, open crankcase below with a flange for the pan, bell flange behind; core plugs pressed in, bolts of the bearing caps in from the sides"
+ },
+ "rearplug*": {
+  "photo": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+  "shows": "engine block: one iron casting: V of four and four cylinders, open crankcase below with a flange for the pan, bell flange behind; core plugs pressed in, bolts of the bearing caps in from the sides"
+ },
+ "sealplate": {
+  "photo": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+  "shows": "rear seal carrier: cast aluminium plate over the end of the crankshaft, held by six small bolts, pressed-in rubber seal in its middle, the flange of the crank inside it"
+ },
+ "sealbolt*": {
+  "photo": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+  "shows": "rear seal carrier: cast aluminium plate over the end of the crankshaft, held by six small bolts, pressed-in rubber seal in its middle, the flange of the crank inside it"
+ },
+ "rearseal": {
+  "photo": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+  "shows": "rear seal carrier: cast aluminium plate over the end of the crankshaft, held by six small bolts, pressed-in rubber seal in its middle, the flange of the crank inside it"
+ },
+ "crankend": {
+  "photo": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+  "shows": "rear seal carrier: cast aluminium plate over the end of the crankshaft, held by six small bolts, pressed-in rubber seal in its middle, the flange of the crank inside it"
+ },
+ "pan": {
+  "photo": "oil pan 3W7Z-6675-BC, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-pan",
+  "shows": "oil pan: one deep-drawn steel pan, sixteen bolts through the eyes of its rim, deep sump at the back with a pocket for the drain plug"
+ },
+ "panbolt*": {
+  "photo": "oil pan 3W7Z-6675-BC, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-pan",
+  "shows": "oil pan: one deep-drawn steel pan, sixteen bolts through the eyes of its rim, deep sump at the back with a pocket for the drain plug"
+ },
+ "drain*": {
+  "photo": "oil drain plug F75Z-6730-BA, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-drain-plug",
+  "shows": "oil drain plug: screwed into the side of the sump with a sealing ring"
+ },
+ "mount*": {
+  "photo": "engine mount 3W1Z-6038-BA, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-engine-mount",
+  "shows": "engine mounts: rubber block in a pressed steel shell, three bolts into sloping seats of the block, stud down through the frame"
+ },
+ "crankpulley*": {
+  "photo": "harmonic balancer 1W7Z-6312-AA, picture 3",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-harmonic-balancer",
+  "shows": "crankshaft damper: pressed on the crankshaft, held by one large bolt"
+ },
+ "flexplate": {
+  "photo": "flywheel 4W7Z-6375-AA, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-flywheel",
+  "shows": "flexplate: bolted to the crankshaft by six bolts, ring gear on its rim"
+ },
+ "flexbolt*": {
+  "photo": "flywheel 4W7Z-6375-AA, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-flywheel",
+  "shows": "flexplate: bolted to the crankshaft by six bolts, ring gear on its rim"
+ },
+ "oilfilter": {
+  "photo": "oil filter on its adapter, full-size picture PICT7098",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/PICT7098.jpg",
+  "shows": "oil filter with its adapter: adapter bolted to the side of the block with four bolts, 25 Nm; the filter screwed on it points outwards, water neck above it faces forward, two oil cooler hoses beside it"
+ },
+ "filter*": {
+  "photo": "oil filter on its adapter, full-size picture PICT7098",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/PICT7098.jpg",
+  "shows": "oil filter with its adapter: adapter bolted to the side of the block with four bolts, 25 Nm; the filter screwed on it points outwards, water neck above it faces forward, two oil cooler hoses beside it"
+ },
+ "cooler*": {
+  "photo": "oil filter on its adapter, full-size picture PICT7098",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/PICT7098.jpg",
+  "shows": "oil filter with its adapter: adapter bolted to the side of the block with four bolts, 25 Nm; the filter screwed on it points outwards, water neck above it faces forward, two oil cooler hoses beside it"
+ },
+ "oilsensor*": {
+  "photo": "6U5Z-9278-D",
+  "source": "https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+  "shows": "oil pressure switch: screwed into the filter adapter, plug open at the end"
+ },
+ "starter*": {
+  "photo": "close-up of a full-size picture: starter",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+  "shows": "starter motor: three bolts through its nose flange into the gearbox, 25 Nm; lies against the solenoid, cable round under the drum"
+ },
+ "start[slt]*": {
+  "photo": "close-up of a full-size picture: starter",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+  "shows": "starter motor: three bolts through its nose flange into the gearbox, 25 Nm; lies against the solenoid, cable round under the drum"
+ },
+ "startwire": {
+  "photo": "close-up of a full-size picture: starter",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+  "shows": "starter motor: three bolts through its nose flange into the gearbox, 25 Nm; lies against the solenoid, cable round under the drum"
+ },
+ "sol*": {
+  "photo": "close-up of a full-size picture: solenoid",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+  "shows": "starter solenoid: held by the cast seat of the motor, red rubber boot over its two studs (10 Nm), braided strap to the motor"
+ }
+}

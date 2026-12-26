@@ -1,0 +1,2117 @@
+{
+ "V8Engine": {
+  "cylinder heads": {
+   "no_size": {
+    "number": "none: cast or fitted on the engine, Ford sells it only with the whole engine",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "ford_engine_dimensions.pdf, page 2",
+      "found": "the 4.6L row gives the bore spacing, no outside size of the head"
+     }
+    ],
+    "measured": "head_right.png: length and height of the head, manifold bolts one bore apart",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 71,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the ports, one bore apart, are the only printed distance on this photo"
+   }
+  },
+  "cam covers": {
+   "no_size": {
+    "number": "none: sold as a cover with gasket, no number read on it",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=2165400",
+      "found": "the catalogue of the 4.6L lists covers without sizes, only the oil pan of this engine has them"
+     }
+    ],
+    "measured": "camcover_top.png from straight above: outline, ribs, bolt holes, oil hole",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 200,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the bolts stand one bore apart, nothing else on this photo has a printed size"
+   }
+  },
+  "oil filler neck and cap": {
+   "no_size": {
+    "number": "8F1Z-6766-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-cap-assy-oil-filler_8f1z-6766-a.html",
+      "found": "page of 8F1Z-6766-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "camcover_top.png: the neck and the hole for the cap in the cover, then the cap on its own shop photo",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 200,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the cover bolts, one bore apart, are the only printed distance beside it"
+   }
+  },
+  "crankcase breather": {
+   "no_size": {
+    "number": "2W7Z-6762-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Emission%20Control%20Systems/Positive%20Crankcase%20Ventilation/Description%20and%20Operation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-elbow_2w7z-6762-aa.html",
+      "found": "page of 2W7Z-6762-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "camcover_top.png: round breather plate 92 px across, details off full_breather.png",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 200,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the cover bolts, one bore apart, are the only printed distance beside it"
+   }
+  },
+  "ignition coils": {
+   "no_size": {
+    "number": "3W7Z-12029-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+      "found": "page of 3W7Z-12029-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_3w7z12029aa_2.png from the side: can 68 px, ear, boot 23 px wide",
+    "against": [
+     {
+      "mm": 5.5,
+      "px": 11,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M5, normal fit, hole 5.5 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "timing cover": {
+   "no_size": {
+    "number": "2W7Z-6019-AB",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+      "found": "page of 2W7Z-6019-AB: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "enginefront.png: outline of the cover, bolt places, pulley places",
+    "against": [
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     },
+     {
+      "mm": 81.5,
+      "px": 48,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+      "says": "SKP SK89051 idler pulley, Outside Diameter: 81.5 mm"
+     }
+    ]
+   }
+  },
+  "crankshaft position sensor": {
+   "no_size": {
+    "number": "1W7Z-6C315-AB",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-crankshaft_1w7z-6c315-ab.html",
+      "found": "page of 1W7Z-6C315-AB: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_1w7z6c315ab_1.png: stem, ear and arm against the hole in the ear",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 26,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "camshaft position sensor": {
+   "no_size": {
+    "number": "1W7Z-6B288-AB",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-asy_1w7z-6b288-ab.html",
+      "found": "page of 1W7Z-6B288-AB: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_1w7z6b288ab_4.png: stem 68 px, ear and plug against the hole in the ear",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 36,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "dipstick with its tube": {
+   "no_size": {
+    "number": "3W7Z-6754-EA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-tube-oil-level-indicator_3w7z-6754-ea.html",
+      "found": "page of 3W7Z-6754-EA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "engineblock_left.png: the tube on the engine, from the block up past the manifold",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  "exhaust manifolds": {
+   "no_size": {
+    "number": "4W7Z-9431-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-manifold-assy-exhaust_4w7z-9431-aa.html",
+      "found": "page of 4W7Z-9431-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "engineblock_left.png: length, runners and flange of the manifold on the head",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  }
+ },
+ "V8Drive": {
+  "drive belt": {
+   "sizes": [
+    {
+     "on": "belt",
+     "span": "y",
+     "mm": 20.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4305",
+     "says": "GATES K060908, Top Width: .807 IN; 20 mm",
+     "tol": 0.05
+    }
+   ]
+  },
+  "belt tensioner": {
+   "no_size": {
+    "number": "2W7Z-6B209-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "found": "page of 2W7Z-6B209-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "enginefront.png and tensioner2_front.png: arm, drum and tail",
+    "against": [
+     {
+      "mm": 76.0,
+      "px": 44,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "says": "GATES 38189, Outside Diameter 1 (mm): 76"
+     },
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     }
+    ]
+   }
+  },
+  "belt tensioner bolt": {
+   "no_size": {
+    "number": "none: comes with the tensioner 2W7Z-6B209-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "found": "the tensioner is listed with its pulley only, the bolt is not named"
+     }
+    ],
+    "measured": "enginefront.png: head of the long bolt in the middle of the drum",
+    "against": [
+     {
+      "mm": 76.0,
+      "px": 44,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "says": "GATES 38189, Outside Diameter 1 (mm): 76"
+     },
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     }
+    ]
+   }
+  },
+  "tensioner pulley": {
+   "sizes": [
+    {
+     "on": "tensioner",
+     "span": "round",
+     "mm": 76,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+     "says": "GATES 38189, Outside Diameter 1 (mm): 76"
+    },
+    {
+     "on": "tensioner",
+     "span": "y",
+     "mm": 30.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+     "says": "GATES 38189, Width 1 (mm): 30.5"
+    }
+   ]
+  },
+  "idler pulley": {
+   "sizes": [
+    {
+     "on": "idler",
+     "span": "round",
+     "mm": 81.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+     "says": "SKP SK89051, Outside Diameter: 81.5 mm"
+    },
+    {
+     "on": "idler",
+     "span": "y",
+     "mm": 29.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+     "says": "SKP SK89051, Width: 29.5 mm"
+    }
+   ]
+  },
+  "water pump": {
+   "sizes": [
+    {
+     "on": "pumpflange",
+     "span": "round",
+     "mm": 73.9,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=3096537",
+     "says": "GMB 1255970, Hub Diameter (IN): 2.91 IN"
+    }
+   ]
+  },
+  "water pump pulley": {
+   "no_size": {
+    "number": "3W7Z-8509-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-pulley-fan_3w7z-8509-aa.html",
+      "found": "page of 3W7Z-8509-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "enginefront.png: rim 78 px across, 25 mm nearer to the camera than the damper; checked by the belt length 2304 mm",
+    "against": [
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     },
+     {
+      "mm": 81.5,
+      "px": 48,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+      "says": "SKP SK89051 idler pulley, Outside Diameter: 81.5 mm"
+     }
+    ]
+   }
+  },
+  "alternator": {
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_front.png: housing, feet and fan openings",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  "alternator pulley": {
+   "sizes": [
+    {
+     "on": "altpulley",
+     "span": "round",
+     "mm": 61,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+     "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+    }
+   ]
+  },
+  "alternator rear shell": {
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  "alternator regulator grille": {
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  "alternator plug seat": {
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  "alternator cable boot": {
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  "alternator bracket with heat shield": {
+   "no_size": {
+    "number": "none: listed as 1W7Z-10153-DA without any size",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "the alternator is listed, its bracket and heat shield are not"
+     }
+    ],
+    "measured": "alt_brackets_oem.png laid flat over its four bolt holes, which are as far apart as the ears of the alternator and the posts of the water pipe; hump off alternator_bracket_drawing.png",
+    "against": [
+     {
+      "mm": 9.0,
+      "px": 14,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M8, normal fit, hole 9 mm"
+     }
+    ],
+    "one_only": "the four bolt holes are the only thing on the plate with a printed size"
+   }
+  },
+  "power steering pump": {
+   "sizes": [
+    {
+     "on": "steerpulley",
+     "span": "round",
+     "mm": 143,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=13068097",
+     "says": "AAE PU100051, Outside Diameter: 143.00 mm"
+    }
+   ]
+  },
+  "air conditioning compressor": {
+   "sizes": [
+    {
+     "on": "acpulley",
+     "span": "round",
+     "mm": 106,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=9794796",
+     "says": "UAC CO2486AC, Pulley Outside Diameter: 106"
+    }
+   ]
+  },
+  "compressor clutch": {
+   "sizes": [
+    {
+     "on": "acpulley",
+     "span": "round",
+     "mm": 106,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=9794796",
+     "says": "UAC CO2486AC, Pulley Outside Diameter: 106"
+    }
+   ]
+  }
+ },
+ "V8Intake": {
+  "intake manifold": {
+   "no_size": {
+    "number": "Dorman 615-175",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/es/moreinfo.php?pk=872487",
+      "found": "page of Dorman 615-175: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "manifold_new.png and two more views from other sides, solved together: runners, flanges and bolt bosses",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 193,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the ports, one bore apart, are the only printed distance on the manifold"
+   }
+  },
+  "water crossover": {
+   "no_size": {
+    "number": "none: cast into the manifold 615-175, not sold alone",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "found": "only the outlet that bolts on it is listed, 1.6 in across its neck"
+     }
+    ],
+    "measured": "crossover_new.png: arch, ends and thermostat seat",
+    "against": [
+     {
+      "mm": 40.6,
+      "px": 94,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "says": "DORMAN 9021020, Outside Diameter: 1.6 IN"
+     }
+    ],
+    "one_only": "the outlet that sits in it is the only thing here with a printed size"
+   }
+  },
+  "coolant temperature sensor": {
+   "sizes": [
+    {
+     "on": "tempsensor_hex",
+     "span": "flats",
+     "mm": 24.0,
+     "source": "https://spareto.com/products/vemo-sensor-coolant-temperature/v25-72-1025",
+     "says": "Thread Size 3/8 x 18 NPTF, Spanner Size 24",
+     "tol": 0.05,
+     "other": "Tridon TCS011 for a sister part: spanner 1 in"
+    }
+   ]
+  },
+  "thermostat housing and neck": {
+   "sizes": [
+    {
+     "on": "neck",
+     "span": "short",
+     "mm": 40.6,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+     "says": "DORMAN 9021020, Outside Diameter: 1.6 IN",
+     "tol": 0.05
+    }
+   ]
+  },
+  "cast intake head": {
+   "no_size": {
+    "number": "none: no number read on the casting, sold with the engine",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/es/moreinfo.php?pk=872487",
+      "found": "the manifold is listed without any size, this head comes with it"
+     }
+    ],
+    "measured": "ten photos of the loose head from all sides (plenum_4611 and others), cameras solved together, every boss read in at least two of them",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 9,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "the throttle bolts, 10 Nm in the manual and so M6, are the only sized thing on it"
+   }
+  },
+  "throttle cable bracket": {
+   "no_size": {
+    "number": "none: no number read on the bracket and none in the shops",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "found": "the bracket is in no shop, only the parts beside it"
+     }
+    ],
+    "measured": "head_in_car.png and front_top_in_car.png: flange, plate, arm, ear and tab against the bosses of the head it is screwed to",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 26,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "fuel rail guard": {
+   "no_size": {
+    "number": "none: no number read on the bracket and none in the shops",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "found": "the bracket is in no shop, only the parts beside it"
+     }
+    ],
+    "measured": "crash_bracket_top.png and crash_bracket_side.png: channel, holes and spacer tube against the 15 mm spanner beside it, place off crash_bracket_on.png",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 26,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "throttle body": {
+   "no_size": {
+    "number": "9W7Z-9E926-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-throttle-body-and-motor-assy_9w7z-9e926-a.html",
+      "found": "page of 9W7Z-9E926-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "plenum_4647.png and nine more views solved together: barrel, flange and lever; bolts 10 Nm in the manual, so M6",
+    "against": [
+     {
+      "mm": 10.0,
+      "px": 17,
+      "source": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf, page 1",
+      "says": "M6, width across flats 10 mm"
+     }
+    ],
+    "one_only": "its bolt heads are the only thing on it with a printed size"
+   }
+  },
+  "throttle position sensor": {
+   "no_size": {
+    "number": "F4SZ-9B989-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-potentiometer-engine-throttle_f4sz-9b989-aa.html",
+      "found": "page of F4SZ-9B989-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_f4sz9b989aa_1.png: housing, ears with brass bushes, plug",
+    "against": [
+     {
+      "mm": 5.5,
+      "px": 28,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M5, normal fit, hole 5.5 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "idle control valve": {
+   "no_size": {
+    "number": "2W7Z-9F715-BA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-valve-assy-throttle-air-by-pass_2w7z-9f715-ba.html",
+      "found": "page of 2W7Z-9F715-BA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "idle_valve_on.png: the valve on the engine between its two bolts, details off shop_2w7z9f715ba_1.png",
+    "against": [
+     {
+      "mm": 8.0,
+      "px": 14,
+      "source": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf, page 1",
+      "says": "M5, width across flats 8 mm"
+     }
+    ],
+    "one_only": "its two bolts are the only thing on it with a printed size"
+   }
+  },
+  "exhaust gas return valve": {
+   "no_size": {
+    "number": "5W7Z-9D475-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Emission%20Control%20Systems/Exhaust%20Gas%20Recirculation/Description%20and%20Operation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-valve-exhaust-gas_5w7z-9d475-aa.html",
+      "found": "page of 5W7Z-9D475-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "egrvalve_side.png: can, sensor, elbow and flange against the thread of the bolt in its flange",
+    "against": [
+     {
+      "mm": 8.0,
+      "px": 53.5,
+      "source": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf, page 1",
+      "says": "M8 thread, 8 mm outside"
+     }
+    ],
+    "one_only": "the bolt through its flange is the only thing on it with a printed size; the bore of its socket (136 px, 21 mm for the collar of the pipe) gives the same scale within 4 %"
+   }
+  },
+  "exhaust return pipe": {
+   "sizes": [
+    {
+     "on": "returnflare_hex",
+     "span": "flats",
+     "mm": 27.0,
+     "source": "https://www.1aauto.com/how-to-replace-egr-tube-2003-2010-mercury-grand-marquis/video/59249",
+     "says": "union nut 1-1/16 inch",
+     "tol": 0.04,
+     "other": "collar at the valve 1 inch, same page"
+    }
+   ]
+  },
+  "fuel rails": {
+   "sizes": [
+    {
+     "on": "railcup00",
+     "span": "round",
+     "mm": 17.5,
+     "source": "https://www.bosch-motorsport.com/media/downloads/injection_valve_ev_6_datasheet_51_en_2775912459.pdf, page 4",
+     "says": "steel rail cup, rim 17.5 mm"
+    }
+   ]
+  },
+  "fuel rail hose": {
+   "no_size": {
+    "number": "none: crimped to the rail 5W7Z-9F792-AC, not sold alone",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Fuel%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-manifold-asy-fuel_5w7z-9f792-ac.html",
+      "found": "the hose comes with rail 5W7Z-9F792-AC, picture only"
+     }
+    ],
+    "measured": "shop_5w7z9f792ac_1.png: hose beside the cups of the rail",
+    "against": [
+     {
+      "mm": 17.5,
+      "px": 15,
+      "source": "https://www.bosch-motorsport.com/media/downloads/injection_valve_ev_6_datasheet_51_en_2775912459.pdf, page 4",
+      "says": "steel rail cup, rim 17.5 mm"
+     },
+     {
+      "mm": 100.0,
+      "px": 84,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  "fuel pressure sensor": {
+   "no_size": {
+    "number": "3F2Z-9G756-AC",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Fuel%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+      "found": "page of 3F2Z-9G756-AC: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "ford_cm5229.png: moulding 795 px across, bushes 186, cap, nozzle and plug housing against the bolt holes in the bushes",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 88,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "fuel injectors": {
+   "sizes": [
+    {
+     "on": "injector00",
+     "span": "round",
+     "mm": 15.2,
+     "source": "https://www.lingenfelter.com/images/Injection_Valve_EV_14_Datasheet_51_en_2775993867.pdf, page 4",
+     "says": "lower collar diameter 15.2 mm"
+    }
+   ]
+  },
+  "injector plugs": {
+   "no_size": {
+    "number": "none: part of the wiring loom, no number read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Fuel%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.lingenfelter.com/images/Injection_Valve_EV_14_Datasheet_51_en_2775993867.pdf, page 4",
+      "found": "the drawing gives the socket the plug goes on, 28.1 mm out from the axis"
+     }
+    ],
+    "measured": "coil_plugs.png and shop_5w7z9f593aa_2.png: plug fitted to the socket of the injector",
+    "against": [
+     {
+      "mm": 15.2,
+      "px": 37,
+      "source": "https://www.lingenfelter.com/images/Injection_Valve_EV_14_Datasheet_51_en_2775993867.pdf, page 4",
+      "says": "lower collar diameter 15.2 mm"
+     }
+    ],
+    "one_only": "the socket on the injector is the only drawn part it touches"
+   }
+  },
+  "engine wiring loom": {
+   "no_size": {
+    "number": "none: loom of the whole engine bay, no number read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+      "found": "the coils it plugs into are listed, the loom is not"
+     }
+    ],
+    "measured": "engine_loom.png: sleeve beside the coils, which stand one bore apart",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 90,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the coils, one bore apart, are the only printed distance beside it"
+   }
+  }
+ },
+ "AutoGearbox": {
+  "inspection plug": {
+   "no_size": {
+    "number": "none: rubber plug, no number read on it",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not the plug"
+     }
+    ],
+    "measured": "_gear_under.jpg: plug in the bell in front of the pan",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 330,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "torque converter": {
+   "sizes": [
+    {
+     "on": "converter",
+     "span": "round",
+     "mm": 323.8,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4996956",
+     "says": "TC REMANUFACTURING F60, Converter Diameter: 12.750"
+    }
+   ]
+  },
+  "gearbox case": {
+   "no_size": {
+    "number": "none: one casting with the case 1W7P-7000-CA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://gearstar.com/ford-4r70w-2wd-ford-modular-bellhousing-level-4",
+      "found": "whole length 32.5 in, used: less the 10.5 in rear housing the case is 22 in long"
+     }
+    ],
+    "measured": "gear_left.png: sides, ribs and steps of the case above the pan",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "pressure taps": {
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "cast eyes on the case": {
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "case label": {
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "wiring socket and loom": {
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "gear lever arm": {
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "fluid pan": {
+   "sizes": [
+    {
+     "on": [
+      "gpan"
+     ],
+     "span": "x",
+     "mm": 342.9,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+     "says": "DORMAN 265813, Width: 13.5 IN",
+     "second": {
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=15580065",
+      "says": "SPECTRA PREMIUM TP0813, Width: 13.5 IN"
+     }
+    },
+    {
+     "on": [
+      "gpan"
+     ],
+     "span": "y",
+     "mm": 368.3,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+     "says": "DORMAN 265813, Length: 14.5 IN",
+     "second": {
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=15580065",
+      "says": "SPECTRA PREMIUM TP0813, Length: 14.5 IN"
+     }
+    }
+   ]
+  },
+  "rear housing": {
+   "sizes": [
+    {
+     "on": [
+      "tail"
+     ],
+     "span": "y",
+     "mm": 266.7,
+     "source": "https://www.walmart.com/ip/4R70W-4R75W-Transmission-Extension-Housing-Tail-2000-2008-2WD-10-1-2-Length/5194294364",
+     "says": "4R70W 4R75W Transmission Extension Housing Tail 2000-2008 2WD 10-1/2 Length",
+     "tol": 0.03
+    }
+   ]
+  },
+  "gearbox mount": {
+   "sizes": [
+    {
+     "on": [
+      "tailplate",
+      "tailcup"
+     ],
+     "span": "z",
+     "mm": 51.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=316450",
+     "says": "ANCHOR 3038, Height: 2.00 INCH/51.50 mm"
+    }
+   ]
+  },
+  "speed sensor": {
+   "no_size": {
+    "number": "E9LZ-9E731-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Transmission%20Electronic%20Control%20System/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-tripminder_e9lz-9e731-a.html",
+      "found": "page of E9LZ-9E731-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_e9lz9e731a_2.png: clamp, collar and plug against the hole in the clamp",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 35,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "output shaft sensor": {
+   "no_size": {
+    "number": "3L3Z-7H103-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Transmission%20Electronic%20Control%20System/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-engine-speed_3l3z-7h103-aa.html",
+      "found": "page of 3L3Z-7H103-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_3l3z7h103aa_2.png: stem, steel ear and plug, set by the M6 hole of the ear in shop_6l3z7h103aa_2.png",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 30,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "gear position sensor": {
+   "no_size": {
+    "number": "F8AZ-7F293-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Digital%20Transmission%20Range%20%28TR%29%20Sensor/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-man-lever_f8az-7f293-aa.html",
+      "found": "page of F8AZ-7F293-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_f8az7f293aa_1.png square on: housing, ring and the two bolt windows",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 12,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  "shift cable end": {
+   "no_size": {
+    "number": "6W1Z-7E395-B",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-cable-assy-selector-lever-control_6w1z-7e395-b.html",
+      "found": "page of 6W1Z-7E395-B: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_6w1z7e395b_3.png: bellows, collar and eye; the bracket it sits in gives the scale on gear_cable_bracket.png",
+    "against": [
+     {
+      "mm": 9.0,
+      "px": 16,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M8, normal fit, hole 9 mm"
+     }
+    ],
+    "one_only": "the bracket bolts, 28 Nm in the manual and so M8, are the only sized thing beside it"
+   }
+  },
+  "shift cable bracket": {
+   "no_size": {
+    "number": "F4AZ-7B229-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-bracket-cable-support_f4az-7b229-a.html",
+      "found": "page of F4AZ-7B229-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_f4az7b229a_1.png: plate 250 px, folds, slot and ears",
+    "against": [
+     {
+      "mm": 9.0,
+      "px": 24,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M8, normal fit, hole 9 mm"
+     }
+    ],
+    "one_only": "its bolts, 28 Nm in the manual and so M8, are the only sized thing on it"
+   }
+  },
+  "cooler lines": {
+   "no_size": {
+    "number": "3W1Z-7A031-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Transmission%20Cooling/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-tube-oil-cooler_3w1z-7a031-aa.html",
+      "found": "page of 3W1Z-7A031-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "gear_right.png: the lines along the case, above the pan",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 380,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "fluid dipstick and filler tube": {
+   "no_size": {
+    "number": "3W7Z-7A020-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-3w7z-7a020-aa.html",
+      "found": "page of 3W7Z-7A020-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "gear_dipstick.png and _gear_right.jpg: handle, tube and bracket along the case",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 380,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  "drive shaft": {
+   "sizes": [
+    {
+     "on": [
+      "slip",
+      "tube",
+      "fork*",
+      "forkhub*",
+      "cross*",
+      "flange"
+     ],
+     "span": "y",
+     "mm": 1647.7,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=11724797",
+     "says": "DORMAN 976634, Compressed Length: 64.87 IN",
+     "tol": 0.02,
+     "other": "the replacement is a steel tube of 3.5 in; the original aluminium tube is thicker and is taken from the photos"
+    }
+   ]
+  },
+  "slip joint": {
+   "no_size": {
+    "number": "5W7Z-4602-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Drive/Propeller%20Shafts%2C%20Bearings%20and%20Joints/Description%20and%20Operation/Driveshaft/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-shaft-asy-drive_5w7z-4602-a.html",
+      "found": "page of 5W7Z-4602-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_5w7z4602a_3.png: barrel 190 px long and yoke beside the joint",
+    "against": [
+     {
+      "mm": 30.18,
+      "px": 30,
+      "source": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Drive/Propeller%20Shafts%2C%20Bearings%20and%20Joints/Description%20and%20Operation/Universal%20Joints/",
+      "says": "30.18 mm (1-3/16-inch) bearing cups"
+     }
+    ],
+    "one_only": "the bearing cups are the only thing on this end with a printed size"
+   }
+  },
+  "shaft joints": {
+   "sizes": [
+    {
+     "on": [
+      "jointcap00-1",
+      "jointcap001"
+     ],
+     "span": "x",
+     "mm": 92.1,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=7587956",
+     "says": "DANA 15178X, Length A (IN): 3.625 IN"
+    }
+   ]
+  },
+  "bearing caps of the joints": {
+   "sizes": [
+    {
+     "on": "jointcap001",
+     "span": "round",
+     "mm": 30.2,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=7587956",
+     "says": "DANA 15178X, Bearing Cap Diameter A (mm): 30.175 mm"
+    }
+   ]
+  },
+  "shaft flange": {
+   "sizes": [
+    {
+     "on": "flange",
+     "span": "y",
+     "mm": 13.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=2721760",
+     "says": "DORMAN 697507, Flange Thickness: 0.531 IN"
+    }
+   ]
+  }
+ },
+ "V8Block": {
+  "engine block": {
+   "no_size": {
+    "number": "none: cast or fitted on the engine, Ford sells it only with the whole engine",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "ford_engine_dimensions.pdf, page 2",
+      "found": "the 4.6L row gives bore, stroke, bore spacing and deck height"
+     }
+    ],
+    "measured": "bare left side engineblock_left.png: length, sealing discs and mount bosses",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  "oil pan": {
+   "no_size": {
+    "number": "3W7Z-6675-BC",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-pan-assy-engine-oil_3w7z-6675-bc.html",
+      "found": "page of 3W7Z-6675-BC: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "engineblock_left.png: 295 px long against the filter and the bore spacing, 522 mm slanted; Spectra FP47A prints 540 x 279 x 163 mm and is used, Dorman 264083 prints 27.36 in, longer than the whole block, and is not",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  "oil drain plug": {
+   "sizes": [
+    {
+     "on": "drainplug_hex",
+     "span": "flats",
+     "mm": 16,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=3270462",
+     "says": "DORMAN 090053, Head Tool Size: 16 mm"
+    }
+   ]
+  },
+  "engine mounts": {
+   "no_size": {
+    "number": "3W1Z-6038-BA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6038-ba.html",
+      "found": "page of 3W1Z-6038-BA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_3w1z6038ba_4.png: box 190 px wide, plate, ears and stud",
+    "against": [
+     {
+      "mm": 12.0,
+      "px": 26,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1015567",
+      "says": "ANCHOR 3024, Stud Thread Size: M12-1.75"
+     }
+    ],
+    "one_only": "the stud is the only thing on it with a printed size that shows square to the camera"
+   }
+  },
+  "crankshaft damper": {
+   "sizes": [
+    {
+     "on": "crankpulley",
+     "span": "round",
+     "mm": 179,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+     "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm; 7.048 IN"
+    },
+    {
+     "on": "crankpulley",
+     "span": "y",
+     "mm": 46.8,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+     "says": "DAYCO PB1516N, Ring Width: 1.843 IN; 46.79 mm"
+    }
+   ]
+  },
+  "flexplate": {
+   "sizes": [
+    {
+     "on": "flexplate",
+     "span": "round",
+     "mm": 361.4,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=5899566",
+     "says": "PIONEER FRA560, Outside Diameter: 14.23 IN"
+    }
+   ]
+  },
+  "oil filter with its adapter": {
+   "sizes": [
+    {
+     "on": "oilfilter",
+     "span": "round",
+     "mm": 93.2,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+     "says": "PRO-TEC PXL51372, Outer Diameter Top: 3.668 IN"
+    },
+    {
+     "on": "oilfilter",
+     "span": "long",
+     "mm": 97.4,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+     "says": "PRO-TEC PXL51372, Height: 3.836 IN"
+    }
+   ]
+  },
+  "oil pressure switch": {
+   "no_size": {
+    "number": "6U5Z-9278-D",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+      "found": "page of 6U5Z-9278-D: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_6u5z9278d_2.png: hexagon, collar and plug against the pipe thread",
+    "against": [
+     {
+      "mm": 13.7,
+      "px": 60,
+      "source": "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html",
+      "says": "1/4 pipe, 18 threads, outside diameter 0.540 inches"
+     }
+    ],
+    "one_only": "the pipe thread is the only thing on this switch with a printed size"
+   }
+  },
+  "starter motor": {
+   "sizes": [
+    {
+     "on": "starter",
+     "span": "round",
+     "mm": 78.0,
+     "source": "https://charm.li/Ford/1997/Crown%20Victoria%20V8-4.6L%20VIN%20W/Repair%20and%20Diagnosis/Specifications/Mechanical%20Specifications/Starter%20Motor/System%20Specifications/General%20Specifications/",
+     "says": "Starter Motor Diameter 78 mm (3 Inches)"
+    }
+   ]
+  },
+  "starter solenoid": {
+   "no_size": {
+    "number": "F75Z-11390-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Starting%20and%20Charging/Starting%20System/Starter%20Motor/Service%20and%20Repair/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1517082",
+      "found": "page of F75Z-11390-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "full_solenoid.png and full_starter2007.png: can, cap and studs beside the starter drum",
+    "against": [
+     {
+      "mm": 78.0,
+      "px": 405,
+      "source": "https://charm.li/Ford/1997/Crown%20Victoria%20V8-4.6L%20VIN%20W/Repair%20and%20Diagnosis/Specifications/Mechanical%20Specifications/Starter%20Motor/System%20Specifications/General%20Specifications/",
+      "says": "Starter Motor Diameter 78 mm (3 Inches)"
+     }
+    ],
+    "one_only": "the drum it sits on is the only published size of this starter"
+   }
+  },
+  "rear seal carrier": {
+   "sizes": [
+    {
+     "on": [
+      "rearseal"
+     ],
+     "span": "round",
+     "mm": 107.95,
+     "tol": 0.05,
+     "source": "https://www.cometic.com/products/C5189",
+     "says": "rear main seal, outside diameter 4.25 in, inside 3.63 in"
+    }
+   ]
+  }
+ }
+}

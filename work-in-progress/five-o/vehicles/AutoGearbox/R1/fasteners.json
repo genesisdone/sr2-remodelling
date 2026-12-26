@@ -1,0 +1,396 @@
+[
+ {
+  "id": "converter-stud",
+  "pieces": [
+   "stud#"
+  ],
+  "type": "stud M10 of the torque converter",
+  "head": "round threaded end",
+  "drive": "none",
+  "finish": "bare steel",
+  "size_mm": [
+   16,
+   16,
+   7
+  ],
+  "count": 4,
+  "where": "face of the torque converter",
+  "photos": [
+   "five-o-photos/parts/gearbox.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "bell-bolt",
+  "pieces": [
+   "bellbolt#"
+  ],
+  "type": "bolt M10 x 1.5",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 7,
+  "where": "bell housing to engine",
+  "photos": [
+   "five-o-photos/parts/gearbox.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.tccoa.com/threads/tips-on-dropping-the-4r70w.134191/",
+   "https://www.f150online.com/forums/transmissions/429035-4r70w-removal-installation-advice-tips-tricks.html"
+  ]
+ },
+ {
+  "id": "tail-bolt",
+  "pieces": [
+   "tailbolt#"
+  ],
+  "type": "bolt M10, class from 55 Nm",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 6,
+  "where": "extension housing",
+  "photos": [
+   "five-o-photos/parts/gearbox.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "gear-pan-bolt",
+  "pieces": [
+   "gpanbolt#"
+  ],
+  "type": "flange bolt M8, class from 14 Nm",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 14,
+  "where": "rim of the gearbox pan",
+  "photos": [
+   "five-o-photos/parts/gearpan.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "cooler-nut",
+  "pieces": [
+   "coolernut#"
+  ],
+  "type": "tube nut for the cooler line",
+  "head": "hex",
+  "drive": "hex 16 mm",
+  "finish": "brass, dull",
+  "size_mm": [
+   16,
+   16,
+   7
+  ],
+  "count": 2,
+  "where": "cooler lines at the case",
+  "photos": [
+   "five-o-photos/parts/gearbox.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "driveshaft-bolt",
+  "pieces": [
+   "flangebolt#"
+  ],
+  "type": "flange bolt M12, class from 112 Nm",
+  "head": "12-point flange",
+  "drive": "12-point 12 mm socket",
+  "finish": "black oxide, worn",
+  "size_mm": [
+   12,
+   12,
+   9
+  ],
+  "count": 4,
+  "where": "driveshaft flange to axle",
+  "photos": [
+   "five-o-photos/parts/shaft.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/driveshaft/pictures/index.html"
+  ],
+  "washer_mm": 17.3
+ },
+ {
+  "id": "range-rivet",
+  "pieces": [
+   "rangerivet#"
+  ],
+  "type": "rivet",
+  "head": "round",
+  "drive": "none",
+  "finish": "pale plastic",
+  "size_mm": [
+   5,
+   5,
+   1.5
+  ],
+  "count": 6,
+  "where": "cover of the gear position sensor",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/tranny/mlps/9297/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/tranny/mlps/9297/index.html"
+  ]
+ },
+ {
+  "id": "mount-stud-gearbox",
+  "pieces": [
+   "tailstud#"
+  ],
+  "type": "stud M12 of the rubber mount",
+  "head": "round threaded end",
+  "drive": "none",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   12,
+   12,
+   20
+  ],
+  "count": 2,
+  "where": "rubber mount to the crossmember",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "mount-bolt-gearbox",
+  "pieces": [
+   "tailmbolt#"
+  ],
+  "type": "flange bolt M10, class from 55 Nm",
+  "head": "hex",
+  "drive": "hex 15 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   15,
+   15,
+   8
+  ],
+  "count": 2,
+  "where": "rubber mount to the rear housing",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 21.6
+ },
+ {
+  "id": "range-bolt",
+  "pieces": [
+   "rangebolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   8,
+   8,
+   6
+  ],
+  "count": 2,
+  "where": "ears of the gear position sensor",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/tranny/mlps/9297/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/tranny/mlps/9297/index.html",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "range-nut",
+  "pieces": [
+   "rangenut"
+  ],
+  "type": "nut on the shaft of the shift lever",
+  "head": "hex",
+  "drive": "hex 15 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   15,
+   15,
+   8
+  ],
+  "count": 1,
+  "where": "over the gear position sensor",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/tranny/mlps/9297/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/tranny/mlps/9297/index.html"
+  ]
+ },
+ {
+  "id": "cable-bracket-bolt",
+  "pieces": [
+   "cablebolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 2,
+  "where": "bracket of the shift cable",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "cooler-fitting",
+  "pieces": [
+   "coolerfit#"
+  ],
+  "type": "screw-in fitting of the cooler lines",
+  "head": "hex",
+  "drive": "hex 22 mm",
+  "finish": "brass, dull",
+  "size_mm": [
+   22,
+   22,
+   10
+  ],
+  "count": 2,
+  "where": "side of the case",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ]
+ },
+ {
+  "id": "speed-sensor-bolt",
+  "pieces": [
+   "speedbolt",
+   "outbolt"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   6
+  ],
+  "count": 2,
+  "where": "ears of the two speed sensors",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "mount-nut-gearbox",
+  "pieces": [
+   "tailnut#"
+  ],
+  "type": "flange nut M12, class from 90 Nm",
+  "head": "hex",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   12
+  ],
+  "count": 2,
+  "where": "rubber mount to the crossmember",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "pressure-tap-plug",
+  "pieces": [
+   "tap#h"
+  ],
+  "type": "hexagon plug of a pressure tap",
+  "head": "hex",
+  "drive": "hex 11 mm",
+  "finish": "black oxide",
+  "size_mm": [
+   11,
+   11,
+   5
+  ],
+  "count": 4,
+  "where": "pan rail on the passenger side",
+  "photos": [
+   "five-o-photos/parts/gearbox_right.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ }
+]

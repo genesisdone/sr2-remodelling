@@ -1,0 +1,117 @@
+{
+ "head[0-9]": {
+  "photo": "right side of the engine without covers or manifold: head, block, oil pan with drain plug",
+  "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+  "shows": "cylinder heads: bolted to the block under the cam covers, exhaust branches outside, inlet ports inside"
+ },
+ "cover[0-9]": {
+  "photo": "PICT8734, driver side cam cover alone, seen from above; .393 mm a pixel",
+  "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+  "shows": "cam covers: moulded cover on a rubber gasket, eleven bolts through grommets, each standing in its own pocket"
+ },
+ "coverlip*": {
+  "photo": "PICT8734, driver side cam cover alone, seen from above; .393 mm a pixel",
+  "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+  "shows": "cam covers: moulded cover on a rubber gasket, eleven bolts through grommets, each standing in its own pocket"
+ },
+ "coverpad*": {
+  "photo": "PICT8734, driver side cam cover alone, seen from above; .393 mm a pixel",
+  "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+  "shows": "cam covers: moulded cover on a rubber gasket, eleven bolts through grommets, each standing in its own pocket"
+ },
+ "cbolt*": {
+  "photo": "PICT8734, driver side cam cover alone, seen from above; .393 mm a pixel",
+  "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+  "shows": "cam covers: moulded cover on a rubber gasket, eleven bolts through grommets, each standing in its own pocket"
+ },
+ "fillneck*": {
+  "photo": "oil filler cap F3AZ-6766-B, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-filler-cap",
+  "shows": "oil filler neck and cap: screwed on the tower of the driver side cover"
+ },
+ "oilcap*": {
+  "photo": "oil filler cap F3AZ-6766-B, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-filler-cap",
+  "shows": "oil filler neck and cap: screwed on the tower of the driver side cover"
+ },
+ "grommet": {
+  "photo": "breather elbow in the cam cover, full-size picture PICT8734",
+  "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/PICT8734.jpg",
+  "shows": "crankcase breather: elbow pushed through a rubber ring in the top of the driver side cover, its arm points to the inlet side"
+ },
+ "breather*": {
+  "photo": "breather elbow in the cam cover, full-size picture PICT8734",
+  "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/PICT8734.jpg",
+  "shows": "crankcase breather: elbow pushed through a rubber ring in the top of the driver side cover, its arm points to the inlet side"
+ },
+ "coil[0-9]*": {
+  "photo": "one ignition coil on the engine, from above",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "ignition coils: pushed over the spark plug in its well, one screw through the ear beside it, wire plug on the socket"
+ },
+ "coiltop*": {
+  "photo": "one ignition coil on the engine, from above",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "ignition coils: pushed over the spark plug in its well, one screw through the ear beside it, wire plug on the socket"
+ },
+ "coilneck*": {
+  "photo": "one ignition coil on the engine, from above",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "ignition coils: pushed over the spark plug in its well, one screw through the ear beside it, wire plug on the socket"
+ },
+ "coilbolt*": {
+  "photo": "one ignition coil on the engine, from above",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "ignition coils: pushed over the spark plug in its well, one screw through the ear beside it, wire plug on the socket"
+ },
+ "timing": {
+  "photo": "steve8300enginetrans5, front with belt drive",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+  "shows": "timing cover: shell bolted round its rim to block and heads, crank seal pressed in at the bottom, notch for the water pump"
+ },
+ "tbolt*": {
+  "photo": "steve8300enginetrans5, front with belt drive",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+  "shows": "timing cover: shell bolted round its rim to block and heads, crank seal pressed in at the bottom, notch for the water pump"
+ },
+ "tstud*": {
+  "photo": "steve8300enginetrans5, front with belt drive",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+  "shows": "timing cover: shell bolted round its rim to block and heads, crank seal pressed in at the bottom, notch for the water pump"
+ },
+ "seal": {
+  "photo": "steve8300enginetrans5, front with belt drive",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+  "shows": "timing cover: shell bolted round its rim to block and heads, crank seal pressed in at the bottom, notch for the water pump"
+ },
+ "cranksensor*": {
+  "photo": "1W7Z-6C315-AB",
+  "source": "https://www.fordpartsgiant.com/parts/ford-sensor-crankshaft_1w7z-6c315-ab.html",
+  "shows": "crankshaft position sensor: stem pushed into its hole, one bolt through the ear across the stem, connector with two wires on its end"
+ },
+ "camsensor*": {
+  "photo": "1W7Z-6B288-AB",
+  "source": "https://www.fordpartsgiant.com/parts/ford-sensor-asy_1w7z-6b288-ab.html",
+  "shows": "camshaft position sensor: stem pushed into its hole, one bolt through the ear across the stem, connector with two wires on its end"
+ },
+ "dip*": {
+  "photo": "3W7Z-6754-EA",
+  "source": "https://www.fordpartsgiant.com/parts/ford-tube-oil-level-indicator_3w7z-6754-ea.html",
+  "shows": "dipstick with its tube: tube pressed into the block, held to the head by a clip, runs between two branches of the manifold"
+ },
+ "manifold[0-9]": {
+  "photo": "exhaust manifold 4W7Z-9430-AA, picture 2",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-exhaust-manifold",
+  "shows": "exhaust manifolds: one iron casting a side, two studs with nuts at every port, two-bolt outlet with a cone at the back for the pipe; the driver's one carries a pressed heat shield"
+ },
+ "manshield": {
+  "photo": "exhaust manifold 4W7Z-9430-AA, picture 2",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-exhaust-manifold",
+  "shows": "exhaust manifolds: one iron casting a side, two studs with nuts at every port, two-bolt outlet with a cone at the back for the pipe; the driver's one carries a pressed heat shield"
+ },
+ "stubnut*": {
+  "photo": "exhaust manifold 4W7Z-9430-AA, picture 2",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-exhaust-manifold",
+  "shows": "exhaust manifolds: one iron casting a side, two studs with nuts at every port, two-bolt outlet with a cone at the back for the pipe; the driver's one carries a pressed heat shield"
+ }
+}

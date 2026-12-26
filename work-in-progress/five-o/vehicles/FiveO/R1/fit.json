@@ -1,0 +1,55 @@
+{
+ "loose": [],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "plugged": [],
+ "prints": [],
+ "tucked": [],
+ "facets": [
+  {
+   "at": [
+    0.69,
+    0.8952,
+    0.965
+   ],
+   "within": 0.0064,
+   "photo": "g1-desk-under",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.69,
+    0.8952,
+    0.903
+   ],
+   "within": 0.0064,
+   "photo": "g1-desk-under",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.69,
+    0.8952,
+    0.965
+   ],
+   "within": 0.0064,
+   "photo": "g1-desk-under",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.69,
+    0.8952,
+    0.903
+   ],
+   "within": 0.0064,
+   "photo": "g1-desk-under",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ]
+}

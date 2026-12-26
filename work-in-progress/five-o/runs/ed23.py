@@ -1,0 +1,15 @@
+exec(open('@TEMP@/ed13.py').read())
+ed('gearbox.py',
+("disc('outsensor','plasticdark',f.o,[(0,3),(15.5,3),(15.5,10),(13.5,12),(13.5,18),(12,20),(0,20)],f.z,20,upto=2)","disc('outsensor','plasticdark',f.o,[(0,-26),(11,-26),(12,-25),(12,-3),(15.5,-2),(15.5,6),(13.5,7.5),(13.5,17),(12,19),(0,19)] if lod<1 else [(0,3),(15.5,3),(15.5,7),(13.5,8),(13.5,18),(0,18)],f.z,20,upto=2,tol=1.3)"),
+("slab('outear','plasticdark',rounded([(-9,-6),(-9,-33),(9,-33),(9,-6)],[2,8.5,8.5,2],(3,2,1,1)[lod]),7,f.at(-3,0,3),b=.8,upto=1)","slab('outear','bracketgold',rounded([(-14,8),(-14,-8),(-9.5,-22),(-9.5,-35),(9.5,-35),(9.5,-22),(14,-8),(14,8)],[5,5,6,8,8,6,5,5],(2,1,1,1)[lod]),2.6,f.at(-3,0,7.4),b=.4,upto=1)"),
+("bolt('outbolt',f.at(-3,-24.3,10)","bolt('outbolt',f.at(-3,-24.3,10.1)"),("[(0,0),(11,0),(10.5,8.4),(0,8.4)],f.z,16,upto=1);bolt('outbolt'","[(0,0),(11,0),(10.5,12.8),(0,12.8)],f.z,16,upto=1);bolt('outbolt'"),
+("[(0,1),(8,1),(12,0),(15.5,3.5),(15.5,19.5),(12,23),(8,22),(0,22)]","[(0,1.5),(9,1.5),(12.5,0),(17.5,3),(17.5,20),(12.5,23),(9,21.5),(0,21.5)]"),
+("A(0,y,0)+ax*s*43.2,[(15.1,0),(15.1,2.8),(13.4,2.8),(13.,2.),(0,2.)]","A(0,y,0)+ax*s*43.2,[(15.1,-17),(15.1,2.8),(13.4,2.8),(13.,2.),(0,2.)]"),
+("[(0,0),(8,0),(8,64),(0,64)],ax,12)","[(0,0),(9.5,0),(9.5,64),(0,64)],ax,12)"))
+ed('intakeparts.py',("socket('templug','plasticgrey',g.at(0,0,34.6),17,13,22,3,9)","socket('templug','plasticgrey',g.at(0,0,34.6),17.4,17.4,21,6.4,9)"))
+ed('drivetrain.py',("disc(f'injector{n}{j}','injorange',o,[(0,13),(7.6,13),(7.6,23),(8.8,24),(8.8,49),(7.2,50.5),(7.2,66),(0,66)]","disc(f'injector{n}{j}','plasticmatt',o,[(0,13),(5.7,13),(5.7,23),(6.6,24),(6.6,49),(7.9,50),(7.9,55),(6.1,56),(6.1,68),(0,68)] if lod<2 else [(0,13),(6.4,13),(7.2,68),(0,68)]"),("box(f'injplug{n}{j}','injorange',o+d*43+e*3,12,14,17","box(f'injplug{n}{j}','plasticmatt',o+d*40+e*3,11,13,17"),
+("# fuel_injector0.png: the plug seat leans up out of the slim body","# shop_5w7z9f593aa_2 (2005 on): slim black body with a clip collar low down, bright steel end, the plug seat leans up out of it"))
+ed('engineparts.py',(" slab(f'mountside{n}','frame',rounded([(-24,-65),(24,-65),(28,-40),(28,40),(24,65),(-24,65),(-28,40),(-28,-40)],[18,18,20,20,18,18,20,20],k),6,Fr((X,-322,Z),(1,0,0),(0,1,0)),b=1.5)",
+""" slab(f'mountside{n}','frame',rounded([(-13,-66),(13,-66),(24,-44),(24,44),(13,66),(-13,66),(-24,44),(-24,-44)],[13,13,16,16,13,13,16,16],k),5,Fr((X-s*32,-322,Z+3),(1,0,0),(0,1,0)),b=1.2)
+ q=rounded([(-46,-49),(46,-49),(46,49),(-46,49)],[8]*4,k);solid(f'mountface{n}','frame',Fr((X,-322,Z),(1,0,0),(0,1,0)),[(q*.95,-3),(q,-.5),(q,21)] if lod<2 else [(q,-3),(q,21)],3,tol=(.3,.6,1.,1.4)[lod]) # shop_3w1z6038ba_1-4: a pressed tray with the stud in its middle, its rim folded back round the rubber; the long plate with the two rivets sits at its edge on the block's side"""),
+("(X,-322+e,Z+6),[(9,-1)","(X-s*32,-322+e,Z+8),[(9,-1)"),("box(f'mountrubber{n}','rubber',(X,-322,Z+5.6),54,88,26,8","box(f'mountrubber{n}','rubber',(X,-322,Z+10),82,88,22,8"))

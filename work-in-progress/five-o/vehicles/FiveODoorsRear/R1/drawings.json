@@ -1,0 +1,1869 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts list, front and rear door",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 15, 16 and 17 of the file",
+   "shows": "hinges, weatherstrips, rods, cable, harness, glass, run, belts, regulator"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, front door",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 15 of the file (14 counted from 0)",
+   "shows": "shell, mouldings, mirror, trim panel with its switches, lamp, speaker, handles, latch, lock"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, rear door",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 17 of the file",
+   "shows": "rear door shell, vent glass, division bar, latch, trim"
+  },
+  {
+   "kind": "service manual",
+   "title": "Police Interceptor modifier guide 2009",
+   "source": "https://www.policeinterceptor.com/pdf/2009CrownVicModifierguide.pdf",
+   "page": "doors and rear door controls",
+   "shows": "which switches and handles the police car leaves out in the rear doors"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Door hinge replacement in 168 pictures",
+   "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+   "page": "pictures 4, 79-82, 87-97, 121, 137, 148",
+   "shows": "bare door, hinge, harness boot, latch edge, roof edge, order of taking apart"
+  }
+ ],
+ "parts": [
+  {
+   "part": "door shell with window frame",
+   "drawing": "2003-07 parts drawings, page 14",
+   "pieces": [
+    "door[FR]*",
+    "frame*",
+    "shoulder*",
+    "doorin*"
+   ],
+   "joins": "one welded pressing: skin folded round the edge of the inner panel, window frame part of it, roof edge covered by the door",
+   "seen_in": "w1_10.jpg, hinge pictures 4 and 79-82",
+   "match": {
+    "photo": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1065,
+     400,
+     1420,
+     800
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "outline": [
+     {
+      "on": [
+       "door[FR]*",
+       "mould*",
+       "handle*"
+      ],
+      "px": [
+       [
+        1081,
+        577
+       ],
+       [
+        1073,
+        650
+       ],
+       [
+        1070,
+        700
+       ],
+       [
+        1071,
+        750
+       ],
+       [
+        1077,
+        794
+       ],
+       [
+        1300,
+        793
+       ],
+       [
+        1303,
+        770
+       ],
+       [
+        1316,
+        728
+       ],
+       [
+        1345,
+        680
+       ],
+       [
+        1390,
+        648
+       ],
+       [
+        1412,
+        620
+       ],
+       [
+        1418,
+        592
+       ],
+       [
+        1413,
+        566
+       ],
+       [
+        1250,
+        572
+       ]
+      ],
+      "same": 0.93
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+    "shows": "bare front door, picture PICT0091",
+    "file": "@PHOTOS@/single/doorshell.png"
+   },
+   "number": "3W7Z-5424630-AA, 3W7Z-5424631-AA"
+  },
+  {
+   "part": "side moulding",
+   "drawing": "2003-07 parts drawings, page 14",
+   "pieces": [
+    "mould*"
+   ],
+   "joins": "softly rounded strip glued to the skin, square where the doors meet, a round end towards the wheel arch",
+   "seen_in": "cv067.jpg, cd00.jpg",
+   "match": {
+    "photo": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1070,
+     690,
+     1310,
+     725
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "size": [
+     {
+      "on": "mould*",
+      "of": [
+       "door[FR]*",
+       "mould*"
+      ],
+      "wide": 0.67,
+      "high": 0.098,
+      "tol": 0.12
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1070,
+     690,
+     1310,
+     725
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_en_Kr%C3%A4klingbo_02.jpg",
+    "shows": "moulding of the rear door with its rounded end",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "5W7Z-5425556-BPTM (2-1/2 in wide)"
+  },
+  {
+   "part": "outer belt moulding",
+   "drawing": "2003-07 parts drawings, page 14",
+   "pieces": [
+    "belt[FR]*"
+   ],
+   "joins": "clipped over the top edge of the skin, its lip lies on the glass",
+   "seen_in": "cd00.jpg",
+   "match": {
+    "photo": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1078,
+     560,
+     1400,
+     580
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "size": [
+     {
+      "on": "belt[FR]*",
+      "of": [
+       "door[FR]*",
+       "mould*"
+      ],
+      "wide": 0.93,
+      "tol": 0.07
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-weather-strip",
+    "shows": "6W7Z-5421452, end",
+    "file": "@PHOTOS@/single/belt_end.png"
+   },
+   "number": "6W7Z-5425596-BA, F6MZ-5425597-AAA"
+  },
+  {
+   "part": "inner belt weatherstrip",
+   "drawing": "2003-07 parts drawings, page 14",
+   "pieces": [
+    "beltin*"
+   ],
+   "joins": "pushed onto the top edge of the inner panel, its lip lies on the glass",
+   "seen_in": "w1_11.jpg",
+   "match": {
+    "photo": "@PHOTOS@/w1_11.jpg",
+    "box": [
+     380,
+     900,
+     1290,
+     960
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "size": [
+     {
+      "on": "beltin*",
+      "of": "glass*",
+      "wide": 1.0,
+      "tol": 0.14
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/w1_11.jpg",
+    "box": [
+     380,
+     895,
+     1290,
+     960
+    ],
+    "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+    "shows": "strip along the inner edge of the window opening, driver door",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "6W7Z-5425860-A, 6W7Z-5425861-A"
+  },
+  {
+   "part": "upper door moulding",
+   "drawing": "2003-07 parts drawings, page 14",
+   "pieces": [
+    "winstrip*"
+   ],
+   "joins": "black strip clipped round the window opening, ends at the belt moulding",
+   "seen_in": "cd00.jpg, cd13.jpg",
+   "match": {
+    "photo": "@PHOTOS@/cv067.jpg",
+    "box": [
+     740,
+     420,
+     1110,
+     585
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "size": [
+     {
+      "on": "winstrip*",
+      "of": "frame*",
+      "wide": 0.93,
+      "tol": 0.12
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/cv067.jpg",
+    "box": [
+     738,
+     424,
+     1110,
+     470
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_en_Kr%C3%A4klingbo_02.jpg",
+    "shows": "black strip round the front window",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "6W7Z-54255A60-BA, 6W7Z-54255A61-BA"
+  },
+  {
+   "part": "door window glass and run",
+   "drawing": "2003-07 parts drawings, page 14",
+   "pieces": [
+    "glass*",
+    "run*"
+   ],
+   "joins": "glass slides in a rubber run seated in the frame, bottom edge goes down behind the belt strips",
+   "seen_in": "hinge pictures 79-82",
+   "match": {
+    "photo": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1108,
+     425,
+     1390,
+     572
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "outline": [
+     {
+      "on": [
+       "glass*",
+       "bar*"
+      ],
+      "px": [
+       [
+        1110,
+        569
+       ],
+       [
+        1117,
+        480
+       ],
+       [
+        1121,
+        430
+       ],
+       [
+        1200,
+        431
+       ],
+       [
+        1270,
+        434
+       ],
+       [
+        1300,
+        440
+       ],
+       [
+        1330,
+        462
+       ],
+       [
+        1358,
+        500
+       ],
+       [
+        1385,
+        560
+       ]
+      ],
+      "same": 0.93
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-window-run",
+    "shows": "F8AZ-5421596",
+    "file": "@PHOTOS@/single/run.png"
+   },
+   "number": "F5MY-5425712-A, glass DD08636GTN"
+  },
+  {
+   "part": "weatherstrip on the door",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "seal*"
+   ],
+   "joins": "one closed rubber loop pressed into the step of the inner panel",
+   "seen_in": "w1_10.jpg, hinge pictures 121 and 122",
+   "match": {
+    "photo": "@PHOTOS@/w1_10.jpg",
+    "box": [
+     150,
+     150,
+     900,
+     1450
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "size": [
+     {
+      "on": "seal*",
+      "of": [
+       "door[FR]*",
+       "doorin*",
+       "frame*"
+      ],
+      "wide": 0.95,
+      "high": 0.96,
+      "tol": 0.05
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-weather-strip",
+    "shows": "XW7Z-5425324",
+    "file": "@PHOTOS@/single/seal.png"
+   },
+   "number": "XW7Z-5425324-AA, XW7Z-5425325-AA"
+  },
+  {
+   "part": "trim panel",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "card*",
+    "pad*",
+    "cornercover*",
+    "cornerpress*"
+   ],
+   "joins": "moulded card held to the inner panel by push pins, hooked over the inner belt edge; padded fields sit in it with open seams",
+   "seen_in": "w1_11.jpg",
+   "match": {
+    "photo": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     40,
+     20,
+     540,
+     300
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "outline": [
+     {
+      "on": [
+       "card*",
+       "pad*",
+       "arm*",
+       "bezel*",
+       "inner*",
+       "cupplate*",
+       "cupscrew*",
+       "kick*",
+       "ash*",
+       "blank*"
+      ],
+      "px": [
+       [
+        60.0,
+        30.7
+       ],
+       [
+        71.7,
+        150.0
+       ],
+       [
+        80.0,
+        230.0
+       ],
+       [
+        93.3,
+        259.3
+       ],
+       [
+        110.0,
+        273.3
+       ],
+       [
+        143.3,
+        281.7
+       ],
+       [
+        233.3,
+        288.7
+       ],
+       [
+        277.3,
+        289.3
+       ],
+       [
+        301.7,
+        275.0
+       ],
+       [
+        346.7,
+        216.7
+       ],
+       [
+        370.0,
+        188.3
+       ],
+       [
+        400.0,
+        160.0
+       ],
+       [
+        450.7,
+        133.3
+       ],
+       [
+        470.0,
+        100.0
+       ],
+       [
+        503.3,
+        66.7
+       ],
+       [
+        520.0,
+        36.0
+       ],
+       [
+        333.3,
+        28.3
+       ]
+      ],
+      "same": 0.9,
+      "squeeze": 1.3
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+    "shows": "rear door card complete",
+    "file": "@PHOTOS@/single/rearcard_whole.png"
+   },
+   "number": "4W7Z-5427406-FAB (police, charcoal)"
+  },
+  {
+   "part": "trim panel push pins",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "clip*"
+   ],
+   "joins": "pushed through the card into square holes of the inner panel",
+   "seen_in": "hinge pictures 79 and 80",
+   "match": {
+    "photo": "@PHOTOS@/single/doorshell.png",
+    "box": [
+     150,
+     60,
+     430,
+     330
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "clip*",
+      "b": "card*",
+      "mm": 2,
+      "tol": 2.5,
+      "seen": "flat round heads lying on the card"
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/w1_11.jpg",
+    "box": [
+     430,
+     1440,
+     700,
+     1580
+    ],
+    "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+    "shows": "lower edge of the card where the pins sit",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "none: not on the list, come with the trim panel"
+  },
+  {
+   "part": "lock knob and grommet",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "lockknob*",
+    "lockgrommet*"
+   ],
+   "joins": "knob screwed on the lock rod, slides through the grommet snapped into the top of the card",
+   "seen_in": "w1_11.jpg",
+   "close_up": "w1_11.jpg at (559,945)",
+   "features": [
+    {
+     "what": "smooth pin with a rounded top",
+     "on": "lockknob*"
+    },
+    {
+     "what": "round dish with a collar round the pin",
+     "on": "lockgrommet*"
+    },
+    {
+     "what": "sits in the top face of the card near the latch",
+     "on": "lockknob*"
+    }
+   ],
+   "match": {
+    "photo": "@PHOTOS@/w1_11.jpg",
+    "box": [
+     530,
+     910,
+     600,
+     970
+    ],
+    "front": [
+     -1,
+     0,
+     0.6
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "lockknob*",
+      "b": "lockgrommet*",
+      "mm": 11,
+      "tol": 7.0,
+      "seen": "a smooth pin standing well out of its collar"
+     },
+     {
+      "a": "lockgrommet*",
+      "b": "card*",
+      "mm": 0,
+      "tol": 2.5,
+      "seen": "round dish in the top of the card with a collar in the middle"
+     }
+    ],
+    "size": [
+     {
+      "on": "lockknob*",
+      "of": "lockgrommet*",
+      "wide": 0.46,
+      "tol": 0.15
+     },
+     {
+      "on": "lockknob*",
+      "of": [
+       "lockgrommet*",
+       "lockknob*"
+      ],
+      "high": 0.86,
+      "tol": 0.15
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+    "shows": "lock knob on its rod",
+    "file": "@PHOTOS@/single/lockknob.png"
+   },
+   "number": "E3FZ-7421850-A"
+  },
+  {
+   "part": "inside handle with bezel",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "bezel*",
+    "innercup*",
+    "cupplate*",
+    "cupscrew*",
+    "innerlever*",
+    "leverpin*"
+   ],
+   "joins": "bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod",
+   "seen_in": "w1_11.jpg, w1_10.jpg",
+   "close_up": "w1_10.jpg at (760,850)",
+   "features": [
+    {
+     "what": "bezel with a rounded opening",
+     "on": "bezel*"
+    },
+    {
+     "what": "dark sunk cup behind the lever",
+     "on": "innercup*"
+    },
+    {
+     "what": "light moulded plate in the cup",
+     "on": "cupplate*"
+    },
+    {
+     "what": "curved lever hinged at the front",
+     "on": "innerlever*"
+    },
+    {
+     "what": "hinge pin",
+     "on": "leverpin*"
+    }
+   ],
+   "match": {
+    "photo": "@PHOTOS@/single/inhandle.png",
+    "box": [
+     0,
+     0,
+     400,
+     282
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "bezel*",
+      "b": "cardband*",
+      "mm": 1.0,
+      "tol": 1.2,
+      "seen": "frame just standing out of the hard panel, a thin dark line between (w1_11.jpg)"
+     },
+     {
+      "a": "cupscrew*",
+      "b": "cupplate*",
+      "mm": -4,
+      "tol": 3.0,
+      "seen": "screw head deep in the hole of its collar"
+     },
+     {
+      "a": "innerlever*",
+      "b": "bezel*",
+      "mm": -2,
+      "tol": 4.0,
+      "seen": "black lever lies just inside the opening, its grip swelling up to the level of the frame"
+     },
+     {
+      "a": "innercup*",
+      "b": "bezel*",
+      "mm": -26,
+      "tol": 9.0,
+      "seen": "deep hollow of the same plastic as the frame"
+     },
+     {
+      "a": "cupplate*",
+      "b": "innercup*",
+      "mm": 7,
+      "tol": 3.0,
+      "seen": "collar of the screw standing up from the floor of the hollow"
+     }
+    ],
+    "size": [
+     {
+      "on": "innerlever*",
+      "of": [
+       "innerlever*",
+       "innercup*",
+       "cupplate*",
+       "cupscrew*"
+      ],
+      "wide": 0.97,
+      "high": 0.92,
+      "tol": 0.12
+     }
+    ],
+    "outline": [
+     {
+      "on": [
+       "innerlever*"
+      ],
+      "px": [
+       [
+        36.0,
+        48.0
+       ],
+       [
+        134.0,
+        60.0
+       ],
+       [
+        138.0,
+        140.0
+       ],
+       [
+        248.0,
+        156.0
+       ],
+       [
+        352.0,
+        172.0
+       ],
+       [
+        358.0,
+        224.0
+       ],
+       [
+        344.0,
+        236.0
+       ],
+       [
+        200.0,
+        218.0
+       ],
+       [
+        72.0,
+        198.0
+       ],
+       [
+        48.0,
+        186.0
+       ],
+       [
+        40.0,
+        160.0
+       ],
+       [
+        35.2,
+        132.0
+       ]
+      ],
+      "same": 0.86,
+      "squeeze": 1.55
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.walmart.com/ip/149408882",
+    "shows": "Dorman 81732, grey housing with black lever",
+    "file": "@PHOTOS@/single/inhandle.png"
+   },
+   "number": "3W7Z-5421818-AAC, bezel 3W7Z-5422634-AAC"
+  },
+  {
+   "part": "outside handle",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "handle*"
+   ],
+   "joins": "pad bolted through the skin over a rubber gasket, flap hinged at its upper edge, finger room pressed into the skin below",
+   "seen_in": "cd00.jpg, cd13.jpg",
+   "close_up": "cd00.jpg at (1150,935)",
+   "features": [
+    {
+     "what": "C-shaped pad with a rounded front end",
+     "on": "handlepad*"
+    },
+    {
+     "what": "separate flap with an open seam round it",
+     "on": "handleflap*"
+    },
+    {
+     "what": "gasket showing as a thin line round the pad",
+     "on": "handlegasket*"
+    },
+    {
+     "what": "finger room pressed into the door skin",
+     "on": "door[FR]*"
+    }
+   ],
+   "match": {
+    "photo": "@PHOTOS@/cd00.jpg",
+    "box": [
+     1020,
+     890,
+     1260,
+     970
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "handleflap*",
+      "b": "handlepad*",
+      "mm": 0,
+      "tol": 0.5,
+      "seen": "one smooth face, only a thin dark line between grip and frame"
+     },
+     {
+      "a": "handlepad*",
+      "b": "door[FR]*",
+      "mm": 10,
+      "tol": 3.0,
+      "seen": "stands out from the skin by about a fifth of its height"
+     },
+     {
+      "a": "handlegasket*",
+      "b": "door[FR]*",
+      "mm": 3,
+      "tol": 2.0,
+      "seen": "thin black pad between handle and paint, seen as a dark edge"
+     }
+    ],
+    "gap": [
+     {
+      "a": "handleflap*",
+      "b": "handlepad*",
+      "mm": 1.6,
+      "tol": 0.7
+     }
+    ],
+    "size": [
+     {
+      "on": "handleflap*",
+      "of": [
+       "handlepad*",
+       "handleflap*"
+      ],
+      "wide": 0.65
+     }
+    ],
+    "outline": [
+     {
+      "on": [
+       "handlepad*",
+       "handleflap*"
+      ],
+      "px": [
+       [
+        1030.7,
+        958.6
+       ],
+       [
+        1030.7,
+        923.6
+       ],
+       [
+        1032.9,
+        918.6
+       ],
+       [
+        1038.6,
+        915.4
+       ],
+       [
+        1077.1,
+        910.7
+       ],
+       [
+        1120.0,
+        906.0
+       ],
+       [
+        1162.9,
+        903.1
+       ],
+       [
+        1191.4,
+        903.1
+       ],
+       [
+        1212.9,
+        906.4
+       ],
+       [
+        1227.1,
+        912.9
+       ],
+       [
+        1238.6,
+        920.7
+       ],
+       [
+        1244.3,
+        929.3
+       ],
+       [
+        1243.6,
+        935.7
+       ],
+       [
+        1240.0,
+        940.0
+       ],
+       [
+        1225.7,
+        945.0
+       ],
+       [
+        1120.0,
+        955.0
+       ],
+       [
+        1038.6,
+        962.1
+       ],
+       [
+        1033.1,
+        961.4
+       ]
+      ]
+     },
+     {
+      "on": [
+       "handleflap*"
+      ],
+      "px": [
+       [
+        1087.1,
+        958.6
+       ],
+       [
+        1088.6,
+        935.7
+       ],
+       [
+        1090.0,
+        930.7
+       ],
+       [
+        1093.6,
+        927.9
+       ],
+       [
+        1097.9,
+        927.4
+       ],
+       [
+        1120.0,
+        924.3
+       ],
+       [
+        1148.6,
+        921.7
+       ],
+       [
+        1177.1,
+        920.9
+       ],
+       [
+        1198.6,
+        922.1
+       ],
+       [
+        1212.9,
+        926.4
+       ],
+       [
+        1222.9,
+        933.6
+       ],
+       [
+        1226.7,
+        942.1
+       ],
+       [
+        1227.1,
+        945.0
+       ]
+      ],
+      "same": 0.9
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-exterior-door-handle",
+    "shows": "6W3Z-5426605",
+    "file": "@PHOTOS@/single/handle_rear.png"
+   },
+   "number": "6W7Z-5426604-AB, 6W7Z-5426605-AB (police)"
+  },
+  {
+   "part": "door hinges, upper and lower",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "hinge*"
+   ],
+   "joins": "two ears bolted to the front edge of the door, turning on a pin in the bracket on the body",
+   "seen_in": "hinge pictures 87, 90, 97 and 137",
+   "close_up": "hinge picture 97, https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "two ears, each bent over into the arm that holds the pin",
+     "on": "hingeear*"
+    },
+    {
+     "what": "plate with a hole joining the arms behind the pin",
+     "on": "hingeweb*"
+    },
+    {
+     "what": "pin with a head at both ends",
+     "on": "hingepin*"
+    },
+    {
+     "what": "flange bolts",
+     "on": "hingebolt*"
+    }
+   ],
+   "match": {
+    "photo": "@PHOTOS@/single/hinge_up.png",
+    "box": [
+     60,
+     0,
+     402,
+     303
+    ],
+    "front": [
+     1,
+     -0.4,
+     0.05
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "hingebolt*",
+      "b": "hingeear*",
+      "mm": 11,
+      "tol": 8.0,
+      "seen": "bolt head with its washer standing on the ear"
+     },
+     {
+      "a": "hingeear*",
+      "b": "hingepin*",
+      "mm": 0,
+      "tol": 6.0,
+      "seen": "pin ends level with the arms that hold it"
+     },
+     {
+      "a": "hingeear*",
+      "b": "hingeweb*",
+      "mm": 0,
+      "tol": 5.0,
+      "seen": "plate joins the arms at their edges"
+     }
+    ],
+    "size": [
+     {
+      "on": "hingepin[FR]L1",
+      "of": [
+       "hingeear[FR]L1*",
+       "hingepin[FR]L1",
+       "hingeweb[FR]L1*"
+      ],
+      "high": 0.6,
+      "tol": 0.15
+     },
+     {
+      "on": "hingeweb[FR]L1",
+      "of": [
+       "hingeear[FR]L1*",
+       "hingebolt[FR]L1*"
+      ],
+      "high": 0.46,
+      "tol": 0.15
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-door-hinge",
+    "shows": "6W1Z-5422800",
+    "file": "@PHOTOS@/single/hinge_up.png"
+   },
+   "number": "6W7Z-5426800-A upper, 6W7Z-5426802-A lower"
+  },
+  {
+   "part": "harness boot",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "boot*"
+   ],
+   "joins": "rubber boot in soft folds, its flared collar snapped into the round hole between the hinges, broad flange on the body",
+   "seen_in": "hinge pictures 91 and 148",
+   "match": {
+    "photo": "@PHOTOS@/single/boot_side.png",
+    "box": [
+     0,
+     0,
+     72,
+     125
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "outline": [
+     {
+      "on": [
+       "boot*"
+      ],
+      "px": [
+       [
+        9,
+        31
+       ],
+       [
+        37,
+        31
+       ],
+       [
+        37,
+        38
+       ],
+       [
+        33,
+        42
+       ],
+       [
+        34,
+        85
+       ],
+       [
+        46,
+        91
+       ],
+       [
+        45,
+        100
+       ],
+       [
+        36,
+        104
+       ],
+       [
+        22,
+        100
+       ],
+       [
+        15,
+        92
+       ],
+       [
+        17,
+        82
+       ],
+       [
+        14,
+        60
+       ],
+       [
+        15,
+        42
+       ],
+       [
+        10,
+        38
+       ]
+      ],
+      "same": 0.6,
+      "squeeze": 2.1
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+    "shows": "harness boot, PICT0163",
+    "file": "@PHOTOS@/single/boot_side.png"
+   },
+   "number": "none: door harness, on the list without a number"
+  },
+  {
+   "part": "door latch",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "latch*"
+   ],
+   "joins": "latch inside the door, held by three flat star-socket screws through the edge; its mouth lies sunk behind an opening in the painted edge, towards the cabin",
+   "seen_in": "hinge picture 121, latch pictures 2202-2209",
+   "close_up": "dcp_2202.jpg, https://www.idmsvcs.com/2vmod/doorlatch/",
+   "features": [
+    {
+     "what": "gold-lined mouth sunk in the painted edge",
+     "on": "latch[FR]*"
+    },
+    {
+     "what": "fork in the mouth",
+     "on": "latchfork*"
+    },
+    {
+     "what": "stop beside the fork",
+     "on": "latchslot*"
+    },
+    {
+     "what": "three star-socket screws",
+     "on": "latchscrew*"
+    }
+   ],
+   "match": {
+    "photo": "@PHOTOS@/single/latchmouth.png",
+    "box": [
+     60,
+     0,
+     405,
+     316
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "latch[FR]*",
+      "b": "doorin*",
+      "mm": -14,
+      "tol": 6.0,
+      "seen": "mouth sunk deep behind the painted edge, only its gold lining to be seen"
+     },
+     {
+      "a": "latchscrew*",
+      "b": "doorin*",
+      "mm": 2,
+      "tol": 1.5,
+      "seen": "flat screw heads lying on the painted edge"
+     },
+     {
+      "a": "latchfork*",
+      "b": "latch[FR]*",
+      "mm": 4,
+      "tol": 5.0,
+      "seen": "fork on the floor of the mouth"
+     },
+     {
+      "a": "latchslot*",
+      "b": "latch[FR]*",
+      "mm": 7,
+      "tol": 6.0,
+      "seen": "stop beside the fork"
+     }
+    ],
+    "outline": [
+     {
+      "on": [
+       "latch[FR]*",
+       "latchfork*",
+       "latchslot*"
+      ],
+      "px": [
+       [
+        130,
+        72
+       ],
+       [
+        150,
+        76
+       ],
+       [
+        220,
+        92
+       ],
+       [
+        243,
+        102
+       ],
+       [
+        252,
+        118
+       ],
+       [
+        245,
+        132
+       ],
+       [
+        225,
+        143
+       ],
+       [
+        165,
+        155
+       ],
+       [
+        128,
+        165
+       ],
+       [
+        121,
+        158
+       ],
+       [
+        128,
+        148
+       ],
+       [
+        130,
+        100
+       ]
+      ],
+      "same": 0.88,
+      "squeeze": 1.2
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-door-lock",
+    "shows": "6W7Z-5426412",
+    "file": "@PHOTOS@/single/latch_rear.png"
+   },
+   "number": "6W7Z-5426412-A, 6W7Z-5426413-B"
+  },
+  {
+   "part": "outer panel lock actuator, rods, cable, moisture shield, regulator, motor, harness",
+   "drawing": "2003-07 parts drawings, pages 15 and 16",
+   "left_out": "inside the closed door, behind the trim card"
+  },
+  {
+   "part": "upper door trim",
+   "drawing": "2003-07 parts drawings, page 15",
+   "left_out": "not fitted to the police car: the painted frame is visible in w1_11.jpg",
+   "number": "F2MY-5425560-D"
+  },
+  {
+   "part": "edge guard and spotlight moulding",
+   "drawing": "2003-07 parts drawings, page 14",
+   "left_out": "dealer extra, not on the original of the game nor on the photographed cars"
+  },
+  {
+   "part": "division bar and small rear pane",
+   "drawing": "2003-07 parts drawings, page 16",
+   "pieces": [
+    "bar[LR]*",
+    "barin*"
+   ],
+   "joins": "rubber-lined bar from the frame down behind the belt strip, between the two panes",
+   "seen_in": "cd00.jpg, cd13.jpg",
+   "match": {
+    "photo": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1260,
+     430,
+     1280,
+     568
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": "*L*",
+    "size": [
+     {
+      "on": "bar[LR]*",
+      "of": [
+       "glass*",
+       "bar[LR]*"
+      ],
+      "wide": 0.075,
+      "tol": 0.35
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/cv067.jpg",
+    "box": [
+     1255,
+     425,
+     1290,
+     570
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_en_Kr%C3%A4klingbo_02.jpg",
+    "shows": "bar between the two rear panes",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "F4MY-5426870-A, glass DV08638GTN"
+  },
+  {
+   "part": "blanked hole of the rear window control",
+   "drawing": "2003-07 parts drawings, page 15",
+   "pieces": [
+    "blank*"
+   ],
+   "joins": "pill-shaped plug pushed into the hole where the civilian car has its window key",
+   "seen_in": "police modifier guide",
+   "close_up": "police modifier guide, rear door controls",
+   "features": [
+    {
+     "what": "pill-shaped plug",
+     "on": "blank*"
+    },
+    {
+     "what": "softly rounded rim lying on the console",
+     "on": "blank*"
+    },
+    {
+     "what": "same grain as the card",
+     "on": "paint: plastic"
+    }
+   ],
+   "match": {
+    "photo": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     130,
+     168,
+     165,
+     188
+    ],
+    "front": [
+     0,
+     0,
+     1
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "blank*",
+      "b": "armfront*",
+      "mm": 1.5,
+      "tol": 2.0,
+      "seen": "plug lying nearly level in the console"
+     }
+    ],
+    "size": [
+     {
+      "on": "blank*",
+      "of": "armfront*",
+      "wide": 0.3,
+      "high": 0.17,
+      "tol": 0.35
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     130,
+     168,
+     165,
+     188
+    ],
+    "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+    "shows": "place of the window key in the rear armrest",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "none: part of the police trim panel 4W7Z-5427406-FAB"
+  },
+  {
+   "part": "window bars",
+   "drawing": "2003-07 parts drawings, page 11",
+   "pieces": [
+    "windowbar*",
+    "barrail*",
+    "barbolt*"
+   ],
+   "joins": "six bars welded to a flat lower rail bolted to the inner panel and to a rail under the roof edge",
+   "seen_in": "cd13.jpg",
+   "match": {
+    "photo": "@PHOTOS@/cd13.jpg",
+    "box": [
+     1560,
+     850,
+     1720,
+     1130
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "barbolt*",
+      "b": "barrail*",
+      "mm": 5,
+      "tol": 5.0,
+      "seen": "bolt heads on the flat rail"
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/cd13.jpg",
+    "box": [
+     1560,
+     850,
+     1720,
+     1130
+    ],
+    "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg",
+    "shows": "bars behind the rear window of a patrol car",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "none: added by the police outfitter, not a Ford part"
+  },
+  {
+   "part": "kick plate",
+   "drawing": "2003-07 parts drawings, page 11",
+   "pieces": [
+    "kickplate*",
+    "kickbolt*",
+    "kickfield*"
+   ],
+   "joins": "steel mesh plate over the carpeted field of the lower card, eight bolts through its edge into the inner panel",
+   "seen_in": "original of the game: mesh field on the rear door cards",
+   "match": {
+    "photo": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     85,
+     218,
+     312,
+     285
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "outline": [
+     {
+      "on": [
+       "kickfield*",
+       "kickplate*",
+       "kickbolt*"
+      ],
+      "px": [
+       [
+        88.0,
+        222.7
+       ],
+       [
+        295.0,
+        240.7
+       ],
+       [
+        310.0,
+        249.3
+       ],
+       [
+        294.7,
+        270.7
+       ],
+       [
+        275.3,
+        279.3
+       ],
+       [
+        144.0,
+        274.0
+       ],
+       [
+        111.7,
+        264.3
+       ],
+       [
+        93.3,
+        248.3
+       ]
+      ],
+      "same": 0.88,
+      "squeeze": 1.3
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     85,
+     218,
+     312,
+     285
+    ],
+    "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+    "shows": "lower field of the rear card that the plate covers",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://www.policeinterceptor.com/pdf/2009CrownVicModifierguide.pdf"
+    ]
+   },
+   "number": "none: added by the police outfitter, not a Ford part"
+  },
+  {
+   "part": "ashtray plate",
+   "drawing": "2003-07 parts drawings, page 16",
+   "pieces": [
+    "ashplate*",
+    "ashlid*"
+   ],
+   "joins": "cover snapped into the hole of the ashtray in the lower moulding",
+   "seen_in": "rearcard_whole.png",
+   "match": {
+    "photo": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     72,
+     130,
+     138,
+     162
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "level": [
+     {
+      "a": "ashlid*",
+      "b": "ashplate*",
+      "mm": 1.3,
+      "tol": 1.2,
+      "seen": "raised field in a frame"
+     },
+     {
+      "a": "ashplate*",
+      "b": "cardlow*",
+      "mm": 1.6,
+      "tol": 1.5,
+      "seen": "plate standing just out of the lower moulding"
+     }
+    ],
+    "size": [
+     {
+      "on": "ashplate*",
+      "of": [
+       "armfront*"
+      ],
+      "wide": 0.45,
+      "tol": 0.2
+     }
+    ]
+   },
+   "own_photo": {
+    "crop_of": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     72,
+     130,
+     138,
+     162
+    ],
+    "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+    "shows": "plate over the ashtray hole, rear door",
+    "looked": [
+     "https://www.fordpartsdeal.com/ford-crown-victoria-parts.html",
+     "https://fordpartsgiant.com/"
+    ]
+   },
+   "number": "none: serviced with the trim panel 4W7Z-5427406-FAB"
+  },
+  {
+   "part": "armrest",
+   "drawing": "2003-07 parts drawings, page 16",
+   "pieces": [
+    "armpad*",
+    "armfront*"
+   ],
+   "joins": "soft pad and hard front half screwed to the card, a seam between them, pull cup on top and finger recess below",
+   "seen_in": "rearcard_whole.png",
+   "match": {
+    "photo": "@PHOTOS@/single/rearcard_whole.png",
+    "box": [
+     70,
+     155,
+     400,
+     225
+    ],
+    "front": [
+     -1,
+     0,
+     0.12
+    ],
+    "side": "*L*",
+    "outline": [
+     {
+      "on": [
+       "armpad*",
+       "armfront*",
+       "blank*"
+      ],
+      "px": [
+       [
+        78.7,
+        164.0
+       ],
+       [
+        110.0,
+        166.0
+       ],
+       [
+        200.0,
+        169.3
+       ],
+       [
+        220.0,
+        166.0
+       ],
+       [
+        300.0,
+        166.7
+       ],
+       [
+        372.7,
+        167.3
+       ],
+       [
+        372.0,
+        178.3
+       ],
+       [
+        350.0,
+        208.3
+       ],
+       [
+        320.0,
+        223.7
+       ],
+       [
+        233.3,
+        220.3
+       ],
+       [
+        150.0,
+        208.3
+       ],
+       [
+        100.0,
+        186.7
+       ]
+      ],
+      "same": 0.88,
+      "squeeze": 1.3
+     }
+    ]
+   },
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+    "shows": "armrest with the control plate out",
+    "file": "@PHOTOS@/single/armrest_open.png"
+   },
+   "number": "none: part of the trim panel 4W7Z-5427406-FAB"
+  }
+ ]
+}

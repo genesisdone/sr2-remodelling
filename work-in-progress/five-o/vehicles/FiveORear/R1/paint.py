@@ -1,0 +1,4 @@
+"""python -X utf8 paint.py [sheet names] [clean] [worn]. Suspension, steering, axle and brakes: cast aluminium arms, rusty iron, black shocks and springs."""
+from pathlib import Path
+exec(compile((Path.cwd().parents[1]/'carpaint.py').read_text(encoding='utf8'),'carpaint','exec'))
+if __name__=='__main__':run(globals())

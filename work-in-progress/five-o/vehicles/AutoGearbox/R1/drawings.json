@@ -1,0 +1,3301 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts diagrams, engine and gearbox",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 7 of the file",
+   "shows": "gearbox, its mount, crossmember and bolts"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "Gearbox with every sensor and fitting named",
+   "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+   "page": "labelled pictures 01, 02 and 03",
+   "shows": "both sides and the bell: position sensor, speed sensors, pressure taps, cooler lines, wiring socket, vent, cable bracket"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Drive shaft taken out and put back",
+   "source": "https://www.idmsvcs.com/2vmod/driveshaft/pictures/index.html",
+   "page": "all pictures",
+   "shows": "slip joint into the gearbox, flange with four bolts on the axle, balance weights"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Converter and its studs",
+   "source": "https://www.idmsvcs.com/2vmod/tranny/converter/",
+   "page": "PICT7482-PICT7560",
+   "shows": "front cover with studs, hub at the back, how it sits in the bell"
+  },
+  {
+   "kind": "service manual",
+   "title": "Tightening figures",
+   "source": "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "page": "transmission",
+   "shows": "torque of the gearbox bolts, from which the bolt sizes follow"
+  }
+ ],
+ "parts": [
+  {
+   "part": "inspection plug",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "inspect*"
+   ],
+   "joins": "rubber plug pushed into the opening under the bell",
+   "seen_in": "inspection plug, full-size picture",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+    "shows": "inspection opening with its rubber plug (PICT9152)",
+    "file": "@PHOTOS@/single/gear_plug_under.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_inspect.png",
+    "box": [
+     0,
+     0,
+     211,
+     171
+    ],
+    "front": [
+     0,
+     0,
+     -1
+    ],
+    "level": [
+     {
+      "a": "inspectplug",
+      "b": "case",
+      "mm": 3,
+      "tol": 5,
+      "seen": "plug stands a little out of the opening in the casting"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "inspectplug"
+      ],
+      "mm": [
+       50,
+       null
+      ],
+      "tol": 0.15
+     }
+    ],
+    "pose_skip": "photographed in place in the casting, no outline of its own; round, compared by eye"
+   },
+   "close_up": "full_inspect.png, https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9152.jpg",
+   "features": [
+    {
+     "what": "flat rim that lies on the casting",
+     "on": "inspectplug"
+    },
+    {
+     "what": "black rubber plug",
+     "on": "inspectplug"
+    },
+    {
+     "what": "dished middle",
+     "on": "inspectplug"
+    }
+   ],
+   "does": "closes the opening through which the converter nuts are reached",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "inspectplug"
+     ],
+     "px": [
+      70,
+      60,
+      140,
+      120
+     ],
+     "what": "grey-black rubber, greenish with age, read off its own photo",
+     "shine": "matt",
+     "photo": "@PHOTOS@/single/full_inspect.png"
+    }
+   ],
+   "only_photo": {
+    "why": "a plain rubber plug, only ever photographed in place in the bell housing",
+    "looked": [
+     "fordpartsgiant.com, page of F2VY-7N118-A",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for F2VY-7N118-A",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "inspectplug",
+     "mm": 32.4,
+     "seen": "round plug"
+    },
+    {
+     "on": "inspectplug",
+     "mm": 26.8,
+     "seen": "sunk middle"
+    },
+    {
+     "on": "inspectplug",
+     "mm": 2.8,
+     "seen": "soft rim of the plug"
+    },
+    {
+     "on": "inspectplug",
+     "mm": 5.6,
+     "seen": "edge of the sunk middle"
+    }
+   ],
+   "no_size": {
+    "number": "none: rubber plug, no number read on it",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not the plug"
+     }
+    ],
+    "measured": "_gear_under.jpg: plug in the bell in front of the pan",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 330,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "torque converter",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "converter",
+    "stud*"
+   ],
+   "joins": "slides on the shafts inside the bell, four studs through the flexplate",
+   "seen_in": "7W7Z-7902-BRM, shop photo of the part alone",
+   "own_photo": {
+    "source": "https://www.ford.com/product/automatic-transmission-torque-converter-p4000007794",
+    "shows": "4R75 converter of the 4.6, engine side",
+    "file": "@PHOTOS@/single/ford_converter_front.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "nothing of the converter is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/converter.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "converter"
+      ],
+      "mm": [
+       323.9,
+       323.9
+      ],
+      "tol": 0.02
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/ford_converter_rear.png",
+     "@PHOTOS@/single/ford_converter_front.png"
+    ],
+    "pose_pieces": [
+     "converter",
+     "stud*"
+    ]
+   },
+   "does": "passes the engine power on through oil, so that the car can stand in gear",
+   "held_by": [
+    "gearbox case"
+   ],
+   "number": "none: not on this list, sold with the gearbox",
+   "paint": [
+    {
+     "on": [
+      "converter"
+     ],
+     "px": [
+      180,
+      230,
+      215,
+      245
+     ],
+     "what": "bare drawn steel, bluish and brown, read off its own photo",
+     "photo": "@PHOTOS@/single/converter_real.png",
+     "shine": "bright metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/ford_converter_rear.png",
+     "source": "https://www.ford.com/product/automatic-transmission-torque-converter-p4000007794",
+     "shows": "4R75 converter of the 4.6, gearbox side"
+    },
+    {
+     "file": "@PHOTOS@/single/converter.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-torque-converter",
+     "shows": "7W7Z-7902-BRM, shop photo of the part alone"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "converter",
+     "mm": 162.0,
+     "seen": "round shell"
+    },
+    {
+     "on": "converter",
+     "mm": 109.2,
+     "seen": "pressed step on the front"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "converter",
+     "span": "round",
+     "mm": 323.8,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4996956",
+     "says": "TC REMANUFACTURING F60, Converter Diameter: 12.750"
+    }
+   ]
+  },
+  {
+   "part": "gearbox case",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "case",
+    "bellbolt*"
+   ],
+   "joins": "one casting with the bell: seven bolts through the eyes round its mouth into the engine, three smaller holes for the starter, flat rail below for the pan, square flange behind for the rear housing",
+   "seen_in": "bare gearbox case 4R75W 2004-08, driver side, nearly square on",
+   "own_photo": {
+    "source": "https://www.ebay.com/itm/304687617340",
+    "shows": "bare gearbox case 4R75W 2004-08, driver side, nearly square on",
+    "file": "@PHOTOS@/single/case_left.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/case_left.png",
+    "box": [
+     0,
+     0,
+     638,
+     582
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "without": {
+     "tail": "bare part in the photo",
+     "tailbolt*": "bare part in the photo",
+     "gpan*": "bare part in the photo",
+     "cooler*": "bare part in the photo",
+     "gplug": "bare part in the photo",
+     "gloom": "bare part in the photo",
+     "gdip": "bare part in the photo",
+     "dip*": "bare part in the photo",
+     "speed*": "bare part in the photo",
+     "out*": "bare part in the photo",
+     "lever*": "bare part in the photo",
+     "range*": "bare part in the photo",
+     "cable*": "bare part in the photo",
+     "shiftcable": "bare part in the photo",
+     "converter": "bare part in the photo",
+     "bell*": "bare part in the photo",
+     "tap*": "bare part in the photo",
+     "slip": "bare part in the photo",
+     "fork*": "bare part in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "case"
+      ],
+      "mm": [
+       558.8,
+       null
+      ],
+      "tol": 0.03
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/case_left.png",
+     "@PHOTOS@/single/case_right.png",
+     "@PHOTOS@/single/case_front3.png",
+     "@PHOTOS@/single/case_left_up.png"
+    ],
+    "pose_pieces": [
+     "case"
+    ],
+    "pose_why": "the bearing stub of the rear wall, off the shop picture’s frame, and the badge and buttons laid over the picture by the shop",
+    "pose_leave": {
+     "case_left": [
+      [
+       0.93,
+       0.35,
+       1,
+       1
+      ],
+      [
+       0.28,
+       0.33,
+       0.43,
+       0.5
+      ]
+     ],
+     "case_right": [
+      [
+       0,
+       0.3,
+       0.06,
+       1
+      ],
+      [
+       0.68,
+       0.5,
+       1,
+       1
+      ]
+     ],
+     "case_left_up": [
+      [
+       0.93,
+       0.35,
+       1,
+       1
+      ]
+     ]
+    }
+   },
+   "close_up": "case_left.png, https://www.ebay.com/itm/304687617340",
+   "features": [
+    {
+     "what": "two bolt towers on top of the bell, tied together by a thick rim",
+     "on": "case"
+    },
+    {
+     "what": "ribs running from the towers and the side eyes back over the shoulder",
+     "on": "case"
+    },
+    {
+     "what": "ribbed tower at the front of the pan rail",
+     "on": "case"
+    },
+    {
+     "what": "round housings swelling over the pan rail on the other side",
+     "on": "case"
+    },
+    {
+     "what": "row of threaded bosses along the rail",
+     "on": "case"
+    },
+    {
+     "what": "square rear flange with ribs behind it",
+     "on": "case"
+    },
+    {
+     "what": "flat ears with an upright hole at the bell and near the rear",
+     "on": "case"
+    }
+   ],
+   "does": "holds gears, clutches and shafts and is bolted to the engine",
+   "held_by": [
+    "world"
+   ],
+   "paint": [
+    {
+     "on": [
+      "case"
+     ],
+     "px": [
+      130,
+      340,
+      175,
+      380
+     ],
+     "what": "pale chalky sand casting, read off its own photo",
+     "shine": "satin metal",
+     "photo": "@PHOTOS@/single/case_left.png"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/case_right.png",
+     "source": "https://www.ebay.com/itm/304687617340",
+     "shows": "bare gearbox case 4R75W 2004-08 three-bolt starter, passenger side"
+    },
+    {
+     "file": "@PHOTOS@/single/case_front3.png",
+     "source": "https://www.ebay.com/itm/165653329349",
+     "shows": "bare gearbox case, straight into the bell, third car"
+    },
+    {
+     "file": "@PHOTOS@/single/case_left_up.png",
+     "source": "https://www.ebay.com/itm/304687617340",
+     "shows": "bare gearbox case 4R75W 2004-08, driver side from a little above"
+    },
+    {
+     "file": "@PHOTOS@/single/case_under.png",
+     "source": "https://www.ebay.com/itm/304687617340",
+     "shows": "bare gearbox case from below: joint face for the pan, channels and servo bores"
+    },
+    {
+     "file": "@PHOTOS@/single/case_rear.png",
+     "source": "https://www.ebay.com/itm/166665946698",
+     "shows": "bare gearbox case from behind: joint face for the rear housing"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "case",
+     "mm": 153.1,
+     "seen": "round bell"
+    },
+    {
+     "on": "case",
+     "mm": 81.3,
+     "seen": "barrel round the drums"
+    },
+    {
+     "on": "case",
+     "mm": 10.5,
+     "seen": "eye of a bolt"
+    }
+   ],
+   "no_size": {
+    "number": "none: one casting with the case 1W7P-7000-CA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://gearstar.com/ford-4r70w-2wd-ford-modular-bellhousing-level-4",
+      "found": "whole length 32.5 in, used: less the 10.5 in rear housing the case is 22 in long"
+     }
+    ],
+    "measured": "gear_left.png: sides, ribs and steps of the case above the pan",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "pressure taps",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "tap*"
+   ],
+   "joins": "black hexagon plugs screwed into the cast stubs above the pan rail, four on the passenger side",
+   "seen_in": "rebuilt gearbox, passenger side (rear housing of the four-wheel-drive version: do not copy that end)",
+   "own_photo": {
+    "source": "https://cdn11.bigcommerce.com/s-lsy2gbmvwa/images/stencil/1500x1500/products/376/1715/4R70W4X4.4__61005_1289__70888.1750122899.jpg",
+    "shows": "rebuilt gearbox, passenger side (rear housing of the four-wheel-drive version: do not copy that end)",
+    "file": "@PHOTOS@/single/gearbox_right.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "red dust plugs, put in by the shop for shipping"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gearbox_right.png",
+    "box": [
+     0,
+     0,
+     950,
+     560
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "tap0h_hex",
+      "b": "tap0",
+      "mm": 4,
+      "tol": 3,
+      "seen": "hexagon stands on its collar"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "tap0"
+      ],
+      "mm": [
+       17,
+       17
+      ],
+      "tol": 0.35
+     }
+    ]
+   },
+   "close_up": "gearbox_right.png, https://cdn11.bigcommerce.com/s-lsy2gbmvwa/images/stencil/1500x1500/products/376/1715/4R70W4X4.4__61005_1289__70888.1750122899.jpg",
+   "features": [
+    {
+     "what": "black hexagon",
+     "on": "tap?h"
+    },
+    {
+     "what": "round collar under it",
+     "on": "tap?"
+    },
+    {
+     "what": "three in one row over the pan rail, one near the back",
+     "on": "tap*"
+    }
+   ],
+   "does": "close the holes where a workshop measures the oil pressure",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "tap*"
+     ],
+     "px": [
+      546,
+      432,
+      552,
+      438
+     ],
+     "what": "black oxide on a small steel hexagon plug",
+     "shine": "half gloss",
+     "photo": "@PHOTOS@/single/gearbox_right.png"
+    }
+   ],
+   "only_photo": {
+    "why": "cast on the case, not a part of their own; close-up of a used gearbox from below",
+    "looked": [
+     "fordpartsgiant.com, page of 4R75W case",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 4R75W case",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [],
+   "made": {
+    "tap*_hex": "cut",
+    "*": "turned"
+   },
+   "made_seen": "plain hexagon heads of the plugs",
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "case label",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "caselabel",
+    "labelpin"
+   ],
+   "joins": "paper label stuck on the passenger side",
+   "seen_in": "close-up of a full-size picture: label",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+    "shows": "close-up of a full-size picture: label",
+    "file": "@PHOTOS@/single/full_label.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing",
+     "marks": "blue web address over its lower edge"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_label.png",
+    "box": [
+     0,
+     0,
+     610,
+     430
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "caselabel"
+      ],
+      "mm": [
+       76,
+       52
+      ],
+      "tol": 0.1
+     }
+    ]
+   },
+   "does": "names the version of the gearbox",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "caselabel"
+     ],
+     "px": [
+      70,
+      190,
+      200,
+      240
+     ],
+     "what": "pale green printed paper, read off its own photo",
+     "white": true,
+     "shine": "matt",
+     "photo": "@PHOTOS@/single/full_label.png"
+    }
+   ],
+   "sides": [],
+   "made": "cut",
+   "made_seen": "thin aluminium plate, corner torn off, held by one rivet",
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "fluid pan",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "gpan",
+    "gpandome",
+    "gpandimple",
+    "gpanbolt*"
+   ],
+   "joins": "pressed steel pan with a gasket, fourteen bolts into the rail of the case",
+   "seen_in": "fluid pan of the gearbox from below, 2008 police car (PICT9152)",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-pan-assy-transmission-oil_6l3z-7a194-a.html",
+    "shows": "6L3Z-7A194-A",
+    "file": "@PHOTOS@/single/shop_6l3z7a194a_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "nothing of the pan is cut, the shop trimmed the picture along its rim"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_pan_under.png",
+    "box": [
+     0,
+     0,
+     475,
+     445
+    ],
+    "front": [
+     0,
+     0,
+     -1
+    ],
+    "size": [
+     {
+      "on": [
+       "gpan"
+      ],
+      "mm": [
+       342.9,
+       368.3
+      ],
+      "tol": 0.02
+     },
+     {
+      "on": [
+       "gpandome"
+      ],
+      "of": [
+       "gpan"
+      ],
+      "wide": 0.34,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_6l3z7a194a_3.png",
+     "@PHOTOS@/single/shop_6l3z7a194a_4.png",
+     "@PHOTOS@/single/shop_6l3z7a194a_1.png"
+    ],
+    "pose_pieces": [
+     "gpan",
+     "gpandome",
+     "gpandimple"
+    ]
+   },
+   "does": "holds the gearbox oil below the valves",
+   "held_by": [
+    "gearbox case"
+   ],
+   "number": "F6AZ-7A194-A",
+   "paint": [
+    {
+     "on": [
+      "gpan",
+      "gpandimple",
+      "gpandome"
+     ],
+     "px": [
+      280,
+      230,
+      330,
+      280
+     ],
+     "what": "light greenish grey steel, clean dust film, read off its own photo",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_6l3z7a194a_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pan-assy-transmission-oil_6l3z-7a194-a.html",
+     "shows": "6L3Z-7A194-A"
+    },
+    {
+     "file": "@PHOTOS@/single/gear_pan_under.png",
+     "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+     "shows": "fluid pan of the gearbox from below, 2008 police car (PICT9152)"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "gpan",
+     "mm": 26.2,
+     "seen": "corner of the rim"
+    },
+    {
+     "on": "gpan",
+     "mm": 9.5,
+     "seen": "bend from wall to floor"
+    }
+   ],
+   "sizes": [
+    {
+     "on": [
+      "gpan"
+     ],
+     "span": "x",
+     "mm": 342.9,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+     "says": "DORMAN 265813, Width: 13.5 IN",
+     "second": {
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=15580065",
+      "says": "SPECTRA PREMIUM TP0813, Width: 13.5 IN"
+     }
+    },
+    {
+     "on": [
+      "gpan"
+     ],
+     "span": "y",
+     "mm": 368.3,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+     "says": "DORMAN 265813, Length: 14.5 IN",
+     "second": {
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=15580065",
+      "says": "SPECTRA PREMIUM TP0813, Length: 14.5 IN"
+     }
+    }
+   ]
+  },
+  {
+   "part": "rear housing",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "tail",
+    "tailbolt*",
+    "tailseal"
+   ],
+   "joins": "six bolts to the back of the case, seal for the drive shaft in its end",
+   "seen_in": "rear housing 2WD F3LP-7A040-AA, driver side",
+   "own_photo": {
+    "source": "https://www.ebay.com/itm/176120761413",
+    "shows": "rear housing 2WD F3LP-7A040-AA, driver side",
+    "file": "@PHOTOS@/single/tail_side.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/tail_side.png",
+    "box": [
+     0,
+     0,
+     593,
+     591
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "tailseal",
+      "b": "tail",
+      "mm": -1,
+      "tol": 6,
+      "seen": "seal sits inside the collar, its lip at the end"
+     }
+    ],
+    "without": {
+     "case": "bare part in the photo",
+     "tail": "bare part in the photo",
+     "tailbolt*": "bare part in the photo",
+     "gpan*": "bare part in the photo",
+     "cooler*": "bare part in the photo",
+     "gplug": "bare part in the photo",
+     "gloom": "bare part in the photo",
+     "gdip": "bare part in the photo",
+     "dip*": "bare part in the photo",
+     "speed*": "bare part in the photo",
+     "out*": "bare part in the photo",
+     "lever*": "bare part in the photo",
+     "range*": "bare part in the photo",
+     "cable*": "bare part in the photo",
+     "shiftcable": "bare part in the photo",
+     "converter": "bare part in the photo",
+     "bell*": "bare part in the photo",
+     "tap*": "bare part in the photo",
+     "slip": "bare part in the photo",
+     "fork*": "bare part in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "tail"
+      ],
+      "mm": [
+       266.7,
+       null
+      ],
+      "tol": 0.04
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/tail_side.png",
+     "@PHOTOS@/single/tail_top.png"
+    ],
+    "pose_pieces": [
+     "tail",
+     "tailseal"
+    ],
+    "pose_why": "the search button the page lays over the corner of the picture",
+    "pose_leave": {
+     "tail_side": [
+      [
+       0.9,
+       0.9,
+       1,
+       1
+      ]
+     ],
+     "tail_top": [
+      [
+       0.9,
+       0.9,
+       1,
+       1
+      ]
+     ]
+    },
+    "pose_from": {
+     "tail_side": [
+      [
+       -1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "close_up": "tail_side.png, https://www.ebay.com/itm/176120761413",
+   "features": [
+    {
+     "what": "square flange with an eye round every bolt",
+     "on": "tail"
+    },
+    {
+     "what": "cone that narrows to a neck",
+     "on": "tail"
+    },
+    {
+     "what": "thick collar round the seal",
+     "on": "tail"
+    },
+    {
+     "what": "hanging plate with three holes and two long hollows",
+     "on": "tail"
+    },
+    {
+     "what": "round seat of the speed sensor with a swelling behind it",
+     "on": "tail"
+    },
+    {
+     "what": "foot for the mount carried by two webs",
+     "on": "tail"
+    }
+   ],
+   "does": "carries the output shaft and its seal",
+   "held_by": [
+    "gearbox case"
+   ],
+   "number": "none: not on this list, sold with the gearbox",
+   "paint": [
+    {
+     "on": [
+      "tail"
+     ],
+     "px": [
+      100,
+      165,
+      160,
+      190
+     ],
+     "what": "pale grey sand casting, read off its own photo",
+     "shine": "satin metal",
+     "photo": "@PHOTOS@/single/tail_side.png"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/tail_top.png",
+     "source": "https://www.ebay.com/itm/176120761413",
+     "shows": "rear housing 2WD F3LP-7A040-AA, passenger side and top"
+    },
+    {
+     "file": "@PHOTOS@/single/tail_end.png",
+     "source": "https://www.ebay.com/itm/153948889287",
+     "shows": "rear housing 2WD, seal end and wire holder"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "tail",
+     "mm": 33.8,
+     "seen": "collar round the seal"
+    },
+    {
+     "on": "tail",
+     "mm": 57.2,
+     "seen": "cone behind the flange"
+    },
+    {
+     "on": "tail",
+     "mm": 11.4,
+     "seen": "eye round a bolt"
+    }
+   ],
+   "sizes": [
+    {
+     "on": [
+      "tail"
+     ],
+     "span": "y",
+     "mm": 266.7,
+     "source": "https://www.walmart.com/ip/4R70W-4R75W-Transmission-Extension-Housing-Tail-2000-2008-2WD-10-1-2-Length/5194294364",
+     "says": "4R70W 4R75W Transmission Extension Housing Tail 2000-2008 2WD 10-1/2 Length",
+     "tol": 0.03
+    }
+   ]
+  },
+  {
+   "part": "gearbox mount",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "tailmount",
+    "tailplate",
+    "tailstud*",
+    "tailnut*",
+    "tailcup*",
+    "tailmbolt*"
+   ],
+   "joins": "rubber block under the foot of the rear housing, two studs down through the crossmember",
+   "seen_in": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6068-ba.html",
+    "shows": "3W1Z-6068-BA",
+    "file": "@PHOTOS@/single/shop_3w1z6068ba_1.png",
+    "shown": {
+     "share": 0.85,
+     "covered": "a paper label round its middle",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_mount.png",
+    "box": [
+     0,
+     0,
+     250,
+     155
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "tailnut*",
+      "b": "tailcup",
+      "mm": -20,
+      "tol": 14,
+      "seen": "nuts hang under the channel, set back from its front edge"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "tailplate"
+      ],
+      "mm": [
+       172,
+       null
+      ],
+      "tol": 0.1
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w1z6068ba_1.png",
+     "@PHOTOS@/single/shop_3w1z6068ba_2.png"
+    ],
+    "pose_pieces": [
+     "tailmount",
+     "tailplate",
+     "tailcup",
+     "tailear*",
+     "tailstud*"
+    ]
+   },
+   "close_up": "gear_mount.png, https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+   "features": [
+    {
+     "what": "flat plate with rounded corners and two holes",
+     "on": "tailplate"
+    },
+    {
+     "what": "pressed channel with bent skirts cut back at the corners",
+     "on": "tailcup"
+    },
+    {
+     "what": "rubber block between the two",
+     "on": "tailmount"
+    },
+    {
+     "what": "two studs with nuts",
+     "on": "tailstud*"
+    }
+   ],
+   "does": "rests the back of the gearbox on the crossmember",
+   "held_by": [
+    "rear housing"
+   ],
+   "number": "3W1Z-6068-BA",
+   "paint": [
+    {
+     "on": [
+      "tailplate"
+     ],
+     "px": [
+      165,
+      75,
+      185,
+      95
+     ],
+     "what": "undercoat and road film on steel, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w1z6068ba_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6068-ba.html",
+     "shows": "3W1Z-6068-BA"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "tailplate",
+     "mm": 8.9,
+     "seen": "round corner of the plate"
+    },
+    {
+     "on": "tailcup",
+     "mm": 5.6,
+     "seen": "bend of the channel"
+    }
+   ],
+   "sizes": [
+    {
+     "on": [
+      "tailplate",
+      "tailcup"
+     ],
+     "span": "z",
+     "mm": 51.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=316450",
+     "says": "ANCHOR 3038, Height: 2.00 INCH/51.50 mm"
+    }
+   ]
+  },
+  {
+   "part": "speed sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "speed*"
+   ],
+   "joins": "pushed into the side of the rear housing, one bolt through a gold clamp",
+   "seen_in": "speed sensor with its clamp, shop photo of the part alone",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-vehicle-speed-sensor",
+    "shows": "speed sensor with its clamp, shop photo of the part alone",
+    "file": "@PHOTOS@/single/gear_speed_sensor.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_speed_sensor.png",
+    "box": [
+     0,
+     0,
+     345,
+     185
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "without": {
+     "tail": "shop photo of the sensor alone, no gearbox behind it"
+    },
+    "level": [
+     {
+      "a": "speedclamp",
+      "b": "speedsensor",
+      "mm": 22,
+      "tol": 9,
+      "seen": "gold plate reaches out to the side, far past the barrel"
+     },
+     {
+      "a": "speedbridge",
+      "b": "speedsensor",
+      "mm": -4,
+      "tol": 4,
+      "seen": "web between barrel and plug, narrower than both"
+     },
+     {
+      "a": "speedplug",
+      "b": "speedbridge",
+      "mm": 2,
+      "tol": 2,
+      "seen": "plug a little thicker than the web"
+     },
+     {
+      "a": "speedbolt",
+      "b": "speedclamp",
+      "mm": -8,
+      "tol": 9,
+      "seen": "one bolt through the end of the clamp"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "speedplug"
+      ],
+      "mm": [
+       null,
+       15.7
+      ],
+      "tol": 0.2
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_e9lz9e731a_1.png",
+     "@PHOTOS@/single/shop_e9lz9e731a_2.png",
+     "@PHOTOS@/single/shop_e9lz9e731a_4.png"
+    ],
+    "pose_pieces": [
+     "speed*",
+     "!speedbolt*"
+    ],
+    "pose_why": "the turned metal end with the drive pin sits inside the rear housing",
+    "pose_leave": {
+     "shop_e9lz9e731a_1": [
+      [
+       0.74,
+       0,
+       1,
+       1
+      ]
+     ],
+     "shop_e9lz9e731a_4": [
+      [
+       0,
+       0,
+       0.42,
+       0.38
+      ]
+     ]
+    }
+   },
+   "close_up": "gear_speed_sensor.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-vehicle-speed-sensor",
+   "features": [
+    {
+     "what": "round barrel with a ribbed end",
+     "on": "speedsensor"
+    },
+    {
+     "what": "open plug beside the barrel",
+     "on": "speedplug"
+    },
+    {
+     "what": "gold sheet clamp with one bolt",
+     "on": "speedclamp"
+    }
+   ],
+   "does": "counts the turns of the output shaft for the speedometer",
+   "held_by": [
+    "rear housing"
+   ],
+   "paint": [
+    {
+     "on": [
+      "speedsensor",
+      "speedplug"
+     ],
+     "px": [
+      75,
+      85,
+      115,
+      100
+     ],
+     "what": "soft black resin, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_e9lz9e731a_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-tripminder_e9lz-9e731-a.html",
+     "shows": "E9LZ-9E731-A"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_e9lz9e731a_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-tripminder_e9lz-9e731-a.html",
+     "shows": "E9LZ-9E731-A"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "speedsensor",
+     "mm": 14.4,
+     "seen": "round barrel"
+    },
+    {
+     "on": "speedplug",
+     "mm": 1.5,
+     "seen": "soft corners of the socket"
+    },
+    {
+     "on": "speedsensor",
+     "mm": 11.0,
+     "seen": "thinner middle"
+    }
+   ],
+   "no_size": {
+    "number": "E9LZ-9E731-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Transmission%20Electronic%20Control%20System/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-tripminder_e9lz-9e731-a.html",
+      "found": "page of E9LZ-9E731-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_e9lz9e731a_2.png: clamp, collar and plug against the hole in the clamp",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 35,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "output shaft sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "out*"
+   ],
+   "joins": "pushed into the side of the case near its back, one bolt",
+   "seen_in": "output shaft speed sensor in the side of the case",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-engine-speed_3l3z-7h103-aa.html",
+    "shows": "3L3Z-7H103-AA",
+    "file": "@PHOTOS@/single/shop_3l3z7h103aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_out_sensor.png",
+    "box": [
+     0,
+     0,
+     75,
+     75
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "outsensor",
+      "b": "case",
+      "mm": 12,
+      "tol": 9,
+      "seen": "black body stands out of its cast seat"
+     },
+     {
+      "a": "outplug",
+      "b": "outsensor",
+      "mm": 1,
+      "tol": 5,
+      "seen": "plug lies across the body, as high as it"
+     },
+     {
+      "a": "outear",
+      "b": "outsensor",
+      "mm": -9,
+      "tol": 6,
+      "seen": "ear low under the body"
+     },
+     {
+      "a": "outbolt*",
+      "b": "outear",
+      "mm": 6,
+      "tol": 3.5,
+      "seen": "bolt head on the ear"
+     },
+     {
+      "a": "outpad",
+      "b": "outear",
+      "mm": -2.2,
+      "tol": 2,
+      "seen": "cast pad under the ear, thin as on the loose sensor of the shop"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "outsensor"
+      ],
+      "mm": [
+       31,
+       31
+      ],
+      "tol": 0.2
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3l3z7h103aa_1.png",
+     "@PHOTOS@/single/shop_3l3z7h103aa_2.png",
+     "@PHOTOS@/single/shop_6l3z7h103aa_1.png",
+     "@PHOTOS@/single/shop_6l3z7h103aa_2.png"
+    ],
+    "pose_pieces": [
+     "outsensor",
+     "outplug",
+     "outear"
+    ]
+   },
+   "close_up": "gear_out_sensor.png, https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+   "features": [
+    {
+     "what": "round black body",
+     "on": "outsensor"
+    },
+    {
+     "what": "plug across it to the front",
+     "on": "outplug"
+    },
+    {
+     "what": "ear with one bolt below",
+     "on": "outear"
+    }
+   ],
+   "does": "tells the gearbox computer how fast its output turns",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "outsensor",
+      "outplug"
+     ],
+     "px": [
+      22,
+      28,
+      42,
+      42
+     ],
+     "what": "black resin wet with oil, read off its own photo",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3l3z7h103aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-engine-speed_3l3z-7h103-aa.html",
+     "shows": "3L3Z-7H103-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/full_outsensor.png",
+     "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase01.jpg",
+     "shows": "close-up of a full-size picture: outsensor"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "outsensor",
+     "mm": 11.4,
+     "seen": "round stem"
+    },
+    {
+     "on": "outear",
+     "mm": 6.6,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "outplug",
+     "mm": 2.0,
+     "seen": "soft corners of the socket"
+    }
+   ],
+   "no_size": {
+    "number": "3L3Z-7H103-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Transmission%20Electronic%20Control%20System/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-assy-engine-speed_3l3z-7h103-aa.html",
+      "found": "page of 3L3Z-7H103-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_3l3z7h103aa_2.png: stem, steel ear and plug, set by the M6 hole of the ear in shop_6l3z7h103aa_2.png",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 30,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "gear position sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "range*"
+   ],
+   "joins": "sits on the shaft of the lever, two bolts through long holes",
+   "seen_in": "gear position sensor, shop photo of the part alone",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-sensor-man-lever_f8az-7f293-aa.html",
+    "shows": "F8AZ-7F293-AA",
+    "file": "@PHOTOS@/single/shop_f8az7f293aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/range_sensor.png",
+    "box": [
+     0,
+     0,
+     240,
+     175
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "rangecover",
+      "b": "rangesensor",
+      "mm": 3,
+      "tol": 2,
+      "seen": "raised field"
+     },
+     {
+      "a": "rangering",
+      "b": "rangecover",
+      "mm": 1,
+      "tol": 2.5,
+      "seen": "ring ends just above the field"
+     },
+     {
+      "a": "rangebolt*",
+      "b": "rangesensor",
+      "mm": 7,
+      "tol": 4,
+      "seen": "bolt heads on the ears"
+     },
+     {
+      "a": "rangeplug",
+      "b": "rangesensor",
+      "mm": 3,
+      "tol": 4,
+      "seen": "plug as thick as the body"
+     },
+     {
+      "a": "leverarm",
+      "b": "rangecover",
+      "mm": 14,
+      "tol": 6,
+      "seen": "arm of the lever runs clear over the sensor"
+     },
+     {
+      "a": "levereye",
+      "b": "rangering",
+      "mm": 12,
+      "tol": 7,
+      "seen": "eye of the lever sits on the shaft over the ring"
+     },
+     {
+      "a": "rangerivet*",
+      "b": "rangecover",
+      "mm": -1,
+      "tol": 3,
+      "seen": "small rivets round the edge"
+     },
+     {
+      "a": "rangenut*",
+      "b": "levereye",
+      "mm": 6,
+      "tol": 4,
+      "seen": "nut and washer stand on the eye of the lever (gear_lever)"
+     },
+     {
+      "a": "rangeshaft",
+      "b": "rangenut*",
+      "mm": 4,
+      "tol": 4,
+      "seen": "end of the shaft shows inside the nut (gear_lever)"
+     },
+     {
+      "a": "rangeshaft",
+      "b": "levereye",
+      "mm": 10,
+      "tol": 5,
+      "seen": "shaft goes through the eye (gear_lever)"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "rangesensor"
+      ],
+      "mm": [
+       104,
+       86
+      ],
+      "tol": 0.1
+     },
+     {
+      "on": [
+       "rangering"
+      ],
+      "of": [
+       "rangesensor"
+      ],
+      "wide": 0.33,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_f8az7f293aa_1.png"
+    ],
+    "pose_pieces": [
+     "range*",
+     "!rangebolt*"
+    ]
+   },
+   "close_up": "range_sensor.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-neutral-safety-switch",
+   "features": [
+    {
+     "what": "flat black body with seven corners",
+     "on": "rangesensor"
+    },
+    {
+     "what": "raised field with rivets",
+     "on": "rangecover"
+    },
+    {
+     "what": "pale ring round the shaft",
+     "on": "rangering"
+    },
+    {
+     "what": "two bolts in long holes",
+     "on": "rangebolt*"
+    },
+    {
+     "what": "plug at the rear edge",
+     "on": "rangeplug"
+    }
+   ],
+   "does": "tells the computer which gear the driver has chosen",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "rangecover",
+      "rangesensor"
+     ],
+     "px": [
+      60,
+      60,
+      85,
+      75
+     ],
+     "what": "jet black gloss resin, read off its own photo",
+     "shine": "gloss"
+    },
+    {
+     "on": [
+      "rangering"
+     ],
+     "px": [
+      94,
+      90,
+      104,
+      94
+     ],
+     "what": "pale green nylon ring, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/full_rangesensor.png",
+     "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase01.jpg",
+     "shows": "close-up of a full-size picture: rangesensor"
+    },
+    {
+     "file": "@PHOTOS@/single/range_sensor.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-neutral-safety-switch",
+     "shows": "gear position sensor, shop photo of the part alone"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "rangering",
+     "mm": 16.5,
+     "seen": "round collar of the shaft"
+    },
+    {
+     "on": "rangesensor",
+     "mm": 11.0,
+     "seen": "round end at a bolt"
+    },
+    {
+     "on": "rangecover",
+     "mm": 6.6,
+     "seen": "soft corners of the cover"
+    }
+   ],
+   "no_size": {
+    "number": "F8AZ-7F293-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Digital%20Transmission%20Range%20%28TR%29%20Sensor/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-man-lever_f8az-7f293-aa.html",
+      "found": "page of F8AZ-7F293-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_f8az7f293aa_1.png square on: housing, ring and the two bolt windows",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 12,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "gear lever arm",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "lever*"
+   ],
+   "joins": "held on the shaft by a nut, a steel pin at its end takes the cable",
+   "seen_in": "close-up of a full-size picture: lever",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase01.jpg",
+    "shows": "close-up of a full-size picture: lever",
+    "file": "@PHOTOS@/single/full_lever.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "the nut on its shaft",
+     "marks": "red words above the lever, not on it",
+     "edge": "the case goes on behind it"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_lever.png",
+    "box": [
+     0,
+     0,
+     640,
+     250
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "leverarm",
+      "b": "levereye",
+      "mm": 0,
+      "tol": 4,
+      "seen": "arm runs into the eye"
+     },
+     {
+      "a": "leverpin",
+      "b": "leverarm",
+      "mm": 30,
+      "tol": 9,
+      "seen": "steel pin stands out of the arm by three times its own width"
+     },
+     {
+      "a": "cableend",
+      "b": "leverpin",
+      "mm": -10,
+      "tol": 12,
+      "seen": "cable end behind the head of the pin"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "leverarm"
+      ],
+      "mm": [
+       85,
+       null
+      ],
+      "tol": 0.25
+     },
+     {
+      "on": [
+       "leverarm"
+      ],
+      "of": [
+       "levereye"
+      ],
+      "high": 1.15,
+      "tol": 0.4
+     }
+    ]
+   },
+   "close_up": "full_lever.png, https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase01.jpg",
+   "features": [
+    {
+     "what": "flat black arm with a step",
+     "on": "leverarm"
+    },
+    {
+     "what": "steel pin",
+     "on": "leverpin"
+    },
+    {
+     "what": "eye on the shaft",
+     "on": "levereye"
+    }
+   ],
+   "does": "turns the shift shaft when the driver moves the lever",
+   "held_by": [
+    "gear position sensor"
+   ],
+   "paint": [
+    {
+     "on": [
+      "leverarm"
+     ],
+     "px": [
+      150,
+      90,
+      290,
+      150
+     ],
+     "what": "black gloss paint on pressed steel, read off its own photo",
+     "shine": "gloss",
+     "photo": "@PHOTOS@/single/full_lever.png"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/gear_lever.png",
+     "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+     "shows": "lever of the gear position with its pin"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "levereye*",
+     "mm": 13.5,
+     "seen": "round eye on the shaft"
+    },
+    {
+     "on": "leverarm",
+     "mm": 9.0,
+     "seen": "round end of the arm"
+    }
+   ],
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "shift cable end",
+   "drawing": "2003-07 parts drawings, page 11",
+   "pieces": [
+    "cableend",
+    "cablebellows",
+    "shiftcable",
+    "cableferrule"
+   ],
+   "joins": "snaps on the pin of the lever, runs through rubber bellows and the bracket to the column",
+   "seen_in": "shift cable with bellows, pin and bracket from below (PICT9152)",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-cable-assy-selector-lever-control_6w1z-7e395-b.html",
+    "shows": "6W1Z-7E395-B",
+    "file": "@PHOTOS@/single/shop_6w1z7e395b_3.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_cable_under.png",
+    "box": [
+     0,
+     0,
+     290,
+     90
+    ],
+    "front": [
+     0,
+     0,
+     -1
+    ],
+    "size": [
+     {
+      "on": [
+       "cablebellows"
+      ],
+      "mm": [
+       29,
+       null
+      ],
+      "tol": 0.2
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_6w1z7e395b_3.png",
+     "@PHOTOS@/single/shop_6w1z7e395b_4.png"
+    ],
+    "pose_skip": "the cable hangs in another curve than on the car"
+   },
+   "does": "brings the movement of the column lever to the arm",
+   "held_by": [
+    "gear lever arm"
+   ],
+   "paint": [
+    {
+     "on": [
+      "cablebellows"
+     ],
+     "px": [
+      75,
+      35,
+      110,
+      50
+     ],
+     "what": "black rubber grey with road dust, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_6w1z7e395b_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-cable-assy-selector-lever-control_6w1z-7e395-b.html",
+     "shows": "6W1Z-7E395-B"
+    },
+    {
+     "file": "@PHOTOS@/single/gear_cable_under.png",
+     "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+     "shows": "shift cable with bellows, pin and bracket from below (PICT9152)"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "cablebellows",
+     "mm": 9.5,
+     "seen": "round bellows"
+    },
+    {
+     "on": "cableferrule",
+     "mm": 6.2,
+     "seen": "round sleeve"
+    },
+    {
+     "on": "cableend",
+     "mm": 6.7,
+     "seen": "loop pushed over the pin"
+    }
+   ],
+   "no_size": {
+    "number": "6W1Z-7E395-B",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-cable-assy-selector-lever-control_6w1z-7e395-b.html",
+      "found": "page of 6W1Z-7E395-B: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_6w1z7e395b_3.png: bellows, collar and eye; the bracket it sits in gives the scale on gear_cable_bracket.png",
+    "against": [
+     {
+      "mm": 9.0,
+      "px": 16,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M8, normal fit, hole 9 mm"
+     }
+    ],
+    "one_only": "the bracket bolts, 28 Nm in the manual and so M8, are the only sized thing beside it"
+   }
+  },
+  {
+   "part": "shift cable bracket",
+   "drawing": "2003-07 parts drawings, page 11",
+   "pieces": [
+    "cableplate",
+    "cablebolt*",
+    "cablelip"
+   ],
+   "joins": "strap with two lobes on two bolts into the bell, plate folded in under the cable, lip at its front end that holds the cable",
+   "seen_in": "bracket of the shift cable on the bell housing",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-bracket-cable-support_f4az-7b229-a.html",
+    "shows": "F4AZ-7B229-A",
+    "file": "@PHOTOS@/single/shop_f4az7b229a_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_cable_bracket.png",
+    "box": [
+     0,
+     0,
+     155,
+     160
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "cableplate"
+      ],
+      "mm": [
+       85,
+       null
+      ],
+      "tol": 0.3
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_f4az7b229a_1.png",
+     "@PHOTOS@/single/shop_f4az7b229a_2.png",
+     "@PHOTOS@/single/shop_f4az7b229a_3.png"
+    ],
+    "pose_pieces": [
+     "cableplate",
+     "cablelip"
+    ]
+   },
+   "does": "holds the sleeve of the shift cable",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "cableplate",
+      "cablefold",
+      "cableneck"
+     ],
+     "px": [
+      50,
+      28,
+      85,
+      38
+     ],
+     "what": "thick black paint, oily, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_f4az7b229a_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-bracket-cable-support_f4az-7b229-a.html",
+     "shows": "F4AZ-7B229-A"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_f4az7b229a_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-bracket-cable-support_f4az-7b229-a.html",
+     "shows": "F4AZ-7B229-A"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "cableplate",
+     "mm": 9.8,
+     "seen": "round end at the upper bolt"
+    },
+    {
+     "on": "cableplate",
+     "mm": 4.5,
+     "seen": "bend of the arm"
+    }
+   ],
+   "no_size": {
+    "number": "F4AZ-7B229-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-bracket-cable-support_f4az-7b229-a.html",
+      "found": "page of F4AZ-7B229-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_f4az7b229a_1.png: plate 250 px, folds, slot and ears",
+    "against": [
+     {
+      "mm": 9.0,
+      "px": 24,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M8, normal fit, hole 9 mm"
+     }
+    ],
+    "one_only": "its bolts, 28 Nm in the manual and so M8, are the only sized thing on it"
+   }
+  },
+  {
+   "part": "cooler lines",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "cooler*"
+   ],
+   "joins": "two nuts into the passenger side of the case, steel lines forward to the radiator",
+   "seen_in": "close-up of a full-size picture: cooler",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-tube-oil-cooler_3w1z-7a031-aa.html",
+    "shows": "3W1Z-7A031-AA",
+    "file": "@PHOTOS@/single/shop_3w1z7a031aa_2.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_cooler.png",
+    "box": [
+     0,
+     0,
+     280,
+     440
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "coolerfit0_hex"
+      ],
+      "mm": [
+       26,
+       null
+      ],
+      "tol": 0.3
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w1z7a031aa_1.png",
+     "@PHOTOS@/single/shop_3w1z7a031aa_2.png",
+     "@PHOTOS@/single/shop_3w1z7a031aa_3.png",
+     "@PHOTOS@/single/shop_6w1z7a030c_1.png"
+    ],
+    "pose_skip": "the shop shows the whole lines up to the radiator, the model holds their gearbox end only"
+   },
+   "does": "take the hot gearbox oil to the radiator and back",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "coolerfit*"
+     ],
+     "px": [
+      94,
+      55,
+      145,
+      77
+     ],
+     "what": "steel fitting olive with oil, read off its own photo",
+     "shine": "dull metal",
+     "photo": "@PHOTOS@/single/full_cooler.png"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/full_cooler.png",
+     "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+     "shows": "close-up of a full-size picture: cooler"
+    }
+   ],
+   "made": "tube",
+   "no_size": {
+    "number": "3W1Z-7A031-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Transmission%20Cooling/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-tube-oil-cooler_3w1z-7a031-aa.html",
+      "found": "page of 3W1Z-7A031-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "gear_right.png: the lines along the case, above the pan",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 380,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "wiring socket and loom",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "gplug",
+    "gloom"
+   ],
+   "joins": "black plug pushed into its upright cast seat on the pan rail, loom up along the bell",
+   "seen_in": "close-up of a full-size picture: bulkhead",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+    "shows": "close-up of a full-size picture: bulkhead",
+    "file": "@PHOTOS@/single/full_bulkhead.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing",
+     "marks": "red and blue words beside it, not on it",
+     "edge": "the case goes on around it"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_bulkhead.png",
+    "box": [
+     0,
+     0,
+     280,
+     400
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "gloom",
+      "b": "gplug",
+      "mm": -4,
+      "tol": 4,
+      "seen": "loom comes out of the middle of the plug, thinner than it"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "gplug"
+      ],
+      "mm": [
+       27,
+       33
+      ],
+      "tol": 0.3
+     }
+    ]
+   },
+   "close_up": "full_bulkhead.png, https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+   "features": [
+    {
+     "what": "round neck in the cast seat",
+     "on": "gplug"
+    },
+    {
+     "what": "black round plug on top of it",
+     "on": "gplug"
+    },
+    {
+     "what": "wires in a corrugated tube",
+     "on": "gloom"
+    }
+   ],
+   "does": "joins the wires of the valves inside to the car",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "gplug"
+     ],
+     "px": [
+      60,
+      130,
+      170,
+      220
+     ],
+     "what": "jet black wet plug, read off its own photo",
+     "shine": "gloss",
+     "photo": "@PHOTOS@/single/full_bulkhead.png"
+    }
+   ],
+   "only_photo": {
+    "why": "largest picture of a gearbox still in the car, dark because it is taken from under the car",
+    "looked": [
+     "fordpartsgiant.com, page of 6L3Z-7G276-A",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 6L3Z-7G276-A",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [],
+   "made": {
+    "gplug": "moulded",
+    "*": "tube"
+   },
+   "curves": [
+    {
+     "on": "gplug",
+     "mm": 24.0,
+     "seen": "large round end"
+    },
+    {
+     "on": "gplug",
+     "mm": 16.5,
+     "seen": "smaller end"
+    },
+    {
+     "on": "gplug",
+     "mm": 4.5,
+     "seen": "soft edge of the face"
+    }
+   ],
+   "no_size": {
+    "number": "none: part of the case 1W7P-7000-CA, no number of its own read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "found": "only the pan is listed for this gearbox, not this piece of the case"
+     }
+    ],
+    "measured": "gear_left.png and gear_right.png for its place and size, the full_ close-up for its shape",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 385,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "fluid dipstick and filler tube",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "gdip",
+    "dip*"
+   ],
+   "joins": "tube pushed into the case behind the bell, yellow handle at its top",
+   "seen_in": "filler tube with the yellow handle",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+    "shows": "filler tube with the yellow handle",
+    "file": "@PHOTOS@/single/gear_dipstick.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "nothing",
+     "marks": "blue web address below the tube"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_dipstick.png",
+    "box": [
+     0,
+     0,
+     695,
+     270
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "dipring"
+      ],
+      "mm": [
+       null,
+       37
+      ],
+      "tol": 0.4
+     }
+    ]
+   },
+   "does": "for checking and filling the gearbox oil",
+   "held_by": [
+    "gearbox case"
+   ],
+   "paint": [
+    {
+     "on": [
+      "gdip"
+     ],
+     "px": [
+      200,
+      105,
+      215,
+      112
+     ],
+     "what": "black gloss paint on tube, read off its own photo",
+     "shine": "gloss"
+    },
+    {
+     "on": [
+      "dipcap",
+      "dipring"
+     ],
+     "px": [
+      105,
+      62,
+      115,
+      75
+     ],
+     "what": "lemon yellow plastic, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [],
+   "made": "tube",
+   "no_size": {
+    "number": "3W7Z-7A020-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Service%20and%20Repair/Transmission%20Filler%20Tube%20Removal%20and%20Installation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-3w7z-7a020-aa.html",
+      "found": "page of 3W7Z-7A020-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "gear_dipstick.png and _gear_right.jpg: handle, tube and bracket along the case",
+    "against": [
+     {
+      "mm": 368.3,
+      "px": 380,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=4502505",
+      "says": "DORMAN 265813 gearbox pan, Length: 14.5 IN"
+     }
+    ],
+    "one_only": "the pan is the only thing on the gearbox photos with a printed size of its own"
+   }
+  },
+  {
+   "part": "drive shaft",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "tube",
+    "balance*"
+   ],
+   "joins": "aluminium tube with a weight at each end",
+   "seen_in": "5W7Z-4602-A, shop photo of the part alone",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+    "shows": "5W7Z-4602-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/driveshaft.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/driveshaft.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "tube"
+      ],
+      "mm": [
+       1302,
+       100
+      ],
+      "tol": 0.05
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w7z4602a_1.png",
+     "@PHOTOS@/single/shop_5w7z4602a_2.png"
+    ],
+    "pose_pieces": [
+     "slip",
+     "tube",
+     "fork*",
+     "joint*",
+     "cross*",
+     "flange*",
+     "!flangebolt*"
+    ]
+   },
+   "does": "carries the power from the gearbox to the rear axle",
+   "held_by": [
+    "shaft joints"
+   ],
+   "number": "5W7Z-4602-A",
+   "paint": {
+    "hidden": "its shop photo shows a replacement painted black; the tube on the police cars is bare aluminium, see the drive shaft gallery PICT9464"
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shaft_rear_end.png",
+     "source": "https://www.idmsvcs.com/2vmod/driveshaft/pictures/index.html",
+     "shows": "rear end of the shaft tube with its two arms and the welded seam (PICT9537)"
+    }
+   ],
+   "made": "tube",
+   "sizes": [
+    {
+     "on": [
+      "slip",
+      "tube",
+      "fork*",
+      "forkhub*",
+      "cross*",
+      "flange"
+     ],
+     "span": "y",
+     "mm": 1647.7,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=11724797",
+     "says": "DORMAN 976634, Compressed Length: 64.87 IN",
+     "tol": 0.02,
+     "other": "the replacement is a steel tube of 3.5 in; the original aluminium tube is thicker and is taken from the photos"
+    }
+   ]
+  },
+  {
+   "part": "slip joint",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "slip",
+    "slipin",
+    "forkhub0*",
+    "fork00*",
+    "fork01*"
+   ],
+   "joins": "splined sleeve slides into the rear housing",
+   "seen_in": "5W7Z-4602-A, shop photo of the part alone",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+    "shows": "5W7Z-4602-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/driveshaft_yoke.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "the shaft tube goes on"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/driveshaft_yoke.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "slip"
+      ],
+      "mm": [
+       null,
+       60
+      ],
+      "tol": 0.1
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w7z4602a_3.png"
+    ],
+    "pose_skip": "its photo shows it welded to the tube; the whole shaft is laid over its photos under \"drive shaft\""
+   },
+   "does": "lets the shaft get longer and shorter as the axle moves",
+   "held_by": [
+    "rear housing"
+   ],
+   "paint": [
+    {
+     "on": [
+      "slip"
+     ],
+     "px": [
+      30,
+      111,
+      60,
+      115
+     ],
+     "what": "ground steel sleeve, read off its own photo",
+     "light": "polished sleeve in a white studio, a white wall and a dark one lie side by side on it",
+     "shine": "bright metal"
+    },
+    {
+     "on": [
+      "fork*"
+     ],
+     "px": [
+      128,
+      85,
+      136,
+      100
+     ],
+     "what": "dark grey forging, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_5w7z4602a_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-shaft-asy-drive_5w7z-4602-a.html",
+     "shows": "5W7Z-4602-A"
+    }
+   ],
+   "made": {
+    "slip": "turned",
+    "*": "forged"
+   },
+   "curves": [
+    {
+     "on": "slip",
+     "mm": 25.0,
+     "seen": "smooth barrel"
+    },
+    {
+     "on": "fork0*",
+     "mm": 22.0,
+     "seen": "eye of the fork"
+    },
+    {
+     "on": "forkhub*",
+     "mm": 40.0,
+     "seen": "round shoulder behind the fork"
+    }
+   ],
+   "no_size": {
+    "number": "5W7Z-4602-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Automatic%20Transmission/Transaxle/Description%20and%20Operation/Main%20Components%20and%20Functions/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Drive/Propeller%20Shafts%2C%20Bearings%20and%20Joints/Description%20and%20Operation/Driveshaft/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-shaft-asy-drive_5w7z-4602-a.html",
+      "found": "page of 5W7Z-4602-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_5w7z4602a_3.png: barrel 190 px long and yoke beside the joint",
+    "against": [
+     {
+      "mm": 30.18,
+      "px": 30,
+      "source": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Transmission%20and%20Drivetrain/Drive/Propeller%20Shafts%2C%20Bearings%20and%20Joints/Description%20and%20Operation/Universal%20Joints/",
+      "says": "30.18 mm (1-3/16-inch) bearing cups"
+     }
+    ],
+    "one_only": "the bearing cups are the only thing on this end with a printed size"
+   }
+  },
+  {
+   "part": "shaft joints",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "cross*",
+    "jointseal*",
+    "fork1*",
+    "forkhub1*"
+   ],
+   "joins": "cross in two forks at either end",
+   "seen_in": "cross of a drive shaft joint, shop photo of the part alone",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+    "shows": "cross of a drive shaft joint, shop photo of the part alone",
+    "file": "@PHOTOS@/single/joint_cross.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/joint_cross.png",
+    "box": [
+     0,
+     0,
+     200,
+     200
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "side": [
+     "cross11",
+     "cross10",
+     "crosshub1"
+    ],
+    "without": {
+     "slip": "no sleeve in the photo of the loose cross",
+     "balance*": "no shaft in the photo",
+     "case*": "no gearbox in the photo",
+     "tail*": "no gearbox in the photo",
+     "bell*": "no gearbox in the photo",
+     "gpan*": "no gearbox in the photo",
+     "flange*": "photo of the loose cross, no flange in front of it",
+     "fork*": "photo of the loose cross without its forks",
+     "jointcap*": "photo of the loose cross without caps",
+     "tube": "no shaft in the photo",
+     "jointseal*": "photo of the loose cross without its seals"
+    },
+    "size": [
+     {
+      "on": [
+       "crosshub1"
+      ],
+      "of": [
+       "cross11"
+      ],
+      "high": 0.48,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_f2az4635c_1.png",
+     "@PHOTOS@/single/shop_f2az4635c_3.png",
+     "@PHOTOS@/single/shop_f2az4635c_4.png",
+     "@PHOTOS@/single/shop_f5tz4635a_1.png"
+    ],
+    "pose_pieces": [
+     "cross00",
+     "cross01",
+     "crosshub0",
+     "jointseal0*",
+     "jointcap00*",
+     "jointcap01*"
+    ]
+   },
+   "does": "let the shaft bend as the axle moves up and down",
+   "held_by": [
+    "slip joint"
+   ],
+   "number": "3W1Z-4635-AA",
+   "paint": [
+    {
+     "on": [
+      "crosshub*",
+      "cross0*",
+      "cross1*"
+     ],
+     "px": [
+      85,
+      95,
+      115,
+      115
+     ],
+     "what": "forged steel, warm grey, read off its own photo",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w1z4635aa_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-kit-universal-joint-repair_3w1z-4635-aa.html",
+     "shows": "3W1Z-4635-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w1z4635aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-kit-universal-joint-repair_3w1z-4635-aa.html",
+     "shows": "3W1Z-4635-AA"
+    }
+   ],
+   "made": "forged",
+   "curves": [
+    {
+     "on": "cross*",
+     "mm": 7.7,
+     "seen": "pin of the cross"
+    },
+    {
+     "on": "crosshub*",
+     "mm": 15.0,
+     "seen": "round middle"
+    },
+    {
+     "on": "fork*",
+     "mm": 21.0,
+     "seen": "eye of a fork"
+    }
+   ],
+   "sizes": [
+    {
+     "on": [
+      "jointcap00-1",
+      "jointcap001"
+     ],
+     "span": "x",
+     "mm": 92.1,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=7587956",
+     "says": "DANA 15178X, Length A (IN): 3.625 IN"
+    }
+   ]
+  },
+  {
+   "part": "bearing caps of the joints",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "jointcap*"
+   ],
+   "joins": "four caps pressed into the ears of the forks, held by clips",
+   "seen_in": "cross, four bearing caps and their clips, shop photo",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+    "shows": "cross, four bearing caps and their clips, shop photo",
+    "file": "@PHOTOS@/single/joint_caps.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/joint_caps.png",
+    "box": [
+     0,
+     0,
+     260,
+     170
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "jointcap001"
+      ],
+      "mm": [
+       31,
+       31
+      ],
+      "tol": 0.15
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_f2az4635c_1.png",
+     "@PHOTOS@/single/shop_f2az4635c_3.png",
+     "@PHOTOS@/single/shop_f2az4635c_4.png"
+    ],
+    "pose_pieces": [
+     "cross00",
+     "cross01",
+     "crosshub0",
+     "jointseal0*",
+     "jointcap00*",
+     "jointcap01*"
+    ]
+   },
+   "does": "hold the needles on which the crosses turn",
+   "held_by": [
+    "shaft joints"
+   ],
+   "number": "none: come with the joint kit 3W1Z-4635-AA",
+   "paint": [
+    {
+     "on": [
+      "jointcap*"
+     ],
+     "px": [
+      140,
+      100,
+      155,
+      112
+     ],
+     "what": "ground steel cup, read off its own photo",
+     "shine": "bright metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_f2az4635c_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-kit-universal-joint-repair_f2az-4635-c.html",
+     "shows": "F2AZ-4635-C"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "jointcap001",
+     "span": "round",
+     "mm": 30.2,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=7587956",
+     "says": "DANA 15178X, Bearing Cap Diameter A (mm): 30.175 mm"
+    }
+   ]
+  },
+  {
+   "part": "shaft flange",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "flange*"
+   ],
+   "joins": "four twelve-point bolts to the axle flange",
+   "seen_in": "round flange of the drive shaft joint on the axle, with its bolts (PICT9537)",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/driveshaft/pictures/index.html",
+    "shows": "round flange of the drive shaft joint on the axle, with its bolts (PICT9537)",
+    "file": "@PHOTOS@/single/shaft_flange.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "the axle and the wheels of the hoist go on, the flange is whole"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shaft_flange.png",
+    "box": [
+     0,
+     0,
+     640,
+     430
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "flange"
+      ],
+      "mm": [
+       97,
+       97
+      ],
+      "tol": 0.05
+     }
+    ]
+   },
+   "does": "bolts the shaft to the rear axle",
+   "held_by": [
+    "shaft joints"
+   ],
+   "number": "none: part of the drive shaft 5W7Z-4602-A",
+   "paint": [
+    {
+     "on": [
+      "flange"
+     ],
+     "px": [
+      230,
+      160,
+      290,
+      200
+     ],
+     "what": "forging with a red-brown crust, read off its own photo",
+     "shine": "dull metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_5w7z4602a_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-shaft-asy-drive_5w7z-4602-a.html",
+     "shows": "5W7Z-4602-A"
+    },
+    {
+     "file": "@PHOTOS@/single/shaft_rear_end.png",
+     "source": "https://www.idmsvcs.com/2vmod/driveshaft/pictures/index.html",
+     "shows": "rear end of the shaft tube with its two arms and the welded seam (PICT9537)"
+    }
+   ],
+   "made": "forged",
+   "curves": [
+    {
+     "on": "flange",
+     "mm": 63.9,
+     "seen": "round flange"
+    },
+    {
+     "on": "flangehub",
+     "mm": 27.7,
+     "seen": "round middle"
+    },
+    {
+     "on": "flange",
+     "mm": 9.6,
+     "seen": "dished step"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "flange",
+     "span": "y",
+     "mm": 13.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=2721760",
+     "says": "DORMAN 697507, Flange Thickness: 0.531 IN"
+    }
+   ]
+  },
+  {
+   "part": "fluid pan gasket",
+   "number": "F2VY-7A191-A",
+   "drawing": "parts list, page 7",
+   "left_out": "squeezed between pan and case, nothing to see"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+[
+ {
+  "part": "engine block",
+  "on": [
+   "block"
+  ],
+  "gain": [
+   1.552,
+   1.447,
+   1.355
+  ]
+ },
+ {
+  "part": "cam covers",
+  "on": [
+   "cover0",
+   "cover1"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "oil filler neck and cap",
+  "on": [
+   "oilcap"
+  ],
+  "gain": [
+   0.648,
+   0.648,
+   0.648
+  ]
+ },
+ {
+  "part": "crankcase breather",
+  "on": [
+   "breatherarm"
+  ],
+  "gain": [
+   0.855,
+   0.855,
+   0.855
+  ]
+ },
+ {
+  "part": "ignition coils",
+  "on": [
+   "coiltop01"
+  ],
+  "gain": [
+   1.059,
+   1.138,
+   1.348
+  ]
+ },
+ {
+  "part": "ignition coils",
+  "on": [
+   "coil01"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "crankshaft position sensor",
+  "on": [
+   "cranksensor"
+  ],
+  "gain": [
+   0.631,
+   0.631,
+   0.631
+  ]
+ },
+ {
+  "part": "camshaft position sensor",
+  "on": [
+   "camsensor"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "oil pan",
+  "on": [
+   "pan"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "oil drain plug",
+  "on": [
+   "drainplug"
+  ],
+  "gain": [
+   1.473,
+   1.473,
+   1.473
+  ]
+ },
+ {
+  "part": "dipstick with its tube",
+  "on": [
+   "diphandle"
+  ],
+  "gain": [
+   1.408,
+   1.408,
+   1.792
+  ]
+ },
+ {
+  "part": "exhaust manifolds",
+  "on": [
+   "manifold0",
+   "manifold1"
+  ],
+  "gain": [
+   0.985,
+   0.985,
+   0.985
+  ]
+ },
+ {
+  "part": "engine mounts",
+  "on": [
+   "mountarm0",
+   "mountarm1"
+  ],
+  "gain": [
+   1.298,
+   1.364,
+   1.456
+  ]
+ },
+ {
+  "part": "oil filter with its adapter",
+  "on": [
+   "oilfilter"
+  ],
+  "gain": [
+   1.294,
+   1.294,
+   1.294
+  ]
+ },
+ {
+  "part": "starter motor",
+  "on": [
+   "starterflange",
+   "starterhouse"
+  ],
+  "gain": [
+   0.707,
+   0.775,
+   0.801
+  ]
+ },
+ {
+  "part": "starter motor",
+  "on": [
+   "startwire"
+  ],
+  "gain": [
+   0.759,
+   0.759,
+   0.759
+  ]
+ },
+ {
+  "part": "starter solenoid",
+  "on": [
+   "solboot"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ }
+]

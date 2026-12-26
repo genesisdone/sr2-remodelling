@@ -1,0 +1,245 @@
+[
+ {
+  "id": "flexplate-bolt",
+  "pieces": [
+   "flexbolt#"
+  ],
+  "type": "bolt M10, class from 80 Nm",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 6,
+  "where": "flexplate to crankshaft",
+  "photos": [
+   "five-o-photos/parts/flexplate.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "mount-stud",
+  "pieces": [
+   "mountstud#"
+  ],
+  "type": "stud M12",
+  "head": "round threaded end with collar",
+  "drive": "none",
+  "finish": "zinc, thread worn",
+  "size_mm": [
+   26,
+   26,
+   20
+  ],
+  "count": 2,
+  "where": "pointing down through the frame, middle of each mount",
+  "photos": [
+   "five-o-photos/parts/enginemount.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "pan-bolt",
+  "pieces": [
+   "panbolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 16,
+  "where": "rim of the oil pan",
+  "photos": [
+   "five-o-photos/parts/oilpan.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.allfordmustangs.com/threads/how-to-do-timing-on-4-6-2v-99-04-mustang-gt-made-simple.304559/"
+  ]
+ },
+ {
+  "id": "drain-plug",
+  "pieces": [
+   "drainplug"
+  ],
+  "type": "oil drain plug M14 x 1.5",
+  "head": "hex flange",
+  "drive": "hex 16 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   16,
+   16,
+   9
+  ],
+  "count": 1,
+  "where": "side of the sump",
+  "photos": [
+   "five-o-photos/parts/oilpan.jpg"
+  ],
+  "known": "photo",
+  "source": [],
+  "washer_mm": 23.0
+ },
+ {
+  "id": "starter-bolt",
+  "pieces": [
+   "starterbolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 3,
+  "where": "starter nose",
+  "photos": [
+   "five-o-photos/parts/starter.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.f150online.com/forums/transmissions/429035-4r70w-removal-installation-advice-tips-tricks.html"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "crank-pulley-bolt",
+  "pieces": [
+   "crankpulley_n"
+  ],
+  "type": "bolt M12 with thick washer",
+  "head": "hex",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   9
+  ],
+  "count": 1,
+  "where": "middle of the crank pulley",
+  "photos": [
+   "five-o-photos/parts/crankpulley.jpg"
+  ],
+  "known": "photo",
+  "source": [],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "mount-bolt",
+  "pieces": [
+   "mountfootbolt#"
+  ],
+  "type": "flange bolt M10",
+  "head": "hex flange",
+  "drive": "hex 15 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   15,
+   15,
+   9
+  ],
+  "count": 6,
+  "where": "engine mounts to the block, three each, on sloping seats",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 21.6
+ },
+ {
+  "id": "block-side-bolt",
+  "pieces": [
+   "sidebolt#"
+  ],
+  "type": "side bolt M8 of the main bearing caps",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 9,
+  "where": "low on both sides of the block, screwed sideways into the bearing caps",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "starter-long-screw",
+  "pieces": [
+   "starterlong#"
+  ],
+  "type": "long screw M5 through the motor",
+  "head": "hex",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   5
+  ],
+  "count": 4,
+  "where": "end cap of the starter",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/starter/disassembled/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/starter/disassembled/index.html"
+  ]
+ },
+ {
+  "id": "seal-carrier-bolt",
+  "pieces": [
+   "sealbolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   8,
+   8,
+   6
+  ],
+  "count": 6,
+  "where": "rear seal carrier to the block",
+  "photos": [
+   "web: https://www.powertrainproducts.net/product/1996-2002-cng/"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ }
+]

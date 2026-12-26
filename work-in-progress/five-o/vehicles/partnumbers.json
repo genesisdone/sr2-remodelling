@@ -1,0 +1,149 @@
+{
+ "V8Engine": {
+  "cam covers": "2C2Z-6582-EA right, 2C2Z-6582-CB left",
+  "oil filler neck and cap": "1F1Z-6766-AA",
+  "timing cover": "2W7Z-6019-AB",
+  "dipstick with its tube": "3W7Z-6750-EA, tube 3W7Z-6754-EA",
+  "exhaust manifolds": "4W7Z-9430-AA right, 4W7Z-9431-AA left"
+ },
+ "V8Intake": {
+  "coolant temperature sensor": "E1AZ-12A648-A",
+  "thermostat housing and neck": "1W7Z-8592-AB",
+  "exhaust gas return valve": "5W7Z-9D475-AA",
+  "fuel rails": "5W7Z-9F792-AC",
+  "fuel injectors": "5W7Z-9F593-AA",
+  "exhaust return pipe": "3W7Z-9D477-BA"
+ },
+ "V8Drive": {
+  "drive belt": "3W7Z-8620-AA",
+  "belt tensioner": "2W7Z-6B209-AA",
+  "tensioner pulley": "none: comes with the tensioner 2W7Z-6B209-AA",
+  "idler pulley": "YW7Z-8678-AA",
+  "water pump": "5W7Z-8501-AA",
+  "water pump pulley": "3W7Z-8509-AA",
+  "alternator": "4W7Z-10346-AD (200 A)",
+  "alternator pulley": "none: comes with the alternator 4W7Z-10346-AD",
+  "alternator bracket with heat shield": "1W7Z-10153-DA (police)",
+  "power steering pump": "5W1Z-3A674-AA",
+  "air conditioning compressor": "1L2Z-19703-DA",
+  "compressor clutch": "6C2Z-19D786-A, pulley 5C2Z-19D784-A, coil 1L2Z-19D798-AA"
+ },
+ "AutoGearbox": {
+  "torque converter": "none: not on this list, sold with the gearbox",
+  "fluid pan": "F6AZ-7A194-A",
+  "rear housing": "none: not on this list, sold with the gearbox",
+  "gearbox mount": "3W1Z-6068-BA",
+  "drive shaft": "5W7Z-4602-A",
+  "shaft joints": "3W1Z-4635-AA",
+  "bearing caps of the joints": "none: come with the joint kit 3W1Z-4635-AA",
+  "shaft flange": "none: part of the drive shaft 5W7Z-4602-A"
+ },
+ "FiveODoors": {
+  "door shell with window frame": "5W7Z-5420124-BA right, 5W7Z-5420125-BA left",
+  "side moulding": "5W7Z-5420878-BPTM (2-1/2 in wide)",
+  "outer belt moulding": "6W7Z-5421452-AA, 6W7Z-5421453-AA",
+  "inner belt weatherstrip": "3W7Z-5421456-AA, 6W7Z-5421457-A",
+  "upper door moulding": "6W7Z-5420550-AA, 6W7Z-5420551-AA",
+  "door window glass and run": "F5AZ-5421410-A, glass DD08626GTN, run F8AZ-5421596-AA",
+  "weatherstrip on the door": "XW7Z-5420530-AA, XW7Z-5420531-AA",
+  "trim panel": "4W7Z-5423942-DAB (police, charcoal)",
+  "trim panel push pins": "none: not on the list, come with the trim panel",
+  "lock knob and grommet": "rod YW7Z-5421850-AA, grommet F2UZ-1521999-A",
+  "inside handle with bezel": "3W7Z-5421818-AAC, bezel 3W7Z-5422634-AAC",
+  "outside handle": "6W7Z-5422404-A, 6W7Z-5422405-A",
+  "door hinges, upper and lower": "6W1Z-5422800-A upper, 6W7Z-5422810-A lower",
+  "harness boot": "none: door harness, on the list without a number",
+  "door latch": "6W7Z-5421812-A, 6W7Z-5421813-A",
+  "mirror assembly": "6W7Z-17682-BA, 6W7Z-17683-BA, cover YW7Z-17D742-AAA (police)",
+  "armrest": "none: part of the trim panel 4W7Z-5423942-DAB",
+  "window switch, lock switch and their plate": "5L1Z-14529-AA, lock 4W7Z-14028-AAA, plate 3W7Z-14524-BAE",
+  "mirror switch": "F5TZ-17B676-A",
+  "speaker grille": "none: part of the trim panel, speaker 3W7Z-18808-AA behind it",
+  "map pocket": "none: part of the trim panel 4W7Z-5423942-DAB",
+  "luggage lid switch": "XW7Z-54432A38-AA",
+  "courtesy lamp": "XW7Z-13776-AA, XW7Z-13776-BA",
+  "front lock cylinder": "F8AZ-5421990-AA, F8AZ-5421991-AA",
+  "upper door trim": "1W7Z-5420890-AAA, F7AZ-5420891-AAA"
+ },
+ "FiveODoorsRear": {
+  "door shell with window frame": "3W7Z-5424630-AA, 3W7Z-5424631-AA",
+  "side moulding": "5W7Z-5425556-BPTM (2-1/2 in wide)",
+  "outer belt moulding": "6W7Z-5425596-BA, F6MZ-5425597-AAA",
+  "inner belt weatherstrip": "6W7Z-5425860-A, 6W7Z-5425861-A",
+  "upper door moulding": "6W7Z-54255A60-BA, 6W7Z-54255A61-BA",
+  "door window glass and run": "F5MY-5425712-A, glass DD08636GTN",
+  "weatherstrip on the door": "XW7Z-5425324-AA, XW7Z-5425325-AA",
+  "trim panel": "4W7Z-5427406-FAB (police, charcoal)",
+  "trim panel push pins": "none: not on the list, come with the trim panel",
+  "lock knob and grommet": "E3FZ-7421850-A",
+  "inside handle with bezel": "3W7Z-5421818-AAC, bezel 3W7Z-5422634-AAC",
+  "outside handle": "6W7Z-5426604-AB, 6W7Z-5426605-AB (police)",
+  "door hinges, upper and lower": "6W7Z-5426800-A upper, 6W7Z-5426802-A lower",
+  "harness boot": "none: door harness, on the list without a number",
+  "door latch": "6W7Z-5426412-A, 6W7Z-5426413-B",
+  "upper door trim": "F2MY-5425560-D",
+  "division bar and small rear pane": "F4MY-5426870-A, glass DV08638GTN",
+  "blanked hole of the rear window control": "none: part of the police trim panel 4W7Z-5427406-FAB",
+  "window bars": "none: added by the police outfitter, not a Ford part",
+  "kick plate": "none: added by the police outfitter, not a Ford part",
+  "ashtray plate": "none: serviced with the trim panel 4W7Z-5427406-FAB",
+  "armrest": "none: part of the trim panel 4W7Z-5427406-FAB"
+ },
+ "left_out": {
+  "V8Engine": [
+   {
+    "part": "engine cover",
+    "number": "4W1Z-9E766-AA, fasteners N808455-S100",
+    "drawing": "parts list, page 7",
+    "left_out": "not fitted on the police car we follow: w2_15 and w2_16 look straight down on the bare intake"
+   },
+   {
+    "part": "manifold heat shield",
+    "number": "3W7Z-9Y427-AA",
+    "drawing": "parts list, page 8",
+    "left_out": "stands on the passenger side of the engine bay, built with the engine bay model"
+   },
+   {
+    "part": "oil pump, chains, gaskets and seals",
+    "number": "5L3Z-6600-AA, 2C2Z-6584-AA, 3L3Z-6710-AA",
+    "drawing": "parts list, page 7",
+    "left_out": "inside the closed engine or squeezed between two parts, nothing to see"
+   }
+  ],
+  "V8Intake": [
+   {
+    "part": "exhaust oxygen sensors",
+    "number": "5C5Z-9F472-BA",
+    "drawing": "parts list, page 8",
+    "left_out": "screwed into the exhaust pipes, built with the exhaust of the frame model"
+   }
+  ],
+  "V8Drive": [
+   {
+    "part": "water pump gasket",
+    "number": "F1VY-8507-A",
+    "drawing": "parts list, page 2",
+    "left_out": "squeezed behind the pump, nothing to see"
+   }
+  ],
+  "AutoGearbox": [
+   {
+    "part": "fluid pan gasket",
+    "number": "F2VY-7A191-A",
+    "drawing": "parts list, page 7",
+    "left_out": "squeezed between pan and case, nothing to see"
+   }
+  ]
+ },
+ "V8Block": {
+  "oil pan": "3W7Z-6675-BC",
+  "oil drain plug": "none: not on the list, comes with the pan 3W7Z-6675-BC",
+  "engine mounts": "3W1Z-6038-BB right, 3W1Z-6038-BA left",
+  "crankshaft damper": "1W7Z-6312-AA, bolt F5RZ-6A340-B",
+  "flexplate": "4W7Z-6375-AA",
+  "oil filter with its adapter": "adapter F8AZ-6881-AA (with oil cooler), filter FL-820-S",
+  "starter motor": "5W1Z-11002-A",
+  "engine block": "none: the list names no bare block, only complete engines; casting mark on it XW7E-6015-AA",
+  "rear seal carrier": "none: not drawn on the list; casting mark on it F5AE-6K318-AA (longblock_rear.png)"
+ }
+}

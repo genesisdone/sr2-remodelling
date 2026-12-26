@@ -1,0 +1,1886 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts diagrams, engine, mounts, cooling and air conditioning",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 2, 3 and 7-9 of the file",
+   "shows": "water pump pulley, belt, compressor, hoses"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, engine and mounts",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 7-9 of the file",
+   "shows": "engine and transmission mounts, exhaust, alternator, starter with their bolts"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Cam cover replacement, picture by picture",
+   "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+   "page": "pictures PICT8537-PICT8845",
+   "shows": "cover, gasket, eleven bolts with their grommets, order of taking apart"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Engine mounts and bare engine",
+   "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+   "page": "PICT5196-PICT7098",
+   "shows": "mount from every side, where it bolts to the block, both engine sides"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Water pump and belt drive",
+   "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "page": "all pictures and the belt drawing",
+   "shows": "pump, its bolts, tensioner, idler, belt run"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Intake manifold replacement",
+   "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "page": "all pictures",
+   "shows": "runners, crossover, throttle body, coils, injectors, rail"
+  },
+  {
+   "kind": "service manual",
+   "title": "Tightening figures",
+   "source": "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "page": "engine",
+   "shows": "torque of every engine bolt, from which the bolt sizes follow"
+  }
+ ],
+ "parts": [
+  {
+   "part": "engine block",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "block",
+    "plug*",
+    "sidebolt*",
+    "rearplug*"
+   ],
+   "joins": "one iron casting: V of four and four cylinders, open crankcase below with a flange for the pan, bell flange behind; core plugs pressed in, bolts of the bearing caps in from the sides",
+   "seen_in": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt",
+   "own_photo": {
+    "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+    "shows": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt",
+    "file": "@PHOTOS@/single/block_left.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "the starter side is free, only the oil filter flange and the front cover edge touch it",
+     "marks": "none",
+     "edge": "the front cover and the head above are cut, not the block"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/block_left.png",
+    "box": [
+     0,
+     0,
+     920,
+     360
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "side": [
+     "block",
+     "plug0",
+     "plug1",
+     "plug2"
+    ],
+    "without": {
+     "mount*": "bare block in the photo",
+     "start*": "bare block in the photo",
+     "sol*": "bare block in the photo",
+     "pan*": "bare block in the photo",
+     "oil*": "bare block in the photo",
+     "filter*": "bare block in the photo",
+     "cooler*": "bare block in the photo",
+     "crankpulley*": "bare block in the photo",
+     "flex*": "bare block in the photo",
+     "drain*": "bare block in the photo"
+    },
+    "level": [
+     {
+      "a": "sidebolt*",
+      "b": "block",
+      "mm": 6,
+      "tol": 7,
+      "seen": "bolt heads stand on their turned seats low on the side"
+     },
+     {
+      "a": "plug*",
+      "b": "block",
+      "mm": -14,
+      "tol": 14,
+      "seen": "thin cups pressed in behind the raised ring, behind the highest castings of the side"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "plug0"
+      ],
+      "mm": [
+       38.3,
+       null
+      ],
+      "tol": 0.06
+     },
+     {
+      "on": [
+       "plug1"
+      ],
+      "mm": [
+       38.3,
+       null
+      ],
+      "tol": 0.06
+     },
+     {
+      "on": [
+       "sidebolt0"
+      ],
+      "of": [
+       "plug0"
+      ],
+      "wide": 0.42,
+      "tol": 0.25
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/block_left.png",
+     "@PHOTOS@/single/block_right.png",
+     "@PHOTOS@/single/longblock_rear.png"
+    ],
+    "pose_pieces": [
+     "block",
+     "plug*",
+     "sidebolt*",
+     "sealplate",
+     "sealbolt*",
+     "rearseal",
+     "crankend",
+     "rearplug*"
+    ]
+   },
+   "close_up": "block_left.png, https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+   "features": [
+    {
+     "what": "round cylinder walls show as bulges between upright columns",
+     "on": "block"
+    },
+    {
+     "what": "raised ring round every pressed-in core plug",
+     "on": "plug*"
+    },
+    {
+     "what": "five bolts with flange heads low on each side, each on its own turned seat",
+     "on": "sidebolt*"
+    },
+    {
+     "what": "row of lugs for the pan bolts along the lower edge",
+     "on": "block"
+    },
+    {
+     "what": "open cast hollows with ribs beside the bell flange",
+     "on": "block"
+    },
+    {
+     "what": "two more pressed plugs in the ends of the water jacket at the back",
+     "on": "rearplug*"
+    }
+   ],
+   "does": "holds cylinders, pistons and crankshaft, everything else is bolted to it",
+   "held_by": [
+    "world"
+   ],
+   "number": "none: the list names no bare block, only complete engines; casting mark on it XW7E-6015-AA",
+   "paint": [
+    {
+     "on": [
+      "block"
+     ],
+     "px": [
+      406,
+      202,
+      428,
+      216
+     ],
+     "what": "iron casting brown with rust, read off its own photo",
+     "shine": "dull metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/block_right.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-3.jpg",
+     "shows": "passenger side of the bare iron block: three core plugs, side bolts, bosses, starter side, skirt"
+    },
+    {
+     "file": "@PHOTOS@/single/longblock_rear.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+     "shows": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends"
+    },
+    {
+     "file": "@PHOTOS@/single/longblock_front.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-5.jpg",
+     "shows": "front of the engine: timing cover with all its studs, water pump hole, block top"
+    },
+    {
+     "file": "@PHOTOS@/single/longblock_under.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002.jpg",
+     "shows": "underside: oil pan with its beads and bolts, block skirts and mount pads from below"
+    }
+   ],
+   "made": {
+    "block": "cast",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "block",
+     "mm": 21.1,
+     "seen": "raised ring round a core plug"
+    },
+    {
+     "on": "block",
+     "mm": 52.5,
+     "seen": "cylinder wall bulging out between the columns"
+    },
+    {
+     "on": "block",
+     "mm": 10.2,
+     "seen": "turned seat of the side bolts"
+    }
+   ],
+   "no_size": {
+    "number": "none: cast or fitted on the engine, Ford sells it only with the whole engine",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "ford_engine_dimensions.pdf, page 2",
+      "found": "the 4.6L row gives bore, stroke, bore spacing and deck height"
+     }
+    ],
+    "measured": "bare left side engineblock_left.png: length, sealing discs and mount bosses",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  {
+   "part": "rear seal carrier",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "sealplate",
+    "sealbolt*",
+    "rearseal",
+    "crankend"
+   ],
+   "joins": "cast aluminium plate over the end of the crankshaft, held by six small bolts, pressed-in rubber seal in its middle, the flange of the crank inside it",
+   "seen_in": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends",
+   "own_photo": {
+    "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+    "shows": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends",
+    "file": "@PHOTOS@/single/longblock_rear.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "only the flange of the crankshaft in its middle",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/longblock_rear.png",
+    "box": [
+     0,
+     0,
+     1138,
+     966
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "sealbolt*",
+      "b": "sealplate",
+      "mm": 4,
+      "tol": 4,
+      "seen": "small heads on the ears of the plate"
+     },
+     {
+      "a": "rearseal",
+      "b": "sealplate",
+      "mm": 0,
+      "tol": 3,
+      "seen": "seal pressed in level with the plate"
+     },
+     {
+      "a": "crankend",
+      "b": "rearseal",
+      "mm": 6,
+      "tol": 8,
+      "seen": "end of the crankshaft comes out of the seal"
+     }
+    ],
+    "without": {
+     "flex*": "the drive plate is off in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "sealplate"
+      ],
+      "mm": [
+       221,
+       226
+      ],
+      "tol": 0.06
+     },
+     {
+      "on": [
+       "rearseal"
+      ],
+      "mm": [
+       108,
+       108
+      ],
+      "tol": 0.06
+     }
+    ]
+   },
+   "close_up": "longblock_rear.png, https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+   "features": [
+    {
+     "what": "plate with waisted sides, six bolt ears and two empty holes",
+     "on": "sealplate"
+    },
+    {
+     "what": "six small bolts with flange heads",
+     "on": "sealbolt*"
+    },
+    {
+     "what": "ring of the seal round the crank",
+     "on": "rearseal"
+    },
+    {
+     "what": "flat end of the crankshaft",
+     "on": "crankend"
+    }
+   ],
+   "does": "keeps the oil in where the crankshaft leaves the block",
+   "held_by": [
+    "engine block"
+   ],
+   "number": "none: not drawn on the list; casting mark on it F5AE-6K318-AA (longblock_rear.png)",
+   "paint": [
+    {
+     "on": [
+      "sealplate"
+     ],
+     "px": [
+      440,
+      485,
+      480,
+      505
+     ],
+     "what": "clean pale die-cast aluminium of the plate behind the crank",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/longblock_under.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002.jpg",
+     "shows": "underside: oil pan with its beads and bolts, block skirts and mount pads from below"
+    },
+    {
+     "file": "@PHOTOS@/single/block_left.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+     "shows": "driver side of the bare iron block, police 4.6 engine: oil filter pad, three core plugs, side bolts, bosses, skirt"
+    }
+   ],
+   "made": {
+    "sealplate": "cast",
+    "*": "turned"
+   },
+   "flat": {
+    "sealplate": "a flat aluminium plate with rounded outline, ribs and bolt eyes"
+   },
+   "curves": [
+    {
+     "on": "sealplate",
+     "mm": 56.2,
+     "seen": "opening for the crank seal"
+    },
+    {
+     "on": "sealplate",
+     "mm": 9.4,
+     "seen": "eye round a bolt"
+    },
+    {
+     "on": "sealplate",
+     "mm": 21.2,
+     "seen": "waist at the side"
+    }
+   ],
+   "sizes": [
+    {
+     "on": [
+      "rearseal"
+     ],
+     "span": "round",
+     "mm": 107.95,
+     "tol": 0.05,
+     "source": "https://www.cometic.com/products/C5189",
+     "says": "rear main seal, outside diameter 4.25 in, inside 3.63 in"
+    }
+   ]
+  },
+  {
+   "part": "oil pan",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "pan",
+    "panbolt*"
+   ],
+   "joins": "one deep-drawn steel pan, sixteen bolts through the eyes of its rim, deep sump at the back with a pocket for the drain plug",
+   "seen_in": "oil pan 3W7Z-6675-BC, picture 1",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-pan",
+    "shows": "oil pan 3W7Z-6675-BC, picture 2",
+    "file": "@PHOTOS@/single/oil_pan1.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/oil_pan0.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "without": {
+     "oilfilter": "bare pan in the photo",
+     "filter*": "bare pan in the photo"
+    },
+    "level": [
+     {
+      "a": "panbolt*",
+      "b": "pan",
+      "mm": -6,
+      "tol": 12,
+      "seen": "bolt heads under the rim, inside the widest edge"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "pan"
+      ],
+      "mm": [
+       540,
+       163
+      ],
+      "tol": 0.05
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w7z6675bc_1.png",
+     "@PHOTOS@/single/shop_3w7z6675bb_1.png",
+     "@PHOTOS@/single/shop_3w7z6675bb_2.png",
+     "@PHOTOS@/single/shop_3w7z6675bc_4.png",
+     "@PHOTOS@/single/oil_pan0.png"
+    ],
+    "pose_pieces": [
+     "pan",
+     "panflange",
+     "pantab*",
+     "panrib*"
+    ]
+   },
+   "close_up": "oil_pan0.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-pan",
+   "features": [
+    {
+     "what": "flat rim with an eye round every bolt",
+     "on": "pan"
+    },
+    {
+     "what": "walls leaning in with rounded corners",
+     "on": "pan"
+    },
+    {
+     "what": "steep step down to the deep sump",
+     "on": "pan"
+    },
+    {
+     "what": "sixteen small bolts",
+     "on": "panbolt*"
+    }
+   ],
+   "does": "holds the engine oil below the crankshaft",
+   "held_by": [
+    "engine block"
+   ],
+   "number": "3W7Z-6675-BC",
+   "paint": [
+    {
+     "on": [
+      "pan"
+     ],
+     "px": [
+      138,
+      95,
+      150,
+      103
+     ],
+     "what": "smooth gloss black paint on steel, where it mirrors nothing bright",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w7z6675bb_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pan-assy-engine-oil_3w7z-6675-bb.html",
+     "shows": "3W7Z-6675-BB"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w7z6675bb_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pan-assy-engine-oil_3w7z-6675-bb.html",
+     "shows": "3W7Z-6675-BB"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w7z6675bc_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pan-assy-engine-oil_3w7z-6675-bc.html",
+     "shows": "3W7Z-6675-BC"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w7z6675bc_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pan-assy-engine-oil_3w7z-6675-bc.html",
+     "shows": "3W7Z-6675-BC"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "pan",
+     "mm": 24.0,
+     "seen": "corner of the deep sump"
+    },
+    {
+     "on": "pan",
+     "mm": 9.6,
+     "seen": "eye round every bolt of the rim"
+    },
+    {
+     "on": "pan",
+     "mm": 6.2,
+     "seen": "bend from wall to rim"
+    }
+   ],
+   "no_size": {
+    "number": "3W7Z-6675-BC",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-pan-assy-engine-oil_3w7z-6675-bc.html",
+      "found": "page of 3W7Z-6675-BC: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "engineblock_left.png: 295 px long against the filter and the bore spacing, 522 mm slanted; Spectra FP47A prints 540 x 279 x 163 mm and is used, Dorman 264083 prints 27.36 in, longer than the whole block, and is not",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  {
+   "part": "oil drain plug",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "drain*"
+   ],
+   "joins": "screwed into the side of the sump with a sealing ring",
+   "seen_in": "oil drain plug F75Z-6730-BA, picture 1",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-drain-plug",
+    "shows": "oil drain plug F75Z-6730-BA, picture 1",
+    "file": "@PHOTOS@/single/oil_drain_plug0.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/oil_drain_plug0.png",
+    "box": [
+     0,
+     0,
+     238,
+     210
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "drainplug",
+      "b": "drainseal",
+      "mm": 1.5,
+      "tol": 1.5,
+      "seen": "collar presses on the ring"
+     },
+     {
+      "a": "drainplug_hex",
+      "b": "drainplug",
+      "mm": 8,
+      "tol": 2.5,
+      "seen": "hexagon stands on its collar"
+     },
+     {
+      "a": "drainseal",
+      "b": "pan",
+      "mm": 3,
+      "tol": 2,
+      "seen": "ring lies on the sump"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "drainplug_hex"
+      ],
+      "of": [
+       "drainplug"
+      ],
+      "wide": 0.8,
+      "high": 0.8,
+      "tol": 0.2
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/oil_drain_plug0.png"
+    ],
+    "pose_why": "the thread is screwed into the oil pan and not seen",
+    "pose_leave": {
+     "oil_drain_plug0": [
+      [
+       0,
+       0.3,
+       0.62,
+       1
+      ]
+     ]
+    }
+   },
+   "close_up": "oil_drain_plug0.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-drain-plug",
+   "features": [
+    {
+     "what": "hexagon head",
+     "on": "drainplug*"
+    },
+    {
+     "what": "collar behind the head",
+     "on": "drain*"
+    },
+    {
+     "what": "sealing ring under the collar",
+     "on": "drainseal"
+    }
+   ],
+   "does": "lets the old oil out",
+   "held_by": [
+    "oil pan"
+   ],
+   "number": "none: not on the list, comes with the pan 3W7Z-6675-BC",
+   "paint": [
+    {
+     "on": [
+      "drainplug"
+     ],
+     "px": [
+      88,
+      115,
+      96,
+      130
+     ],
+     "what": "phosphated black steel, matt, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "only_photo": {
+    "why": "the shops only show this small plug as a thumbnail; its hexagon and thread are published sizes",
+    "looked": [
+     "fordpartsgiant.com, page of F5AZ-6730-BA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for F5AZ-6730-BA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "drainplug_hex",
+     "span": "flats",
+     "mm": 16,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=3270462",
+     "says": "DORMAN 090053, Head Tool Size: 16 mm"
+    }
+   ]
+  },
+  {
+   "part": "engine mounts",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "mount*"
+   ],
+   "joins": "rubber block in a pressed steel shell, three bolts into sloping seats of the block, stud down through the frame",
+   "seen_in": "engine mount 3W1Z-6038-BA, picture 1",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6038-ba.html",
+    "shows": "3W1Z-6038-BA",
+    "file": "@PHOTOS@/single/shop_3w1z6038ba_4.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "its own lower bracket behind it",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/engine_mount0.png",
+    "box": [
+     0,
+     0,
+     238,
+     210
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "mountbody0"
+      ],
+      "mm": [
+       null,
+       76
+      ],
+      "tol": 0.45
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w1z6038ba_4.png",
+     "@PHOTOS@/single/shop_3w1z6038ba_1.png",
+     "@PHOTOS@/single/shop_3w1z6038ba_2.png",
+     "@PHOTOS@/single/shop_3w1z6038ba_3.png",
+     "@PHOTOS@/single/engine_mount0.png"
+    ],
+    "pose_pieces": [
+     "mountbody0",
+     "mountrubber0*",
+     "mountstud0"
+    ]
+   },
+   "close_up": "engine_mount0.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-engine-mount",
+   "features": [
+    {
+     "what": "pressed shell with rounded, folded edges",
+     "on": "mountbody*"
+    },
+    {
+     "what": "rubber block seen from below",
+     "on": "mountrubber*"
+    },
+    {
+     "what": "stud pointing down",
+     "on": "mountstud*"
+    },
+    {
+     "what": "three bolts into the block",
+     "on": "mountfootbolt*"
+    }
+   ],
+   "does": "carry the engine on the frame and swallow its shaking",
+   "held_by": [
+    "engine block"
+   ],
+   "number": "3W1Z-6038-BB right, 3W1Z-6038-BA left",
+   "paint": [
+    {
+     "on": [
+      "mountarm0",
+      "mountarm1"
+     ],
+     "px": [
+      83,
+      125,
+      100,
+      140
+     ],
+     "what": "grey-green paint on pressed steel, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w1z6038ba_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6038-ba.html",
+     "shows": "3W1Z-6038-BA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w1z6038ba_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6038-ba.html",
+     "shows": "3W1Z-6038-BA"
+    },
+    {
+     "file": "@PHOTOS@/single/engine_mount0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-engine-mount",
+     "shows": "engine mount 3W1Z-6038-BA, picture 1"
+    }
+   ],
+   "made": {
+    "mountbody*": "pressed",
+    "mountrubber*": "moulded"
+   },
+   "flat": {
+    "mountrubber*": "only the straight edge of the rubber shows in the gap between the two steel shells"
+   },
+   "curves": [
+    {
+     "on": "mountbody*",
+     "mm": 12.9,
+     "seen": "round end of the plate at a bolt"
+    },
+    {
+     "on": "mountbody*",
+     "mm": 3.7,
+     "seen": "folded edge of the shell"
+    },
+    {
+     "on": "mountbody*",
+     "mm": 6.5,
+     "seen": "upper corners of the shell"
+    }
+   ],
+   "no_size": {
+    "number": "3W1Z-6038-BA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-insulator-assy-engine-support_3w1z-6038-ba.html",
+      "found": "page of 3W1Z-6038-BA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_3w1z6038ba_4.png: box 190 px wide, plate, ears and stud",
+    "against": [
+     {
+      "mm": 12.0,
+      "px": 26,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1015567",
+      "says": "ANCHOR 3024, Stud Thread Size: M12-1.75"
+     }
+    ],
+    "one_only": "the stud is the only thing on it with a printed size that shows square to the camera"
+   }
+  },
+  {
+   "part": "crankshaft damper",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "crankpulley*"
+   ],
+   "joins": "pressed on the crankshaft, held by one large bolt",
+   "seen_in": "harmonic balancer 1W7Z-6312-AA, picture 3",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-harmonic-balancer",
+    "shows": "harmonic balancer 1W7Z-6312-AA, picture 3",
+    "file": "@PHOTOS@/single/harmonic_balancer2.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/harmonic_balancer2.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "crankpulley"
+      ],
+      "mm": [
+       179,
+       179
+      ],
+      "tol": 0.02
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_1w7z6312aa_2.png",
+     "@PHOTOS@/single/shop_1w7z6312aa_1.png",
+     "@PHOTOS@/single/shop_1w7z6312aa_3.png",
+     "@PHOTOS@/single/harmonic_balancer2.png"
+    ],
+    "pose_pieces": [
+     "crankpulley",
+     "crankpulley_core",
+     "crankpulley_hub",
+     "crankpulley_arm*"
+    ]
+   },
+   "does": "calms the twisting of the crankshaft and drives the belt",
+   "held_by": [
+    "world"
+   ],
+   "number": "1W7Z-6312-AA, bolt F5RZ-6A340-B",
+   "paint": [
+    {
+     "on": [
+      "crankpulley"
+     ],
+     "px": [
+      48,
+      90,
+      58,
+      120
+     ],
+     "what": "dull black coating on iron, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_1w7z6312aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pulley-crankshaft_1w7z-6312-aa.html",
+     "shows": "1W7Z-6312-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_1w7z6312aa_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pulley-crankshaft_1w7z-6312-aa.html",
+     "shows": "1W7Z-6312-AA"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "crankpulley",
+     "span": "round",
+     "mm": 179,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+     "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm; 7.048 IN"
+    },
+    {
+     "on": "crankpulley",
+     "span": "y",
+     "mm": 46.8,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+     "says": "DAYCO PB1516N, Ring Width: 1.843 IN; 46.79 mm"
+    }
+   ]
+  },
+  {
+   "part": "flexplate",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "flexplate",
+    "flexbolt*"
+   ],
+   "joins": "bolted to the crankshaft by six bolts, ring gear on its rim",
+   "seen_in": "flywheel 4W7Z-6375-AA, picture 1",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-flywheel",
+    "shows": "flywheel 4W7Z-6375-AA, picture 1",
+    "file": "@PHOTOS@/single/flywheel0.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/flywheel0.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "flexbolt*_hex"
+      ],
+      "of": [
+       "flexplate"
+      ],
+      "wide": 0.23,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_4w7z6375aa_1.png",
+     "@PHOTOS@/single/shop_4w7z6375aa_2.png",
+     "@PHOTOS@/single/flywheel0.png"
+    ],
+    "pose_pieces": [
+     "flexplate"
+    ]
+   },
+   "does": "joins crankshaft and torque converter, its teeth take the starter",
+   "held_by": [
+    "rear seal carrier"
+   ],
+   "number": "4W7Z-6375-AA",
+   "paint": [
+    {
+     "on": [
+      "flexplate"
+     ],
+     "px": [
+      63,
+      60,
+      83,
+      72
+     ],
+     "what": "brown-black pressed steel, read off its own photo",
+     "shine": "dull metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_4w7z6375aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-flywheel-asy_4w7z-6375-aa.html",
+     "shows": "4W7Z-6375-AA"
+    }
+   ],
+   "made": "pressed",
+   "flat": {
+    "flexplate": "a flat pressed steel disc, with one step round the middle and a toothed rim"
+   },
+   "curves": [
+    {
+     "on": "flexplate",
+     "mm": 181.0,
+     "seen": "round plate"
+    },
+    {
+     "on": "flexplate",
+     "mm": 63.9,
+     "seen": "pressed step round the middle"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "flexplate",
+     "span": "round",
+     "mm": 361.4,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=5899566",
+     "says": "PIONEER FRA560, Outside Diameter: 14.23 IN"
+    }
+   ]
+  },
+  {
+   "part": "oil filter with its adapter",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "oilfilter",
+    "filter*",
+    "cooler*"
+   ],
+   "joins": "adapter bolted to the side of the block with four bolts, 25 Nm; the filter screwed on it points outwards, water neck above it faces forward, two oil cooler hoses beside it",
+   "seen_in": "oil filter on its adapter, full-size picture PICT7098",
+   "own_photo": {
+    "source": "https://www.ford.com/product/engine-oil-filter-p4000101301",
+    "shows": "FL-820S oil filter, the car maker's own picture",
+    "file": "@PHOTOS@/single/ford_fl820s.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing, the adapter stands on block_left and in the police adapter drawing",
+     "marks": "the maker's print, which is the part's own"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_oilfilter.png",
+    "box": [
+     0,
+     0,
+     364,
+     476
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "oilfilter"
+      ],
+      "mm": [
+       93,
+       null
+      ],
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/ford_fl820s.png"
+    ],
+    "pose_pieces": [
+     "oilfilter"
+    ]
+   },
+   "does": "cleans the oil, the adapter leads it and the coolant into the block",
+   "held_by": [
+    "engine block"
+   ],
+   "number": "adapter F8AZ-6881-AA (with oil cooler), filter FL-820-S",
+   "paint": [
+    {
+     "on": [
+      "oilfilter"
+     ],
+     "px": [
+      60,
+      170,
+      127,
+      267
+     ],
+     "photo": "@PHOTOS@/single/full_oilfilter.png",
+     "what": "white enamel gone ivory with brown specks",
+     "white": true,
+     "shine": "half gloss"
+    }
+   ],
+   "only_photo": {
+    "why": "the filter itself has the sharp picture of its maker (ford_fl820s); the adapter is only seen on the engine, here in the largest picture found",
+    "looked": [
+     "fordpartsgiant.com, page of F1AZ-6731-BD and 2W7Z-6881-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for F1AZ-6731-BD and 2W7Z-6881-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/oil_filter1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-filter",
+     "shows": "oil filter F1AZ-6731-BD, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/full_oilfilter.png",
+     "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/PICT7098.jpg",
+     "shows": "oil filter on its adapter, full-size picture PICT7098"
+    }
+   ],
+   "made": {
+    "oilfilter*": "pressed",
+    "filterbase": "cast",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "oilfilter",
+     "mm": 46.7,
+     "seen": "round can of the filter"
+    },
+    {
+     "on": "oilfilter",
+     "mm": 8.0,
+     "seen": "soft edge of the can"
+    },
+    {
+     "on": "filterbase",
+     "mm": 20.5,
+     "seen": "round neck of the adapter (police adapter drawing)"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "oilfilter",
+     "span": "round",
+     "mm": 93.2,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+     "says": "PRO-TEC PXL51372, Outer Diameter Top: 3.668 IN"
+    },
+    {
+     "on": "oilfilter",
+     "span": "long",
+     "mm": 97.4,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+     "says": "PRO-TEC PXL51372, Height: 3.836 IN"
+    }
+   ]
+  },
+  {
+   "part": "oil pressure switch",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "oilsensor*"
+   ],
+   "joins": "screwed into the filter adapter, plug open at the end",
+   "seen_in": "6U5Z-9278-D",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+    "shows": "6U5Z-9278-D",
+    "file": "@PHOTOS@/single/shop_6u5z9278d_2.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_6u5z9278d_2.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     0.12,
+     -0.99,
+     0
+    ],
+    "side": [
+     "oilsensor*",
+     "filterbase",
+     "filterpipe",
+     "block"
+    ],
+    "level": [
+     {
+      "a": "oilsensorbody",
+      "b": "oilsensor",
+      "mm": 26,
+      "tol": 8,
+      "seen": "white body stands well out of the hexagon"
+     }
+    ],
+    "without": {
+     "mount*": "bare block in the photo, the engine mount is off"
+    },
+    "buttons": "none: a sensor screwed into its hole, nothing to press",
+    "pose_photos": [
+     "@PHOTOS@/single/shop_6u5z9278d_2.png",
+     "@PHOTOS@/single/shop_6u5z9278d_3.png",
+     "@PHOTOS@/single/shop_1u5z9278da_1.png"
+    ],
+    "pose_why": "the thread is screwed into the filter adapter and not seen",
+    "pose_leave": {
+     "shop_6u5z9278d_2": [
+      [
+       0,
+       0.2,
+       0.27,
+       1
+      ]
+     ],
+     "shop_6u5z9278d_3": [
+      [
+       0,
+       0.3,
+       0.3,
+       0.95
+      ]
+     ],
+     "shop_1u5z9278da_1": [
+      [
+       0,
+       0.72,
+       1,
+       1
+      ]
+     ]
+    }
+   },
+   "close_up": "shop_6u5z9278d_2.png, https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+   "features": [
+    {
+     "what": "plated hexagon",
+     "on": "oilsensor"
+    },
+    {
+     "what": "collar on the hexagon",
+     "on": "oilsensorring"
+    },
+    {
+     "what": "white plastic housing with an open mouth",
+     "on": "oilsensorbody"
+    },
+    {
+     "what": "raised rail with two grooves that finds the plug",
+     "on": "oilsensorbody"
+    }
+   ],
+   "does": "lights the oil lamp when the pressure is gone",
+   "held_by": [
+    "oil filter with its adapter"
+   ],
+   "paint": [
+    {
+     "on": [
+      "oilsensorbody"
+     ],
+     "px": [
+      150,
+      60,
+      200,
+      110
+     ],
+     "photo": "@PHOTOS@/single/shop_6u5z9278d_1.png",
+     "what": "clear yellowish nylon, a little see-through, off its own photo",
+     "tinted": true,
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_6u5z9278d_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+     "shows": "6U5Z-9278-D"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_6u5z9278d_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+     "shows": "6U5Z-9278-D"
+    }
+   ],
+   "made": {
+    "oilsensorbody": "moulded",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "oilsensor*",
+     "mm": 11.9,
+     "seen": "collar on the hexagon"
+    },
+    {
+     "on": "oilsensorbody",
+     "mm": 2.3,
+     "seen": "soft corners of the socket"
+    },
+    {
+     "on": "oilsensorbody",
+     "mm": 5.7,
+     "seen": "round root of the socket"
+    }
+   ],
+   "no_size": {
+    "number": "6U5Z-9278-D",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-switch-assy-oil-pressure_6u5z-9278-d.html",
+      "found": "page of 6U5Z-9278-D: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_6u5z9278d_2.png: hexagon, collar and plug against the pipe thread",
+    "against": [
+     {
+      "mm": 13.7,
+      "px": 60,
+      "source": "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html",
+      "says": "1/4 pipe, 18 threads, outside diameter 0.540 inches"
+     }
+    ],
+    "one_only": "the pipe thread is the only thing on this switch with a printed size"
+   }
+  },
+  {
+   "part": "starter motor",
+   "drawing": "2003-07 parts drawings, page 9",
+   "pieces": [
+    "starter*",
+    "start[slt]*",
+    "startwire"
+   ],
+   "joins": "three bolts through its nose flange into the gearbox, 25 Nm; lies against the solenoid, cable round under the drum",
+   "seen_in": "close-up of a full-size picture: starter",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/starter/disassembled/PICT6057.jpg",
+    "shows": "starter of a 2007 car, close-up of the full-size picture PICT6057",
+    "file": "@PHOTOS@/single/full_starter2007.png",
+    "shown": {
+     "share": 0.97,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_starter.png",
+    "box": [
+     0,
+     0,
+     1000,
+     640
+    ],
+    "front": [
+     -0.75,
+     0.05,
+     -0.66
+    ],
+    "level": [
+     {
+      "a": "starter",
+      "b": "startercase",
+      "mm": -1,
+      "tol": 30,
+      "seen": "drum and cast barrel are nearly the same width, only a seam between, the flange lobes stand out"
+     }
+    ],
+    "without": {
+     "pan*": "the photo shows the starter only, the sump beside it is cut off",
+     "mount*": "the engine mount is outside the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "starter"
+      ],
+      "mm": [
+       null,
+       78
+      ],
+      "tol": 0.35
+     }
+    ]
+   },
+   "close_up": "full_starter.png, https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+   "features": [
+    {
+     "what": "ribbed cone, flange with three bolt lobes and the seat of the solenoid in one casting",
+     "on": "startercase"
+    },
+    {
+     "what": "steel drum",
+     "on": "starter"
+    },
+    {
+     "what": "seam where the cast housing begins",
+     "on": "starterseam"
+    },
+    {
+     "what": "end plate with its screws",
+     "on": "startercap"
+    },
+    {
+     "what": "bright bearing cup in the end plate",
+     "on": "startercup"
+    },
+    {
+     "what": "brown cable with a black sleeve",
+     "on": "startwire"
+    },
+    {
+     "what": "yellow wire beside it",
+     "on": "starttap"
+    },
+    {
+     "what": "black pin cap on the cast seat",
+     "on": "starterpincap"
+    }
+   ],
+   "does": "turns the engine over until it runs",
+   "held_by": [
+    "world"
+   ],
+   "number": "5W1Z-11002-A",
+   "paint": [
+    {
+     "on": [
+      "starter"
+     ],
+     "px": [
+      430,
+      430,
+      540,
+      480
+     ],
+     "photo": "@PHOTOS@/single/full_starter.png",
+     "what": "dull zinc plate of the drum, warm grey, flash lying across it",
+     "shine": "satin metal",
+     "light": "camera flash straight on the drum, the plate itself is a little darker than it reads"
+    },
+    {
+     "on": [
+      "starterflange",
+      "starterhouse"
+     ],
+     "px": [
+      70,
+      110,
+      130,
+      150
+     ],
+     "photo": "@PHOTOS@/single/full_starter.png",
+     "what": "dusty cast aluminium seat beside the solenoid",
+     "shine": "dull metal"
+    },
+    {
+     "on": [
+      "startwire"
+     ],
+     "px": [
+      668,
+      430,
+      688,
+      448
+     ],
+     "photo": "@PHOTOS@/single/full_starter.png",
+     "what": "brown-red cable covering",
+     "shine": "half gloss",
+     "light": "the cable lies in the shadow of the solenoid there"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/starter1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-starter",
+     "shows": "starter DL3Z-11002-A, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/full_starter.png",
+     "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+     "shows": "close-up of a full-size picture: starter"
+    },
+    {
+     "file": "@PHOTOS@/single/starter0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-starter",
+     "shows": "starter DL3Z-11002-A, picture 1"
+    }
+   ],
+   "made": {
+    "startercase": "cast",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "startercase",
+     "mm": 39.0,
+     "seen": "round barrel"
+    },
+    {
+     "on": "startercase",
+     "mm": 28.3,
+     "seen": "cone that carries the shaft"
+    },
+    {
+     "on": "startercase",
+     "mm": 8.2,
+     "seen": "corner of the seat for the solenoid"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "starter",
+     "span": "round",
+     "mm": 78.0,
+     "source": "https://charm.li/Ford/1997/Crown%20Victoria%20V8-4.6L%20VIN%20W/Repair%20and%20Diagnosis/Specifications/Mechanical%20Specifications/Starter%20Motor/System%20Specifications/General%20Specifications/",
+     "says": "Starter Motor Diameter 78 mm (3 Inches)"
+    }
+   ]
+  },
+  {
+   "part": "starter solenoid",
+   "drawing": "2003-07 parts drawings, page 9",
+   "pieces": [
+    "sol*"
+   ],
+   "joins": "held by the cast seat of the motor, red rubber boot over its two studs (10 Nm), braided strap to the motor",
+   "seen_in": "close-up of a full-size picture: solenoid",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+    "shows": "close-up of a full-size picture: solenoid",
+    "file": "@PHOTOS@/single/full_solenoid.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "the cable shoe at its end",
+     "marks": "none",
+     "edge": "the starter body below is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_solenoid.png",
+    "box": [
+     0,
+     0,
+     820,
+     345
+    ],
+    "front": [
+     -0.75,
+     0.05,
+     -0.66
+    ],
+    "level": [
+     {
+      "a": "solcap",
+      "b": "solenoid",
+      "mm": 1,
+      "tol": 2.5,
+      "seen": "cap a little narrower than the can"
+     },
+     {
+      "a": "solboot",
+      "b": "solcap",
+      "mm": 4,
+      "tol": 14,
+      "seen": "boot fills the end of the cap"
+     }
+    ],
+    "without": {
+     "pan*": "the photo shows the solenoid only",
+     "mount*": "the engine mount is outside the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "solenoid"
+      ],
+      "mm": [
+       null,
+       50.8
+      ],
+      "tol": 0.35
+     }
+    ]
+   },
+   "close_up": "full_solenoid.png, https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9149.jpg",
+   "features": [
+    {
+     "what": "zinc plated can",
+     "on": "solenoid"
+    },
+    {
+     "what": "black stepped cap",
+     "on": "solcap"
+    },
+    {
+     "what": "dark red rubber boot over the studs",
+     "on": "solboot*"
+    },
+    {
+     "what": "braided strap to the motor",
+     "on": "solstrap"
+    }
+   ],
+   "does": "switches the starter on and pushes its gear into the teeth",
+   "held_by": [
+    "starter motor"
+   ],
+   "paint": [
+    {
+     "on": [
+      "solenoid"
+     ],
+     "px": [
+      270,
+      225,
+      420,
+      285
+     ],
+     "photo": "@PHOTOS@/single/full_solenoid.png",
+     "what": "zinc-plated steel can, light warm grey",
+     "shine": "satin metal",
+     "light": "camera flash straight on the can, the plate itself is a little darker than it reads"
+    },
+    {
+     "on": [
+      "solboot"
+     ],
+     "px": [
+      705,
+      45,
+      740,
+      80
+     ],
+     "photo": "@PHOTOS@/single/full_solenoid.png",
+     "what": "dark red soft rubber boot",
+     "shine": "half gloss"
+    },
+    {
+     "on": [
+      "solcap"
+     ],
+     "px": [
+      565,
+      90,
+      592,
+      120
+     ],
+     "photo": "@PHOTOS@/single/full_solenoid.png",
+     "what": "black resin cap with a hard gleam",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/full_starter2007.png",
+     "source": "https://www.idmsvcs.com/2vmod/starter/disassembled/PICT6057.jpg",
+     "shows": "starter of a 2007 car, close-up of the full-size picture PICT6057"
+    },
+    {
+     "file": "@PHOTOS@/single/starter0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-starter",
+     "shows": "starter DL3Z-11002-A, picture 1"
+    }
+   ],
+   "made": {
+    "solenoid": "pressed",
+    "solcap": "moulded",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "solenoid",
+     "mm": 25.3,
+     "seen": "round can of the solenoid"
+    },
+    {
+     "on": "solboot*",
+     "mm": 8.7,
+     "seen": "soft corners of the rubber boot"
+    },
+    {
+     "on": "solcap",
+     "mm": 21.6,
+     "seen": "round cap with the studs"
+    }
+   ],
+   "no_size": {
+    "number": "F75Z-11390-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Starting%20and%20Charging/Starting%20System/Starter%20Motor/Service%20and%20Repair/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1517082",
+      "found": "page of F75Z-11390-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "full_solenoid.png and full_starter2007.png: can, cap and studs beside the starter drum",
+    "against": [
+     {
+      "mm": 78.0,
+      "px": 405,
+      "source": "https://charm.li/Ford/1997/Crown%20Victoria%20V8-4.6L%20VIN%20W/Repair%20and%20Diagnosis/Specifications/Mechanical%20Specifications/Starter%20Motor/System%20Specifications/General%20Specifications/",
+      "says": "Starter Motor Diameter 78 mm (3 Inches)"
+     }
+    ],
+    "one_only": "the drum it sits on is the only published size of this starter"
+   }
+  }
+ ]
+}

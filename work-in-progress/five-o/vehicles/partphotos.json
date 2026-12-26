@@ -1,0 +1,1025 @@
+{
+ "V8Engine": {
+  "oil filler neck and cap": {
+   "photos": [
+    "shop_8f1z6766a_1",
+    "shop_8f1z6766a_2",
+    "shop_1f1z6766aa_1"
+   ],
+   "pieces": [
+    "oilcap",
+    "oilcapneck"
+   ]
+  },
+  "ignition coils": {
+   "photos": [
+    "shop_3w7z12029aa_1",
+    "shop_3w7z12029aa_4"
+   ],
+   "pieces": [
+    "coil00",
+    "coiltop00"
+   ],
+   "leave": {
+    "shop_3w7z12029aa_1": [
+     [
+      0.43,
+      0,
+      1,
+      0.62
+     ]
+    ],
+    "shop_3w7z12029aa_4": [
+     [
+      0,
+      0,
+      0.75,
+      0.66
+     ]
+    ]
+   },
+   "why": "the rubber boot stands down in the spark plug well and is not seen on the engine"
+  },
+  "crankshaft position sensor": {
+   "photos": [
+    "shop_1w7z6c315ab_1",
+    "shop_1w7z6c315ab_2",
+    "shop_1w7z6c315ab_3",
+    "shop_1w7z6c315ab_4",
+    "crankshaft_position_sensor0"
+   ],
+   "pieces": [
+    "cranksensor",
+    "cranksensorbush"
+   ]
+  },
+  "camshaft position sensor": {
+   "photos": [
+    "shop_1w7z6b288ab_1",
+    "shop_1w7z6b288ab_2",
+    "shop_1w7z6b288ab_3",
+    "shop_1w7z6b288ab_4",
+    "camshaft_position_sensor0"
+   ],
+   "pieces": [
+    "camsensor",
+    "camsensorbush"
+   ]
+  },
+  "dipstick with its tube": {
+   "photos": [
+    "shop_3w7z6754ea_1",
+    "shop_3w7z6754ea_4"
+   ],
+   "pieces": [
+    "diptube",
+    "dipclip"
+   ]
+  },
+  "exhaust manifolds": {
+   "photos": [
+    "shop_4w7z9430aa_3",
+    "shop_4w7z9430aa_1",
+    "shop_4w7z9430aa_2",
+    "shop_4w7z9431aa_1",
+    "exhaust_manifold1"
+   ],
+   "pieces": [
+    "manifold0",
+    "stub0*",
+    "stubplate0*",
+    "manflange0",
+    "mancollar0",
+    "manmouth0"
+   ]
+  },
+  "timing cover": {
+   "skip": "photographed on the engine behind belt and pulleys; compared by eye beside enginefront"
+  },
+  "crankcase breather": {
+   "only": {
+    "why": "close-up of the police car itself; the shops sell the elbow on it, not the grommet and disc",
+    "looked": [
+     "fordpartsgiant.com, page of 2W7Z-6762-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 2W7Z-6762-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  }
+ },
+ "V8Intake": {
+  "thermostat housing and neck": {
+   "photos": [
+    "shop_1w7z8592ab_1"
+   ],
+   "pieces": [
+    "neck*"
+   ]
+  },
+  "throttle position sensor": {
+   "photos": [
+    "shop_f4sz9b989aa_1",
+    "shop_f4sz9b989aa_2",
+    "shop_f4sz9b989aa_4"
+   ],
+   "pieces": [
+    "sensor",
+    "sensorbody",
+    "sensorplug"
+   ]
+  },
+  "exhaust gas return valve": {
+   "photos": [
+    "shop_5w7z9d475aa_4",
+    "shop_5w7z9d475aa_3",
+    "shop_5w7z9d475aa_1",
+    "shop_5w7z9d475aa_2"
+   ],
+   "pieces": [
+    "returnbody",
+    "canister*"
+   ],
+   "from": {
+    "shop_5w7z9d475aa_1": [
+     [
+      0.3,
+      -0.7,
+      -0.6
+     ],
+     [
+      -0.93,
+      -0.36,
+      0
+     ]
+    ],
+    "shop_5w7z9d475aa_3": [
+     [
+      -0.5,
+      -0.8,
+      0.25
+     ],
+     [
+      0,
+      0,
+      -1
+     ]
+    ]
+   }
+  },
+  "fuel injectors": {
+   "photos": [
+    "shop_5w7z9f593aa_2"
+   ],
+   "pieces": [
+    "injector00",
+    "injplug00"
+   ],
+   "leave": {
+    "shop_5w7z9f593aa_2": [
+     [
+      0,
+      0,
+      0.13,
+      0.4
+     ],
+     [
+      0.9,
+      0,
+      1,
+      1
+     ]
+    ]
+   },
+   "why": "the two sealing rings sit inside the fuel rail cup and the manifold socket"
+  },
+  "idle control valve": {
+   "photos": [
+    "shop_2w7z9f715ba_1"
+   ],
+   "pieces": [
+    "idlebody",
+    "idlenipple",
+    "idlemotor",
+    "idlecollar",
+    "idleplug",
+    "idlelatch",
+    "idleneck"
+   ],
+   "from": {
+    "shop_2w7z9f715ba_1": [
+     [
+      0,
+      -0.4,
+      -1
+     ],
+     [
+      0,
+      1,
+      0
+     ]
+    ]
+   }
+  },
+  "fuel rails": {
+   "photos": [
+    "shop_5w7z9f792ac_1"
+   ],
+   "pieces": [
+    "rail0",
+    "railcup0*",
+    "railtab0*",
+    "railbush0*"
+   ],
+   "leave": {
+    "shop_5w7z9f792ac_1": [
+     [
+      0.08,
+      0,
+      1,
+      0.42
+     ],
+     [
+      0.35,
+      0,
+      1,
+      0.6
+     ],
+     [
+      0.7,
+      0,
+      1,
+      0.8
+     ]
+    ]
+   },
+   "why": "the photo shows both rails with their hose laid flat, one rail is compared here",
+   "from": {
+    "shop_5w7z9f792ac_1": [
+     [
+      -0.5,
+      0,
+      1
+     ],
+     [
+      -1,
+      0,
+      -0.5
+     ]
+    ]
+   }
+  },
+  "coolant temperature sensor": {
+   "photos": [
+    "shop_e1az12a648a_1",
+    "shop_e1az12a648a_3",
+    "shop_f2az12a648a_1"
+   ],
+   "pieces": [
+    "tempsensor*",
+    "templug"
+   ],
+   "leave": {
+    "shop_e1az12a648a_1": [
+     [
+      0.66,
+      0,
+      1,
+      1
+     ]
+    ],
+    "shop_e1az12a648a_3": [
+     [
+      0.7,
+      0,
+      1,
+      0.52
+     ]
+    ],
+    "shop_f2az12a648a_1": [
+     [
+      0.7,
+      0,
+      1,
+      0.52
+     ]
+    ]
+   },
+   "why": "the thread and the probe tip are screwed into the crossover and not seen"
+  },
+  "fuel pressure sensor": {
+   "photos": [
+    "ford_cm5229",
+    "ford_cm5229_d",
+    "ford_cm5229_b",
+    "ford_cm5229_c"
+   ],
+   "pieces": [
+    "regulator",
+    "regbody",
+    "regbush*",
+    "regcap",
+    "regnozzle",
+    "regplug",
+    "reglatch"
+   ]
+  },
+  "fuel rail hose": {
+   "only": {
+    "why": "crimped to the rail and never sold alone, the shop picture of the whole rail shows it smaller still",
+    "looked": [
+     "fordpartsgiant.com, page of 5W7Z-9F792-AC",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 5W7Z-9F792-AC",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "injector plugs": {
+   "only": {
+    "why": "plug on this very engine; the maker shows the same plug large, with the other half of its latch (ford_injplug)",
+    "looked": [
+     "fordpartsgiant.com, page of WPT1282",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for WPT1282",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "photos": [
+    "injplug_side_cut",
+    "injplug_front_cut"
+   ],
+   "pieces": [
+    "injsocket00",
+    "injseal00",
+    "injlock00*"
+   ],
+   "why": "plug of the repair kit on the maker's own page; its two wires and the paper behind it are painted out in the photo"
+  },
+  "engine wiring loom": {
+   "only": {
+    "why": "a loom has its shape only while it lies on the engine, a loose one is a tangle; every engine bay photo has hoses across it",
+    "looked": [
+     "shop pictures by part number 3W7Z-9D930 and 3W7Z-14401-YA",
+     "engine bay photos of the used police cars, w2_15 to w2_17",
+     "intake manifold gallery of idmsvcs.com, PICT0786 to PICT1048"
+    ]
+   }
+  }
+ },
+ "V8Drive": {
+  "idler pulley": {
+   "photos": [
+    "shop_yw7z8678aa_1",
+    "shop_yw7z8678aa_2",
+    "shop_yw7z8678aa_3",
+    "shop_yw7z8678aa_4"
+   ],
+   "pieces": [
+    "idler",
+    "idlerseal",
+    "idlerrace"
+   ]
+  },
+  "water pump pulley": {
+   "photos": [
+    "shop_3w7z8509aa_1"
+   ],
+   "pieces": [
+    "waterpulley"
+   ]
+  },
+  "power steering pump": {
+   "photos": [
+    "shop_5w1z3a674aa_1",
+    "shop_5w1z3a674aa_2",
+    "shop_5w1z3a674aa_3"
+   ],
+   "pieces": [
+    "steer*",
+    "!steerpulley*",
+    "!steerneck"
+   ]
+  },
+  "air conditioning compressor": {
+   "photos": [
+    "shop_5w1z19v703aa_1"
+   ],
+   "pieces": [
+    "comp*",
+    "acpulley*",
+    "clutch*",
+    "!compbolt*"
+   ]
+  },
+  "compressor clutch": {
+   "photos": [
+    "shop_8l2z19d784b_1"
+   ],
+   "pieces": [
+    "acpulley"
+   ]
+  },
+  "drive belt": {
+   "photos": [
+    "shop_3w7z8620aa_1",
+    "shop_3w7z8620aa_2"
+   ],
+   "skip": "a loose belt hangs in another curve than one that runs over the pulleys; its length and width are the published ones"
+  },
+  "alternator cable boot": {
+   "only": {
+    "why": "close-up of the police alternator; the maker shows the same boot larger on a sister alternator (ford_gl8665_rear)",
+    "looked": [
+     "fordpartsgiant.com, page of 4W7Z-10346-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 4W7Z-10346-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "alternator regulator grille": {
+   "only": {
+    "why": "close-up of the police alternator; the maker shows the grille larger on a sister alternator with another cover (ford_gl8665_rear)",
+    "looked": [
+     "fordpartsgiant.com, page of 4W7Z-10346-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 4W7Z-10346-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "tensioner pulley": {
+   "only": {
+    "why": "largest picture of the pulley side that was found, the shops only show the tensioner from the front",
+    "looked": [
+     "fordpartsgiant.com, page of 3W7Z-6B209-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 3W7Z-6B209-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "photos": [
+    "tensioner2_back2"
+   ],
+   "pieces": [
+    "tension*",
+    "!tensionbolt*"
+   ],
+   "from": {
+    "tensioner2_back2": [
+     [
+      0.11,
+      -0.98,
+      0.1
+     ],
+     [
+      -0.97,
+      -0.13,
+      -0.2
+     ]
+    ]
+   }
+  },
+  "alternator": {
+   "photos": [
+    "alternator200_front_cut"
+   ],
+   "pieces": [
+    "alt*",
+    "!altbracket",
+    "!altearbolt*",
+    "!altpostbolt*",
+    "!altbolt*",
+    "!altshank*",
+    "!altboot",
+    "!altpost"
+   ],
+   "why": "the cable boot far behind the front face is painted out in the photo, it has its own",
+   "from": {
+    "alternator200_front_cut": [
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  },
+  "alternator pulley": {
+   "skip": "only photographed on its alternator; the whole alternator is laid over that photo under \"alternator\""
+  },
+  "belt tensioner": {
+   "photos": [
+    "tensioner2_front",
+    "tensioner2_back",
+    "tensioner2_side"
+   ],
+   "pieces": [
+    "tension*",
+    "!tensionbolt*"
+   ],
+   "from": {
+    "tensioner2_back": [
+     [
+      0.11,
+      -0.98,
+      0.1
+     ],
+     [
+      -0.97,
+      -0.13,
+      -0.2
+     ]
+    ],
+    "tensioner2_side": [
+     [
+      0.11,
+      -0.98,
+      0.1
+     ],
+     [
+      -0.97,
+      -0.13,
+      -0.2
+     ]
+    ]
+   }
+  },
+  "alternator rear shell": {
+   "photos": [
+    "alternator200_back_cut"
+   ],
+   "pieces": [
+    "alt*",
+    "!altbracket",
+    "!altearbolt*",
+    "!altpostbolt*",
+    "!altbolt*",
+    "!altshank*"
+   ],
+   "from": {
+    "alternator200_back_cut": [
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "AutoGearbox": {
+  "gearbox mount": {
+   "photos": [
+    "shop_3w1z6068ba_1",
+    "shop_3w1z6068ba_2"
+   ],
+   "pieces": [
+    "tailmount",
+    "tailplate",
+    "tailcup",
+    "tailear*",
+    "tailstud*"
+   ]
+  },
+  "speed sensor": {
+   "photos": [
+    "shop_e9lz9e731a_1",
+    "shop_e9lz9e731a_2",
+    "shop_e9lz9e731a_4"
+   ],
+   "pieces": [
+    "speed*",
+    "!speedbolt*"
+   ],
+   "leave": {
+    "shop_e9lz9e731a_1": [
+     [
+      0.74,
+      0,
+      1,
+      1
+     ]
+    ],
+    "shop_e9lz9e731a_4": [
+     [
+      0,
+      0,
+      0.42,
+      0.38
+     ]
+    ]
+   },
+   "why": "the turned metal end with the drive pin sits inside the rear housing"
+  },
+  "gear position sensor": {
+   "photos": [
+    "shop_f8az7f293aa_1"
+   ],
+   "pieces": [
+    "range*",
+    "!rangebolt*"
+   ]
+  },
+  "shift cable bracket": {
+   "photos": [
+    "shop_f4az7b229a_1",
+    "shop_f4az7b229a_2",
+    "shop_f4az7b229a_3"
+   ],
+   "pieces": [
+    "cableplate",
+    "cablelip"
+   ]
+  },
+  "drive shaft": {
+   "photos": [
+    "shop_5w7z4602a_1",
+    "shop_5w7z4602a_2"
+   ],
+   "pieces": [
+    "slip",
+    "tube",
+    "fork*",
+    "joint*",
+    "cross*",
+    "flange*",
+    "!flangebolt*"
+   ]
+  },
+  "fluid pan": {
+   "photos": [
+    "shop_6l3z7a194a_3",
+    "shop_6l3z7a194a_4",
+    "shop_6l3z7a194a_1"
+   ],
+   "pieces": [
+    "gpan",
+    "gpandome",
+    "gpandimple"
+   ]
+  },
+  "shaft joints": {
+   "photos": [
+    "shop_f2az4635c_1",
+    "shop_f2az4635c_3",
+    "shop_f2az4635c_4",
+    "shop_f5tz4635a_1"
+   ],
+   "pieces": [
+    "cross00",
+    "cross01",
+    "crosshub0",
+    "jointseal0*",
+    "jointcap00*",
+    "jointcap01*"
+   ]
+  },
+  "bearing caps of the joints": {
+   "photos": [
+    "shop_f2az4635c_1",
+    "shop_f2az4635c_3",
+    "shop_f2az4635c_4"
+   ],
+   "pieces": [
+    "cross00",
+    "cross01",
+    "crosshub0",
+    "jointseal0*",
+    "jointcap00*",
+    "jointcap01*"
+   ]
+  },
+  "output shaft sensor": {
+   "photos": [
+    "shop_3l3z7h103aa_1",
+    "shop_3l3z7h103aa_2",
+    "shop_6l3z7h103aa_1",
+    "shop_6l3z7h103aa_2"
+   ],
+   "pieces": [
+    "outsensor",
+    "outplug",
+    "outear"
+   ]
+  },
+  "slip joint": {
+   "skip": "its photo shows it welded to the tube; the whole shaft is laid over its photos under \"drive shaft\"",
+   "photos": [
+    "shop_5w7z4602a_3"
+   ]
+  },
+  "torque converter": {
+   "photos": [
+    "ford_converter_rear",
+    "ford_converter_front"
+   ],
+   "pieces": [
+    "converter",
+    "stud*"
+   ]
+  },
+  "inspection plug": {
+   "skip": "photographed in place in the casting, no outline of its own; round, compared by eye",
+   "only": {
+    "why": "a plain rubber plug, only ever photographed in place in the bell housing",
+    "looked": [
+     "fordpartsgiant.com, page of F2VY-7N118-A",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for F2VY-7N118-A",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "gearbox case": {
+   "photos": [
+    "case_left",
+    "case_right",
+    "case_front3",
+    "case_left_up"
+   ],
+   "pieces": [
+    "case"
+   ],
+   "leave": {
+    "case_left": [
+     [
+      0.93,
+      0.35,
+      1,
+      1
+     ],
+     [
+      0.28,
+      0.33,
+      0.43,
+      0.5
+     ]
+    ],
+    "case_right": [
+     [
+      0,
+      0.3,
+      0.06,
+      1
+     ],
+     [
+      0.68,
+      0.5,
+      1,
+      1
+     ]
+    ],
+    "case_left_up": [
+     [
+      0.93,
+      0.35,
+      1,
+      1
+     ]
+    ]
+   },
+   "why": "the bearing stub of the rear wall, off the shop picture’s frame, and the badge and buttons laid over the picture by the shop"
+  },
+  "cooler lines": {
+   "photos": [
+    "shop_3w1z7a031aa_1",
+    "shop_3w1z7a031aa_2",
+    "shop_3w1z7a031aa_3",
+    "shop_6w1z7a030c_1"
+   ],
+   "skip": "the shop shows the whole lines up to the radiator, the model holds their gearbox end only"
+  },
+  "shift cable end": {
+   "photos": [
+    "shop_6w1z7e395b_3",
+    "shop_6w1z7e395b_4"
+   ],
+   "skip": "the cable hangs in another curve than on the car"
+  },
+  "pressure taps": {
+   "only": {
+    "why": "cast on the case, not a part of their own; close-up of a used gearbox from below",
+    "looked": [
+     "fordpartsgiant.com, page of 4R75W case",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 4R75W case",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "wiring socket and loom": {
+   "only": {
+    "why": "largest picture of a gearbox still in the car, dark because it is taken from under the car",
+    "looked": [
+     "fordpartsgiant.com, page of 6L3Z-7G276-A",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 6L3Z-7G276-A",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "rear housing": {
+   "photos": [
+    "tail_side",
+    "tail_top"
+   ],
+   "pieces": [
+    "tail",
+    "tailseal"
+   ],
+   "from": {
+    "tail_side": [
+     [
+      -1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   },
+   "leave": {
+    "tail_side": [
+     [
+      0.9,
+      0.9,
+      1,
+      1
+     ]
+    ],
+    "tail_top": [
+     [
+      0.9,
+      0.9,
+      1,
+      1
+     ]
+    ]
+   },
+   "why": "the search button the page lays over the corner of the picture"
+  }
+ },
+ "V8Block": {
+  "oil pan": {
+   "photos": [
+    "shop_3w7z6675bc_1",
+    "shop_3w7z6675bb_1",
+    "shop_3w7z6675bb_2",
+    "shop_3w7z6675bc_4",
+    "oil_pan0"
+   ],
+   "pieces": [
+    "pan",
+    "panflange",
+    "pantab*",
+    "panrib*"
+   ]
+  },
+  "oil drain plug": {
+   "photos": [
+    "oil_drain_plug0"
+   ],
+   "leave": {
+    "oil_drain_plug0": [
+     [
+      0,
+      0.3,
+      0.62,
+      1
+     ]
+    ]
+   },
+   "why": "the thread is screwed into the oil pan and not seen",
+   "only": {
+    "why": "the shops only show this small plug as a thumbnail; its hexagon and thread are published sizes",
+    "looked": [
+     "fordpartsgiant.com, page of F5AZ-6730-BA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for F5AZ-6730-BA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "engine mounts": {
+   "photos": [
+    "shop_3w1z6038ba_4",
+    "shop_3w1z6038ba_1",
+    "shop_3w1z6038ba_2",
+    "shop_3w1z6038ba_3",
+    "engine_mount0"
+   ],
+   "pieces": [
+    "mountbody0",
+    "mountrubber0*",
+    "mountstud0"
+   ]
+  },
+  "crankshaft damper": {
+   "photos": [
+    "shop_1w7z6312aa_2",
+    "shop_1w7z6312aa_1",
+    "shop_1w7z6312aa_3",
+    "harmonic_balancer2"
+   ],
+   "pieces": [
+    "crankpulley",
+    "crankpulley_core",
+    "crankpulley_hub",
+    "crankpulley_arm*"
+   ]
+  },
+  "flexplate": {
+   "photos": [
+    "shop_4w7z6375aa_1",
+    "shop_4w7z6375aa_2",
+    "flywheel0"
+   ],
+   "pieces": [
+    "flexplate"
+   ]
+  },
+  "oil filter with its adapter": {
+   "photos": [
+    "ford_fl820s"
+   ],
+   "pieces": [
+    "oilfilter"
+   ],
+   "only": {
+    "why": "the filter itself has the sharp picture of its maker (ford_fl820s); the adapter is only seen on the engine, here in the largest picture found",
+    "looked": [
+     "fordpartsgiant.com, page of F1AZ-6731-BD and 2W7Z-6881-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for F1AZ-6731-BD and 2W7Z-6881-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   }
+  },
+  "oil pressure switch": {
+   "photos": [
+    "shop_6u5z9278d_2",
+    "shop_6u5z9278d_3",
+    "shop_1u5z9278da_1"
+   ],
+   "leave": {
+    "shop_6u5z9278d_2": [
+     [
+      0,
+      0.2,
+      0.27,
+      1
+     ]
+    ],
+    "shop_6u5z9278d_3": [
+     [
+      0,
+      0.3,
+      0.3,
+      0.95
+     ]
+    ],
+    "shop_1u5z9278da_1": [
+     [
+      0,
+      0.72,
+      1,
+      1
+     ]
+    ]
+   },
+   "why": "the thread is screwed into the filter adapter and not seen"
+  },
+  "engine block": {
+   "photos": [
+    "block_left",
+    "block_right",
+    "longblock_rear"
+   ],
+   "pieces": [
+    "block",
+    "plug*",
+    "sidebolt*",
+    "sealplate",
+    "sealbolt*",
+    "rearseal",
+    "crankend",
+    "rearplug*"
+   ]
+  }
+ }
+}

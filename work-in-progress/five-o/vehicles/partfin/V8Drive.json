@@ -1,0 +1,327 @@
+{
+ "belt tensioner": [
+  {
+   "on": [
+    "tensionarm",
+    "tensionback"
+   ],
+   "px": [
+    198,
+    149,
+    204,
+    154
+   ],
+   "what": "pressure-cast aluminium, even mid grey, fine matt skin",
+   "shine": "satin metal"
+  },
+  {
+   "on": [
+    "tensiondial"
+   ],
+   "px": [
+    255.0,
+    136.4,
+    274.4,
+    155.8
+   ],
+   "what": "satin black moulded cap with faint turning rings",
+   "shine": "half gloss"
+  }
+ ],
+ "air conditioning compressor": [
+  {
+   "on": [
+    "compressor"
+   ],
+   "px": [
+    132.5,
+    53.6,
+    152.4,
+    69.6
+   ],
+   "what": "cast aluminium, pale grey-green, smooth as an egg shell",
+   "shine": "satin metal"
+  }
+ ],
+ "power steering pump": [
+  {
+   "on": [
+    "steerpump"
+   ],
+   "px": [
+    80,
+    195,
+    115,
+    215
+   ],
+   "what": "black satin paint over a cast cover",
+   "shine": "half gloss"
+  }
+ ],
+ "alternator bracket with heat shield": [
+  {
+   "on": [
+    "altshield*"
+   ],
+   "px": [
+    88.2,
+    272.2,
+    146.1,
+    301.3
+   ],
+   "what": "pressed steel with a glossy blue-black dip coat",
+   "shine": "gloss"
+  }
+ ],
+ "water pump": [
+  {
+   "on": [
+    "pumpplate"
+   ],
+   "px": [
+    133.7,
+    210.4,
+    153.4,
+    230.1
+   ],
+   "what": "bright silver pressure casting with a satin skin",
+   "shine": "satin metal"
+  },
+  {
+   "on": [
+    "pumpflange"
+   ],
+   "px": [
+    113,
+    146,
+    124,
+    154
+   ],
+   "what": "turned steel flange, fine rings, almost white in the light",
+   "shine": "bright metal"
+  }
+ ],
+ "alternator": [
+  {
+   "on": [
+    "alternator"
+   ],
+   "px": [
+    56.1,
+    169.1,
+    63.6,
+    179.0
+   ],
+   "what": "blasted cast aluminium, even mid grey",
+   "shine": "satin metal"
+  }
+ ],
+ "drive belt": [
+  {
+   "on": [
+    "belt"
+   ],
+   "px": [
+    159,
+    66.5,
+    164,
+    71
+   ],
+   "what": "dead black rubber, ribs run a little grey",
+   "shine": "matt"
+  }
+ ],
+ "belt tensioner bolt": {
+  "hidden": "its only photo shows the head eight pixels wide; same yellow zinc as the flange bolts beside it"
+ },
+ "tensioner pulley": [
+  {
+   "on": [
+    "tensioner"
+   ],
+   "px": [
+    41.5,
+    99.3,
+    58.7,
+    120
+   ],
+   "what": "deep cup of glossy black resin",
+   "shine": "gloss"
+  },
+  {
+   "on": [
+    "tensionseal"
+   ],
+   "px": [
+    74,
+    104,
+    83,
+    116
+   ],
+   "what": "ochre rubber seal of the bearing",
+   "shine": "half gloss"
+  },
+  {
+   "on": [
+    "tensionerbolt*"
+   ],
+   "px": [
+    98.4,
+    101,
+    115.7,
+    118.3
+   ],
+   "what": "clean satin hexagon head",
+   "shine": "bright metal"
+  }
+ ],
+ "idler pulley": [
+  {
+   "on": [
+    "idler"
+   ],
+   "px": [
+    17,
+    60.6,
+    21.5,
+    72.4
+   ],
+   "what": "black resin with a violet cast, dust in its rings",
+   "shine": "half gloss"
+  }
+ ],
+ "water pump pulley": [
+  {
+   "on": [
+    "waterpulley"
+   ],
+   "px": [
+    57,
+    72,
+    66,
+    90
+   ],
+   "what": "thick glossy black dip coat, mirror-like",
+   "shine": "gloss"
+  }
+ ],
+ "alternator pulley": [
+  {
+   "on": [
+    "altpulley"
+   ],
+   "px": [
+    331,
+    148,
+    339,
+    160
+   ],
+   "what": "bright turned steel lip",
+   "light": "polished steel in a white studio: the lip mirrors the dark camera in one half and burns white in the other",
+   "shine": "bright metal"
+  }
+ ],
+ "alternator rear shell": [
+  {
+   "on": [
+    "altrear"
+   ],
+   "px": [
+    142,
+    188,
+    160,
+    206
+   ],
+   "what": "blasted cast aluminium, crisp and even",
+   "shine": "satin metal"
+  }
+ ],
+ "alternator regulator grille": [
+  {
+   "on": [
+    "altreg"
+   ],
+   "px": [
+    112,
+    76,
+    140,
+    100
+   ],
+   "what": "blasted cast aluminium, crisp and even",
+   "shine": "satin metal"
+  },
+  {
+   "on": [
+    "altgrille*"
+   ],
+   "px": [
+    212,
+    150,
+    226,
+    176
+   ],
+   "what": "cooling bars bright as polished tin",
+   "shine": "bright metal"
+  }
+ ],
+ "alternator plug seat": [
+  {
+   "on": [
+    "altplug"
+   ],
+   "px": [
+    160,
+    137,
+    171,
+    149
+   ],
+   "what": "dark grey nylon, satin, lighter at the edges",
+   "shine": "half gloss"
+  }
+ ],
+ "alternator cable boot": [
+  {
+   "on": [
+    "altboot"
+   ],
+   "px": [
+    70.9,
+    270.4,
+    124.1,
+    332.4
+   ],
+   "what": "soft black rubber with a satin bloom",
+   "shine": "matt"
+  }
+ ],
+ "alternator blocks and hooks": [
+  {
+   "on": [
+    "altblocks"
+   ],
+   "px": [
+    122,
+    178.2,
+    159.5,
+    215.8
+   ],
+   "what": "blasted cast aluminium, same alloy as the shell",
+   "shine": "satin metal"
+  }
+ ],
+ "compressor clutch": [
+  {
+   "on": [
+    "acpulley"
+   ],
+   "px": [
+    34.8,
+    16.2,
+    44,
+    25.5
+   ],
+   "what": "black paint with a blue sheen over the belt grooves",
+   "shine": "half gloss"
+  }
+ ]
+}

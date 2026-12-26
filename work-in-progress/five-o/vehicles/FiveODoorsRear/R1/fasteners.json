@@ -1,0 +1,103 @@
+[
+ {
+  "id": "door-hinge-bolt",
+  "pieces": [
+   "hingebolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 8,
+  "where": "hinge ears to the front edge of the door, two each hinge",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "door-latch-screw",
+  "pieces": [
+   "latchscrew#"
+  ],
+  "type": "pan head screw M6 with star socket",
+  "head": "pan",
+  "drive": "star socket 7 mm deep-set",
+  "finish": "yellow zinc",
+  "size_mm": [
+   16.4,
+   16.4,
+   4
+  ],
+  "count": 6,
+  "where": "latch to the rear edge of the door, three each",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/doorlatch/"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/doorlatch/",
+   "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html"
+  ]
+ },
+ {
+  "id": "kick-plate-bolt",
+  "pieces": [
+   "kickbolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "black",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 16,
+  "where": "rim of the steel kick plate, eight each door",
+  "photos": [
+   "web: https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "window-bar-bolt",
+  "pieces": [
+   "barbolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "black",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 6,
+  "where": "lower rail of the window bars",
+  "photos": [
+   "web: https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ }
+]

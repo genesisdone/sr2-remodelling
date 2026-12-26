@@ -1,0 +1,100 @@
+[
+ {
+  "id": "wheel-stud",
+  "pieces": [
+   "studF#"
+  ],
+  "type": "wheel stud 1/2-20",
+  "head": "round, pressed in from behind",
+  "drive": "none",
+  "finish": "zinc, thread worn",
+  "size_mm": [
+   12.7,
+   12.7,
+   7
+  ],
+  "count": 10,
+  "where": "front hubs, five each on a 4.5 inch circle",
+  "photos": [
+   "five-o-photos/parts/rotor.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.bing.com/images/search?q=ford+crown+victoria+wheel+stud+1/2-20+front+hub"
+  ]
+ },
+ {
+  "id": "guide-bolt-front",
+  "pieces": [
+   "caliperF#bolt#"
+  ],
+  "type": "bolt M8 of the caliper guide pins, class from 36 Nm",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 4,
+  "where": "back of the front calipers",
+  "photos": [
+   "five-o-photos/parts/caliper.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "bush-plate-bolt",
+  "pieces": [
+   "bushplatebolt#"
+  ],
+  "type": "flange bolt M12, class from 90 Nm",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   7
+  ],
+  "count": 4,
+  "where": "rear bush brackets of the lower arms",
+  "photos": [
+   "five-o-photos/parts/lowarm.jpg",
+   "five-o-photos/parts/cradle.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "strut-stud",
+  "pieces": [
+   "topstud#"
+  ],
+  "type": "stud M8 of the shock top mount",
+  "head": "round threaded end",
+  "drive": "none",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   7
+  ],
+  "count": 6,
+  "where": "top mounts, three each",
+  "photos": [
+   "five-o-photos/parts/coilover.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ }
+]

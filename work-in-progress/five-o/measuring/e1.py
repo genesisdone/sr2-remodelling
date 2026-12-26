@@ -1,0 +1,15 @@
+import re,json
+def ed(f,L):
+ s=open(f,encoding='utf8',newline='').read();cr='\r\n' in s;s=s.replace('\r\n','\n')
+ for a,b in L:
+  assert s.count(a)==1,(f,s.count(a),a[:80]);s=s.replace(a,b)
+ open(f,'w',encoding='utf8',newline='').write(s.replace('\n','\r\n') if cr else s)
+ed('enginetop.py',[("(-61,132,217.5),(-49,133,208),(-42.5,134,195),(-42,134,181))","(-61,132,220),(-49,133,214),(-42.5,134,205),(-42,134,193))"),("e=B(s,-42,134,182)","e=B(s,-42,134,194)"),("n=16 if lod<1 else 12),pi_","n=18 if lod<1 else 12),pi_"),("((4,14),(3,7),(2,5),(2,5))[lod],flat=np.stack([np.broadcast_to","((4,16),(3,7),(2,5),(2,5))[lod],flat=np.stack([np.broadcast_to")])
+ed('intakeparts.py',[("f=Fr((s*121,y,343)","f=Fr((s*(117 if s>0 else 118),y,343)")])
+ed('enginelists.py',[("sz('crankpulley_hub','crankpulley',high=.32,tol=.2)","sz('crankpulley',mm=[179,179],tol=.02)"),("lv('starter','starterhouse',0,'drum and cast barrel are the same width, only a seam between',1.)","lv('starter','starterhouse',-1,'drum and cast barrel are nearly the same width, only a seam between',1.4)"),
+ ("'oil_pressure_switch0',L,[sz('oilsensor',mm=[24,24],tol=.5),sz('oilsensorbody','oilsensor',wide=.78,tol=.35)],level=[lv('oilsensor','block',15,'the switch stands out beside the side of the block',9),lv('oilsensorbody','oilsensor',14,'white body stands well out of the hexagon',12)]","'shop_6u5z9278d_2',[.12,-.99,0],[sz('oilsensor',mm=[26,24],tol=.12),sz('oilsensorbody','oilsensor',wide=.61,tol=.2)],level=[lv('oilsensorbody','oilsensor',26,'white body stands well out of the hexagon',8)]"),
+ ("sz('injector00',mm=[24,None],tol=.3)","sz('injector0*',mm=[None,None],tol=.3)")])
+ed('gearlists.py',[("mm=[306,306],tol=.05","mm=[323.9,323.9],tol=.02"),("mm=[322,None],tol=.15","mm=[375,None],tol=.05"),("mm=[296,310],tol=.05","mm=[342.9,368.3],tol=.02"),("mm=[249,None],tol=.12","mm=[285.8,None],tol=.04"),("mm=[220,None],tol=.25","mm=[172,None],tol=.1"),("sz('cablebellows',mm=[None,64],tol=.25)","sz('cablebellows',mm=[29,None],tol=.2)"),("mm=[1440,100],tol=.05","mm=[1302,100],tol=.05"),("mm=[None,62],tol=.2)","mm=[None,60],tol=.1)"),("mm=[135,135],tol=.12","mm=[97,97],tol=.05"),("lv('outpad','outear',-7,'cast pad under the ear',4)","lv('outpad','outear',-2.2,'cast pad under the ear, thin as on the loose sensor of the shop',2)"),
+ ("'tailstud*','tailnut*']","'tailstud*','tailnut*','tailcup*','tailear*','tailmbolt*']"),("['slip','forkhub0*'","['slip','slipin','forkhub0*'")])
+ed('fasteners.py',[(" web(q('range-bolt',"," web(q('mount-bolt-gearbox','tailmbolt#','flange bolt M10, class from 55 Nm','hex',15,2,'rubber mount to the rear housing','gearmount','standard',(TQ,DIN),h=8),UN),\n web(q('range-bolt',")])
+f='AutoGearbox/R1/fit.json';s=json.load(open(f,encoding='utf8'));print(s.get('facets',[])[:2]);f2='V8Engine/R1/fit.json';e=json.load(open(f2,encoding='utf8'));e.setdefault('unseen',{})['starterrib*']='ribs on the starter nose cone, inside the bell housing once the gearbox is on';json.dump(e,open(f2,'w',encoding='utf8'),indent=1,ensure_ascii=False)

@@ -1,0 +1,282 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts list, running gear",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 4, 8, 20 and 21 of the file",
+   "shows": "frame with its crossmembers, exhaust, fuel tank"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 exploded drawings on the same pages",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 4, 8, 20 and 21 of the file",
+   "shows": "every part beside its neighbours, in the order they go together"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Underside of a 2008 police car",
+   "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+   "page": "PICT9106 to PICT9185",
+   "shows": "where every part sits, what it is bolted to, routing of pipes and hoses"
+  },
+  {
+   "kind": "service manual",
+   "title": "2005 workshop manual, reading only",
+   "source": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/",
+   "page": "suspension, brakes, steering, frame",
+   "shows": "order of taking apart, tightening figures, wear limits"
+  }
+ ],
+ "parts": [
+  {
+   "part": "frame",
+   "number": "6W7Z-5005-AA",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "rail[LR]",
+    "over",
+    "crosskick",
+    "crossrear",
+    "crosstank",
+    "gusset[LR]*",
+    "tower*",
+    "mountarm[LR]*",
+    "joint"
+   ],
+   "joins": "welded box rails, crossmembers and towers, one weldment",
+   "seen_in": "undercarriage PICT9124 to PICT9184"
+  },
+  {
+   "part": "front crossmember",
+   "number": "3W1Z-5019-AA",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "crossfront"
+   ],
+   "joins": "pressed channel across the noses of the rails",
+   "seen_in": "undercarriage PICT9139"
+  },
+  {
+   "part": "crossmember No. 2",
+   "number": "4W1Z-5C145-AA, bolts W707968-S426",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "crossengine",
+    "enginefoot[LR]"
+   ],
+   "joins": "one aluminium casting carrying the engine mounts, four large bolts up into the rails",
+   "seen_in": "undercarriage PICT9128 and PICT9142"
+  },
+  {
+   "part": "crossmember braces",
+   "number": "3W1Z-5A098-BA right, 3W1Z-5A099-BA left",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "brace[LR]"
+   ],
+   "joins": "from the crossmember back to the rail, a bolt at each end",
+   "seen_in": "undercarriage PICT9142"
+  },
+  {
+   "part": "crossmember No. 3",
+   "number": "5W7Z-5027-AA",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "crossgear",
+    "gearend[LR]",
+    "gearbolt[LR]*"
+   ],
+   "joins": "carries the gearbox mount, two bolts at each end into the rails",
+   "seen_in": "undercarriage PICT9143 and shaft picture PICT9464",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+    "shows": "gearbox crossmember with its tongue, holes and end joints, 2008 police car (PICT9160)",
+    "file": "@PHOTOS@/single/gear_crossmember.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/gear_crossmember.png",
+    "box": [
+     0,
+     0,
+     1211,
+     435
+    ]
+   }
+  },
+  {
+   "part": "body mounts",
+   "number": "none: body mounts stand in no section of this list",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "mount[LR]*",
+    "mountpad[LR]*",
+    "mountbolt[LR]*"
+   ],
+   "joins": "rubber discs above and below the arm of the frame, one bolt through the middle",
+   "seen_in": "undercarriage PICT9124"
+  },
+  {
+   "part": "catalytic converters with pipes",
+   "number": "5W1Z-5E212-BA right, 5W1Z-5E212-BB left",
+   "drawing": "parts list, page 8",
+   "pieces": [
+    "cat[LR]",
+    "catshield[LR]",
+    "down[LR]",
+    "downflange[LR]",
+    "shieldleg[LR]*",
+    "hatnut[LR]*"
+   ],
+   "joins": "flange on the exhaust manifold in front, clamp to the centre pipe behind",
+   "seen_in": "undercarriage PICT9160",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+    "shows": "catalyst with its ribbed heat shield (PICT9160)",
+    "file": "@PHOTOS@/single/catalyst.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/catalyst.png",
+    "box": [
+     0,
+     0,
+     260,
+     265
+    ]
+   }
+  },
+  {
+   "part": "oxygen sensors",
+   "number": "5C5Z-9F472-BA, lower 5W6Z-9G444-BA",
+   "drawing": "parts list, page 8",
+   "pieces": [
+    "oxygen[LR]",
+    "oxywire[LR]"
+   ],
+   "joins": "screwed into the pipe behind the converter",
+   "seen_in": "undercarriage PICT9160",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oxygen-sensor",
+    "shows": "oxygen sensor GU2Z-9G444-A, picture 1",
+    "file": "@PHOTOS@/single/oxygen_sensor0.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/oxygen_sensor0.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ]
+   }
+  },
+  {
+   "part": "centre pipe",
+   "number": "4W7Z-5246-BA",
+   "drawing": "parts list, page 8",
+   "pieces": [
+    "ypipe",
+    "pipe",
+    "clip*"
+   ],
+   "joins": "both sides run together into one pipe, clamped to the converters",
+   "seen_in": "parts drawing single exhaust, page 8",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-tail-pipe",
+    "shows": "4W7Z-5246-BA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/exhaust_pipe_drawing.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/exhaust_pipe_drawing.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "muffler with tail pipe",
+   "number": "6W7Z-5230-BC",
+   "drawing": "parts list, page 8",
+   "pieces": [
+    "muffler",
+    "mufrib*",
+    "resonator",
+    "tail",
+    "tailin",
+    "hanger*",
+    "hangrub*"
+   ],
+   "joins": "hangs in rubber loops from the frame, pipe over the axle to the rear bumper",
+   "seen_in": "undercarriage PICT9177",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-muffler",
+    "shows": "6W7Z-5230-BB, shop photo of the part alone",
+    "file": "@PHOTOS@/single/muffler.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/muffler.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "fuel tank",
+   "number": "6W1Z-9002-B, straps 3W7Z-9092-BA",
+   "drawing": "parts list, page 21",
+   "pieces": [
+    "tank",
+    "strap*",
+    "pad*"
+   ],
+   "joins": "two steel straps hold it up against the trunk floor behind the axle",
+   "seen_in": "undercarriage PICT9183"
+  },
+  {
+   "part": "fuel pump and sender",
+   "number": "6W1Z-9H307-B",
+   "drawing": "parts list, page 21",
+   "pieces": [
+    "sender",
+    "senderline",
+    "senderring"
+   ],
+   "joins": "lowered into the tank and locked with a ring",
+   "seen_in": "parts drawing, page 20"
+  },
+  {
+   "part": "fuel filler pipe",
+   "number": "5W7Z-9034-BA",
+   "drawing": "parts list, page 21",
+   "pieces": [
+    "filler",
+    "fillervent"
+   ],
+   "joins": "from the flap in the quarter panel down into the side of the tank",
+   "seen_in": "parts drawing, page 20"
+  },
+  {
+   "part": "brake and fuel lines on the frame",
+   "number": "none: pipes stand in no section of this list",
+   "drawing": "parts list, page 4",
+   "pieces": [
+    "line*"
+   ],
+   "joins": "run along the inside of the left rail in clips",
+   "seen_in": "undercarriage PICT9143"
+  },
+  {
+   "part": "frame stabilizer rod",
+   "number": "EOLY-5C024-A",
+   "drawing": "parts list, page 4",
+   "todo": "STILL TO BUILD: long thin rod beside the rail, not on the model yet"
+  }
+ ]
+}

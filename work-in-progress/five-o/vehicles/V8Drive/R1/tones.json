@@ -1,0 +1,155 @@
+[
+ {
+  "name": "tensioner arm",
+  "file": "belt_tensioner",
+  "photo": [
+   482,
+   566,
+   500,
+   580
+  ],
+  "own": [
+   574,
+   468,
+   604,
+   498
+  ],
+  "view": 0
+ },
+ {
+  "name": "tensioner cap",
+  "file": "belt_tensioner",
+  "photo": [
+   604,
+   536,
+   650,
+   582
+  ],
+  "own": [
+   446,
+   642,
+   491,
+   687
+  ],
+  "view": 0
+ },
+ {
+  "name": "compressor barrel",
+  "file": "air_conditioning_compressor",
+  "photo": [
+   499,
+   257,
+   574,
+   317
+  ],
+  "own": [
+   370,
+   453,
+   521,
+   529
+  ],
+  "view": 0
+ },
+ {
+  "name": "steering pump cap",
+  "file": "power_steering_pump",
+  "photo": [
+   585,
+   495,
+   606,
+   520
+  ],
+  "own": [
+   330,
+   560,
+   390,
+   600
+  ],
+  "view": 0
+ },
+ {
+  "name": "steering pump foot",
+  "file": "power_steering_pump",
+  "photo": [
+   378,
+   499,
+   423,
+   544
+  ],
+  "own": [
+   687,
+   196,
+   748,
+   257
+  ],
+  "view": 0
+ },
+ {
+  "name": "bracket shield",
+  "file": "alternator_bracket_with_heat_shield",
+  "photo": [
+   302,
+   710,
+   453,
+   786
+  ],
+  "own": [
+   370,
+   680,
+   521,
+   786
+  ],
+  "view": 0
+ },
+ {
+  "name": "water pump casting",
+  "file": "water_pump",
+  "photo": [
+   408,
+   665,
+   468,
+   725
+  ],
+  "own": [
+   370,
+   196,
+   400,
+   222
+  ],
+  "view": 0
+ },
+ {
+  "name": "water pump flange",
+  "file": "water_pump",
+  "photo": [
+   300,
+   405,
+   345,
+   424
+  ],
+  "own": [
+   280,
+   499,
+   310,
+   544
+  ],
+  "view": 0
+ },
+ {
+  "name": "alternator ring",
+  "file": "alternator",
+  "photo": [
+   151,
+   425,
+   170,
+   450
+  ],
+  "own": [
+   170,
+   400,
+   211,
+   476
+  ],
+  "view": 0
+ }
+]

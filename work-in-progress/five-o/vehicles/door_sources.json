@@ -1,0 +1,50 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts list, front and rear door",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 15, 16 and 17 of the file",
+   "shows": "hinges, weatherstrips, rods, cable, harness, glass, run, belts, regulator"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, front door",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 15 of the file (14 counted from 0)",
+   "shows": "shell, mouldings, mirror, trim panel with its switches, lamp, speaker, handles, latch, lock"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, rear door",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 17 of the file",
+   "shows": "rear door shell, vent glass, division bar, latch, trim"
+  },
+  {
+   "kind": "service manual",
+   "title": "Police Interceptor modifier guide 2009",
+   "source": "https://www.policeinterceptor.com/pdf/2009CrownVicModifierguide.pdf",
+   "page": "doors and rear door controls",
+   "shows": "which switches and handles the police car leaves out in the rear doors"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Door hinge replacement in 168 pictures",
+   "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+   "page": "pictures 4, 79-82, 87-97, 121, 137, 148",
+   "shows": "bare door, hinge, harness boot, latch edge, roof edge, order of taking apart"
+  }
+ ],
+ "photos": {
+  "cd00.jpg": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_interior_close-up_(1).jpg",
+  "cd13.jpg": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg",
+  "cv067.jpg": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_en_Kr%C3%A4klingbo_02.jpg",
+  "w1_10.jpg": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "w1_11.jpg": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "hinge picture": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "latch picture": "https://www.idmsvcs.com/2vmod/doorlatch/",
+  "police modifier guide": "https://www.policeinterceptor.com/pdf/2009CrownVicModifierguide.pdf",
+  "original of the game": "Saints Row 2, vehicle model car_4dr_police01"
+ }
+}

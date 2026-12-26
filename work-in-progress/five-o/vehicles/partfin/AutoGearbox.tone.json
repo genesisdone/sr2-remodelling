@@ -1,0 +1,160 @@
+[
+ {
+  "part": "inspection plug",
+  "on": [
+   "inspectplug"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "pressure taps",
+  "on": [
+   "tap*"
+  ],
+  "gain": [
+   0.659,
+   0.659,
+   0.659
+  ]
+ },
+ {
+  "part": "case label",
+  "on": [
+   "caselabel"
+  ],
+  "gain": [
+   0.595,
+   0.71,
+   0.586
+  ]
+ },
+ {
+  "part": "gearbox mount",
+  "on": [
+   "tailplate"
+  ],
+  "gain": [
+   1.288,
+   1.376,
+   1.365
+  ]
+ },
+ {
+  "part": "output shaft sensor",
+  "on": [
+   "outsensor",
+   "outplug"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "gear position sensor",
+  "on": [
+   "rangering"
+  ],
+  "gain": [
+   1.061,
+   1.143,
+   1.267
+  ]
+ },
+ {
+  "part": "gear lever arm",
+  "on": [
+   "leverarm"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "shift cable end",
+  "on": [
+   "cablebellows"
+  ],
+  "gain": [
+   1.522,
+   1.522,
+   1.522
+  ]
+ },
+ {
+  "part": "shift cable bracket",
+  "on": [
+   "cableplate",
+   "cablefold",
+   "cableneck"
+  ],
+  "gain": [
+   0.643,
+   0.643,
+   0.643
+  ]
+ },
+ {
+  "part": "cooler lines",
+  "on": [
+   "coolerfit*"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "wiring socket and loom",
+  "on": [
+   "gplug"
+  ],
+  "gain": [
+   0.643,
+   0.643,
+   0.643
+  ]
+ },
+ {
+  "part": "fluid dipstick and filler tube",
+  "on": [
+   "gdip"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "fluid dipstick and filler tube",
+  "on": [
+   "dipcap",
+   "dipring"
+  ],
+  "gain": [
+   1.232,
+   1.345,
+   1.146
+  ]
+ },
+ {
+  "part": "shaft flange",
+  "on": [
+   "flange"
+  ],
+  "gain": [
+   1.541,
+   1.448,
+   1.434
+  ]
+ }
+]

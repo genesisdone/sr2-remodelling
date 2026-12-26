@@ -1,0 +1,502 @@
+{
+ "loose": [
+  {
+   "at": [
+    0.0,
+    -0.4734,
+    0.353
+   ],
+   "within": 0.045,
+   "why": "bolted to the engine block, which is a model of its own: alternator"
+  },
+  {
+   "at": [
+    -0.204,
+    -0.4674,
+    0.014
+   ],
+   "within": 0.045,
+   "why": "bolted to the engine block, which is a model of its own: compressor"
+  },
+  {
+   "at": [
+    0.212,
+    -0.4894,
+    0.017
+   ],
+   "within": 0.045,
+   "why": "bolted to the engine block, which is a model of its own: steering pump"
+  },
+  {
+   "at": [
+    -0.13,
+    -0.5284,
+    0.095
+   ],
+   "within": 0.05,
+   "why": "bolted to the engine block, which is a model of its own: belt tensioner"
+  },
+  {
+   "at": [
+    0.004,
+    -0.5034,
+    0.168
+   ],
+   "within": 0.045,
+   "why": "bolted to the engine block, which is a model of its own: water pump"
+  },
+  {
+   "at": [
+    -0.156,
+    -0.5334,
+    0.226
+   ],
+   "within": 0.045,
+   "why": "bolted to the engine block, which is a model of its own: idler pulley"
+  },
+  {
+   "at": [
+    0,
+    -0.3924,
+    0.388
+   ],
+   "within": 0.09,
+   "why": "alternator bracket: screwed on the posts of the water pipe, which belongs to the V8Intake model"
+  }
+ ],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "plugged": [],
+ "prints": [],
+ "tucked": [
+  {
+   "at": [
+    -0.13,
+    -0.642,
+    0.09
+   ],
+   "within": 0.09,
+   "why": "floor plate behind the crossed ribs of the tensioner arm: it is one casting with the ribs that lie on it"
+  },
+  {
+   "at": [
+    0.068,
+    -0.559,
+    0.39
+   ],
+   "within": 0.02,
+   "why": "the bolt head stands on this flat arm, its underside is let in a hair so no gap shows; the arm itself lies on its block"
+  },
+  {
+   "at": [
+    -0.062,
+    -0.563,
+    0.39
+   ],
+   "within": 0.02,
+   "why": "the bolt head stands on this flat arm, its underside is let in a hair so no gap shows; the arm itself lies on its block"
+  }
+ ],
+ "facets": [
+  {
+   "at": [
+    -0.174,
+    0.246,
+    0.6436
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1206,
+    0.0842,
+    0.6622
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1229,
+    0.1729,
+    0.6198
+   ],
+   "within": 0.0052,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0436,
+    0.1928,
+    0.6234
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0002,
+    0.1922,
+    0.6234
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0004,
+    0.1484,
+    0.6234
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0442,
+    0.149,
+    0.6234
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0418,
+    0.1661,
+    0.5802
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0407,
+    0.1094,
+    0.5802
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0744,
+    0.2073,
+    0.5802
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.012,
+    0.2338,
+    0.5802
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.055,
+    0.2457,
+    0.5953
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.055,
+    0.2457,
+    0.5953
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0711,
+    0.3998,
+    0.5525
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0711,
+    0.3998,
+    0.5525
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.06,
+    0.3709,
+    0.4586
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0702,
+    0.3709,
+    0.4586
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2525,
+    0.0185,
+    0.591
+   ],
+   "within": 0.0088,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.249,
+    0.0375,
+    0.5886
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1715,
+    -0.04,
+    0.5886
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2458,
+    0.0292,
+    0.544
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1875,
+    -0.0291,
+    0.544
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.283,
+    -0.016,
+    0.5975
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2722,
+    0.0154,
+    0.5975
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1918,
+    0.0154,
+    0.5975
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.181,
+    -0.016,
+    0.5975
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1918,
+    -0.0474,
+    0.5975
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2722,
+    -0.0474,
+    0.5975
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2852,
+    0.036,
+    0.578
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2852,
+    0.036,
+    0.51
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2852,
+    -0.068,
+    0.578
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2852,
+    -0.068,
+    0.51
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.232,
+    -0.016,
+    0.6558
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "still": {
+  "steerkey*": "boss cast in one piece with the sunk cover of the pump, not a key that is pressed",
+  "tensiondial*": "fixed black cover plate in the middle of the tensioner, no dial that turns",
+  "altplug*": "socket of a plug, no button"
+ },
+ "unseen": {
+  "altdark": "lies behind the vent holes of the front shell, which are painted from this level on",
+  "altwind": "behind the slots of the rear shell"
+ },
+ "seated": {
+  "compscrew#": {
+   "photo": "five-o-photos/single/a_c_compressor2.png",
+   "why": "joint screws of the compressor body sit behind its pulley; the pulley and clutch come off first, as on the real one"
+  },
+  "steernut*": "single/power_steering_pump: tall six-sided outlet tower with the hose neck leaving its side; a wrench goes on its upper end"
+ },
+ "far": [
+  {
+   "at": [
+    -0.021,
+    -0.3834,
+    0.394
+   ],
+   "within": 0.02,
+   "why": "thin pressed sheet or small spout of the alternator seen exactly on its edge; it stays within a millimetre or two of its line, looked at in the far pictures"
+  },
+  {
+   "at": [
+    0.026,
+    -0.4074,
+    0.444
+   ],
+   "within": 0.02,
+   "why": "thin pressed sheet or small spout of the alternator seen exactly on its edge; it stays within a millimetre or two of its line, looked at in the far pictures"
+  }
+ ]
+}

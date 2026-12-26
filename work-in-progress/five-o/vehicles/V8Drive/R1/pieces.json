@@ -1,0 +1,267 @@
+{
+ "belt": {
+  "photo": "drive belt 6W7Z-8620-BA, picture 1",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-belt",
+  "shows": "drive belt: one ribbed belt round every pulley, its back on idler, tensioner and water pump"
+ },
+ "tensionarm": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, from the front",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "belt tensioner: one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt"
+ },
+ "tensionband": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, from the front",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "belt tensioner: one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt"
+ },
+ "tensionclip": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, from the front",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "belt tensioner: one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt"
+ },
+ "tensionaxle": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, from the front",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "belt tensioner: one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt"
+ },
+ "tensiondial": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, from the front",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "belt tensioner: one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt"
+ },
+ "tensionsleeve": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, from the front",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "belt tensioner: one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt"
+ },
+ "tensionbolt*": {
+  "photo": "steve8300enginetrans5, front with belt drive",
+  "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+  "shows": "belt tensioner bolt: long bolt through the drum of the tensioner into the timing cover"
+ },
+ "tensioner": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "tensioner pulley: turns on a bearing on the end of the arm, bolted on from the engine side"
+ },
+ "tensionboss": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "tensioner pulley: turns on a bearing on the end of the arm, bolted on from the engine side"
+ },
+ "tensionrace": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "tensioner pulley: turns on a bearing on the end of the arm, bolted on from the engine side"
+ },
+ "tensionseal": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "tensioner pulley: turns on a bearing on the end of the arm, bolted on from the engine side"
+ },
+ "tensioncore": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "tensioner pulley: turns on a bearing on the end of the arm, bolted on from the engine side"
+ },
+ "tensionerbolt*": {
+  "photo": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+  "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+  "shows": "tensioner pulley: turns on a bearing on the end of the arm, bolted on from the engine side"
+ },
+ "idler*": {
+  "photo": "tensionernpump1, idler pulley taken off",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "idler pulley: one bolt through its bearing into the post of the timing cover"
+ },
+ "pump": {
+  "photo": "PICT1161, new water pump beside its bolts",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "water pump: four long bolts through its arms into the timing cover, pulley flange in front"
+ },
+ "pumpseal": {
+  "photo": "PICT1161, new water pump beside its bolts",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "water pump: four long bolts through its arms into the timing cover, pulley flange in front"
+ },
+ "pumpflange": {
+  "photo": "PICT1161, new water pump beside its bolts",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "water pump: four long bolts through its arms into the timing cover, pulley flange in front"
+ },
+ "pumpnose": {
+  "photo": "PICT1161, new water pump beside its bolts",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "water pump: four long bolts through its arms into the timing cover, pulley flange in front"
+ },
+ "pumpcup": {
+  "photo": "PICT1161, new water pump beside its bolts",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "water pump: four long bolts through its arms into the timing cover, pulley flange in front"
+ },
+ "lugbolt*": {
+  "photo": "PICT1161, new water pump beside its bolts",
+  "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+  "shows": "water pump: four long bolts through its arms into the timing cover, pulley flange in front"
+ },
+ "waterpulley": {
+  "photo": "water pump pulley 9W7Z-8509-A, picture 2",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump-pulley",
+  "shows": "water pump pulley: four bolts on the flange of the pump"
+ },
+ "pumpbolt*": {
+  "photo": "water pump pulley 9W7Z-8509-A, picture 2",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump-pulley",
+  "shows": "water pump pulley: four bolts on the flange of the pump"
+ },
+ "alternator": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altdark": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altlong[0-9]*": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "althubscrew*": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altcore": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altrod*": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altbolt*": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altshank*": {
+  "photo": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator: front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top"
+ },
+ "altpulley": {
+  "photo": "200 A police alternator, side with the upper block towards the camera",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator pulley: freewheel pulley screwed on the shaft with a splined tool, six grooves"
+ },
+ "altshell": {
+  "photo": "200 A police alternator, straight from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator rear shell: cast cover over the winding, close fins on one half, screwed to the front housing by four long screws"
+ },
+ "altfin*": {
+  "photo": "200 A police alternator, straight from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator rear shell: cast cover over the winding, close fins on one half, screwed to the front housing by four long screws"
+ },
+ "altpit": {
+  "photo": "200 A police alternator, straight from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator rear shell: cast cover over the winding, close fins on one half, screwed to the front housing by four long screws"
+ },
+ "altsink*": {
+  "photo": "200 A police alternator, straight from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator rear shell: cast cover over the winding, close fins on one half, screwed to the front housing by four long screws"
+ },
+ "altseatscrew*": {
+  "photo": "200 A police alternator, straight from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator rear shell: cast cover over the winding, close fins on one half, screwed to the front housing by four long screws"
+ },
+ "altwind": {
+  "photo": "200 A police alternator, straight from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator rear shell: cast cover over the winding, close fins on one half, screwed to the front housing by four long screws"
+ },
+ "altregpit": {
+  "photo": "close-up of the regulator grille from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator regulator grille: window in the smooth field of the rear housing, ten bright bars over the regulator"
+ },
+ "altgrille*": {
+  "photo": "close-up of the regulator grille from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator regulator grille: window in the smooth field of the rear housing, ten bright bars over the regulator"
+ },
+ "altreghole": {
+  "photo": "close-up of the regulator grille from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator regulator grille: window in the smooth field of the rear housing, ten bright bars over the regulator"
+ },
+ "altplug": {
+  "photo": "200 A police alternator, plug seat and cable boot",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator plug seat: socket in a niche of the rear housing, open to the top, for the plug of the loom"
+ },
+ "altpin*": {
+  "photo": "200 A police alternator, plug seat and cable boot",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator plug seat: socket in a niche of the rear housing, open to the top, for the plug of the loom"
+ },
+ "altboot": {
+  "photo": "close-up of the cable boot and its threaded post from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator cable boot: rubber cap over the battery post, its neck leads the threaded post straight up for the cable eye"
+ },
+ "altpost": {
+  "photo": "close-up of the cable boot and its threaded post from behind",
+  "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+  "shows": "alternator cable boot: rubber cap over the battery post, its neck leads the threaded post straight up for the cable eye"
+ },
+ "altbracket": {
+  "photo": "PICT0820, alternator top bracket: the original one on the left (F8AE-10153-AF), a later copy on the right",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "alternator bracket with heat shield: one pressed sheet: two arms bolted down on the ears of the alternator and on the posts of the water pipe, round shield behind them over the first inlet pipes"
+ },
+ "altearbolt*": {
+  "photo": "PICT0820, alternator top bracket: the original one on the left (F8AE-10153-AF), a later copy on the right",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "alternator bracket with heat shield: one pressed sheet: two arms bolted down on the ears of the alternator and on the posts of the water pipe, round shield behind them over the first inlet pipes"
+ },
+ "altpostbolt*": {
+  "photo": "PICT0820, alternator top bracket: the original one on the left (F8AE-10153-AF), a later copy on the right",
+  "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+  "shows": "alternator bracket with heat shield: one pressed sheet: two arms bolted down on the ears of the alternator and on the posts of the water pipe, round shield behind them over the first inlet pipes"
+ },
+ "steer*": {
+  "photo": "5W1Z-3A674-AA",
+  "source": "https://www.fordpartsgiant.com/parts/ford-pump-assy-power-steering_5w1z-3a674-aa.html",
+  "shows": "power steering pump: four long bolts go through its barrels sideways into the engine, pulley pressed on its shaft, return hose on the tilted fitting"
+ },
+ "compressor": {
+  "photo": "a c compressor 5W1Z-19V703-AA, picture 3",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-a-c-compressor",
+  "shows": "air conditioning compressor: four long bolts through its ears into the block, two hose necks at the back"
+ },
+ "comp[bcns]*": {
+  "photo": "a c compressor 5W1Z-19V703-AA, picture 3",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-a-c-compressor",
+  "shows": "air conditioning compressor: four long bolts through its ears into the block, two hose necks at the back"
+ },
+ "acpulley*": {
+  "photo": "clutch end of compressor 5W1Z-19V703-AA",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-a-c-compressor",
+  "shows": "compressor clutch: pulley turning on the nose of the compressor, plate with three rubber feet in front"
+ },
+ "clutch*": {
+  "photo": "clutch end of compressor 5W1Z-19V703-AA",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-a-c-compressor",
+  "shows": "compressor clutch: pulley turning on the nose of the compressor, plate with three rubber feet in front"
+ }
+}

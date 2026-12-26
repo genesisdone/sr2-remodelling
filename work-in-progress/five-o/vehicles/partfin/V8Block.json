@@ -1,0 +1,234 @@
+{
+ "engine block": [
+  {
+   "on": [
+    "block"
+   ],
+   "px": [
+    406,
+    202,
+    428,
+    216
+   ],
+   "what": "iron casting brown with rust, read off its own photo",
+   "shine": "dull metal"
+  }
+ ],
+ "oil pan": [
+  {
+   "on": [
+    "pan"
+   ],
+   "px": [
+    138,
+    95,
+    150,
+    103
+   ],
+   "what": "smooth gloss black paint on steel, where it mirrors nothing bright",
+   "shine": "gloss"
+  }
+ ],
+ "oil drain plug": [
+  {
+   "on": [
+    "drainplug"
+   ],
+   "px": [
+    88,
+    115,
+    96,
+    130
+   ],
+   "what": "phosphated black steel, matt, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "engine mounts": [
+  {
+   "on": [
+    "mountarm0",
+    "mountarm1"
+   ],
+   "px": [
+    83,
+    125,
+    100,
+    140
+   ],
+   "what": "grey-green paint on pressed steel, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "crankshaft damper": [
+  {
+   "on": [
+    "crankpulley"
+   ],
+   "px": [
+    48,
+    90,
+    58,
+    120
+   ],
+   "what": "dull black coating on iron, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "flexplate": [
+  {
+   "on": [
+    "flexplate"
+   ],
+   "px": [
+    63,
+    60,
+    83,
+    72
+   ],
+   "what": "brown-black pressed steel, read off its own photo",
+   "shine": "dull metal"
+  }
+ ],
+ "oil filter with its adapter": [
+  {
+   "on": [
+    "oilfilter"
+   ],
+   "px": [
+    60,
+    170,
+    127,
+    267
+   ],
+   "photo": "full_oilfilter",
+   "what": "white enamel gone ivory with brown specks",
+   "white": true,
+   "shine": "half gloss"
+  }
+ ],
+ "oil pressure switch": [
+  {
+   "on": [
+    "oilsensorbody"
+   ],
+   "px": [
+    150,
+    60,
+    200,
+    110
+   ],
+   "photo": "shop_6u5z9278d_1",
+   "what": "clear yellowish nylon, a little see-through, off its own photo",
+   "tinted": true,
+   "shine": "half gloss"
+  }
+ ],
+ "starter motor": [
+  {
+   "on": [
+    "starter"
+   ],
+   "px": [
+    430,
+    430,
+    540,
+    480
+   ],
+   "photo": "full_starter",
+   "what": "dull zinc plate of the drum, warm grey, flash lying across it",
+   "shine": "satin metal",
+   "light": "camera flash straight on the drum, the plate itself is a little darker than it reads"
+  },
+  {
+   "on": [
+    "starterflange",
+    "starterhouse"
+   ],
+   "px": [
+    70,
+    110,
+    130,
+    150
+   ],
+   "photo": "full_starter",
+   "what": "dusty cast aluminium seat beside the solenoid",
+   "shine": "dull metal"
+  },
+  {
+   "on": [
+    "startwire"
+   ],
+   "px": [
+    668,
+    430,
+    688,
+    448
+   ],
+   "photo": "full_starter",
+   "what": "brown-red cable covering",
+   "shine": "half gloss",
+   "light": "the cable lies in the shadow of the solenoid there"
+  }
+ ],
+ "starter solenoid": [
+  {
+   "on": [
+    "solenoid"
+   ],
+   "px": [
+    270,
+    225,
+    420,
+    285
+   ],
+   "photo": "full_solenoid",
+   "what": "zinc-plated steel can, light warm grey",
+   "shine": "satin metal",
+   "light": "camera flash straight on the can, the plate itself is a little darker than it reads"
+  },
+  {
+   "on": [
+    "solboot"
+   ],
+   "px": [
+    705,
+    45,
+    740,
+    80
+   ],
+   "photo": "full_solenoid",
+   "what": "dark red soft rubber boot",
+   "shine": "half gloss"
+  },
+  {
+   "on": [
+    "solcap"
+   ],
+   "px": [
+    565,
+    90,
+    592,
+    120
+   ],
+   "photo": "full_solenoid",
+   "what": "black resin cap with a hard gleam",
+   "shine": "half gloss"
+  }
+ ],
+ "rear seal carrier": [
+  {
+   "on": [
+    "sealplate"
+   ],
+   "px": [
+    440,
+    485,
+    480,
+    505
+   ],
+   "what": "clean pale die-cast aluminium of the plate behind the crank",
+   "shine": "satin metal"
+  }
+ ]
+}

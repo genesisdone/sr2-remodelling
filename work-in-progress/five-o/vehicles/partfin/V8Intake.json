@@ -1,0 +1,373 @@
+{
+ "intake manifold": [
+  {
+   "on": [
+    "runner*"
+   ],
+   "px": [
+    254,
+    295,
+    274,
+    303
+   ],
+   "what": "satin black nylon, soft grey sheen, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "water crossover": [
+  {
+   "on": [
+    "crossover"
+   ],
+   "px": [
+    165,
+    38,
+    190,
+    50
+   ],
+   "what": "pale bare die casting, read off its own photo",
+   "shine": "satin metal"
+  }
+ ],
+ "coolant temperature sensor": [
+  {
+   "on": [
+    "tempboss"
+   ],
+   "px": [
+    565,
+    598,
+    572,
+    612
+   ],
+   "what": "same casting as the crossover, almost white in the sun, read off its own photo",
+   "light": "photo taken in bright sun, the casting is burnt out to white",
+   "shine": "satin metal"
+  }
+ ],
+ "thermostat housing and neck": [
+  {
+   "on": [
+    "neckdome"
+   ],
+   "px": [
+    150,
+    100,
+    170,
+    120
+   ],
+   "what": "glossy black dip coat, read off its own photo",
+   "shine": "gloss"
+  },
+  {
+   "on": [
+    "neck"
+   ],
+   "px": [
+    35,
+    91,
+    62,
+    98
+   ],
+   "what": "yellow-zinc plated pipe, read off its own photo",
+   "light": "plated tube in a studio: dark brown and yellow stripes are mirrored walls, not its own color",
+   "shine": "satin metal",
+   "tinted": true
+  }
+ ],
+ "cast intake head": [
+  {
+   "on": [
+    "barrel"
+   ],
+   "px": [
+    190,
+    120,
+    215,
+    140
+   ],
+   "what": "light sand casting, fine open grain, read off its own photo",
+   "shine": "satin metal"
+  }
+ ],
+ "throttle cable bracket": [
+  {
+   "on": [
+    "cablebracket"
+   ],
+   "px": [
+    250,
+    600,
+    340,
+    640
+   ],
+   "what": "flat black dip coat, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "throttle body": [
+  {
+   "on": [
+    "throttle"
+   ],
+   "px": [
+    15,
+    140,
+    30,
+    170
+   ],
+   "what": "coarser, darker casting than the head, read off its own photo",
+   "shine": "satin metal"
+  }
+ ],
+ "throttle position sensor": [
+  {
+   "on": [
+    "sensorbody"
+   ],
+   "px": [
+    50,
+    55,
+    60,
+    72
+   ],
+   "what": "glossy black resin, read off its own photo",
+   "shine": "gloss"
+  }
+ ],
+ "idle control valve": [
+  {
+   "on": [
+    "idlebody",
+    "idlestub"
+   ],
+   "px": [
+    105,
+    165,
+    155,
+    205
+   ],
+   "what": "pale sand casting with a fine grain, off its own photo",
+   "shine": "satin metal"
+  },
+  {
+   "on": [
+    "idlemotor"
+   ],
+   "px": [
+    238,
+    188,
+    250,
+    196
+   ],
+   "what": "bright drawn can with fine scratches, off its own photo",
+   "shine": "bright metal"
+  },
+  {
+   "on": [
+    "idlenipple"
+   ],
+   "px": [
+    110,
+    55,
+    155,
+    85
+   ],
+   "what": "bright drawn steel tube, off its own photo",
+   "shine": "bright metal"
+  }
+ ],
+ "exhaust gas return valve": [
+  {
+   "on": [
+    "canister"
+   ],
+   "px": [
+    373,
+    554,
+    398,
+    660
+   ],
+   "what": "pressed sheet, bright zinc with a pale rainbow, read off its own photo",
+   "shine": "bright metal"
+  },
+  {
+   "on": [
+    "canistercap",
+    "canisterbase",
+    "canistersensor"
+   ],
+   "px": [
+    83,
+    660,
+    130,
+    719
+   ],
+   "what": "satin black nylon, read off its own photo",
+   "shine": "satin"
+  },
+  {
+   "on": [
+    "canisterhose"
+   ],
+   "px": [
+    262,
+    224,
+    295,
+    283
+   ],
+   "what": "black rubber hose, read off its own photo",
+   "shine": "satin"
+  },
+  {
+   "on": [
+    "returnbody"
+   ],
+   "px": [
+    531,
+    436,
+    637,
+    507
+   ],
+   "what": "bare grey iron, darker and slightly brown when fitted, read off its own photo",
+   "shine": "dull metal"
+  }
+ ],
+ "fuel rails": [
+  {
+   "on": [
+    "rail0",
+    "rail1"
+   ],
+   "px": [
+    75,
+    121,
+    83,
+    126
+   ],
+   "what": "pale yellow-zinc pressing, read off its own photo",
+   "shine": "bright metal",
+   "tinted": true
+  }
+ ],
+ "fuel rail hose": [
+  {
+   "on": [
+    "railhose"
+   ],
+   "px": [
+    75,
+    72,
+    79,
+    76
+   ],
+   "what": "black hose, dusty, read off its own photo",
+   "photo": "@PHOTOS@/single/fuel_rail0.png",
+   "shine": "matt"
+  }
+ ],
+ "fuel pressure sensor": [
+  {
+   "on": [
+    "regulator",
+    "regcap"
+   ],
+   "px": [
+    390,
+    600,
+    440,
+    640
+   ],
+   "what": "black nylon with a fine grain, off its own photo",
+   "shine": "half gloss"
+  },
+  {
+   "on": [
+    "regbush"
+   ],
+   "px": [
+    727,
+    544,
+    741,
+    552
+   ],
+   "what": "turned brass bush, off its own photo",
+   "shine": "bright metal",
+   "tinted": true
+  }
+ ],
+ "fuel injectors": [
+  {
+   "on": [
+    "injector*"
+   ],
+   "px": [
+    165,
+    125,
+    215,
+    165
+   ],
+   "photo": "shop_5w7z9f593aa_2",
+   "what": "black nylon body, matt with a soft sheen on its flat",
+   "shine": "half gloss",
+   "light": "white studio, a pale sheen lies over the black nylon"
+  }
+ ],
+ "injector plugs": [
+  {
+   "on": [
+    "injsocket*"
+   ],
+   "px": [
+    182,
+    72,
+    260,
+    124
+   ],
+   "what": "light grey nylon, read off its own photo (injplug_side.png)",
+   "shine": "matt"
+  },
+  {
+   "on": [
+    "injseal*"
+   ],
+   "px": [
+    30,
+    98,
+    43,
+    120
+   ],
+   "what": "violet-blue rubber seals",
+   "shine": "satin"
+  },
+  {
+   "on": [
+    "injlock*"
+   ],
+   "px": [
+    130,
+    55,
+    143,
+    65
+   ],
+   "what": "orange-red locking wedges",
+   "shine": "satin"
+  }
+ ],
+ "engine wiring loom": [
+  {
+   "on": [
+    "loom0",
+    "loom1"
+   ],
+   "px": [
+    60,
+    120,
+    72,
+    138
+   ],
+   "what": "split sleeve grey with dust, read off its own photo",
+   "shine": "matt"
+  }
+ ]
+}

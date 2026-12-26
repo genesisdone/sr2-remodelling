@@ -1,0 +1,845 @@
+{
+ "16366313": {
+  "what": "engine / harmonic balancer",
+  "name": "DORMAN 594586",
+  "says": [
+   "Depth: 1.4 IN",
+   "Inside Diameter: 1.25 IN",
+   "Mounting Hole Diameter: 1.25 IN",
+   "Mounting Hole Quantity: 1 in",
+   "Outside Diameter: 5.5 IN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "4620336": {
+  "what": "engine / harmonic balancer",
+  "name": "ATP 102272",
+  "says": [
+   "Depth: 2 in",
+   "Inside Diameter: 1 in",
+   "Outside Diameter: 6 in",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "5431515": {
+  "what": "engine / harmonic balancer",
+  "name": "DAYCO PB1516N",
+  "says": [
+   "Crank Bore: 1.249 IN; 31.71 mm",
+   "Nose Outside Diameter: 1.876 IN; 47.65 mm",
+   "Overall Outside Diameter: 179.00 mm; 7.048 IN",
+   "Overall Width: 2.327 IN; 59.10 mm",
+   "Pulley 1 Number of Grooves: 6 mm",
+   "Pulley 1 Outside Diameter: 167.000 mm; 6.575 IN",
+   "Ring Width: 1.843 IN; 46.79 mm",
+   "Woodruff Key Included: No"
+  ]
+ },
+ "7307240": {
+  "what": "engine / harmonic balancer",
+  "name": "ATP 102321",
+  "says": [
+   "Depth: 2.5 IN",
+   "Inside Diameter: 1.25 IN",
+   "Outside Diameter: 6.56 IN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "7482860": {
+  "what": "engine / harmonic balancer",
+  "name": "PIONEER DA2805",
+  "says": [
+   "Depth: 3.75 IN; 94.7 mm",
+   "Inside Diameter: 1.375 IN; 35 mm",
+   "Outside Diameter: 184 mm; 7.25 IN",
+   "Pulley Groove Quantity: 4",
+   "Outer Diameter: 7.05 In"
+  ]
+ },
+ "4780248": {
+  "what": "engine / oil pan",
+  "name": "DORMAN 264083",
+  "says": [
+   "Drain Thread Size: M14x1.5 mm",
+   "Length: 27.36 IN",
+   "Maximum Depth: 5.46 IN",
+   "Maximum Width: 10.79 IN"
+  ]
+ },
+ "2165400": {
+  "what": "engine / oil pan",
+  "name": "SPECTRA PREMIUM FP47A",
+  "says": [
+   "Drain Thread Size: M14 - 1.5",
+   "Length: 540 mm",
+   "Maximum Depth: 163 mm",
+   "Maximum Width: 279 mm"
+  ]
+ },
+ "1015567": {
+  "what": "engine / motor mount",
+  "name": "ANCHOR 3024",
+  "says": [
+   "Mounting Hole Diameter: 0.48 IN; 12.2 mm",
+   "Stud Thread Size: M12-1.75",
+   "Type: Solid"
+  ]
+ },
+ "316443": {
+  "what": "engine / motor mount",
+  "name": "ANCHOR 3025",
+  "says": [
+   "Mounting Hole Diameter: 0.48 IN; 12.2 mm",
+   "Stud Thread Size: M12-1.75",
+   "Type: Solid"
+  ]
+ },
+ "13771905": {
+  "what": "engine / oil filter",
+  "name": "PRO-TEC PXL51372",
+  "says": [
+   "Height: 3.836 IN",
+   "Inner Diameter Top: Closed",
+   "Outer Diameter Top: 3.668 IN",
+   "Thread Size: M22x1.5 in"
+  ]
+ },
+ "4365432": {
+  "what": "engine / oil filter",
+  "name": "VARIOUS MFR PG4651",
+  "says": [
+   "Gasket Inside Diameter: 2.42 IN",
+   "Gasket Outside Diameter: 2.81 IN; 2.81?0.02 IN; 61.5?0.5 mm",
+   "Gasket Thickness: 0.2 IN; 0.20 IN",
+   "Height: 3.64 IN",
+   "Inside Thread Size: M22x1.5-6H",
+   "Outer Diameter Bottom: 3.66 IN"
+  ]
+ },
+ "16397225": {
+  "what": "engine / oil filter",
+  "name": "PUROLATOR TL24651",
+  "says": [
+   "Height: 3.73 IN",
+   "Outer Diameter Bottom: 3.77 IN",
+   "Outer Diameter Top: 3.77 IN",
+   "Thread Size: M22x1.5 in",
+   "Bypass Relief Valve Setting: 8-16 PSI; Media Material: Cellulose; Thread Size: M22X1.5 In"
+  ]
+ },
+ "6128340": {
+  "what": "engine / oil filter",
+  "name": "BOSCH 72227WS",
+  "says": [
+   "Bottom Inside Diameter: 0 IN",
+   "Connection Size: M22x1.5-6H",
+   "Height: 3.740157 IN",
+   "Oil Filter Height (IN): 3.73 IN",
+   "Outer Diameter Bottom: 3.622 mm",
+   "Outside Diameter: 3.622 IN",
+   "Outside Diameter Top: 3.622 mm",
+   "Thread Size (Oil Filter): M22x1.5-6H"
+  ]
+ },
+ "6576004": {
+  "what": "engine / oil filter",
+  "name": "FVP R1372",
+  "says": [
+   "Height: 3.836 IN",
+   "Inner Diameter Top: Closed",
+   "Outer Diameter Top: 3.668 IN",
+   "Thread Size: M22x1.5 in"
+  ]
+ },
+ "6839092": {
+  "what": "engine / oil filter",
+  "name": "VARIOUS MFR PG4651EX",
+  "says": [
+   "Gasket Inside Diameter: 2.51 IN; 2.51000000000000 IN",
+   "Gasket Outside Diameter: 2.89 IN; 2.89 ? 0.02 IN; 63.8 ? 0.2 mm",
+   "Gasket Thickness: 0.21 IN",
+   "Height: 3.66 IN",
+   "Inside Thread Size: M22x1.5P",
+   "Outer Diameter Bottom: 3.66 IN"
+  ]
+ },
+ "6391371": {
+  "what": "engine / oil filter",
+  "name": "DENSO 1502075",
+  "says": [
+   "Gasket Inside Diameter: 62.0 mm",
+   "Gasket Outside Diameter: 71.0 mm",
+   "Height: 110.0 mm"
+  ]
+ },
+ "2657158": {
+  "what": "transmission-automatic / flexplate",
+  "name": "ATP Z345",
+  "says": [
+   "Diameter (IN): 1.186",
+   "Diameter (mm): 379.413",
+   "Outside Diameter: 14.23 IN",
+   "Teeth: 164",
+   "Thickness: 0.11 IN",
+   "ATP flex plates are made of high quality steel and contain the correct bolt hole spacing and ring gear teeth just like the original part to ensure long life and durability"
+  ]
+ },
+ "5899566": {
+  "what": "transmission-automatic / flexplate",
+  "name": "PIONEER FRA560",
+  "says": [
+   "Diameter (IN): 1.186",
+   "Diameter (mm): 379.413",
+   "Outside Diameter: 14.23 IN",
+   "Teeth: 164",
+   "Thickness: 0.11 IN",
+   "Outer Diameter: 14.25\""
+  ]
+ },
+ "7203840": {
+  "what": "transmission-automatic / flexplate",
+  "name": "ATP Z497",
+  "says": [
+   "Diameter (IN): 1.186",
+   "Diameter (mm): 379.413",
+   "Outside Diameter: 14.23 IN",
+   "Teeth: 164",
+   "Thickness: 0.13 IN",
+   "ATP flex plates are made of high quality steel and contain the correct bolt hole spacing and ring gear teeth just like the original part to ensure long life and durability"
+  ]
+ },
+ "5899569": {
+  "what": "transmission-automatic / flexplate",
+  "name": "PIONEER FRA560HD",
+  "says": [
+   "Diameter (IN): 1.186",
+   "Diameter (mm): 379.413",
+   "Outside Diameter: 14.23 IN",
+   "Teeth: 164",
+   "Thickness: 0.13 IN",
+   "Heavy Duty; Outer Diameter: 14.25\""
+  ]
+ },
+ "4502505": {
+  "what": "transmission-automatic / fluid pan",
+  "name": "DORMAN 265813",
+  "says": [
+   "Drain Thread Diameter: 14 mm",
+   "Length: 14.5 IN",
+   "Maximum Depth: 4.5 IN",
+   "Maximum Width: 13.5 IN",
+   "Minimum Depth: 3.5 IN",
+   "Mounting Hole Diameter: 9.2 mm",
+   "Thickness: 1.5 mm",
+   "Width: 13.5 IN"
+  ]
+ },
+ "15580065": {
+  "what": "transmission-automatic / fluid pan",
+  "name": "SPECTRA PREMIUM TP0813",
+  "says": [
+   "Length: 14.5 IN",
+   "Maximum Depth: 4.5 IN",
+   "Maximum Width: 13.5 IN",
+   "Minimum Depth: 3.5 IN",
+   "Mounting Hole Diameter: 0.375 IN",
+   "Thickness: 0.0625 IN",
+   "Width: 13.5 IN"
+  ]
+ },
+ "316450": {
+  "what": "transmission-automatic / transmission mount",
+  "name": "ANCHOR 3038",
+  "says": [
+   "Height: 2.00 INCH/51.50 mm",
+   "Mount Holes On Center: 5.56 inch/141.22 mm",
+   "Studs On Center: 2.71 inch/68.83 mm"
+  ]
+ },
+ "16322949": {
+  "what": "transmission-automatic / shift cable bracket",
+  "name": "DORMAN 14913",
+  "says": [
+   "Attachment Method: Clip-on",
+   "Diameter: 0.56 IN"
+  ]
+ },
+ "4996956": {
+  "what": "transmission-automatic / torque converter",
+  "name": "TC REMANUFACTURING F60",
+  "says": [
+   "Bolt Circle: 11.375",
+   "Converter Codes: 51A, 61A, 65A, 69A",
+   "Converter Diameter: 12.750",
+   "Pilot Diameter: 1.375",
+   "Spline Count: 31",
+   "Stall: Mid stall"
+  ]
+ },
+ "11724793": {
+  "what": "drivetrain / drive shaft",
+  "name": "DORMAN 976605",
+  "says": [
+   "Compressed Length: 64.62 IN",
+   "Drive Shaft Length (IN): 64.62 IN",
+   "Drive Shaft Wall Thickness (IN): 0.083 IN",
+   "Overall Length Adjustable: No",
+   "Shaft Diameter: 3.5 IN",
+   "Length: 64.62\""
+  ]
+ },
+ "11724797": {
+  "what": "drivetrain / drive shaft",
+  "name": "DORMAN 976634",
+  "says": [
+   "Compressed Length: 64.87 IN",
+   "Drive Shaft Length (IN): 64.87 IN",
+   "Drive Shaft Wall Thickness (IN): 0.083 IN",
+   "Overall Length Adjustable: No",
+   "Shaft Diameter: 3.5 IN",
+   "Length: 64.87\""
+  ]
+ },
+ "10904144": {
+  "what": "drivetrain / drive shaft",
+  "name": "DORMAN 976633",
+  "says": [
+   "Drive Shaft Length (IN): 70.75 IN",
+   "Drive Shaft Wall Thickness (IN): 0.083 IN",
+   "Overall Length Adjustable: Yes",
+   "Shaft Diameter: 3.5 IN",
+   "Length: 70.75\""
+  ]
+ },
+ "18826621": {
+  "what": "drivetrain / universal joint",
+  "name": "WJB / INMOTION PARTS UJT433",
+  "says": [
+   "Bearing Cap Axis 1 Diameter: 1.063 IN; 27 mm",
+   "Bearing Cap Axis 2 Diameter: 1.063 IN; 27 mm",
+   "Bearing Cap Type: 2 Grooved Round Bearings",
+   "Distance Between Opposing Bearing Cap Faces: 3.622 IN; 92 mm",
+   "Length Measurement: Measure length from outside to outside of snap rings.",
+   "Width Including Clips Axis 1: 2.781 IN; 70.637 mm",
+   "Width Including Clips Axis 2: 2.781 IN; 70.637 mm",
+   "Greaseable; Grease Fitting In Cross; Series: Cleveland P55-55-2; 1.063\" Bearing Cap Diameter; Inside Lock Rings"
+  ]
+ },
+ "18826173": {
+  "what": "drivetrain / universal joint",
+  "name": "WJB / INMOTION PARTS UJT232",
+  "says": [
+   "Bearing Cap Axis 1 Diameter: 1.188 IN; 30.175 mm",
+   "Bearing Cap Axis 2 Diameter: 1.188 IN; 30.175 mm",
+   "Distance Between Opposing Bearing Cap Faces: 3.625 IN; 92.075 mm",
+   "Greaseable; Grease Fitting In Bearing; Series: Spicer 1350 (SPL30); 1.188\" Bearing Cap Diameter; 3.624\" Outside Lock-up"
+  ]
+ },
+ "18826165": {
+  "what": "drivetrain / universal joint",
+  "name": "WJB / INMOTION PARTS UJT231",
+  "says": [
+   "Bearing Cap Axis 1 Diameter: 1.188 IN; 30.175 mm",
+   "Bearing Cap Axis 2 Diameter: 1.188 IN; 30.175 mm",
+   "Distance Between Opposing Bearing Cap Faces: 3.625 IN; 92.075 mm",
+   "Non-Greaseable; Series: Spicer 1350 (SPL30); 1.188\" Bearing Cap Diameter; 3.624\" Outside Lock-up"
+  ]
+ },
+ "18826353": {
+  "what": "drivetrain / universal joint",
+  "name": "WJB / INMOTION PARTS UJT331",
+  "says": [
+   "Bearing Cap Axis 1 Diameter: 1.188 IN; 30.175 mm",
+   "Bearing Cap Axis 2 Diameter: 1.188 IN; 30.175 mm",
+   "Distance Between Opposing Bearing Cap Faces: 3.625 IN; 92.075 mm",
+   "Greaseable; Grease Fitting In Cross; 1.188\" Bearing Cap Diameter; Series: Spicer 1350 (SPL30); 3.624\" Outside Lock-up"
+  ]
+ },
+ "7587956": {
+  "what": "drivetrain / universal joint",
+  "name": "DANA 15178X",
+  "says": [
+   "Bearing Cap Diameter (1): 1.188 IN",
+   "Bearing Cap Diameter (2): 1.188 IN",
+   "Bearing Cap Diameter A (mm): 30.175 mm",
+   "Bearing Cap Diameter B (mm): 30.175 mm",
+   "Length A (IN): 3.625 IN",
+   "Length A (mm): 92.100 mm",
+   "Length B (IN): 3.625 IN",
+   "Length B (mm): 92.100 mm",
+   "SVL; Greaseable; Grease Fitting In Cross; Series: 1350; 1.188 IN Bearing Cap Diameter"
+  ]
+ },
+ "8786368": {
+  "what": "drivetrain / universal joint",
+  "name": "DANA 15213X",
+  "says": [
+   "Bearing Cap Diameter (1): 1.062 IN",
+   "Bearing Cap Diameter (2): 1.062 IN",
+   "Bearing Cap Diameter A (mm): 26.975 mm",
+   "Bearing Cap Diameter B (mm): 26.975 mm",
+   "Length A (IN): 3.625 IN",
+   "Length A (mm): 92.100 mm",
+   "Length B (IN): 3.625 IN",
+   "Length B (mm): 92.100 mm",
+   "SVL; Greaseable; Grease Fitting In Cross; Series: 1330; w/ Yoke O.D. 3.875 IN; 1.062 IN Bearing Cap Diameter"
+  ]
+ },
+ "10997588": {
+  "what": "drivetrain / universal joint",
+  "name": "DANA 25178X",
+  "says": [
+   "Bearing Cap Diameter (1): 1.188 IN",
+   "Bearing Cap Diameter (2): 1.188 IN",
+   "Bearing Cap Diameter A (mm): 30.175 mm",
+   "Bearing Cap Diameter B (mm): 30.175 mm",
+   "Length A (IN): 3.625 IN",
+   "Length A (mm): 92.100 mm",
+   "Length B (IN): 3.625 IN",
+   "Length B (mm): 92.100 mm",
+   "Model Number: SPICER 1350 (SPL30)",
+   "Spicer Select; Greaseable; Grease Fitting In Cross; Series: 1350; 1.188\" Bearing Cap Diameter"
+  ]
+ },
+ "11244648": {
+  "what": "drivetrain / drive shaft end yoke",
+  "name": "RICHMOND 962310",
+  "says": [
+   "Spline Count: 30",
+   "Excel; 30 Spline"
+  ]
+ },
+ "11244656": {
+  "what": "drivetrain / drive shaft end yoke",
+  "name": "RICHMOND 962311",
+  "says": [
+   "Spline Count: 30",
+   "Excel; 30 Spline"
+  ]
+ },
+ "12899281": {
+  "what": "drivetrain / drive shaft end yoke",
+  "name": "DORMAN 697536",
+  "says": [
+   "Inside Diameter: 31.2 mm",
+   "Length: 80 mm",
+   "Mounting Hole Diameter: 9 mm",
+   "Spline Quantity: 30",
+   "Width: 105 mm"
+  ]
+ },
+ "10902860": {
+  "what": "drivetrain / drive shaft end yoke",
+  "name": "DORMAN 697532",
+  "says": [
+   "Inside Diameter: 1.31 IN",
+   "Length: 4.13 IN",
+   "Mounting Hole Diameter: 0.395 IN",
+   "Spline Quantity: 30",
+   "Width: 3 IN"
+  ]
+ },
+ "4030581": {
+  "what": "drivetrain / drive shaft end yoke",
+  "name": "USA STANDARD GEAR USA41051",
+  "says": [
+   "Spline Quantity: 30"
+  ]
+ },
+ "12031853": {
+  "what": "belt drive / idler pulley",
+  "name": "SKP SK89007",
+  "says": [
+   "Flange Depth: 0",
+   "Inside Diameter: 17 mm",
+   "Mounting Depth: 12 mm",
+   "Outside Diameter: 76 mm",
+   "Track Width: 27 mm",
+   "Width: 31.5 mm",
+   "Grooved or Smooth"
+  ]
+ },
+ "12031849": {
+  "what": "belt drive / idler pulley",
+  "name": "SKP SK89006",
+  "says": [
+   "Flange Depth: 0",
+   "Inside Diameter: 17 mm",
+   "Mounting Depth: 12 mm",
+   "Outside Diameter: 90 mm",
+   "Track Width: 25 mm",
+   "Width: 30 mm"
+  ]
+ },
+ "12031901": {
+  "what": "belt drive / idler pulley",
+  "name": "SKP SK89051",
+  "says": [
+   "Flange Depth: 2.75 mm",
+   "Inside Diameter: 17 mm",
+   "Mounting Depth: 12 mm",
+   "Outside Diameter: 81.5 mm",
+   "Track Width: 22.3 mm",
+   "Width: 29.5 mm",
+   "Grooved or Smooth"
+  ]
+ },
+ "9768560": {
+  "what": "belt drive / idler pulley",
+  "name": "DORMAN 419629",
+  "says": [
+   "Groove Quantity: 6",
+   "Inside Diameter: 17 mm",
+   "Material Thickness: 2.8 mm",
+   "Mounting Hole Quantity: 1 in",
+   "Outside Diameter: 81 mm",
+   "Pulley Bearing Quantity: 1 in",
+   "Pulley Bearing Width (mm): 12 mm",
+   "Pulley Diameter (mm): 75 mm",
+   "Pulley Width (mm): 20 mm",
+   "Width: 18.1 mm",
+   "TECHoice; Grooved"
+  ]
+ },
+ "16453045": {
+  "what": "belt drive / idler pulley",
+  "name": "LITENS 900052A",
+  "says": [
+   "Bearing Bore Inside Diameter: 17 mm",
+   "Outside Diameter: 90",
+   "Width: 30 mm"
+  ]
+ },
+ "3471774": {
+  "what": "belt drive / belt tensioner",
+  "name": "DORMAN 419213",
+  "says": [
+   "Groove Quantity: 0",
+   "Inside Diameter: 17 mm",
+   "Maximum Belt Width: 31 mm",
+   "Number of Pulley Bearings: 1 in",
+   "Outside Diameter: 76 mm",
+   "Pulley Bearing Diameter (mm): 40 mm",
+   "Pulley Quantity: 1 in",
+   "Width: 31 mm"
+  ]
+ },
+ "16499753": {
+  "what": "belt drive / belt tensioner",
+  "name": "CLOYES B20156",
+  "says": [
+   "Groove Quantity: 0",
+   "Pulley Grooved: No"
+  ]
+ },
+ "1334637": {
+  "what": "belt drive / belt tensioner",
+  "name": "CONTINENTAL 49293",
+  "says": [
+   "Pulley 1 Bore Diameter: 0.67 IN",
+   "Pulley 1 Groove Quantity: 0",
+   "Pulley 1 Outside Diameter: 2.99 IN",
+   "Pulley 1 Width: 1.20 IN"
+  ]
+ },
+ "393705": {
+  "what": "belt drive / belt tensioner",
+  "name": "GATES 38189",
+  "says": [
+   "Bearing Bore Inside Diameter: .67 IN; 17 mm",
+   "Outside Diameter 1 (IN): 2.99",
+   "Outside Diameter 1 (mm): 76",
+   "Pulley 1 Groove Quantity: 0",
+   "Width 1 (in): 1.2",
+   "Width 1 (mm): 30.5"
+  ]
+ },
+ "960417": {
+  "what": "belt drive / belt tensioner",
+  "name": "DAYCO 89291",
+  "says": [
+   "Pulley 1 Diameter: 76 mm",
+   "Pulley 1 Width: 31 mm"
+  ]
+ },
+ "16352729": {
+  "what": "belt drive / belt tensioner",
+  "name": "LITENS 999052A",
+  "says": [
+   "Bearing Bore Inside Diameter: 17 mm",
+   "Outside Diameter: 76",
+   "Width: 30.5 mm"
+  ]
+ },
+ "13493545": {
+  "what": "belt drive / belt",
+  "name": "FVP 910K6",
+  "says": [
+   "Belt Groove Quantity: 6",
+   "Belt Length: 2311.40 mm; 91.00 IN",
+   "Belt Top Width: 0.83 IN; 21.08 mm",
+   "Outside Length: 91.30 IN",
+   "Top Width: 0.83 IN"
+  ]
+ },
+ "3858225": {
+  "what": "belt drive / belt",
+  "name": "ROADMAX 6K908AP",
+  "says": [
+   "Effective Length: 2304 mm; 90.71 IN",
+   "Outside Circumference: 2318 mm; 91.27 IN",
+   "Top Width: .807 IN; 20 mm"
+  ]
+ },
+ "3073470": {
+  "what": "belt drive / belt",
+  "name": "CONTINENTAL 910K6MK",
+  "says": [
+   "Belt Groove Quantity: 6",
+   "Belt Length: 91.00 IN",
+   "Outside Length: 91.30 IN",
+   "Top Width: 0.83 IN"
+  ]
+ },
+ "4305": {
+  "what": "belt drive / belt",
+  "name": "GATES K060908",
+  "says": [
+   "Effective Length: 2304 mm; 90.71 IN",
+   "Outside Circumference: 2318 mm; 91.27 IN",
+   "Top Width: .807 IN; 20 mm"
+  ]
+ },
+ "3822177": {
+  "what": "belt drive / belt",
+  "name": "BANDO 6PK2310",
+  "says": [
+   "Effective Length: 2310.0 mm; 91.0 IN",
+   "Top Width: 0.84 IN"
+  ]
+ },
+ "18448305": {
+  "what": "electrical / alternator / generator",
+  "name": "WAI GLOBAL 8315R",
+  "says": [
+   "LanguageCode: EN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "3372603": {
+  "what": "electrical / alternator / generator",
+  "name": "PURE ENERGY 8315610",
+  "says": [
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "1295337": {
+  "what": "electrical / alternator / generator",
+  "name": "TERREPOWER 8472",
+  "says": [
+   "Terrepower markets and sells their products under various brand names, including Genco, Vision-OE and Wilson. The product inside the box is the same, no matter what brand name appears on the box.",
+   "Cooling Method: Air",
+   "Outside Pulley Diameter: 61 mm",
+   "Outside Pulley Diameter (in): 2-3/8 IN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "13474821": {
+  "what": "electrical / alternator / generator",
+  "name": "FVP 8313601",
+  "says": [
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "1053371": {
+  "what": "electrical / alternator / generator",
+  "name": "TERREPOWER 8315",
+  "says": [
+   "Terrepower markets and sells their products under various brand names, including Genco, Vision-OE and Wilson. The product inside the box is the same, no matter what brand name appears on the box.",
+   "Cooling Method: Air",
+   "Outside Pulley Diameter: 61 mm",
+   "Outside Pulley Diameter (in): 2-3/8 IN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "3373740": {
+  "what": "electrical / alternator / generator",
+  "name": "PURE ENERGY 8313601",
+  "says": [
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "13459793": {
+  "what": "electrical / alternator / generator",
+  "name": "FVP 11026",
+  "says": [
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "1517082": {
+  "what": "electrical / starter motor",
+  "name": "ACDELCO 3361808A",
+  "says": [
+   "Height (IN): 4.6 IN",
+   "Length (IN): 11.3 IN",
+   "Mounting Flange to Pinion End at Rest: 15.0 mm",
+   "Solenoid Attached: Yes",
+   "Width (IN): 7.1 IN",
+   "GM Original Equipment parts are the true OE parts installed during production or validated by GM�designed, engineered, and tested to rigorous standards and backed by General Motors."
+  ]
+ },
+ "869979": {
+  "what": "steering / power steering pump pulley",
+  "name": "DORMAN 300010",
+  "says": [
+   "Groove Quantity: 6",
+   "Mounting Hole Quantity: 1 in",
+   "Outside Diameter: 5.63 IN"
+  ]
+ },
+ "13068097": {
+  "what": "steering / power steering pump pulley",
+  "name": "AAE PU100051",
+  "says": [
+   "Bore Diameter: 16.00 mm",
+   "Groove Quantity: 6",
+   "Outside Diameter: 143.00 mm"
+  ]
+ },
+ "357081": {
+  "what": "cooling system / water pump",
+  "name": "AIRTEX AW4128",
+  "says": [
+   "Hub Height: 65.40 mm",
+   "Hub Hole Thread Size: M8x1.25"
+  ]
+ },
+ "10178884": {
+  "what": "cooling system / water pump",
+  "name": "WJB / INMOTION PARTS WU4128",
+  "says": [
+   "Height (Inch): 5",
+   "Height (mm): 127",
+   "Length (Inch): 6.56",
+   "Length (mm): 166.624",
+   "Width (inch): 4.88",
+   "Width (mm): 123.952"
+  ]
+ },
+ "3096537": {
+  "what": "cooling system / water pump",
+  "name": "GMB 1255970",
+  "says": [
+   "Hub Diameter (IN): 2.91 IN",
+   "Hub Height: 2.57 IN",
+   "Impeller Outside Diameter: 3.23 IN",
+   "Length (IN): 9 IN",
+   "Pulley Groove Quantity: 0",
+   "Width (IN): 5.8 IN"
+  ]
+ },
+ "6892292": {
+  "what": "cooling system / thermostat housing / water outlet",
+  "name": "DORMAN 9021020",
+  "says": [
+   "Mounting Hole Diameter: 0.313 IN",
+   "Outside Diameter: 1.6 IN"
+  ]
+ },
+ "8502940": {
+  "what": "cooling system / thermostat housing / water outlet",
+  "name": "GATES CO34787",
+  "says": [
+   "Outlet Inside Diameter: 1.277 IN",
+   "Outlet Outside Diameter: 1.5 IN"
+  ]
+ },
+ "10712792": {
+  "what": "cooling system / thermostat housing / water outlet",
+  "name": "MOTORAD CH5617",
+  "says": [
+   "Outlet Outside Diameter: 1.61 IN; 40.89 mm"
+  ]
+ },
+ "1251791": {
+  "what": "cooling system / thermostat housing / water outlet",
+  "name": "FOUR SEASONS 85237",
+  "says": [
+   "Inlet Dia. (IN): 1.251 IN",
+   "Mount Flange Width (IN): 0.394 IN",
+   "Overall Height (IN): 1.802 IN"
+  ]
+ },
+ "3254103": {
+  "what": "cooling system / thermostat housing / water outlet",
+  "name": "FOUR SEASONS 85090",
+  "says": [
+   "Inlet Dia. (IN): 1.48 IN",
+   "Mount Flange Width (IN): 0.39 IN",
+   "Overall Height (IN): 2.3 IN"
+  ]
+ },
+ "1312820": {
+  "what": "heat & air conditioning / a/c compressor clutch",
+  "name": "FOUR SEASONS 47885",
+  "says": [
+   "Can Size: w/ Coil",
+   "Clutch Maximum Diameter: 3.94 IN",
+   "Clutch Dia. mm Primary: 100 mm",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "9794800": {
+  "what": "heat & air conditioning / a/c compressor",
+  "name": "UAC CO2486PC",
+  "says": [
+   "Grooves: 6",
+   "Pulley Diameter (mm): 110"
+  ]
+ },
+ "3922062": {
+  "what": "heat & air conditioning / a/c compressor",
+  "name": "GPD 6512652",
+  "says": [
+   "Outside Pulley Diameter: 100.03 mm; 3.94 IN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "3906210": {
+  "what": "heat & air conditioning / a/c compressor",
+  "name": "GPD 6511472",
+  "says": [
+   "Outside Pulley Diameter: 100 mm; 3.94 IN",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "9794796": {
+  "what": "heat & air conditioning / a/c compressor",
+  "name": "UAC CO2486AC",
+  "says": [
+   "Discharge Port Inside Diameter: 13.5",
+   "Pulley Groove Quantity: 6",
+   "Pulley Outside Diameter: 106",
+   "Pulley Ridge Diameter: 100",
+   "Suction Port Inside Diameter: 16.5"
+  ]
+ },
+ "1003188": {
+  "what": "heat & air conditioning / a/c compressor",
+  "name": "FOUR SEASONS 78588",
+  "says": [
+   "Model: SCROLL",
+   "Outside Pulley Diameter: 4.000 IN",
+   "Pulley Diameter mm: 100 mm",
+   "Pulley Groove Quantity: 6"
+  ]
+ },
+ "18459129": {
+  "what": "heat & air conditioning / a/c compressor",
+  "name": "BOSCH 1986AC1038",
+  "says": [
+   "Outside Pulley Diameter: 100 mm",
+   "Pulley Groove Quantity: 6\""
+  ]
+ }
+}

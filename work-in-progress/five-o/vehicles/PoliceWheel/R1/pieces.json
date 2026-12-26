@@ -1,0 +1,42 @@
+{
+ "barrel": {
+  "photo": "@PHOTOS@/single/steel_wheel.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-spare-wheel",
+  "shows": "steel wheel: pressed disc welded into a rolled rim, sits on the hub with five nuts"
+ },
+ "rim": {
+  "photo": "@PHOTOS@/single/steel_wheel.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-spare-wheel",
+  "shows": "steel wheel: pressed disc welded into a rolled rim, sits on the hub with five nuts"
+ },
+ "rimback": {
+  "photo": "@PHOTOS@/single/steel_wheel.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-spare-wheel",
+  "shows": "steel wheel: pressed disc welded into a rolled rim, sits on the hub with five nuts"
+ },
+ "cap": {
+  "photo": "@PHOTOS@/single/hub_cap.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-wheel-bearing-dust-cap",
+  "shows": "centre cap: snapped over the five lug nuts"
+ },
+ "lug*": {
+  "photo": "@PHOTOS@/single/lug_nut.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-lug-nuts",
+  "shows": "lug nuts: five on the studs, seen through the holes of the cap"
+ },
+ "valve": {
+  "photo": "parts drawing, page 5",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "valve stem: rubber stem pulled through its hole in the rim"
+ },
+ "tyre": {
+  "photo": "photo of the whole car, side view",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "tyre and balance weight: tyre seated between the two lips of the rim, weight clipped on the outer lip"
+ },
+ "weight": {
+  "photo": "photo of the whole car, side view",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "tyre and balance weight: tyre seated between the two lips of the rim, weight clipped on the outer lip"
+ }
+}

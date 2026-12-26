@@ -1,0 +1,11 @@
+import sys,json;sys.path.insert(0,"@TEMP@")
+from edx import ed
+ed('cast/v8manifold.py',[("(-s*92,c,262),(-s*90,c,316)","(-s*91,c,300),(-s*88,c,322)")])
+ed('cast/v8cover.py',[(";C.cut(cyl(e-d*16,e+d*4,3.6,.3),.5)",";C.cut(cyl(e+d*.2,e+d*44,12.4,.4),.5);C.cut(cyl(e-d*16,e+d*4,3.6,.3),.5)"),(" C.cut(box((0,-510,-130),(400,60,49.4),.4),.4)"," C.cut(box((0,-464.4,100),(400,20,400),.3),.3);C.cut(box((0,-510,-130),(400,60,49.4),.4),.4)")])
+ed('cast/v8block.py',[("C.cut(cyl(e-d*16,e+d*4,3.6,.3),.5)\n","C.cut(cyl(e+d*.2,e+d*44,12.4,.4),.5);C.cut(cyl(e-d*16,e+d*4,3.6,.3),.5)\n"),(" # planed joint for cover and pump\n"," # planed joint for cover and pump\n for s_ in(1,-1):C.cut(prism([(-58,DECK+.2),(90,DECK+.2),(90,DECK+60),(-58,DECK+60)],bankframe(s_),-20,500,.3) if bankframe(s_).w[1]<0 else prism([(-58,DECK+.2),(90,DECK+.2),(90,DECK+60),(-58,DECK+60)],bankframe(s_),-500,20,.3),.3) # nothing of the block above the joint with the heads\n")])
+ed('cast/v8side.py',[("D=q(570,265)","H[0]=H[0]+A(0,4.5,1);H[2]=H[2]+A(0,6,1);D=q(570,265)"),("(247,-456,D[2]-4),(260,-471,D[2]-5)","(246,-452,D[2]+1),(260,-463,D[2]+2)"),
+(" C.cut(box((X-20,-430,0)"," for a,c in BOLTS[2:]:\n  o=A(192.5,-463.4,16.5)+A(R2,0,R2)*a+A(0,c,0);d=A(R2,0,-R2);C.cut(cyl(o+d*(FACE-1),o+d*46,12.2,.4),.5) # room for the pump's rear bolts\n C.cut(cyl((192.5,-480,16.5),(192.5,-461,16.5),37,.4),.5)\n C.cut(box((X-20,-430,0)"),("BOLTS=((","R2=2**-.5\nBOLTS=((")])
+s=open('drivetrain.py',encoding='utf8',newline='').read();s=s.replace("((-467.2,69.5),(-397.5,47.3),(-460.1,44.1),(-442.6,-12.2))","((-462.7,70.5),(-397.5,47.3),(-454.1,45.1),(-442.6,-12.2))");open('drivetrain.py','w',encoding='utf8',newline='').write(s)
+ed('enginetop.py',[("g=Fr(e+A(s*9,0,-12)","g=Fr(e+A(s*12.5,0,-12)")])
+s=open('engineparts.py',encoding='utf8',newline='').read();s=s.replace("-84 if s>0 else -68","-84 if s>0 else -64");a="lug(f'pumplug{j}','castalu',g,rl,22,14 if lod<2 else 6,2,lead=2,shut=True)";assert a in s;s=s.replace(a,a.replace("lead=2","lead=.5"));open('engineparts.py','w',encoding='utf8',newline='').write(s)
+J=json.load(open('clash.json',encoding='utf8'));J["crankend|converter"]="the converter's pilot sits in the bore at the end of the crankshaft, as on the real one";json.dump(J,open('clash.json','w',encoding='utf8'),indent=1,ensure_ascii=False)

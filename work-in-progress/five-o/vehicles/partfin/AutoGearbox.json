@@ -1,0 +1,380 @@
+{
+ "inspection plug": [
+  {
+   "on": [
+    "inspectplug"
+   ],
+   "px": [
+    70,
+    60,
+    140,
+    120
+   ],
+   "what": "grey-black rubber, greenish with age, read off its own photo",
+   "shine": "matt",
+   "photo": "full_inspect"
+  }
+ ],
+ "torque converter": [
+  {
+   "on": [
+    "converter"
+   ],
+   "px": [
+    180,
+    230,
+    215,
+    245
+   ],
+   "what": "bare drawn steel, bluish and brown, read off its own photo",
+   "photo": "@PHOTOS@/single/converter_real.png",
+   "shine": "bright metal"
+  }
+ ],
+ "gearbox case": [
+  {
+   "on": [
+    "case"
+   ],
+   "px": [
+    130,
+    340,
+    175,
+    380
+   ],
+   "what": "pale chalky sand casting, read off its own photo",
+   "shine": "satin metal",
+   "photo": "case_left"
+  }
+ ],
+ "pressure taps": [
+  {
+   "on": [
+    "tap*"
+   ],
+   "px": [
+    546,
+    432,
+    552,
+    438
+   ],
+   "what": "black oxide on a small steel hexagon plug",
+   "shine": "half gloss",
+   "photo": "gearbox_right"
+  }
+ ],
+ "case label": [
+  {
+   "on": [
+    "caselabel"
+   ],
+   "px": [
+    70,
+    190,
+    200,
+    240
+   ],
+   "what": "pale green printed paper, read off its own photo",
+   "white": true,
+   "shine": "matt",
+   "photo": "full_label"
+  }
+ ],
+ "fluid pan": [
+  {
+   "on": [
+    "gpan",
+    "gpandimple",
+    "gpandome"
+   ],
+   "px": [
+    280,
+    230,
+    330,
+    280
+   ],
+   "what": "light greenish grey steel, clean dust film, read off its own photo",
+   "shine": "satin metal"
+  }
+ ],
+ "rear housing": [
+  {
+   "on": [
+    "tail"
+   ],
+   "px": [
+    100,
+    165,
+    160,
+    190
+   ],
+   "what": "pale grey sand casting, read off its own photo",
+   "shine": "satin metal",
+   "photo": "tail_side"
+  }
+ ],
+ "gearbox mount": [
+  {
+   "on": [
+    "tailplate"
+   ],
+   "px": [
+    165,
+    75,
+    185,
+    95
+   ],
+   "what": "undercoat and road film on steel, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "speed sensor": [
+  {
+   "on": [
+    "speedsensor",
+    "speedplug"
+   ],
+   "px": [
+    75,
+    85,
+    115,
+    100
+   ],
+   "what": "soft black resin, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "output shaft sensor": [
+  {
+   "on": [
+    "outsensor",
+    "outplug"
+   ],
+   "px": [
+    22,
+    28,
+    42,
+    42
+   ],
+   "what": "black resin wet with oil, read off its own photo",
+   "shine": "gloss"
+  }
+ ],
+ "gear position sensor": [
+  {
+   "on": [
+    "rangecover",
+    "rangesensor"
+   ],
+   "px": [
+    60,
+    60,
+    85,
+    75
+   ],
+   "what": "jet black gloss resin, read off its own photo",
+   "shine": "gloss"
+  },
+  {
+   "on": [
+    "rangering"
+   ],
+   "px": [
+    94,
+    90,
+    104,
+    94
+   ],
+   "what": "pale green nylon ring, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "gear lever arm": [
+  {
+   "on": [
+    "leverarm"
+   ],
+   "px": [
+    150,
+    90,
+    290,
+    150
+   ],
+   "what": "black gloss paint on pressed steel, read off its own photo",
+   "shine": "gloss",
+   "photo": "full_lever"
+  }
+ ],
+ "shift cable end": [
+  {
+   "on": [
+    "cablebellows"
+   ],
+   "px": [
+    75,
+    35,
+    110,
+    50
+   ],
+   "what": "black rubber grey with road dust, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "shift cable bracket": [
+  {
+   "on": [
+    "cableplate",
+    "cablefold",
+    "cableneck"
+   ],
+   "px": [
+    50,
+    28,
+    85,
+    38
+   ],
+   "what": "thick black paint, oily, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "cooler lines": [
+  {
+   "on": [
+    "coolerfit*"
+   ],
+   "px": [
+    94,
+    55,
+    145,
+    77
+   ],
+   "what": "steel fitting olive with oil, read off its own photo",
+   "shine": "dull metal",
+   "photo": "full_cooler"
+  }
+ ],
+ "wiring socket and loom": [
+  {
+   "on": [
+    "gplug"
+   ],
+   "px": [
+    60,
+    130,
+    170,
+    220
+   ],
+   "what": "jet black wet plug, read off its own photo",
+   "shine": "gloss",
+   "photo": "full_bulkhead"
+  }
+ ],
+ "fluid dipstick and filler tube": [
+  {
+   "on": [
+    "gdip"
+   ],
+   "px": [
+    200,
+    105,
+    215,
+    112
+   ],
+   "what": "black gloss paint on tube, read off its own photo",
+   "shine": "gloss"
+  },
+  {
+   "on": [
+    "dipcap",
+    "dipring"
+   ],
+   "px": [
+    105,
+    62,
+    115,
+    75
+   ],
+   "what": "lemon yellow plastic, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "drive shaft": {
+  "hidden": "its shop photo shows a replacement painted black; the tube on the police cars is bare aluminium, see the drive shaft gallery PICT9464"
+ },
+ "slip joint": [
+  {
+   "on": [
+    "slip"
+   ],
+   "px": [
+    30,
+    111,
+    60,
+    115
+   ],
+   "what": "ground steel sleeve, read off its own photo",
+   "light": "polished sleeve in a white studio, a white wall and a dark one lie side by side on it",
+   "shine": "bright metal"
+  },
+  {
+   "on": [
+    "fork*"
+   ],
+   "px": [
+    128,
+    85,
+    136,
+    100
+   ],
+   "what": "dark grey forging, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "shaft joints": [
+  {
+   "on": [
+    "crosshub*",
+    "cross0*",
+    "cross1*"
+   ],
+   "px": [
+    85,
+    95,
+    115,
+    115
+   ],
+   "what": "forged steel, warm grey, read off its own photo",
+   "shine": "satin metal"
+  }
+ ],
+ "bearing caps of the joints": [
+  {
+   "on": [
+    "jointcap*"
+   ],
+   "px": [
+    140,
+    100,
+    155,
+    112
+   ],
+   "what": "ground steel cup, read off its own photo",
+   "shine": "bright metal"
+  }
+ ],
+ "shaft flange": [
+  {
+   "on": [
+    "flange"
+   ],
+   "px": [
+    230,
+    160,
+    290,
+    200
+   ],
+   "what": "forging with a red-brown crust, read off its own photo",
+   "shine": "dull metal"
+  }
+ ]
+}

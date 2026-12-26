@@ -1,0 +1,525 @@
+[
+ {
+  "id": "crossover-bolt",
+  "pieces": [
+   "crossbolt#"
+  ],
+  "type": "flange bolt M8, class from 25 Nm",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 1,
+  "where": "ear at the passenger end of the crossover",
+  "photos": [
+   "five-o-photos/parts/intake.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "elbow-bolt",
+  "pieces": [
+   "elbowbolt#"
+  ],
+  "type": "flange bolt M6, class from 9 Nm",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   7
+  ],
+  "count": 4,
+  "where": "throttle elbow",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "throttle-bolt",
+  "pieces": [
+   "throttlebolt#"
+  ],
+  "type": "bolt M6, class from 9 Nm",
+  "head": "hex",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   7
+  ],
+  "count": 4,
+  "where": "throttle body to elbow",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "outlet-bolt",
+  "pieces": [
+   "neckbolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 2,
+  "where": "thermostat housing",
+  "photos": [
+   "five-o-photos/parts/intake.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "position-sensor-screw",
+  "pieces": [
+   "sensorbolt#"
+  ],
+  "type": "screw M5",
+  "head": "pan",
+  "drive": "cross recess",
+  "finish": "yellow zinc",
+  "size_mm": [
+   7.9,
+   7.9,
+   3
+  ],
+  "count": 2,
+  "where": "throttle position sensor",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ]
+ },
+ {
+  "id": "return-bracket-bolt",
+  "pieces": [
+   "returnbolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 2,
+  "where": "exhaust return flange on the intake elbow",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "return-tube-nut",
+  "pieces": [
+   "returnnut"
+  ],
+  "type": "hexagon of the threaded collar on the exhaust return pipe, 1 inch",
+  "head": "hex",
+  "drive": "hex 25.4 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   25.4,
+   25.4,
+   9
+  ],
+  "count": 1,
+  "where": "below the exhaust return valve",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.1aauto.com/how-to-replace-egr-tube-2003-2010-mercury-grand-marquis/video/59249",
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ]
+ },
+ {
+  "id": "return-union-nut",
+  "pieces": [
+   "returnflare"
+  ],
+  "type": "union nut on the exhaust return pipe, 1-1/16 inch",
+  "head": "hex",
+  "drive": "hex 27 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   27,
+   27,
+   16
+  ],
+  "count": 1,
+  "where": "lower end of the exhaust return pipe",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.1aauto.com/how-to-replace-egr-tube-2003-2010-mercury-grand-marquis/video/59249"
+  ]
+ },
+ {
+  "id": "idle-valve-bolt",
+  "pieces": [
+   "idlebolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   8,
+   8,
+   7
+  ],
+  "count": 2,
+  "where": "idle air valve",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "bracket-stud",
+  "pieces": [
+   "bracketstud"
+  ],
+  "type": "nut M6 with collar on a stud",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   10,
+   10,
+   8
+  ],
+  "count": 1,
+  "where": "front boss of the intake head",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "bracket-bolt",
+  "pieces": [
+   "bracketbolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 2,
+  "where": "cable bracket on the elbow",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "bracket-nut",
+  "pieces": [
+   "bracketnut"
+  ],
+  "type": "flange nut M6",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 1,
+  "where": "arm of the cable bracket on the stud of the manifold",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "guard-bolt",
+  "pieces": [
+   "crashbolt"
+  ],
+  "type": "long flange bolt M8 through the spacer tube",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   13,
+   13,
+   9
+  ],
+  "count": 1,
+  "where": "fuel rail guard and manifold into the head",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "guard-nut",
+  "pieces": [
+   "crashnut"
+  ],
+  "type": "flange nut M8",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   9
+  ],
+  "count": 1,
+  "where": "rear tab of the fuel rail guard on its stud",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "flap-screw",
+  "pieces": [
+   "flapscrew#"
+  ],
+  "type": "pan head screw M4",
+  "head": "pan",
+  "drive": "cross recess",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   6.8,
+   6.8,
+   1.8
+  ],
+  "count": 2,
+  "where": "throttle flap on its shaft",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ]
+ },
+ {
+  "id": "idle-stop-screw",
+  "pieces": [
+   "stopscrew"
+  ],
+  "type": "stop screw M5",
+  "head": "round threaded end",
+  "drive": "none",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   5.2,
+   5.2,
+   24
+  ],
+  "count": 1,
+  "where": "stop of the cable lever",
+  "photos": [
+   "five-o-photos/parts/throttle.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html"
+  ]
+ },
+ {
+  "id": "intake-bolt",
+  "pieces": [
+   "runbolt#"
+  ],
+  "type": "flange bolt M6 x 50 with coarse thread",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 8,
+  "where": "foot of the intake manifold, four a side",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "https://tighttorque.com/cars/ford/crown-victoria-2"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "crossover-plug",
+  "pieces": [
+   "crossplug"
+  ],
+  "type": "screw plug of the spare sensor boss",
+  "head": "hex",
+  "drive": "hex 19 mm",
+  "finish": "dull steel, rusty",
+  "size_mm": [
+   19,
+   19,
+   12
+  ],
+  "count": 1,
+  "where": "boss of the crossover beside the thermostat",
+  "photos": [
+   "five-o-photos/parts/intake.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "rail-bolt",
+  "pieces": [
+   "railbolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   6
+  ],
+  "count": 4,
+  "where": "tabs of the fuel rails",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "rail-sensor-screw",
+  "pieces": [
+   "regscrew#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   5
+  ],
+  "count": 2,
+  "where": "brass bushes of the fuel pressure sensor",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "temperature-sensor-body",
+  "pieces": [
+   "tempsensor"
+  ],
+  "type": "screw-in sensor, thread 3/8-18 NPTF",
+  "head": "hex",
+  "drive": "hex 24 mm",
+  "finish": "brass, dull",
+  "size_mm": [
+   24,
+   24,
+   9
+  ],
+  "count": 1,
+  "where": "boss of the water pipe",
+  "photos": [
+   "web: https://spareto.com/products/vemo-sensor-coolant-temperature/v25-72-1025"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html"
+  ]
+ }
+]

@@ -1,0 +1,417 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts list, running gear",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 20 of the file",
+   "shows": "rear brakes, axle, rear suspension"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 exploded drawings on the same pages",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "page 20 of the file",
+   "shows": "every part beside its neighbours, in the order they go together"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Underside of a 2008 police car",
+   "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+   "page": "PICT9106 to PICT9185",
+   "shows": "where every part sits, what it is bolted to, routing of pipes and hoses"
+  },
+  {
+   "kind": "service manual",
+   "title": "2005 workshop manual, reading only",
+   "source": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/",
+   "page": "suspension, brakes, steering, frame",
+   "shows": "order of taking apart, tightening figures, wear limits"
+  }
+ ],
+ "parts": [
+  {
+   "part": "brake disc with drum",
+   "number": "3W7Z-2C026-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "rotorR[LR]"
+   ],
+   "joins": "slides over the five studs of the axle shaft and is held by the wheel",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-disc",
+    "shows": "3W7Z-2C026-AB, shop photo of the part alone",
+    "file": "@PHOTOS@/single/rear_disc.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rear_disc.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "brake caliper",
+   "number": "6W1Z-2552-AA right, 6W1Z-2553-AA left",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "caliperR[LR]house",
+    "caliperR[LR]finger",
+    "caliperR[LR]bridge",
+    "caliperR[LR]piston*",
+    "caliperR[LR]bleed",
+    "caliperR[LR]pin*"
+   ],
+   "joins": "slides on two pins in the anchor plate",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+    "shows": "YW1Z-2552-BA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/rear_caliper.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rear_caliper.png",
+    "box": [
+     0,
+     0,
+     241,
+     212
+    ]
+   }
+  },
+  {
+   "part": "brake pads",
+   "number": "4W1Z-2200-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "caliperR[LR]pad*"
+   ],
+   "joins": "stand in the anchor on both sides of the disc",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-pads",
+    "shows": "4U2Z-2V200-CA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/rear_pads.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rear_pads.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "axle shaft flange with studs",
+   "number": "6W1Z-4234-A, studs 3W1Z-1107-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "hubR[LR]",
+    "studR[LR]*"
+   ],
+   "joins": "end of the axle shaft, five studs pressed in from behind",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-axle-shaft",
+    "shows": "6W1Z-4234-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/axle_flange.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/axle_flange.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "caliper anchor plate with shield",
+   "number": "3W1Z-2B582-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "dustR[LR]*",
+    "caliperR[LR]anchor",
+    "caliperR[LR]bolt*"
+   ],
+   "joins": "four bolts on the end flange of the axle tube",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-backing-plate",
+    "shows": "F5AZ-2K005-A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/rear_shield.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rear_shield.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "axle housing",
+   "number": "6W1Z-4010-A",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "housing",
+    "housrib*",
+    "axletube",
+    "axleend[LR]",
+    "upear[LR]*",
+    "bracketR[LR]",
+    "bracketRi[LR]",
+    "fill",
+    "ventline",
+    "shockbr[LR]",
+    "springperch[LR]",
+    "pinionflange"
+   ],
+   "joins": "cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on",
+   "seen_in": "undercarriage PICT9160 and PICT9170",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+    "shows": "9L3Z-4204-B, shop photo of the part alone",
+    "file": "@PHOTOS@/single/diff_case.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/diff_case.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "cover of the housing",
+   "number": "F8AZ-4033-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "diffcover",
+    "coverbolt*"
+   ],
+   "joins": "ten bolts on the back of the housing",
+   "seen_in": "undercarriage PICT9170",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential-cover",
+    "shows": "4W1Z-4033-BA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/diff_cover.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/diff_cover.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "brake hoses and lines on the axle",
+   "number": "6W1Z-2A442-AA, 6W1Z-2A442-BA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "linehub[LR]",
+    "lineclip[LR]*"
+   ],
+   "joins": "along the axle tube in clips to the calipers",
+   "seen_in": "undercarriage PICT9165"
+  },
+  {
+   "part": "parking brake cable",
+   "number": "none: parking brake cables stand in another section of the list, without a number read",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "parkcable[LR]"
+   ],
+   "joins": "into the lever behind the anchor plate",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-parking-brake-cable",
+    "shows": "4W7Z-2A635-AA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/brake_cable_rear.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/brake_cable_rear.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "shock absorber",
+   "number": "4W7Z-18125-CA, nut 6W7Z-18A161-AA (police)",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "shockR[LR]",
+    "shockReye[LR]",
+    "shocktop[LR]",
+    "shocktopnut[LR]*",
+    "shocknut[LR]*"
+   ],
+   "joins": "stem through the frame above, eye on a stud of the axle bracket below",
+   "seen_in": "undercarriage PICT9165"
+  },
+  {
+   "part": "coil spring",
+   "number": "5W7Z-5560-AA (police)",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "springR[LR]"
+   ],
+   "joins": "between the seat on the axle and the rubber under the frame",
+   "seen_in": "undercarriage PICT9165",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-coil-springs",
+    "shows": "3W7Z-5560-CA, shop photo of the part alone",
+    "file": "@PHOTOS@/single/rear_spring.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rear_spring.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "upper control arm",
+   "number": "5W1Z-5500-BA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "armU[LR]",
+    "armU[LR]bush*",
+    "armU[LR]eye*",
+    "armboltU[LR]*",
+    "armnutU[LR]*"
+   ],
+   "joins": "bolted between two ears on the axle and in a pocket of the frame",
+   "seen_in": "undercarriage PICT9172",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+    "shows": "FOAZ5500A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/trailing_arm.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/trailing_arm.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "lower control arm",
+   "number": "5W1Z-5A649-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "armR[LR]",
+    "armR[LR]bush*",
+    "armR[LR]eye*",
+    "armboltR[LR]*",
+    "armnutR[LR]*"
+   ],
+   "joins": "bolted under the axle tube and in the frame bracket ahead of it",
+   "seen_in": "undercarriage PICT9172",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+    "shows": "FOAZ5500A, shop photo of the part alone",
+    "file": "@PHOTOS@/single/trailing_arm.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/trailing_arm.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "lateral link",
+   "number": "6W1Z-4264-B",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "watts[LR]",
+    "wattsbush[LR]",
+    "wattsbolt[LR]*",
+    "wattsnut[LR]*",
+    "crankbolt[LR]*",
+    "wattsplate",
+    "wattspin",
+    "wattspinnut*",
+    "wattsbracket[LR]*"
+   ],
+   "joins": "middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame",
+   "seen_in": "undercarriage PICT9170 and PICT9175"
+  },
+  {
+   "part": "rear stabilizer bar",
+   "number": "3W1Z-5A772-AA, bracket 3W1Z-5486-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "swayR",
+    "swaybracketR[LR]",
+    "swayclampR[LR]"
+   ],
+   "joins": "clamped on the axle in two rubber bushes",
+   "seen_in": "undercarriage PICT9175",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+    "shows": "6W1Z-5493-B, shop photo of the part alone",
+    "file": "@PHOTOS@/single/swaybar_bush_rear.png"
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/swaybar_bush_rear.png",
+    "box": [
+     0,
+     0,
+     240,
+     212
+    ]
+   }
+  },
+  {
+   "part": "stabilizer link",
+   "number": "6W1Z-5664-AA",
+   "drawing": "parts list, page 20",
+   "pieces": [
+    "swaylinkR[LR]"
+   ],
+   "joins": "from the end of the bar up to the frame",
+   "seen_in": "undercarriage PICT9175"
+  },
+  {
+   "part": "parking brake shoes, axle bearing, seal",
+   "number": "6W1Z-2N712-A, 3W1Z-1225-AA, 3U2Z-1S177-AA",
+   "drawing": "parts list, page 20",
+   "left_out": "inside the drum of the disc and the end of the axle tube, never seen"
+  },
+  {
+   "part": "rear axle bumper",
+   "number": "3W1Z-4730-AA",
+   "drawing": "parts list, page 20",
+   "todo": "STILL TO BUILD: rubber stop between axle and frame, not on the model yet"
+  }
+ ]
+}

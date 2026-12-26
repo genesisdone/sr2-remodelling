@@ -1,0 +1,170 @@
+{
+ "cylinder heads": [
+  {
+   "on": [
+    "head0",
+    "head1"
+   ],
+   "px": [
+    520,
+    335,
+    560,
+    360
+   ],
+   "what": "pale sand-cast aluminium, open grain, read off its own photo",
+   "shine": "satin metal"
+  }
+ ],
+ "cam covers": [
+  {
+   "on": [
+    "cover0",
+    "cover1"
+   ],
+   "px": [
+    520,
+    290,
+    580,
+    320
+   ],
+   "what": "satin black mineral-filled nylon, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "oil filler neck and cap": [
+  {
+   "on": [
+    "oilcap"
+   ],
+   "px": [
+    116,
+    125,
+    140,
+    132
+   ],
+   "what": "polished blue-black resin, read off its own photo",
+   "shine": "gloss"
+  }
+ ],
+ "crankcase breather": [
+  {
+   "on": [
+    "breatherarm"
+   ],
+   "px": [
+    160,
+    60,
+    225,
+    250
+   ],
+   "photo": "full_breather",
+   "what": "blue-black resin of the pipe across the plate",
+   "shine": "half gloss"
+  }
+ ],
+ "ignition coils": [
+  {
+   "on": [
+    "coiltop01"
+   ],
+   "px": [
+    500,
+    300,
+    540,
+    420
+   ],
+   "what": "cream potting resin, dull, read off its own photo",
+   "shine": "matt"
+  },
+  {
+   "on": [
+    "coil01"
+   ],
+   "px": [
+    88,
+    244,
+    148,
+    264
+   ],
+   "what": "glossy black can, read off its own photo",
+   "shine": "gloss"
+  }
+ ],
+ "timing cover": [
+  {
+   "on": [
+    "timing"
+   ],
+   "px": [
+    203,
+    226,
+    222,
+    241
+   ],
+   "what": "even grey pressure casting, dusty, read off its own photo",
+   "light": "taken in a dark garage with the flash falling off to the sides",
+   "shine": "satin metal"
+  }
+ ],
+ "crankshaft position sensor": [
+  {
+   "on": [
+    "cranksensor"
+   ],
+   "px": [
+    112,
+    130,
+    125,
+    160
+   ],
+   "what": "dull black resin, read off its own photo",
+   "shine": "matt"
+  }
+ ],
+ "camshaft position sensor": [
+  {
+   "on": [
+    "camsensor"
+   ],
+   "px": [
+    120,
+    120,
+    135,
+    130
+   ],
+   "what": "charcoal resin, satin skin, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "dipstick with its tube": [
+  {
+   "on": [
+    "diphandle"
+   ],
+   "px": [
+    303,
+    122,
+    308,
+    131
+   ],
+   "what": "yellow plastic, greasy, read off its own photo",
+   "shine": "half gloss"
+  }
+ ],
+ "exhaust manifolds": [
+  {
+   "on": [
+    "manifold0",
+    "manifold1"
+   ],
+   "px": [
+    138,
+    75,
+    158,
+    86
+   ],
+   "what": "iron burnt to dark plum-brown, read off its own photo",
+   "shine": "dull metal"
+  }
+ ]
+}

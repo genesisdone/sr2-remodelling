@@ -1,0 +1,252 @@
+{
+ "inspect*": {
+  "photo": "inspection plug, full-size picture",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/PICT9152.jpg",
+  "shows": "inspection plug: rubber plug pushed into the opening under the bell"
+ },
+ "converter": {
+  "photo": "7W7Z-7902-BRM, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-torque-converter",
+  "shows": "torque converter: slides on the shafts inside the bell, four studs through the flexplate"
+ },
+ "stud*": {
+  "photo": "7W7Z-7902-BRM, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-torque-converter",
+  "shows": "torque converter: slides on the shafts inside the bell, four studs through the flexplate"
+ },
+ "case": {
+  "photo": "bare gearbox case 4R75W 2004-08, driver side, nearly square on",
+  "source": "https://www.ebay.com/itm/304687617340",
+  "shows": "gearbox case: one casting with the bell: seven bolts through the eyes round its mouth into the engine, three smaller holes for the starter, flat rail below for the pan, square flange behind for the rear housing"
+ },
+ "bellbolt*": {
+  "photo": "bare gearbox case 4R75W 2004-08, driver side, nearly square on",
+  "source": "https://www.ebay.com/itm/304687617340",
+  "shows": "gearbox case: one casting with the bell: seven bolts through the eyes round its mouth into the engine, three smaller holes for the starter, flat rail below for the pan, square flange behind for the rear housing"
+ },
+ "tap*": {
+  "photo": "rebuilt gearbox, passenger side (rear housing of the four-wheel-drive version: do not copy that end)",
+  "source": "https://cdn11.bigcommerce.com/s-lsy2gbmvwa/images/stencil/1500x1500/products/376/1715/4R70W4X4.4__61005_1289__70888.1750122899.jpg",
+  "shows": "pressure taps: black hexagon plugs screwed into the cast stubs above the pan rail, four on the passenger side"
+ },
+ "caselabel": {
+  "photo": "close-up of a full-size picture: label",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+  "shows": "case label: paper label stuck on the passenger side"
+ },
+ "labelpin": {
+  "photo": "close-up of a full-size picture: label",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+  "shows": "case label: paper label stuck on the passenger side"
+ },
+ "gpan": {
+  "photo": "fluid pan of the gearbox from below, 2008 police car (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "fluid pan: pressed steel pan with a gasket, fourteen bolts into the rail of the case"
+ },
+ "gpandome": {
+  "photo": "fluid pan of the gearbox from below, 2008 police car (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "fluid pan: pressed steel pan with a gasket, fourteen bolts into the rail of the case"
+ },
+ "gpandimple": {
+  "photo": "fluid pan of the gearbox from below, 2008 police car (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "fluid pan: pressed steel pan with a gasket, fourteen bolts into the rail of the case"
+ },
+ "gpanbolt*": {
+  "photo": "fluid pan of the gearbox from below, 2008 police car (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "fluid pan: pressed steel pan with a gasket, fourteen bolts into the rail of the case"
+ },
+ "tail": {
+  "photo": "rear housing 2WD F3LP-7A040-AA, driver side",
+  "source": "https://www.ebay.com/itm/176120761413",
+  "shows": "rear housing: six bolts to the back of the case, seal for the drive shaft in its end"
+ },
+ "tailbolt*": {
+  "photo": "rear housing 2WD F3LP-7A040-AA, driver side",
+  "source": "https://www.ebay.com/itm/176120761413",
+  "shows": "rear housing: six bolts to the back of the case, seal for the drive shaft in its end"
+ },
+ "tailseal": {
+  "photo": "rear housing 2WD F3LP-7A040-AA, driver side",
+  "source": "https://www.ebay.com/itm/176120761413",
+  "shows": "rear housing: six bolts to the back of the case, seal for the drive shaft in its end"
+ },
+ "tailmount": {
+  "photo": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "gearbox mount: rubber block under the foot of the rear housing, two studs down through the crossmember"
+ },
+ "tailplate": {
+  "photo": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "gearbox mount: rubber block under the foot of the rear housing, two studs down through the crossmember"
+ },
+ "tailstud*": {
+  "photo": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "gearbox mount: rubber block under the foot of the rear housing, two studs down through the crossmember"
+ },
+ "tailnut*": {
+  "photo": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "gearbox mount: rubber block under the foot of the rear housing, two studs down through the crossmember"
+ },
+ "tailcup*": {
+  "photo": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "gearbox mount: rubber block under the foot of the rear housing, two studs down through the crossmember"
+ },
+ "tailmbolt*": {
+  "photo": "the two studs of the gearbox mount seen through the long holes of the crossmember (PICT9160)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "gearbox mount: rubber block under the foot of the rear housing, two studs down through the crossmember"
+ },
+ "speed*": {
+  "photo": "speed sensor with its clamp, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-vehicle-speed-sensor",
+  "shows": "speed sensor: pushed into the side of the rear housing, one bolt through a gold clamp"
+ },
+ "out*": {
+  "photo": "output shaft speed sensor in the side of the case",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+  "shows": "output shaft sensor: pushed into the side of the case near its back, one bolt"
+ },
+ "range*": {
+  "photo": "gear position sensor, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-neutral-safety-switch",
+  "shows": "gear position sensor: sits on the shaft of the lever, two bolts through long holes"
+ },
+ "lever*": {
+  "photo": "close-up of a full-size picture: lever",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase01.jpg",
+  "shows": "gear lever arm: held on the shaft by a nut, a steel pin at its end takes the cable"
+ },
+ "cableend": {
+  "photo": "shift cable with bellows, pin and bracket from below (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shift cable end: snaps on the pin of the lever, runs through rubber bellows and the bracket to the column"
+ },
+ "cablebellows": {
+  "photo": "shift cable with bellows, pin and bracket from below (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shift cable end: snaps on the pin of the lever, runs through rubber bellows and the bracket to the column"
+ },
+ "shiftcable": {
+  "photo": "shift cable with bellows, pin and bracket from below (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shift cable end: snaps on the pin of the lever, runs through rubber bellows and the bracket to the column"
+ },
+ "cableferrule": {
+  "photo": "shift cable with bellows, pin and bracket from below (PICT9152)",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shift cable end: snaps on the pin of the lever, runs through rubber bellows and the bracket to the column"
+ },
+ "cableplate": {
+  "photo": "bracket of the shift cable on the bell housing",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+  "shows": "shift cable bracket: strap with two lobes on two bolts into the bell, plate folded in under the cable, lip at its front end that holds the cable"
+ },
+ "cablebolt*": {
+  "photo": "bracket of the shift cable on the bell housing",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+  "shows": "shift cable bracket: strap with two lobes on two bolts into the bell, plate folded in under the cable, lip at its front end that holds the cable"
+ },
+ "cablelip": {
+  "photo": "bracket of the shift cable on the bell housing",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+  "shows": "shift cable bracket: strap with two lobes on two bolts into the bell, plate folded in under the cable, lip at its front end that holds the cable"
+ },
+ "cooler*": {
+  "photo": "close-up of a full-size picture: cooler",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+  "shows": "cooler lines: two nuts into the passenger side of the case, steel lines forward to the radiator"
+ },
+ "gplug": {
+  "photo": "close-up of a full-size picture: bulkhead",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+  "shows": "wiring socket and loom: black plug pushed into its upright cast seat on the pan rail, loom up along the bell"
+ },
+ "gloom": {
+  "photo": "close-up of a full-size picture: bulkhead",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/labelledtranscase02.jpg",
+  "shows": "wiring socket and loom: black plug pushed into its upright cast seat on the pan rail, loom up along the bell"
+ },
+ "gdip": {
+  "photo": "filler tube with the yellow handle",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+  "shows": "fluid dipstick and filler tube: tube pushed into the case behind the bell, yellow handle at its top"
+ },
+ "dip*": {
+  "photo": "filler tube with the yellow handle",
+  "source": "https://www.idmsvcs.com/2vmod/tranny/diagrams/",
+  "shows": "fluid dipstick and filler tube: tube pushed into the case behind the bell, yellow handle at its top"
+ },
+ "tube": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "drive shaft: aluminium tube with a weight at each end"
+ },
+ "balance*": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "drive shaft: aluminium tube with a weight at each end"
+ },
+ "slip": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "slip joint: splined sleeve slides into the rear housing"
+ },
+ "slipin": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "slip joint: splined sleeve slides into the rear housing"
+ },
+ "forkhub0*": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "slip joint: splined sleeve slides into the rear housing"
+ },
+ "fork00*": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "slip joint: splined sleeve slides into the rear housing"
+ },
+ "fork01*": {
+  "photo": "5W7Z-4602-A, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-shaft",
+  "shows": "slip joint: splined sleeve slides into the rear housing"
+ },
+ "cross*": {
+  "photo": "cross of a drive shaft joint, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+  "shows": "shaft joints: cross in two forks at either end"
+ },
+ "jointseal*": {
+  "photo": "cross of a drive shaft joint, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+  "shows": "shaft joints: cross in two forks at either end"
+ },
+ "fork1*": {
+  "photo": "cross of a drive shaft joint, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+  "shows": "shaft joints: cross in two forks at either end"
+ },
+ "forkhub1*": {
+  "photo": "cross of a drive shaft joint, shop photo of the part alone",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+  "shows": "shaft joints: cross in two forks at either end"
+ },
+ "jointcap*": {
+  "photo": "cross, four bearing caps and their clips, shop photo",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-universal-joint",
+  "shows": "bearing caps of the joints: four caps pressed into the ears of the forks, held by clips"
+ },
+ "flange*": {
+  "photo": "round flange of the drive shaft joint on the axle, with its bolts (PICT9537)",
+  "source": "https://www.idmsvcs.com/2vmod/driveshaft/pictures/index.html",
+  "shows": "shaft flange: four twelve-point bolts to the axle flange"
+ }
+}

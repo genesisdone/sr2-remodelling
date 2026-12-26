@@ -1,0 +1,11 @@
+exec(open('@TEMP@/ed1.py',encoding='utf8').read().split("ed(V+'partfin.py'")[0])
+import json
+f=V+'AutoGearbox/R1/pieces.json';J=json.load(open(f,encoding='utf8'));D=J.get('pieces',J);g=D.pop('cablegusset')
+for k,s in(('cableneck','neck under the strap, dark, down to the fold'),('cablelip','upturned lip at the front end of the plate, two screws of the cable end seen on it'),('cablerib*','two pressed ribs across the lower plate')):D[k]={**g,'shows':'shift cable bracket: '+s}
+D['cableplate']['shows']='shift cable bracket: strap with two round lobes, one bolt in each';D['cablefold']['shows']='shift cable bracket: lower plate folded in, wide in front, narrow behind'
+json.dump(J,open(f,'w',encoding='utf8'),indent=1,ensure_ascii=False)
+ed(X+'checks/paint_check.py',("front=(q.get('match') or {}).get('front') or [0,-1,.3]) for i,q","front=(q.get('match') or {}).get('front') or [0,-1,.3],aim=sorted({u for e in lst(q.get('paint') or []) if isinstance(e,dict) for u in set(N[o==i]) if fits(u,lst(e.get('on') or []))})) for i,q"))
+ed(X+'kit/partshot.py',("kd.balance();M=","PN=z['N'];PT=z['T']\ndef framed(q):\n \"Corners to frame. A part that sits in two places, or a long line with one fitting on its photo, would come out as a few dots: then one of the pieces its photo shows is framed up close, with what stands round it.\"\n on=z['own']==q['n'];A=PT[on].reshape(-1,3);full=float(np.ptp(A,axis=0).max());best=None\n for k in q.get('aim') or []:\n  a=PT[on&(PN==k)].reshape(-1,3);s=float(np.ptp(a,axis=0).max()) if len(a) else 0\n  if s and (best is None or s>best[0]):best=(s,a)\n if best is None or best[0]*6>full:return None\n c=(best[1].min(0)+best[1].max(0))/2;near=A[(abs(A-c)<best[0]*1.3).all(1)];return [Vector(v) for v in near]\nkd.balance();M="),
+("W=[n.matrix_world@v.co for n in new for v in n.data.vertices];p=","W=framed(q) or [n.matrix_world@v.co for n in new for v in n.data.vertices];p="))
+ed(V+'partfin/AutoGearbox.py',("c,r,m,h,s=oldiron_(p,w,(110,86,74),1.0,oil=.15,dust=.25,rub=.25,pale=(176,160,148))","c,r,m,h,s=oldiron_(p,w,(104,80,66),1.0,oil=.3,dust=.2,rub=.25,pale=(150,132,118));h=h+.05*noise(p,1.3,41)+.04*noise(p,3.,42)"),
+("k=sat(.6+.35*cl(p,1.2,33));c=mix(c,.55*k,(128,86,68))","k=sat(.55+.4*cl(p,1.2,33));c=mix(c,.6*k,(112,72,52));c=mix(c,.5*sat(noise(p,1.6,43)-.6),(58,40,32))"))

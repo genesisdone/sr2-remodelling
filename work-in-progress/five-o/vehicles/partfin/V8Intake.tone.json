@@ -1,0 +1,159 @@
+[
+ {
+  "part": "intake manifold",
+  "on": [
+   "runner*"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "thermostat housing and neck",
+  "on": [
+   "neckdome"
+  ],
+  "gain": [
+   0.638,
+   0.638,
+   0.638
+  ]
+ },
+ {
+  "part": "thermostat housing and neck",
+  "on": [
+   "neck"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "throttle cable bracket",
+  "on": [
+   "cablebracket"
+  ],
+  "gain": [
+   0.712,
+   0.712,
+   0.712
+  ]
+ },
+ {
+  "part": "throttle body",
+  "on": [
+   "throttle"
+  ],
+  "gain": [
+   1.565,
+   1.597,
+   1.638
+  ]
+ },
+ {
+  "part": "throttle position sensor",
+  "on": [
+   "sensorbody"
+  ],
+  "gain": [
+   0.711,
+   0.711,
+   0.711
+  ]
+ },
+ {
+  "part": "exhaust gas return valve",
+  "on": [
+   "canister"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "exhaust gas return valve",
+  "on": [
+   "returnbody"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "fuel rails",
+  "on": [
+   "rail0",
+   "rail1"
+  ],
+  "gain": [
+   0.853,
+   0.946,
+   1.048
+  ]
+ },
+ {
+  "part": "fuel rail hose",
+  "on": [
+   "railhose"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "fuel pressure sensor",
+  "on": [
+   "regulator",
+   "regcap"
+  ],
+  "gain": [
+   0.62,
+   0.62,
+   0.62
+  ]
+ },
+ {
+  "part": "fuel injectors",
+  "on": [
+   "injector*"
+  ],
+  "gain": [
+   1.166,
+   1.166,
+   1.166
+  ]
+ },
+ {
+  "part": "injector plugs",
+  "on": [
+   "injsocket*"
+  ],
+  "gain": [
+   1.433,
+   1.433,
+   1.433
+  ]
+ },
+ {
+  "part": "engine wiring loom",
+  "on": [
+   "loom0",
+   "loom1"
+  ],
+  "gain": [
+   1.566,
+   1.614,
+   1.62
+  ]
+ }
+]

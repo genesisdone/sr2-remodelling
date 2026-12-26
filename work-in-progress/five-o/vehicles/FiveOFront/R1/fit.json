@@ -1,0 +1,109 @@
+{
+ "loose": [],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "plugged": [],
+ "prints": [],
+ "tucked": [],
+ "facets": [
+  {
+   "at": [
+    0.7281,
+    0.2829,
+    1.3376
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.7281,
+    0.4099,
+    1.353
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.356,
+    0.1754,
+    1.2665
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.452,
+    0.1754,
+    1.2665
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7281,
+    0.2829,
+    1.3376
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7281,
+    0.4099,
+    1.353
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.452,
+    0.1754,
+    1.2665
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.356,
+    0.1754,
+    1.2665
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "finish": {
+  "Running": {
+   "is": "smooth",
+   "why": "castings, machined and painted steel, moulded plastic and rubber"
+  }
+ },
+ "unseen": {
+  "dustLe": "1.4 mm edge of the splash shield sheet, thinner than a dot at these distances",
+  "dustRe": "1.4 mm edge of the splash shield sheet, thinner than a dot at these distances"
+ }
+}

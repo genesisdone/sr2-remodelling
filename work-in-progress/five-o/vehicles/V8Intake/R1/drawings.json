@@ -1,0 +1,4452 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts diagrams, engine, mounts, cooling and air conditioning",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 2, 3 and 7-9 of the file",
+   "shows": "water pump pulley, belt, compressor, hoses"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, engine and mounts",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 7-9 of the file",
+   "shows": "engine and transmission mounts, exhaust, alternator, starter with their bolts"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Cam cover replacement, picture by picture",
+   "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+   "page": "pictures PICT8537-PICT8845",
+   "shows": "cover, gasket, eleven bolts with their grommets, order of taking apart"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Engine mounts and bare engine",
+   "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+   "page": "PICT5196-PICT7098",
+   "shows": "mount from every side, where it bolts to the block, both engine sides"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Water pump and belt drive",
+   "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "page": "all pictures and the belt drawing",
+   "shows": "pump, its bolts, tensioner, idler, belt run"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Intake manifold replacement",
+   "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "page": "all pictures",
+   "shows": "runners, crossover, throttle body, coils, injectors, rail"
+  },
+  {
+   "kind": "service manual",
+   "title": "Tightening figures",
+   "source": "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "page": "engine",
+   "shows": "torque of every engine bolt, from which the bolt sizes follow"
+  }
+ ],
+ "parts": [
+  {
+   "part": "intake manifold",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "intakebody",
+    "runbolt*",
+    "mouthseal",
+    "postbush*"
+   ],
+   "joins": "one black moulding: eight crossing pipes over a flat box, four long bolts a side into the heads, posts with brass bushes for rails and brackets, square mouth with a red ring on top",
+   "seen_in": "PICT0852 full size, new manifold with cast crossover, from the front",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+    "shows": "PICT0852 full size, new manifold with cast crossover, from the front",
+    "file": "@PHOTOS@/single/manifold_new.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "the water crossover in front of its first pipe",
+     "marks": "red seal of the mouth, its own"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/manifold_new.png",
+    "box": [
+     0,
+     0,
+     1024,
+     1062
+    ],
+    "front": [
+     -0.077,
+     -0.639,
+     0.765
+    ],
+    "level": [
+     {
+      "a": "crossover",
+      "b": "intakebody",
+      "mm": 38,
+      "tol": 14,
+      "seen": "silver arch stands well above the black foot it is screwed to, off three photos solved together"
+     },
+     {
+      "a": "postbush*",
+      "b": "intakebody",
+      "mm": 0.6,
+      "tol": 1.5,
+      "seen": "brass bushes level with the tops of their posts"
+     },
+     {
+      "a": "mouthseal",
+      "b": "intakebody",
+      "mm": 2,
+      "tol": 8,
+      "seen": "red seal round the mouth at the top"
+     }
+    ],
+    "without": {
+     "inj*": "bare manifold on the ground in the photo",
+     "rail[0-9]*": "bare manifold on the ground in the photo",
+     "railc*": "bare manifold on the ground in the photo",
+     "railt*": "bare manifold on the ground in the photo",
+     "railb*": "bare manifold on the ground in the photo",
+     "railh*": "bare manifold on the ground in the photo",
+     "intakehead": "bare manifold on the ground in the photo",
+     "crash*": "bare manifold on the ground in the photo",
+     "hosesleeve": "bare manifold on the ground in the photo",
+     "stopscrew": "bare manifold on the ground in the photo",
+     "elbow*": "bare manifold on the ground in the photo",
+     "throttle*": "bare manifold on the ground in the photo",
+     "butterfly": "bare manifold on the ground in the photo",
+     "flap*": "bare manifold on the ground in the photo",
+     "lever*": "bare manifold on the ground in the photo",
+     "cable*": "bare manifold on the ground in the photo",
+     "bracket*": "bare manifold on the ground in the photo",
+     "stud*": "bare manifold on the ground in the photo",
+     "flange*": "bare manifold on the ground in the photo",
+     "port[bs]*": "bare manifold on the ground in the photo",
+     "sensor*": "bare manifold on the ground in the photo",
+     "idle*": "bare manifold on the ground in the photo",
+     "return*": "bare manifold on the ground in the photo",
+     "canister*": "bare manifold on the ground in the photo",
+     "reg*": "bare manifold on the ground in the photo",
+     "loom*": "bare manifold on the ground in the photo",
+     "coil*": "bare manifold on the ground in the photo",
+     "mainplug": "bare manifold on the ground in the photo",
+     "neck*": "bare manifold on the ground in the photo",
+     "temp*": "bare manifold on the ground in the photo",
+     "runbolt*": "bare manifold on the ground in the photo",
+     "crossplug*": "bare manifold on the ground in the photo",
+     "crossbolt*": "bare manifold on the ground in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "mouthseal"
+      ],
+      "of": [
+       "intakebody"
+      ],
+      "wide": 0.215,
+      "high": 0.16,
+      "tol": 0.25
+     }
+    ]
+   },
+   "close_up": "manifold_corner.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "eight round pipes that cross over the middle",
+     "on": "intakebody"
+    },
+    {
+     "what": "round seat of every injector",
+     "on": "intakebody"
+    },
+    {
+     "what": "ears for the long bolts",
+     "on": "intakebody"
+    },
+    {
+     "what": "posts with brass bushes, held by thin webs",
+     "on": "postbush*"
+    }
+   ],
+   "does": "leads air to the eight cylinders and feeds each with fuel",
+   "held_by": [
+    "world"
+   ],
+   "paint": [
+    {
+     "on": [
+      "runner*"
+     ],
+     "px": [
+      254,
+      295,
+      274,
+      303
+     ],
+     "what": "satin black nylon, soft grey sheen, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/manifold_corner.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0893 full size, new manifold: rear corner, driver side, injector wells, coil towers, two bush posts with their webs"
+    },
+    {
+     "file": "@PHOTOS@/single/manifold_mouth.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0895 full size, new manifold: mouth, injector wells, coil towers, bolt sleeves"
+    },
+    {
+     "file": "@PHOTOS@/single/manifold_rear.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0895 full size, new manifold: rear corner with hose neck, posts and webs"
+    },
+    {
+     "file": "@PHOTOS@/single/manifold_new_c.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0899, both manifolds from the rear"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "intakebody",
+     "mm": 15.6,
+     "seen": "pipe to a cylinder"
+    },
+    {
+     "on": "intakebody",
+     "mm": 45.8,
+     "seen": "long bend of a pipe"
+    },
+    {
+     "on": "intakebody",
+     "mm": 8.8,
+     "seen": "post round a brass bush"
+    }
+   ],
+   "no_size": {
+    "number": "Dorman 615-175",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/es/moreinfo.php?pk=872487",
+      "found": "page of Dorman 615-175: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "manifold_new.png and two more views from other sides, solved together: runners, flanges and bolt bosses",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 193,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the ports, one bore apart, are the only printed distance on the manifold"
+   }
+  },
+  {
+   "part": "water crossover",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "cross*"
+   ],
+   "joins": "cast arch across the front of the manifold with two posts on top, a foot with one bolt and a socket plug at the passenger end, the round thermostat seat at the driver end",
+   "seen_in": "PICT0852 full size, cast water crossover, from the front",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+    "shows": "PICT0852 full size, cast water crossover, from the front",
+    "file": "@PHOTOS@/single/crossover_new.png",
+    "shown": {
+     "share": 0.97,
+     "covered": "nothing, it lies on the manifold",
+     "marks": "none",
+     "edge": "the manifold behind it is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/crossover_new.png",
+    "box": [
+     0,
+     0,
+     870,
+     340
+    ],
+    "front": [
+     -0.077,
+     -0.639,
+     0.765
+    ],
+    "without": {
+     "inj*": "not on yet, bare manifold on the ground in the photo",
+     "rail[0-9]*": "not on yet, bare manifold on the ground in the photo",
+     "railc*": "not on yet, bare manifold on the ground in the photo",
+     "railt*": "not on yet, bare manifold on the ground in the photo",
+     "railb*": "not on yet, bare manifold on the ground in the photo",
+     "railh*": "not on yet, bare manifold on the ground in the photo",
+     "intakehead": "not on yet, bare manifold on the ground in the photo",
+     "crash*": "not on yet, bare manifold on the ground in the photo",
+     "hosesleeve": "not on yet, bare manifold on the ground in the photo",
+     "stopscrew": "not on yet, bare manifold on the ground in the photo",
+     "elbow*": "not on yet, bare manifold on the ground in the photo",
+     "throttle*": "not on yet, bare manifold on the ground in the photo",
+     "butterfly": "not on yet, bare manifold on the ground in the photo",
+     "flap*": "not on yet, bare manifold on the ground in the photo",
+     "lever*": "not on yet, bare manifold on the ground in the photo",
+     "cable*": "not on yet, bare manifold on the ground in the photo",
+     "bracket*": "not on yet, bare manifold on the ground in the photo",
+     "stud*": "not on yet, bare manifold on the ground in the photo",
+     "flange*": "not on yet, bare manifold on the ground in the photo",
+     "port[bs]*": "not on yet, bare manifold on the ground in the photo",
+     "sensor*": "not on yet, bare manifold on the ground in the photo",
+     "idle*": "not on yet, bare manifold on the ground in the photo",
+     "return*": "not on yet, bare manifold on the ground in the photo",
+     "canister*": "not on yet, bare manifold on the ground in the photo",
+     "reg*": "not on yet, bare manifold on the ground in the photo",
+     "coil*": "not on yet, bare manifold on the ground in the photo",
+     "mainplug": "not on yet, bare manifold on the ground in the photo",
+     "crossbolt*": "not on yet, bare manifold on the ground in the photo",
+     "crossplug": "not on yet, bare manifold on the ground in the photo",
+     "crossplug_hex": "not on yet, bare manifold on the ground in the photo",
+     "neck*": "thermostat neck off in the photo",
+     "loom*": "loose part in the photo",
+     "temp*": "sensor out in the photo"
+    },
+    "level": [
+     {
+      "a": "crossplugseat",
+      "b": "crossover",
+      "mm": -6,
+      "tol": 7,
+      "seen": "threaded hole of the boss beside the cup"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "crossover"
+      ],
+      "mm": [
+       340,
+       null
+      ],
+      "tol": 0.12
+     }
+    ]
+   },
+   "close_up": "crossover_new.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "two posts for the bracket",
+     "on": "crossover"
+    },
+    {
+     "what": "foot with the ear of its bolt",
+     "on": "crossover"
+    },
+    {
+     "what": "turned boss with a screwed-in plug beside the cup",
+     "on": "crossplug*"
+    },
+    {
+     "what": "round thermostat seat with ears",
+     "on": "crossover"
+    }
+   ],
+   "does": "leads the coolant from both heads to the thermostat",
+   "held_by": [
+    "intake manifold"
+   ],
+   "paint": [
+    {
+     "on": [
+      "crossover"
+     ],
+     "px": [
+      165,
+      38,
+      190,
+      50
+     ],
+     "what": "pale bare die casting, read off its own photo",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/manifold_new.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0852 full size, new manifold with cast crossover, from the front"
+    },
+    {
+     "file": "@PHOTOS@/single/intake_bare.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT1048, manifold and water pipe from above, front beam of the block"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "crossover",
+     "mm": 12.9,
+     "seen": "round water pipe"
+    },
+    {
+     "on": "crossover",
+     "mm": 32.2,
+     "seen": "cup of the thermostat"
+    },
+    {
+     "on": "crossover",
+     "mm": 7.3,
+     "seen": "ear of a bolt"
+    },
+    {
+     "on": "crossover",
+     "mm": 8.0,
+     "seen": "post for the bracket"
+    }
+   ],
+   "no_size": {
+    "number": "none: cast into the manifold 615-175, not sold alone",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "found": "only the outlet that bolts on it is listed, 1.6 in across its neck"
+     }
+    ],
+    "measured": "crossover_new.png: arch, ends and thermostat seat",
+    "against": [
+     {
+      "mm": 40.6,
+      "px": 94,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "says": "DORMAN 9021020, Outside Diameter: 1.6 IN"
+     }
+    ],
+    "one_only": "the outlet that sits in it is the only thing here with a printed size"
+   }
+  },
+  {
+   "part": "coolant temperature sensor",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "temp*"
+   ],
+   "joins": "screwed into a boss of the water pipe, plug of the loom on its end",
+   "seen_in": "PICT1048, manifold and water pipe from above, front beam of the block",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-sender-asy_e1az-12a648-a.html",
+    "shows": "E1AZ-12A648-A",
+    "file": "@PHOTOS@/single/shop_e1az12a648a_3.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/intake_bare.jpg",
+    "box": [
+     375,
+     600,
+     460,
+     660
+    ],
+    "front": [
+     -0.5,
+     -0.3,
+     0.81
+    ],
+    "level": [
+     {
+      "a": "tempsensor*",
+      "b": "crossover",
+      "mm": 10,
+      "tol": 5,
+      "seen": "hexagon stands on its boss by its own thickness"
+     },
+     {
+      "a": "templug",
+      "b": "tempsensor_hex",
+      "mm": 18,
+      "tol": 12,
+      "seen": "long socket stands on the body"
+     }
+    ],
+    "buttons": "none: a sensor screwed into its hole, nothing to press",
+    "size": [
+     {
+      "on": [
+       "templug"
+      ],
+      "of": [
+       "tempsensor_hex"
+      ],
+      "wide": 0.8,
+      "tol": 0.5
+     },
+     {
+      "on": [
+       "tempsensor_hex"
+      ],
+      "mm": [
+       20,
+       20
+      ],
+      "tol": 0.5
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_e1az12a648a_1.png",
+     "@PHOTOS@/single/shop_e1az12a648a_3.png",
+     "@PHOTOS@/single/shop_f2az12a648a_1.png"
+    ],
+    "pose_pieces": [
+     "tempsensor*",
+     "templug"
+    ],
+    "pose_why": "the thread and the probe tip are screwed into the crossover and not seen",
+    "pose_leave": {
+     "shop_e1az12a648a_1": [
+      [
+       0.66,
+       0,
+       1,
+       1
+      ]
+     ],
+     "shop_e1az12a648a_3": [
+      [
+       0.7,
+       0,
+       1,
+       0.52
+      ]
+     ],
+     "shop_f2az12a648a_1": [
+      [
+       0.7,
+       0,
+       1,
+       0.52
+      ]
+     ]
+    }
+   },
+   "close_up": "intake_bare.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "six-sided body",
+     "on": "tempsensor*"
+    },
+    {
+     "what": "socket for the plug",
+     "on": "templug"
+    }
+   ],
+   "does": "tells how hot the coolant is",
+   "held_by": [
+    "water crossover"
+   ],
+   "number": "E1AZ-12A648-A",
+   "paint": [
+    {
+     "on": [
+      "tempboss"
+     ],
+     "px": [
+      565,
+      598,
+      572,
+      612
+     ],
+     "what": "same casting as the crossover, almost white in the sun, read off its own photo",
+     "light": "photo taken in bright sun, the casting is burnt out to white",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_e1az12a648a_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-sender-asy_e1az-12a648-a.html",
+     "shows": "E1AZ-12A648-A"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_e1az12a648a_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-sender-asy_e1az-12a648-a.html",
+     "shows": "E1AZ-12A648-A"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "tempsensor_hex",
+     "span": "flats",
+     "mm": 24.0,
+     "source": "https://spareto.com/products/vemo-sensor-coolant-temperature/v25-72-1025",
+     "says": "Thread Size 3/8 x 18 NPTF, Spanner Size 24",
+     "tol": 0.05,
+     "other": "Tridon TCS011 for a sister part: spanner 1 in"
+    }
+   ]
+  },
+  {
+   "part": "thermostat housing and neck",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "neck*"
+   ],
+   "joins": "flange screwed over the thermostat with two bolts, steel pipe pressed in, upper hose clamped on its end",
+   "seen_in": "thermostat housing 1W7Z-8592-AB, picture 3",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-thermostat-housing",
+    "shows": "thermostat housing 1W7Z-8592-AB, picture 3",
+    "file": "@PHOTOS@/single/thermostat_housing2.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/thermostat_housing2.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     1,
+     0.22,
+     0
+    ],
+    "level": [
+     {
+      "a": "neckarm",
+      "b": "neckdome",
+      "mm": -1.5,
+      "tol": 2.5,
+      "seen": "arm runs smoothly into the dome, a little thinner"
+     },
+     {
+      "a": "neckdome",
+      "b": "neckflange",
+      "mm": -3,
+      "tol": 8,
+      "seen": "dome stands on the flange, a little narrower"
+     },
+     {
+      "a": "neckarm",
+      "b": "neck",
+      "mm": 2,
+      "tol": 2,
+      "seen": "pipe pressed into the arm"
+     }
+    ],
+    "without": {
+     "cross*": "loose part in the photo",
+     "thermo*": "loose part in the photo",
+     "loom*": "loose part in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "neck"
+      ],
+      "of": [
+       "neckdome"
+      ],
+      "high": 0.72,
+      "tol": 0.2
+     },
+     {
+      "on": [
+       "neck"
+      ],
+      "of": [
+       "neckflange"
+      ],
+      "wide": 0.95,
+      "tol": 0.3
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_1w7z8592ab_1.png"
+    ],
+    "pose_pieces": [
+     "neck*"
+    ]
+   },
+   "close_up": "thermostat_housing2.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-thermostat-housing",
+   "features": [
+    {
+     "what": "round dome",
+     "on": "neckdome"
+    },
+    {
+     "what": "flange with two ears",
+     "on": "neckflange"
+    },
+    {
+     "what": "steel pipe with a bead",
+     "on": "neck"
+    },
+    {
+     "what": "two bolts",
+     "on": "neckbolt*"
+    }
+   ],
+   "does": "holds the thermostat and leads the coolant to the radiator hose",
+   "held_by": [
+    "water crossover"
+   ],
+   "number": "1W7Z-8592-AB",
+   "paint": [
+    {
+     "on": [
+      "neckdome"
+     ],
+     "px": [
+      150,
+      100,
+      170,
+      120
+     ],
+     "what": "glossy black dip coat, read off its own photo",
+     "shine": "gloss"
+    },
+    {
+     "on": [
+      "neck"
+     ],
+     "px": [
+      35,
+      91,
+      62,
+      98
+     ],
+     "what": "yellow-zinc plated pipe, read off its own photo",
+     "light": "plated tube in a studio: dark brown and yellow stripes are mirrored walls, not its own color",
+     "shine": "satin metal",
+     "tinted": true
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/thermostat_housing0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-thermostat-housing",
+     "shows": "thermostat housing 9L3Z-8592-B, picture 1"
+    },
+    {
+     "file": "@PHOTOS@/single/thermostat_housing1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-thermostat-housing",
+     "shows": "thermostat housing 9L3Z-8592-B, picture 2"
+    }
+   ],
+   "made": {
+    "neck": "turned",
+    "*": "cast"
+   },
+   "curves": [
+    {
+     "on": "neckdome",
+     "mm": 21.6,
+     "seen": "round dome"
+    },
+    {
+     "on": "neckflange",
+     "mm": 10.6,
+     "seen": "round end of the flange"
+    },
+    {
+     "on": "neckarm",
+     "mm": 18.2,
+     "seen": "arm that holds the pipe"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "neck",
+     "span": "short",
+     "mm": 40.6,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+     "says": "DORMAN 9021020, Outside Diameter: 1.6 IN",
+     "tol": 0.05
+    }
+   ]
+  },
+  {
+   "part": "cast intake head",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "intakehead",
+    "elbowbolt*",
+    "flangelabel",
+    "studthread",
+    "bracketstud*",
+    "portbig",
+    "portsmall",
+    "hosesleeve"
+   ],
+   "joins": "one casting bolted on the mouth of the manifold with four bolts, flange for the throttle body at one end, exhaust return valve at the other, two hose necks to the front, air valve and steel pipe behind",
+   "seen_in": "PICT4611, 2000 Crown Victoria: the same with its hoses, from the front and above",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+    "shows": "PICT4611, 2000 Crown Victoria: the same with its hoses, from the front and above",
+    "file": "@PHOTOS@/single/plenum_4611.png",
+    "shown": {
+     "share": 0.85,
+     "covered": "the valve and the throttle at its two ends",
+     "marks": "none",
+     "edge": "nothing of the head is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/plenum_4611.png",
+    "box": [
+     0,
+     0,
+     1199,
+     832
+    ],
+    "front": [
+     -0.01,
+     -0.62,
+     0.78
+    ],
+    "level": [
+     {
+      "a": "studthread",
+      "b": "bracketstud*",
+      "mm": 8,
+      "tol": 6,
+      "seen": "thread stands out of its nut by about the height of the nut"
+     },
+     {
+      "a": "flangelabel",
+      "b": "intakehead",
+      "mm": 0.3,
+      "tol": 2,
+      "seen": "paper label lies flat on top of the flange"
+     },
+     {
+      "a": "hosesleeve",
+      "b": "intakehead",
+      "mm": 38,
+      "tol": 5,
+      "seen": "end of the rubber sleeve, far above the foot behind it; neck and foot off the solved photos"
+     },
+     {
+      "a": "bracketstud*",
+      "b": "intakehead",
+      "mm": 2,
+      "tol": 3,
+      "seen": "washer of the stud on its lug, off the solved photos"
+     },
+     {
+      "a": "flangelabel",
+      "b": "throttle",
+      "mm": 0.5,
+      "tol": 2,
+      "seen": "label and flange of the throttle body in one line"
+     },
+     {
+      "a": "intakehead",
+      "b": "canister",
+      "mm": -22,
+      "tol": 4,
+      "seen": "end of the head at the flange of the valve, 24 mm below the near edge of the can, off the four valve photos solved together"
+     },
+     {
+      "a": "intakehead",
+      "b": "idlebody",
+      "mm": 17,
+      "tol": 5,
+      "seen": "barrel in front of the foot of the idle valve, off the solved photos"
+     },
+     {
+      "a": "intakehead",
+      "b": "portbig",
+      "mm": 11,
+      "tol": 5,
+      "seen": "neck against the tube in it, off the solved photos"
+     },
+     {
+      "a": "intakehead",
+      "b": "portsmall",
+      "mm": -6,
+      "tol": 4,
+      "seen": "nipple stands out of its neck, off the solved photos"
+     },
+     {
+      "a": "intakehead",
+      "b": "postbush*",
+      "mm": 17,
+      "tol": 5,
+      "seen": "ear of the foot above the bush below it"
+     },
+     {
+      "a": "intakehead",
+      "b": "returnbody",
+      "mm": -2,
+      "tol": 3,
+      "seen": "two flanges bolted face to face, off the solved photos"
+     },
+     {
+      "a": "intakehead",
+      "b": "stopscrew",
+      "mm": -11.5,
+      "tol": 5,
+      "seen": "screw beside the flange, off the solved photos"
+     },
+     {
+      "a": "intakehead",
+      "b": "throttletail*",
+      "mm": -2,
+      "tol": 3,
+      "seen": "thread end of the throttle bolt out of the flange, off the solved photos"
+     }
+    ],
+    "without": {
+     "elbowbolt*": "head taken off, its bolts are out in the photo",
+     "cable*": "bracket taken off in the photo",
+     "bracketbolt*": "bracket taken off in the photo",
+     "bracketnut*": "bracket taken off in the photo",
+     "bracketpost": "bracket taken off in the photo",
+     "crash*": "stays on the engine",
+     "rail*": "stays on the engine",
+     "inj*": "stays on the engine",
+     "coil*": "stays on the engine",
+     "loom*": "stays on the engine",
+     "intakebody": "stays on the engine",
+     "reg*": "stays on the engine",
+     "returnpipe*": "pipe taken off in the photo",
+     "returnsleeve": "pipe taken off in the photo",
+     "returnflare*": "pipe taken off in the photo",
+     "returnnut*": "pipe taken off in the photo",
+     "idlewire": "nothing plugged in on the photo",
+     "sensorconnector": "nothing plugged in on the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "intakehead"
+      ],
+      "mm": [
+       198,
+       null
+      ],
+      "tol": 0.06
+     }
+    ]
+   },
+   "close_up": "plenum_4611.png, https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+   "features": [
+    {
+     "what": "round bore that bends down into the foot",
+     "on": "intakehead"
+    },
+    {
+     "what": "three upright bosses in a row along the front",
+     "on": "intakehead"
+    },
+    {
+     "what": "two tapered necks for the hoses",
+     "on": "intakehead"
+    },
+    {
+     "what": "foot with four ears",
+     "on": "intakehead"
+    },
+    {
+     "what": "paper label on the flange",
+     "on": "flangelabel"
+    },
+    {
+     "what": "yellow stud with its nut",
+     "on": "bracketstud*"
+    },
+    {
+     "what": "rubber sleeve on the big neck",
+     "on": "hosesleeve"
+    }
+   ],
+   "does": "joins the throttle to the manifold, carries idle valve and exhaust gas valve",
+   "held_by": [
+    "intake manifold"
+   ],
+   "paint": [
+    {
+     "on": [
+      "barrel"
+     ],
+     "px": [
+      190,
+      120,
+      215,
+      140
+     ],
+     "what": "light sand casting, fine open grain, read off its own photo",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/plenum_4613.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4613, 2000 Crown Victoria: the same with its hoses, from behind and above"
+    },
+    {
+     "file": "@PHOTOS@/single/plenum_4635.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4635, 2000 Crown Victoria: bare head from behind: pad of the idle valve, foot, pipes"
+    },
+    {
+     "file": "@PHOTOS@/single/plenum_4638.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4638, 2000 Crown Victoria: bare head: flange of the exhaust valve and the foot"
+    },
+    {
+     "file": "@PHOTOS@/single/plenum_4640.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4640, 2000 Crown Victoria: bare head: flange of the throttle, long arm, foot"
+    },
+    {
+     "file": "@PHOTOS@/single/plenum_4644.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4644, 2000 Crown Victoria: bare head from below: foot and mouth"
+    }
+   ],
+   "made": {
+    "intakehead": "cast",
+    "hosesleeve": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "intakehead",
+     "mm": 42.0,
+     "seen": "round bore"
+    },
+    {
+     "on": "intakehead",
+     "mm": 8.3,
+     "seen": "round top of an upright boss"
+    },
+    {
+     "on": "intakehead",
+     "mm": 11.4,
+     "seen": "tapered neck of a hose"
+    },
+    {
+     "on": "hosesleeve",
+     "mm": 10.4,
+     "seen": "rubber sleeve on the neck"
+    }
+   ],
+   "no_size": {
+    "number": "none: no number read on the casting, sold with the engine",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/es/moreinfo.php?pk=872487",
+      "found": "the manifold is listed without any size, this head comes with it"
+     }
+    ],
+    "measured": "ten photos of the loose head from all sides (plenum_4611 and others), cameras solved together, every boss read in at least two of them",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 9,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "the throttle bolts, 10 Nm in the manual and so M6, are the only sized thing on it"
+   }
+  },
+  {
+   "part": "throttle cable bracket",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "cablebracket",
+    "bracketbolt*",
+    "bracketnut*",
+    "bracketpost"
+   ],
+   "joins": "one bent sheet: flange under two bolts on the bosses of the cast head, plate, long arm down to a stud of the manifold, upright ear that holds the cable",
+   "seen_in": "PICT0689, intake head in the car from the front: cable bracket, cable, return spring, exhaust return valve, hoses",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+    "shows": "PICT0689, intake head in the car from the front: cable bracket, cable, return spring, exhaust return valve, hoses",
+    "file": "@PHOTOS@/single/head_in_car.png",
+    "shown": {
+     "share": 0.85,
+     "covered": "the throttle cable in front of it",
+     "marks": "none",
+     "edge": "nothing of the bracket is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/head_in_car.png",
+    "box": [
+     0,
+     0,
+     1200,
+     900
+    ],
+    "front": [
+     0,
+     -0.86,
+     0.5
+    ],
+    "level": [
+     {
+      "a": "bracketpost",
+      "b": "bracketnut*",
+      "mm": 4,
+      "tol": 6,
+      "seen": "stud stands out of its nut"
+     },
+     {
+      "a": "bracketbolt*",
+      "b": "cablebracket",
+      "mm": 11,
+      "tol": 5,
+      "seen": "washer head of the bolt on the flange"
+     },
+     {
+      "a": "bracketnut*",
+      "b": "cablebracket",
+      "mm": 7,
+      "tol": 4,
+      "seen": "nut on the foot of the arm"
+     },
+     {
+      "a": "cablebracket",
+      "b": "hosesleeve",
+      "mm": -5,
+      "tol": 6,
+      "seen": "hoses pass in front of the plate"
+     },
+     {
+      "a": "bracketbolt1",
+      "b": "intakehead",
+      "mm": 22,
+      "tol": 7,
+      "seen": "bolt on its lug high above the barrel"
+     }
+    ],
+    "without": {
+     "crash*": "hidden behind the engine cover in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "cablebracket"
+      ],
+      "mm": [
+       167,
+       null
+      ],
+      "tol": 0.12
+     }
+    ]
+   },
+   "close_up": "head_in_car.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "flange with two bolt holes",
+     "on": "cablebracket"
+    },
+    {
+     "what": "outer edge of plate and arm folded back",
+     "on": "cablebracket"
+    },
+    {
+     "what": "upright ear with a round top for the cable",
+     "on": "cablebracket"
+    },
+    {
+     "what": "tab with two holes",
+     "on": "cablebracket"
+    },
+    {
+     "what": "dimple pressed into the bend",
+     "on": "cablebracket"
+    },
+    {
+     "what": "two bolts through the flange",
+     "on": "bracketbolt*"
+    },
+    {
+     "what": "nut on the stud of the manifold",
+     "on": "bracketnut*"
+    }
+   ],
+   "does": "holds the ends of throttle and cruise control cables",
+   "held_by": [
+    "cast intake head"
+   ],
+   "paint": [
+    {
+     "on": [
+      "cablebracket"
+     ],
+     "px": [
+      250,
+      600,
+      340,
+      640
+     ],
+     "what": "flat black dip coat, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/head_in_car_left.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0689 full size, cable bracket on its two lugs, exhaust return valve, breather hoses"
+    },
+    {
+     "file": "@PHOTOS@/single/front_top_in_car.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0457, cable bracket down to its stud, alternator bracket with its drip lip, fuel pressure regulator"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "cablebracket",
+     "mm": 4.6,
+     "seen": "round top of the ear"
+    },
+    {
+     "on": "cablebracket",
+     "mm": 3.6,
+     "seen": "round corners of the flange"
+    }
+   ],
+   "no_size": {
+    "number": "none: no number read on the bracket and none in the shops",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "found": "the bracket is in no shop, only the parts beside it"
+     }
+    ],
+    "measured": "head_in_car.png and front_top_in_car.png: flange, plate, arm, ear and tab against the bosses of the head it is screwed to",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 26,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "fuel rail guard",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "crash*"
+   ],
+   "joins": "black pressed channel over the rear half of the driver side rail, long manifold bolt through its spacer tube, rear tab on a stud of the cylinder head",
+   "seen_in": "PICT0772, crash bracket of the fuel rail from above, fasteners",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+    "shows": "PICT0772, crash bracket of the fuel rail from above, fasteners",
+    "file": "@PHOTOS@/single/crash_bracket_top.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/crash_bracket_top.png",
+    "box": [
+     0,
+     0,
+     1071,
+     900
+    ],
+    "front": [
+     -0.1,
+     0,
+     1
+    ],
+    "turn": true,
+    "level": [
+     {
+      "a": "crashclip*",
+      "b": "crashbracket",
+      "mm": 4,
+      "tol": 4,
+      "seen": "hooks for the wires stand up at the edge of the channel, crash_bracket_side.png"
+     }
+    ],
+    "without": {
+     "bracketbolt*": "loose part on the ground in the photo",
+     "bracketbolt*_hex": "loose part on the ground in the photo",
+     "bracketnut": "loose part on the ground in the photo",
+     "bracketnut_hex": "loose part on the ground in the photo",
+     "bracketpost": "loose part on the ground in the photo",
+     "bracketstud": "loose part on the ground in the photo",
+     "bracketstud_hex": "loose part on the ground in the photo",
+     "butterfly": "loose part on the ground in the photo",
+     "cablebracket": "loose part on the ground in the photo",
+     "canister": "loose part on the ground in the photo",
+     "canisterbase": "loose part on the ground in the photo",
+     "canistercap": "loose part on the ground in the photo",
+     "canistercoil": "loose part on the ground in the photo",
+     "canistercrimp": "loose part on the ground in the photo",
+     "canistercup": "loose part on the ground in the photo",
+     "canisterferrule": "loose part on the ground in the photo",
+     "canisterfilter": "loose part on the ground in the photo",
+     "canisterhose": "loose part on the ground in the photo",
+     "canisterlatch": "loose part on the ground in the photo",
+     "canisterlid": "loose part on the ground in the photo",
+     "canisterpipe": "loose part on the ground in the photo",
+     "canisterplug": "loose part on the ground in the photo",
+     "canisterport*": "loose part on the ground in the photo",
+     "canistersensor": "loose part on the ground in the photo",
+     "canisterturret": "loose part on the ground in the photo",
+     "coilplug*": "loose part on the ground in the photo",
+     "coilwire*": "loose part on the ground in the photo",
+     "crossbolt*": "loose part on the ground in the photo",
+     "crossbolt*_hex": "loose part on the ground in the photo",
+     "crossover": "loose part on the ground in the photo",
+     "crossplug_hex": "loose part on the ground in the photo",
+     "crossplugseat": "loose part on the ground in the photo",
+     "elbowbolt*": "loose part on the ground in the photo",
+     "elbowbolt*_hex": "loose part on the ground in the photo",
+     "flangelabel": "loose part on the ground in the photo",
+     "flapscrew*": "loose part on the ground in the photo",
+     "flapshaft": "loose part on the ground in the photo",
+     "hosesleeve": "loose part on the ground in the photo",
+     "idlebead*": "loose part on the ground in the photo",
+     "idlebody": "loose part on the ground in the photo",
+     "idlebolt*": "loose part on the ground in the photo",
+     "idlebolt*_hex": "loose part on the ground in the photo",
+     "idlecollar": "loose part on the ground in the photo",
+     "idlelatch": "loose part on the ground in the photo",
+     "idlemotor": "loose part on the ground in the photo",
+     "idleneck": "loose part on the ground in the photo",
+     "idlenipple": "loose part on the ground in the photo",
+     "idlepipe": "loose part on the ground in the photo",
+     "idleplug": "loose part on the ground in the photo",
+     "idlewire": "loose part on the ground in the photo",
+     "injector*": "loose part on the ground in the photo",
+     "injlock*a": "loose part on the ground in the photo",
+     "injlock*b": "loose part on the ground in the photo",
+     "injplug*": "loose part on the ground in the photo",
+     "injseal*": "loose part on the ground in the photo",
+     "injsocket*": "loose part on the ground in the photo",
+     "injwire*a": "loose part on the ground in the photo",
+     "injwire*b": "loose part on the ground in the photo",
+     "intakebody": "loose part on the ground in the photo",
+     "intakehead": "loose part on the ground in the photo",
+     "leverarm": "loose part on the ground in the photo",
+     "levercam": "loose part on the ground in the photo",
+     "levergrommet": "loose part on the ground in the photo",
+     "leverhub": "loose part on the ground in the photo",
+     "leverpin": "loose part on the ground in the photo",
+     "leverspring": "loose part on the ground in the photo",
+     "leverspringend": "loose part on the ground in the photo",
+     "loom*": "loose part on the ground in the photo",
+     "loomplug*": "loose part on the ground in the photo",
+     "mainplug": "loose part on the ground in the photo",
+     "mouthseal": "loose part on the ground in the photo",
+     "neck": "loose part on the ground in the photo",
+     "neckarm": "loose part on the ground in the photo",
+     "neckbolt*": "loose part on the ground in the photo",
+     "neckbolt*_hex": "loose part on the ground in the photo",
+     "neckdome": "loose part on the ground in the photo",
+     "neckflange": "loose part on the ground in the photo",
+     "portbig": "loose part on the ground in the photo",
+     "portsmall": "loose part on the ground in the photo",
+     "postbush*": "loose part on the ground in the photo",
+     "rail*": "loose part on the ground in the photo",
+     "railbolt*": "loose part on the ground in the photo",
+     "railbolt*_hex": "loose part on the ground in the photo",
+     "railcup*": "loose part on the ground in the photo",
+     "railhose": "loose part on the ground in the photo",
+     "railinlet": "loose part on the ground in the photo",
+     "railtab*": "loose part on the ground in the photo",
+     "railtabfoot*": "loose part on the ground in the photo",
+     "regbody": "loose part on the ground in the photo",
+     "regbush*": "loose part on the ground in the photo",
+     "regcap": "loose part on the ground in the photo",
+     "regconn": "loose part on the ground in the photo",
+     "reglatch": "loose part on the ground in the photo",
+     "regnozzle": "loose part on the ground in the photo",
+     "regplug": "loose part on the ground in the photo",
+     "regscrew*": "loose part on the ground in the photo",
+     "regscrew*_hex": "loose part on the ground in the photo",
+     "regulator": "loose part on the ground in the photo",
+     "regwire": "loose part on the ground in the photo",
+     "returnbody": "loose part on the ground in the photo",
+     "returnbolt*": "loose part on the ground in the photo",
+     "returnbolt*_hex": "loose part on the ground in the photo",
+     "returnfit": "loose part on the ground in the photo",
+     "returnflare_hex": "loose part on the ground in the photo",
+     "returnnut_hex": "loose part on the ground in the photo",
+     "returnpipe*": "loose part on the ground in the photo",
+     "returnsleeve": "loose part on the ground in the photo",
+     "runbolt*": "loose part on the ground in the photo",
+     "runbolt*_hex": "loose part on the ground in the photo",
+     "sensorbody": "loose part on the ground in the photo",
+     "sensorbolt*": "loose part on the ground in the photo",
+     "sensorconnector": "loose part on the ground in the photo",
+     "stopscrew": "loose part on the ground in the photo",
+     "studthread": "loose part on the ground in the photo",
+     "templug": "loose part on the ground in the photo",
+     "tempsensor_hex": "loose part on the ground in the photo",
+     "throttle": "loose part on the ground in the photo",
+     "throttlebolt*": "loose part on the ground in the photo",
+     "throttlebolt*_hex": "loose part on the ground in the photo",
+     "throttletail*": "loose part on the ground in the photo",
+     "crashbolt*": "bolt lies beside it in the photo",
+     "crashnut*": "nut is off in the photo",
+     "crashstud": "stud lies beside it in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "crashbracket"
+      ],
+      "mm": [
+       null,
+       252
+      ],
+      "tol": 0.12
+     }
+    ]
+   },
+   "close_up": "crash_bracket_side.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "channel with both edges folded down",
+     "on": "crashbracket"
+    },
+    {
+     "what": "spacer tube under it",
+     "on": "crashbracket"
+    },
+    {
+     "what": "two large holes",
+     "on": "crashbracket"
+    },
+    {
+     "what": "bent down rear end with its bolt hole",
+     "on": "crashbracket"
+    },
+    {
+     "what": "two hooks for the wires",
+     "on": "crashclip*"
+    },
+    {
+     "what": "long bolt through the tube",
+     "on": "crashbolt*"
+    },
+    {
+     "what": "stud with its nut at the rear",
+     "on": "crashstud"
+    }
+   ],
+   "does": "keeps the fuel rail from being torn open in a crash, holds two wires",
+   "held_by": [
+    "intake manifold"
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/crash_bracket_side.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0775, crash bracket of the fuel rail from the side, with its spacer tube, clip, long bolt"
+    },
+    {
+     "file": "@PHOTOS@/single/crash_bracket_on.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0716 full size, crash bracket in place, coils, injectors"
+    },
+    {
+     "file": "@PHOTOS@/single/crash_bracket_rear_on.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT7134, rear end of the crash bracket on its stud at the cylinder head"
+    }
+   ],
+   "made": {
+    "crashbracket": "pressed",
+    "crashclip*": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "crashbracket",
+     "mm": 12.7,
+     "seen": "large hole"
+    },
+    {
+     "on": "crashbracket",
+     "mm": 3.0,
+     "seen": "soft fold along the edges"
+    }
+   ],
+   "no_size": {
+    "number": "none: no number read on the bracket and none in the shops",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=6892292",
+      "found": "the bracket is in no shop, only the parts beside it"
+     }
+    ],
+    "measured": "crash_bracket_top.png and crash_bracket_side.png: channel, holes and spacer tube against the 15 mm spanner beside it, place off crash_bracket_on.png",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 26,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "throttle body",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "throttle",
+    "throttletail*",
+    "butterfly",
+    "flapshaft",
+    "flapscrew*",
+    "throttlebolt*",
+    "lever*",
+    "stopscrew"
+   ],
+   "joins": "one casting with ribs round it, four bolts through its square plate, cable lever with its blue spring on the front end of the shaft",
+   "seen_in": "PICT4647, 2000 Crown Victoria: throttle body from the side of the head, lever and spring",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+    "shows": "PICT4647, 2000 Crown Victoria: throttle body from the side of the head, lever and spring",
+    "file": "@PHOTOS@/single/plenum_4647.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "its own shaft and lever",
+     "marks": "none",
+     "edge": "nothing is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/plenum_4647.png",
+    "box": [
+     0,
+     0,
+     1199,
+     655
+    ],
+    "front": [
+     -0.87,
+     0,
+     -0.5
+    ],
+    "level": [
+     {
+      "a": "flapscrew*",
+      "b": "butterfly",
+      "mm": 8,
+      "tol": 3,
+      "seen": "two screw ends stand 3.5 mm out of the shaft, which itself stands 4 mm out of the flap"
+     },
+     {
+      "a": "levergrommet",
+      "b": "leverarm",
+      "mm": -2.5,
+      "tol": 2,
+      "seen": "rubber eye, 9 mm across, set in the round end of the 14 mm strap: its edge lies back from the edge of the strap"
+     },
+     {
+      "a": "leverarm",
+      "b": "levercam",
+      "mm": -3.4,
+      "tol": 3,
+      "seen": "plate and the moulding on it, off the six solved photos"
+     },
+     {
+      "a": "levercam",
+      "b": "leverpin",
+      "mm": 8,
+      "tol": 3,
+      "seen": "thin pin in the middle of its cup, off the six solved photos"
+     },
+     {
+      "a": "leverhub",
+      "b": "leverspring",
+      "mm": 0,
+      "tol": 4,
+      "seen": "last coil runs round the end of the moulding"
+     },
+     {
+      "a": "leverspring",
+      "b": "throttle",
+      "mm": -3,
+      "tol": 4,
+      "seen": "coil beside the flange, off the six solved photos"
+     },
+     {
+      "a": "stopscrew",
+      "b": "throttle",
+      "mm": 8,
+      "tol": 4,
+      "seen": "end of the screw out of its ear, off the six solved photos"
+     },
+     {
+      "a": "butterfly",
+      "b": "flapshaft",
+      "mm": -4,
+      "tol": 3,
+      "seen": "shaft stands out of the flap by half its thickness"
+     },
+     {
+      "a": "butterfly",
+      "b": "throttle",
+      "mm": -9,
+      "tol": 5,
+      "seen": "flap deep in the bore"
+     },
+     {
+      "a": "throttle",
+      "b": "sensorbody",
+      "mm": -1,
+      "tol": 3,
+      "seen": "bosses behind the body of the sensor"
+     }
+    ],
+    "without": {
+     "throttlebolt*": "bolts are out in the photo",
+     "throttletail*": "bolts are out in the photo",
+     "intakehead": "throttle taken off its head in the photo",
+     "idle*": "throttle taken off its head in the photo",
+     "return*": "throttle taken off its head in the photo",
+     "canister*": "throttle taken off its head in the photo",
+     "elbow*": "throttle taken off its head in the photo",
+     "port*": "throttle taken off its head in the photo",
+     "hosesleeve": "throttle taken off its head in the photo",
+     "flangelabel": "throttle taken off its head in the photo",
+     "cable*": "throttle taken off its head in the photo",
+     "bracket*": "throttle taken off its head in the photo",
+     "studthread": "throttle taken off its head in the photo",
+     "crash*": "throttle taken off its head in the photo",
+     "rail*": "throttle taken off its head in the photo",
+     "inj*": "throttle taken off its head in the photo",
+     "coil*": "throttle taken off its head in the photo",
+     "loom*": "throttle taken off its head in the photo",
+     "intakebody": "throttle taken off its head in the photo",
+     "reg*": "throttle taken off its head in the photo",
+     "mainplug": "throttle taken off its head in the photo",
+     "neck*": "throttle taken off its head in the photo",
+     "sensorconnector": "nothing plugged in on the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "sensorbody",
+       "sensorbolt*"
+      ],
+      "of": [
+       "throttle"
+      ],
+      "wide": 0.19,
+      "high": 0.46,
+      "tol": 0.25
+     }
+    ]
+   },
+   "close_up": "plenum_4652.png, https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+   "features": [
+    {
+     "what": "ribs round the bell",
+     "on": "throttle"
+    },
+    {
+     "what": "rolled bead at the mouth",
+     "on": "throttle"
+    },
+    {
+     "what": "triangular pockets in the plate",
+     "on": "throttle"
+    },
+    {
+     "what": "flap with two screws",
+     "on": "butterfly"
+    },
+    {
+     "what": "blue spring of the cable lever",
+     "on": "leverspring"
+    },
+    {
+     "what": "yellow strap bent over the front, with a rubber eye",
+     "on": "leverarm"
+    },
+    {
+     "what": "stop tab, low tab and spring hook folded out of the plate",
+     "on": "leverarm"
+    },
+    {
+     "what": "black moulding with the groove for the cable",
+     "on": "levercam"
+    },
+    {
+     "what": "headed pin in its cup",
+     "on": "leverpin"
+    },
+    {
+     "what": "stop screw",
+     "on": "stopscrew"
+    }
+   ],
+   "does": "its flap lets more or less air into the engine",
+   "held_by": [
+    "cast intake head"
+   ],
+   "paint": [
+    {
+     "on": [
+      "throttle"
+     ],
+     "px": [
+      15,
+      140,
+      30,
+      170
+     ],
+     "what": "coarser, darker casting than the head, read off its own photo",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/plenum_4652.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4652, 2000 Crown Victoria: throttle body and position sensor"
+    },
+    {
+     "file": "@PHOTOS@/single/plenum_4617.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "PICT4617, 2000 Crown Victoria: the same from below: foot, exhaust valve, idle valve, throttle"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_9w7z9e926a_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-throttle-body-and-motor-assy_9w7z-9e926-a.html",
+     "shows": "9W7Z-9E926-A"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_9w7z9e926a_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-throttle-body-and-motor-assy_9w7z-9e926-a.html",
+     "shows": "9W7Z-9E926-A"
+    }
+   ],
+   "made": {
+    "throttle": "cast",
+    "butterfly": "cut",
+    "leverspring": "tube",
+    "lever*": "pressed",
+    "*": "turned"
+   },
+   "made_seen": "the flap is a flat disc cut from brass sheet, two screws through it",
+   "flat": {
+    "butterfly": "the flap is a flat brass disc, only its outline is round"
+   },
+   "curves": [
+    {
+     "on": "throttle",
+     "mm": 39.7,
+     "seen": "round bell"
+    },
+    {
+     "on": "throttle",
+     "mm": 15.4,
+     "seen": "corner of the square plate"
+    },
+    {
+     "on": "throttle",
+     "mm": 2.6,
+     "seen": "rolled bead at the mouth"
+    }
+   ],
+   "no_size": {
+    "number": "9W7Z-9E926-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-throttle-body-and-motor-assy_9w7z-9e926-a.html",
+      "found": "page of 9W7Z-9E926-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "plenum_4647.png and nine more views solved together: barrel, flange and lever; bolts 10 Nm in the manual, so M6",
+    "against": [
+     {
+      "mm": 10.0,
+      "px": 17,
+      "source": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf, page 1",
+      "says": "M6, width across flats 10 mm"
+     }
+    ],
+    "one_only": "its bolt heads are the only thing on it with a printed size"
+   }
+  },
+  {
+   "part": "throttle position sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "sensor*"
+   ],
+   "joins": "two cross screws hold it on the rear end of the throttle shaft, plug towards the mouth",
+   "seen_in": "PICT4652, 2000 Crown Victoria: throttle body and position sensor",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-potentiometer-engine-throttle_f4sz-9b989-aa.html",
+    "shows": "F4SZ-9B989-AA",
+    "file": "@PHOTOS@/single/shop_f4sz9b989aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/plenum_4652.png",
+    "box": [
+     640,
+     180,
+     1190,
+     630
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "sensorbolt*",
+      "b": "sensorbody",
+      "mm": 3,
+      "tol": 2,
+      "seen": "screw heads on the ears of the housing"
+     }
+    ],
+    "buttons": "none: a sensor on the throttle shaft, nothing to press",
+    "without": {
+     "sensorconnector": "nothing plugged in on the photo",
+     "sensorwire*": "nothing plugged in on the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "sensorbody",
+       "sensorbolt*"
+      ],
+      "mm": [
+       57,
+       50.5
+      ],
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_f4sz9b989aa_1.png",
+     "@PHOTOS@/single/shop_f4sz9b989aa_2.png",
+     "@PHOTOS@/single/shop_f4sz9b989aa_4.png"
+    ],
+    "pose_pieces": [
+     "sensor",
+     "sensorbody",
+     "sensorplug"
+    ]
+   },
+   "close_up": "plenum_4652.png, https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+   "features": [
+    {
+     "what": "flat black body with a round end",
+     "on": "sensorbody"
+    },
+    {
+     "what": "two ears with cross screws",
+     "on": "sensorbolt*"
+    },
+    {
+     "what": "open plug on its side",
+     "on": "sensorbody"
+    }
+   ],
+   "does": "tells how far the throttle is open",
+   "held_by": [
+    "throttle body"
+   ],
+   "paint": [
+    {
+     "on": [
+      "sensorbody"
+     ],
+     "px": [
+      50,
+      55,
+      60,
+      72
+     ],
+     "what": "glossy black resin, read off its own photo",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_f4sz9b989aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-potentiometer-engine-throttle_f4sz-9b989-aa.html",
+     "shows": "F4SZ-9B989-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_f4sz9b989aa_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-potentiometer-engine-throttle_f4sz-9b989-aa.html",
+     "shows": "F4SZ-9B989-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/throttle_sensor.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "throttle position sensor, PICT4712"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "sensorbody",
+     "mm": 5.3,
+     "seen": "ear round a screw"
+    },
+    {
+     "on": "sensorbody",
+     "mm": 13.9,
+     "seen": "round end of the body"
+    },
+    {
+     "on": "sensorbody",
+     "mm": 7.1,
+     "seen": "round sides of the open plug"
+    }
+   ],
+   "no_size": {
+    "number": "F4SZ-9B989-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-potentiometer-engine-throttle_f4sz-9b989-aa.html",
+      "found": "page of F4SZ-9B989-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_f4sz9b989aa_1.png: housing, ears with brass bushes, plug",
+    "against": [
+     {
+      "mm": 5.5,
+      "px": 28,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M5, normal fit, hole 5.5 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "idle control valve",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "idle*"
+   ],
+   "joins": "two bolts hold its foot on a pad of the cast head, steel hose tube pressed into the round stub, drawn can beside it with a plug at its end",
+   "seen_in": "2W7Z-9F715-BA",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-valve-assy-throttle-air-by-pass_2w7z-9f715-ba.html",
+    "shows": "2W7Z-9F715-BA",
+    "file": "@PHOTOS@/single/shop_2w7z9f715ba_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_2w7z9f715ba_1.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     -0.1,
+     0.32,
+     0.94
+    ],
+    "side": [
+     "idlebody",
+     "idlenipple",
+     "idlemotor",
+     "idlecollar",
+     "idleplug",
+     "idlelatch"
+    ],
+    "level": [
+     {
+      "a": "idlemotor",
+      "b": "idlebody",
+      "mm": 0,
+      "tol": 2,
+      "seen": "rolled rim of the can about level with the round collar it is rolled on to"
+     },
+     {
+      "a": "idlenipple",
+      "b": "idlebody",
+      "mm": -5,
+      "tol": 4,
+      "seen": "thin tube out of a wider stub"
+     },
+     {
+      "a": "idlecollar",
+      "b": "idlemotor",
+      "mm": 0.5,
+      "tol": 4,
+      "seen": "black end level with the skin of the can in its notch"
+     },
+     {
+      "a": "idlelatch",
+      "b": "idleplug",
+      "mm": 1,
+      "tol": 2.5,
+      "seen": "latch lies on the plug"
+     },
+     {
+      "a": "idleplug",
+      "b": "idlecollar",
+      "mm": -4,
+      "tol": 4,
+      "seen": "plug a little lower than the round end it grows out of"
+     }
+    ],
+    "without": {
+     "bracketbolt*": "loose part in the photo",
+     "bracketbolt*_hex": "loose part in the photo",
+     "bracketnut": "loose part in the photo",
+     "bracketnut_hex": "loose part in the photo",
+     "bracketpost": "loose part in the photo",
+     "bracketstud": "loose part in the photo",
+     "bracketstud_hex": "loose part in the photo",
+     "butterfly": "loose part in the photo",
+     "cablebracket": "loose part in the photo",
+     "canister": "loose part in the photo",
+     "canisterbase": "loose part in the photo",
+     "canistercap": "loose part in the photo",
+     "canistercoil": "loose part in the photo",
+     "canistercrimp": "loose part in the photo",
+     "canistercup": "loose part in the photo",
+     "canisterferrule": "loose part in the photo",
+     "canisterfilter": "loose part in the photo",
+     "canisterhose": "loose part in the photo",
+     "canisterlatch": "loose part in the photo",
+     "canisterlid": "loose part in the photo",
+     "canisterpipe": "loose part in the photo",
+     "canisterplug": "loose part in the photo",
+     "canisterport*": "loose part in the photo",
+     "canistersensor": "loose part in the photo",
+     "canisterturret": "loose part in the photo",
+     "coilplug*": "loose part in the photo",
+     "coilwire*": "loose part in the photo",
+     "crashbolt": "loose part in the photo",
+     "crashbolt_hex": "loose part in the photo",
+     "crashbracket": "loose part in the photo",
+     "crashclip*": "loose part in the photo",
+     "crashnut": "loose part in the photo",
+     "crashnut_hex": "loose part in the photo",
+     "crashstud": "loose part in the photo",
+     "crossbolt*": "loose part in the photo",
+     "crossbolt*_hex": "loose part in the photo",
+     "crossover": "loose part in the photo",
+     "crossplug_hex": "loose part in the photo",
+     "crossplugseat": "loose part in the photo",
+     "elbowbolt*": "loose part in the photo",
+     "elbowbolt*_hex": "loose part in the photo",
+     "flangelabel": "loose part in the photo",
+     "flapscrew*": "loose part in the photo",
+     "flapshaft": "loose part in the photo",
+     "hosesleeve": "loose part in the photo",
+     "injector*": "loose part in the photo",
+     "injlock*a": "loose part in the photo",
+     "injlock*b": "loose part in the photo",
+     "injplug*": "loose part in the photo",
+     "injseal*": "loose part in the photo",
+     "injsocket*": "loose part in the photo",
+     "injwire*a": "loose part in the photo",
+     "injwire*b": "loose part in the photo",
+     "intakebody": "loose part in the photo",
+     "intakehead": "loose part in the photo",
+     "leverarm": "loose part in the photo",
+     "levercam": "loose part in the photo",
+     "levergrommet": "loose part in the photo",
+     "leverhub": "loose part in the photo",
+     "leverpin": "loose part in the photo",
+     "leverspring": "loose part in the photo",
+     "leverspringend": "loose part in the photo",
+     "loom*": "loose part in the photo",
+     "loomplug*": "loose part in the photo",
+     "mainplug": "loose part in the photo",
+     "mouthseal": "loose part in the photo",
+     "neck": "loose part in the photo",
+     "neckarm": "loose part in the photo",
+     "neckbolt*": "loose part in the photo",
+     "neckbolt*_hex": "loose part in the photo",
+     "neckdome": "loose part in the photo",
+     "neckflange": "loose part in the photo",
+     "portbig": "loose part in the photo",
+     "portsmall": "loose part in the photo",
+     "postbush*": "loose part in the photo",
+     "rail*": "loose part in the photo",
+     "railbolt*": "loose part in the photo",
+     "railbolt*_hex": "loose part in the photo",
+     "railcup*": "loose part in the photo",
+     "railhose": "loose part in the photo",
+     "railinlet": "loose part in the photo",
+     "railtab*": "loose part in the photo",
+     "railtabfoot*": "loose part in the photo",
+     "regbody": "loose part in the photo",
+     "regbush*": "loose part in the photo",
+     "regcap": "loose part in the photo",
+     "regconn": "loose part in the photo",
+     "reglatch": "loose part in the photo",
+     "regnozzle": "loose part in the photo",
+     "regplug": "loose part in the photo",
+     "regscrew*": "loose part in the photo",
+     "regscrew*_hex": "loose part in the photo",
+     "regulator": "loose part in the photo",
+     "regwire": "loose part in the photo",
+     "returnbody": "loose part in the photo",
+     "returnbolt*": "loose part in the photo",
+     "returnbolt*_hex": "loose part in the photo",
+     "returnfit": "loose part in the photo",
+     "returnflare_hex": "loose part in the photo",
+     "returnnut_hex": "loose part in the photo",
+     "returnpipe*": "loose part in the photo",
+     "returnsleeve": "loose part in the photo",
+     "runbolt*": "loose part in the photo",
+     "runbolt*_hex": "loose part in the photo",
+     "sensorbody": "loose part in the photo",
+     "sensorbolt*": "loose part in the photo",
+     "sensorconnector": "loose part in the photo",
+     "stopscrew": "loose part in the photo",
+     "studthread": "loose part in the photo",
+     "templug": "loose part in the photo",
+     "tempsensor_hex": "loose part in the photo",
+     "throttle": "loose part in the photo",
+     "throttlebolt*": "loose part in the photo",
+     "throttlebolt*_hex": "loose part in the photo",
+     "throttletail*": "loose part in the photo",
+     "idlewire": "nothing plugged in on the photo",
+     "idlebolt*": "loose part in the photo",
+     "idlepipe": "belongs to the cast head",
+     "idlebead*": "belongs to the cast head"
+    },
+    "size": [
+     {
+      "on": [
+       "idlenipple"
+      ],
+      "of": [
+       "idlemotor"
+      ],
+      "high": 0.72,
+      "tol": 0.4
+     },
+     {
+      "on": [
+       "idlemotor"
+      ],
+      "mm": [
+       null,
+       41.6
+      ],
+      "tol": 0.12
+     },
+     {
+      "on": [
+       "idlebody"
+      ],
+      "of": [
+       "idlemotor"
+      ],
+      "wide": 1.47,
+      "tol": 0.15
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_2w7z9f715ba_1.png"
+    ],
+    "pose_pieces": [
+     "idlebody",
+     "idlenipple",
+     "idlemotor",
+     "idlecollar",
+     "idleplug",
+     "idlelatch",
+     "idleneck"
+    ],
+    "pose_from": {
+     "shop_2w7z9f715ba_1": [
+      [
+       0,
+       -0.4,
+       -1
+      ],
+      [
+       0,
+       1,
+       0
+      ]
+     ]
+    }
+   },
+   "close_up": "shop_2w7z9f715ba_1.png, https://www.fordpartsgiant.com/parts/ford-valve-assy-throttle-air-by-pass_2w7z-9f715-ba.html",
+   "features": [
+    {
+     "what": "cast body with a sloped end",
+     "on": "idlebody"
+    },
+    {
+     "what": "round stub on the body",
+     "on": "idlebody"
+    },
+    {
+     "what": "open steel tube with a bead",
+     "on": "idlenipple"
+    },
+    {
+     "what": "drawn can with a rolled rim",
+     "on": "idlemotor"
+    },
+    {
+     "what": "black plug with its latch",
+     "on": "idleplug"
+    },
+    {
+     "what": "pointed foot with two bolts",
+     "on": "idlebody"
+    },
+    {
+     "what": "bright steel pipe bent round to the bar behind",
+     "on": "idlepipe"
+    },
+    {
+     "what": "black end let into a notch of the can",
+     "on": "idlecollar"
+    }
+   ],
+   "does": "lets a little air past the closed throttle so that the engine idles",
+   "held_by": [
+    "cast intake head"
+   ],
+   "paint": [
+    {
+     "on": [
+      "idlebody",
+      "idlestub"
+     ],
+     "px": [
+      105,
+      165,
+      155,
+      205
+     ],
+     "what": "pale sand casting with a fine grain, off its own photo",
+     "shine": "satin metal"
+    },
+    {
+     "on": [
+      "idlemotor"
+     ],
+     "px": [
+      238,
+      188,
+      250,
+      196
+     ],
+     "what": "bright drawn can with fine scratches, off its own photo",
+     "shine": "bright metal"
+    },
+    {
+     "on": [
+      "idlenipple"
+     ],
+     "px": [
+      110,
+      55,
+      155,
+      85
+     ],
+     "what": "bright drawn steel tube, off its own photo",
+     "shine": "bright metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/idle_valve_on.png",
+     "source": "https://www.idmsvcs.com/2vmod/airintakeplenum/pictures/index.html",
+     "shows": "idle valve on the head, PICT4712"
+    },
+    {
+     "file": "@PHOTOS@/single/idle_control_valve0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-idle-control-valve",
+     "shows": "idle control valve 1S7Z-9F715-CA, picture 1"
+    }
+   ],
+   "made": {
+    "idlebody": "cast",
+    "idlepipe": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "idlebody",
+     "mm": 13.5,
+     "seen": "round stub for the hose tube"
+    },
+    {
+     "on": "idlebody",
+     "mm": 2.4,
+     "seen": "soft edges of the block"
+    },
+    {
+     "on": "idlebody",
+     "mm": 20.4,
+     "seen": "collar the can is rolled on to"
+    }
+   ],
+   "no_size": {
+    "number": "2W7Z-9F715-BA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Intake%20Air%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-valve-assy-throttle-air-by-pass_2w7z-9f715-ba.html",
+      "found": "page of 2W7Z-9F715-BA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "idle_valve_on.png: the valve on the engine between its two bolts, details off shop_2w7z9f715ba_1.png",
+    "against": [
+     {
+      "mm": 8.0,
+      "px": 14,
+      "source": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf, page 1",
+      "says": "M5, width across flats 8 mm"
+     }
+    ],
+    "one_only": "its two bolts are the only thing on it with a printed size"
+   }
+  },
+  {
+   "part": "exhaust gas return valve",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "returnbody",
+    "returnbolt*",
+    "canister*"
+   ],
+   "joins": "iron elbow on the end of the cast head with two flange bolts and a threaded socket for the pipe, zinc plated spring can crimped round its rim, black pressure sensor and solenoid moulding on top of it with plug, eight-sided cap and two hose nipples, rubber hose on a bent steel pipe back to the elbow",
+   "seen_in": "exhaust gas return valve Motorcraft CX-2060 = 5W7Z-9D475-AA, 2003-2011, square from the side: iron body, bolt, threaded socket, crimped can, sensor box, solenoid, hose",
+   "own_photo": {
+    "source": "https://i.ebayimg.com/images/g/K6gAAeSwBvtq8bL5/s-l1600.jpg (product page https://www.ebay.com/p/220171600)",
+    "shows": "exhaust gas return valve Motorcraft CX-2060 = 5W7Z-9D475-AA, 2003-2011, square from the side: iron body, bolt, threaded socket, crimped can, sensor box, solenoid, hose",
+    "file": "@PHOTOS@/single/egrvalve_side.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/egrvalve_side.png",
+    "box": [
+     0,
+     0,
+     896,
+     900
+    ],
+    "front": [
+     -0.36,
+     0.93,
+     0
+    ],
+    "turn": 90,
+    "level": [
+     {
+      "a": "canistercap",
+      "b": "canisterbase",
+      "mm": 13,
+      "tol": 5,
+      "seen": "cap reaches 30 mm further out than the base beside it, sloping back at the seam; four photos solved together"
+     },
+     {
+      "a": "canisterplug",
+      "b": "canistersensor",
+      "mm": -8,
+      "tol": 5,
+      "seen": "side of the plug lies behind the side of the sensor box, off the picture from above"
+     },
+     {
+      "a": "canisterhose",
+      "b": "canister",
+      "mm": 14,
+      "tol": 5,
+      "seen": "round hose in front of the edge of the can, whose middle it follows"
+     },
+     {
+      "a": "canister",
+      "b": "canistercrimp",
+      "mm": 0.5,
+      "tol": 1.5,
+      "seen": "tabs lie flat on the rim"
+     },
+     {
+      "a": "canister",
+      "b": "canistercup",
+      "mm": 6,
+      "tol": 3,
+      "seen": "rim stands out round the black cup"
+     },
+     {
+      "a": "canisterbase",
+      "b": "canistercup",
+      "mm": -5,
+      "tol": 4,
+      "seen": "side of the base lies back from the swell of the cup"
+     },
+     {
+      "a": "canisterbase",
+      "b": "canisterhose",
+      "mm": 6,
+      "tol": 4,
+      "seen": "round hose comes out behind the edge of the base"
+     },
+     {
+      "a": "canisterbase",
+      "b": "canistersensor",
+      "mm": 0,
+      "tol": 3,
+      "seen": "sides level, one step at the corner"
+     },
+     {
+      "a": "canistercrimp",
+      "b": "canistercup",
+      "mm": 6,
+      "tol": 3,
+      "seen": "tabs on the rim, cup inside it"
+     },
+     {
+      "a": "canisterferrule",
+      "b": "canisterpipe",
+      "mm": 0.5,
+      "tol": 2,
+      "seen": "thin ring round the pipe"
+     },
+     {
+      "a": "canisterferrule",
+      "b": "returnbody",
+      "mm": 0,
+      "tol": 4,
+      "seen": "ring sits in the middle of the pad"
+     },
+     {
+      "a": "canisterlatch",
+      "b": "canisterplug",
+      "mm": -5,
+      "tol": 2.5,
+      "seen": "catch narrower than its plug"
+     },
+     {
+      "a": "canisterlid",
+      "b": "canistersensor",
+      "mm": -1.8,
+      "tol": 1.5,
+      "seen": "lid set back round the edge of the box"
+     },
+     {
+      "a": "canisterport*",
+      "b": "canisterturret",
+      "mm": -13,
+      "tol": 5,
+      "seen": "nipples on the far side"
+     },
+     {
+      "a": "returnbody",
+      "b": "returnbolt1",
+      "mm": 2,
+      "tol": 3,
+      "seen": "edge of the ear round the washer"
+     },
+     {
+      "a": "returnbody",
+      "b": "returnbolt1_hex",
+      "mm": -9,
+      "tol": 5,
+      "seen": "head of the bolt stands well in front of the iron behind it"
+     },
+     {
+      "a": "returnbolt1_hex",
+      "b": "returnbolt1",
+      "mm": 7,
+      "tol": 3,
+      "seen": "head of the bolt stands on its washer"
+     }
+    ],
+    "without": {
+     "bracketbolt*": "loose part in the photo",
+     "bracketbolt*_hex": "loose part in the photo",
+     "bracketnut": "loose part in the photo",
+     "bracketnut_hex": "loose part in the photo",
+     "bracketpost": "loose part in the photo",
+     "bracketstud": "loose part in the photo",
+     "bracketstud_hex": "loose part in the photo",
+     "butterfly": "loose part in the photo",
+     "cablebracket": "loose part in the photo",
+     "coilplug*": "loose part in the photo",
+     "coilwire*": "loose part in the photo",
+     "crashbolt": "loose part in the photo",
+     "crashbolt_hex": "loose part in the photo",
+     "crashbracket": "loose part in the photo",
+     "crashclip*": "loose part in the photo",
+     "crashnut": "loose part in the photo",
+     "crashnut_hex": "loose part in the photo",
+     "crashstud": "loose part in the photo",
+     "crossbolt*": "loose part in the photo",
+     "crossbolt*_hex": "loose part in the photo",
+     "crossover": "loose part in the photo",
+     "crossplug_hex": "loose part in the photo",
+     "crossplugseat": "loose part in the photo",
+     "elbowbolt*": "loose part in the photo",
+     "elbowbolt*_hex": "loose part in the photo",
+     "flangelabel": "loose part in the photo",
+     "flapscrew*": "loose part in the photo",
+     "flapshaft": "loose part in the photo",
+     "hosesleeve": "loose part in the photo",
+     "idlebead*": "loose part in the photo",
+     "idlebody": "loose part in the photo",
+     "idlebolt*": "loose part in the photo",
+     "idlebolt*_hex": "loose part in the photo",
+     "idlecollar": "loose part in the photo",
+     "idlelatch": "loose part in the photo",
+     "idlemotor": "loose part in the photo",
+     "idleneck": "loose part in the photo",
+     "idlenipple": "loose part in the photo",
+     "idlepipe": "loose part in the photo",
+     "idleplug": "loose part in the photo",
+     "idlewire": "loose part in the photo",
+     "injector*": "loose part in the photo",
+     "injlock*a": "loose part in the photo",
+     "injlock*b": "loose part in the photo",
+     "injplug*": "loose part in the photo",
+     "injseal*": "loose part in the photo",
+     "injsocket*": "loose part in the photo",
+     "injwire*a": "loose part in the photo",
+     "injwire*b": "loose part in the photo",
+     "intakebody": "loose part in the photo",
+     "intakehead": "loose part in the photo",
+     "leverarm": "loose part in the photo",
+     "levercam": "loose part in the photo",
+     "levergrommet": "loose part in the photo",
+     "leverhub": "loose part in the photo",
+     "leverpin": "loose part in the photo",
+     "leverspring": "loose part in the photo",
+     "leverspringend": "loose part in the photo",
+     "loom*": "loose part in the photo",
+     "loomplug*": "loose part in the photo",
+     "mainplug": "loose part in the photo",
+     "mouthseal": "loose part in the photo",
+     "neck": "loose part in the photo",
+     "neckarm": "loose part in the photo",
+     "neckbolt*": "loose part in the photo",
+     "neckbolt*_hex": "loose part in the photo",
+     "neckdome": "loose part in the photo",
+     "neckflange": "loose part in the photo",
+     "portbig": "loose part in the photo",
+     "portsmall": "loose part in the photo",
+     "postbush*": "loose part in the photo",
+     "rail*": "loose part in the photo",
+     "railbolt*": "loose part in the photo",
+     "railbolt*_hex": "loose part in the photo",
+     "railcup*": "loose part in the photo",
+     "railhose": "loose part in the photo",
+     "railinlet": "loose part in the photo",
+     "railtab*": "loose part in the photo",
+     "railtabfoot*": "loose part in the photo",
+     "regbody": "loose part in the photo",
+     "regbush*": "loose part in the photo",
+     "regcap": "loose part in the photo",
+     "regconn": "loose part in the photo",
+     "reglatch": "loose part in the photo",
+     "regnozzle": "loose part in the photo",
+     "regplug": "loose part in the photo",
+     "regscrew*": "loose part in the photo",
+     "regscrew*_hex": "loose part in the photo",
+     "regulator": "loose part in the photo",
+     "regwire": "loose part in the photo",
+     "returnfit": "loose part in the photo",
+     "returnflare_hex": "loose part in the photo",
+     "returnnut_hex": "loose part in the photo",
+     "returnpipe*": "loose part in the photo",
+     "returnsleeve": "loose part in the photo",
+     "runbolt*": "loose part in the photo",
+     "runbolt*_hex": "loose part in the photo",
+     "sensorbody": "loose part in the photo",
+     "sensorbolt*": "loose part in the photo",
+     "sensorconnector": "loose part in the photo",
+     "stopscrew": "loose part in the photo",
+     "studthread": "loose part in the photo",
+     "templug": "loose part in the photo",
+     "tempsensor_hex": "loose part in the photo",
+     "throttle": "loose part in the photo",
+     "throttlebolt*": "loose part in the photo",
+     "throttlebolt*_hex": "loose part in the photo",
+     "throttletail*": "loose part in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "canister"
+      ],
+      "of": [
+       "returnbody"
+      ],
+      "high": 1.48,
+      "tol": 0.12
+     },
+     {
+      "on": [
+       "canistercap"
+      ],
+      "mm": [
+       35,
+       47
+      ],
+      "tol": 0.15
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w7z9d475aa_4.png",
+     "@PHOTOS@/single/shop_5w7z9d475aa_3.png",
+     "@PHOTOS@/single/shop_5w7z9d475aa_1.png",
+     "@PHOTOS@/single/shop_5w7z9d475aa_2.png"
+    ],
+    "pose_pieces": [
+     "returnbody",
+     "canister*"
+    ],
+    "pose_from": {
+     "shop_5w7z9d475aa_1": [
+      [
+       0.3,
+       -0.7,
+       -0.6
+      ],
+      [
+       -0.93,
+       -0.36,
+       0
+      ]
+     ],
+     "shop_5w7z9d475aa_3": [
+      [
+       -0.5,
+       -0.8,
+       0.25
+      ],
+      [
+       0,
+       0,
+       -1
+      ]
+     ]
+    }
+   },
+   "close_up": "egrvalve_front.png, https://i.ebayimg.com/images/g/pmAAAOSwXT9k2OgJ/s-l1600.jpg (product page https://www.ebay.com/p/220171600)",
+   "features": [
+    {
+     "what": "spring can in pressed steps, its rim bent over in tabs",
+     "on": "canister*"
+    },
+    {
+     "what": "black cup inside the crimped rim",
+     "on": "canistercup"
+    },
+    {
+     "what": "sensor box with its lid",
+     "on": "canisterlid"
+    },
+    {
+     "what": "plug with its catch",
+     "on": "canisterplug"
+    },
+    {
+     "what": "eight-sided cap of the solenoid",
+     "on": "canistercap"
+    },
+    {
+     "what": "two nipples for the thin hoses",
+     "on": "canisterport*"
+    },
+    {
+     "what": "ribbed rubber filter",
+     "on": "canisterfilter"
+    },
+    {
+     "what": "rubber hose",
+     "on": "canisterhose"
+    },
+    {
+     "what": "bent steel pipe with its ferrule",
+     "on": "canisterpipe"
+    },
+    {
+     "what": "flange with two bolts",
+     "on": "returnbolt*"
+    },
+    {
+     "what": "threaded socket",
+     "on": "returnbody"
+    }
+   ],
+   "does": "mixes some exhaust into the intake air for cleaner burning",
+   "held_by": [
+    "cast intake head"
+   ],
+   "number": "5W7Z-9D475-AA",
+   "paint": [
+    {
+     "on": [
+      "canister"
+     ],
+     "px": [
+      373,
+      554,
+      398,
+      660
+     ],
+     "what": "pressed sheet, bright zinc with a pale rainbow, read off its own photo",
+     "shine": "bright metal"
+    },
+    {
+     "on": [
+      "canistercap",
+      "canisterbase",
+      "canistersensor"
+     ],
+     "px": [
+      83,
+      660,
+      130,
+      719
+     ],
+     "what": "satin black nylon, read off its own photo",
+     "shine": "satin"
+    },
+    {
+     "on": [
+      "canisterhose"
+     ],
+     "px": [
+      262,
+      224,
+      295,
+      283
+     ],
+     "what": "black rubber hose, read off its own photo",
+     "shine": "satin"
+    },
+    {
+     "on": [
+      "returnbody"
+     ],
+     "px": [
+      531,
+      436,
+      637,
+      507
+     ],
+     "what": "bare grey iron, darker and slightly brown when fitted, read off its own photo",
+     "shine": "dull metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/egrvalve_below.png",
+     "source": "https://i.ebayimg.com/images/g/D4MAAOSw61pk2OgJ/s-l1600.jpg (product page https://www.ebay.com/p/220171600)",
+     "shows": "exhaust gas return valve Motorcraft CX-2060 = 5W7Z-9D475-AA, 2003-2011, from below: can, flange face with both bolts, elbow, hose nipples"
+    },
+    {
+     "file": "@PHOTOS@/single/egrvalve_front.png",
+     "source": "https://i.ebayimg.com/images/g/pmAAAOSwXT9k2OgJ/s-l1600.jpg (product page https://www.ebay.com/p/220171600)",
+     "shows": "exhaust gas return valve Motorcraft CX-2060 = 5W7Z-9D475-AA, 2003-2011, from the front: plug, nipples, ribbed filter, hose on its steel pipe"
+    },
+    {
+     "file": "@PHOTOS@/single/egrvalve_top.png",
+     "source": "https://i.ebayimg.com/images/g/45cAAOSwax1k2OgJ/s-l1600.jpg (product page https://www.ebay.com/p/220171600)",
+     "shows": "exhaust gas return valve Motorcraft CX-2060 = 5W7Z-9D475-AA, 2003-2011, square from above: sensor box with its lid, plug, solenoid with its cap, crimped rim"
+    }
+   ],
+   "made": {
+    "canister": "pressed",
+    "canistercrimp": "cut",
+    "canisterferrule": "pressed",
+    "canisterpipe": "tube",
+    "canisterhose": "tube",
+    "return*": "cast",
+    "*": "moulded"
+   },
+   "made_seen": "fourteen tabs with square cut ends round the rim, bent flat over the cup (egrvalve_top.png)",
+   "flat": {
+    "canistercrimp": "fourteen flat tabs of the rim, folded over the black cup"
+   },
+   "curves": [
+    {
+     "on": "returnbody",
+     "mm": 16.8,
+     "seen": "round socket of the pipe"
+    },
+    {
+     "on": "canisterhose",
+     "mm": 6.3,
+     "seen": "round rubber hose"
+    },
+    {
+     "on": "canister",
+     "mm": 42.8,
+     "seen": "round spring can"
+    },
+    {
+     "on": "canisterport*",
+     "mm": 2.5,
+     "seen": "round hose nipples"
+    }
+   ],
+   "no_size": {
+    "number": "5W7Z-9D475-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Emission%20Control%20Systems/Exhaust%20Gas%20Recirculation/Description%20and%20Operation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-valve-exhaust-gas_5w7z-9d475-aa.html",
+      "found": "page of 5W7Z-9D475-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "egrvalve_side.png: can, sensor, elbow and flange against the thread of the bolt in its flange",
+    "against": [
+     {
+      "mm": 8.0,
+      "px": 53.5,
+      "source": "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf, page 1",
+      "says": "M8 thread, 8 mm outside"
+     }
+    ],
+    "one_only": "the bolt through its flange is the only thing on it with a printed size; the bore of its socket (136 px, 21 mm for the collar of the pipe) gives the same scale within 4 %"
+   }
+  },
+  {
+   "part": "exhaust return pipe",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "returnpipe*",
+    "returnsleeve",
+    "returnfit",
+    "returnnut*",
+    "returnflare*"
+   ],
+   "joins": "bare steel pipe in a black braided sleeve, screwed into the valve with a threaded collar, union nut on the exhaust pipe below",
+   "seen_in": "Ford's own picture of the exhaust gas return pipe 3W7Z-9D477-BA, whole part, side a",
+   "own_photo": {
+    "source": "https://www.ford.com/parts/product/images/photo-images/592/13592.jpg",
+    "shows": "Ford's own picture of the exhaust gas return pipe 3W7Z-9D477-BA, whole part, side a",
+    "file": "@PHOTOS@/single/egr_ford_a.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/egr_ford_a.png",
+    "box": [
+     0,
+     0,
+     896,
+     900
+    ],
+    "front": [
+     -0.538,
+     -0.812,
+     0.225
+    ],
+    "turn": -44.5,
+    "level": [
+     {
+      "a": "returnsleeve",
+      "b": "returnpipe*",
+      "mm": 8.5,
+      "tol": 3.5,
+      "seen": "braided sleeve twice as thick as the bare pipe, which bends away behind it"
+     },
+     {
+      "a": "returnnut*",
+      "b": "returnfit",
+      "mm": -7,
+      "tol": 4,
+      "seen": "collar points at the camera, its hexagon lies behind the thread end"
+     },
+     {
+      "a": "returnflare*",
+      "b": "returnpipe*",
+      "mm": 0,
+      "tol": 4,
+      "seen": "the end of the pipe points at the camera through its nut"
+     },
+     {
+      "a": "returnnut*",
+      "b": "returnsleeve",
+      "mm": 6,
+      "tol": 4,
+      "seen": "hexagon in front of the sleeve that leads away behind it"
+     }
+    ],
+    "without": {
+     "bracketbolt*": "loose part in the photo",
+     "bracketbolt*_hex": "loose part in the photo",
+     "bracketnut": "loose part in the photo",
+     "bracketnut_hex": "loose part in the photo",
+     "bracketpost": "loose part in the photo",
+     "bracketstud": "loose part in the photo",
+     "bracketstud_hex": "loose part in the photo",
+     "butterfly": "loose part in the photo",
+     "cablebracket": "loose part in the photo",
+     "canister": "loose part in the photo",
+     "canisterbase": "loose part in the photo",
+     "canistercap": "loose part in the photo",
+     "canistercoil": "loose part in the photo",
+     "canistercrimp": "loose part in the photo",
+     "canistercup": "loose part in the photo",
+     "canisterferrule": "loose part in the photo",
+     "canisterfilter": "loose part in the photo",
+     "canisterhose": "loose part in the photo",
+     "canisterlatch": "loose part in the photo",
+     "canisterlid": "loose part in the photo",
+     "canisterpipe": "loose part in the photo",
+     "canisterplug": "loose part in the photo",
+     "canisterport*": "loose part in the photo",
+     "canistersensor": "loose part in the photo",
+     "canisterturret": "loose part in the photo",
+     "coilplug*": "loose part in the photo",
+     "coilwire*": "loose part in the photo",
+     "crashbolt": "loose part in the photo",
+     "crashbolt_hex": "loose part in the photo",
+     "crashbracket": "loose part in the photo",
+     "crashclip*": "loose part in the photo",
+     "crashnut": "loose part in the photo",
+     "crashnut_hex": "loose part in the photo",
+     "crashstud": "loose part in the photo",
+     "crossbolt*": "loose part in the photo",
+     "crossbolt*_hex": "loose part in the photo",
+     "crossover": "loose part in the photo",
+     "crossplug_hex": "loose part in the photo",
+     "crossplugseat": "loose part in the photo",
+     "elbowbolt*": "loose part in the photo",
+     "elbowbolt*_hex": "loose part in the photo",
+     "flangelabel": "loose part in the photo",
+     "flapscrew*": "loose part in the photo",
+     "flapshaft": "loose part in the photo",
+     "hosesleeve": "loose part in the photo",
+     "idlebead*": "loose part in the photo",
+     "idlebody": "loose part in the photo",
+     "idlebolt*": "loose part in the photo",
+     "idlebolt*_hex": "loose part in the photo",
+     "idlecollar": "loose part in the photo",
+     "idlelatch": "loose part in the photo",
+     "idlemotor": "loose part in the photo",
+     "idleneck": "loose part in the photo",
+     "idlenipple": "loose part in the photo",
+     "idlepipe": "loose part in the photo",
+     "idleplug": "loose part in the photo",
+     "idlewire": "loose part in the photo",
+     "injector*": "loose part in the photo",
+     "injlock*a": "loose part in the photo",
+     "injlock*b": "loose part in the photo",
+     "injplug*": "loose part in the photo",
+     "injseal*": "loose part in the photo",
+     "injsocket*": "loose part in the photo",
+     "injwire*a": "loose part in the photo",
+     "injwire*b": "loose part in the photo",
+     "intakebody": "loose part in the photo",
+     "intakehead": "loose part in the photo",
+     "leverarm": "loose part in the photo",
+     "levercam": "loose part in the photo",
+     "levergrommet": "loose part in the photo",
+     "leverhub": "loose part in the photo",
+     "leverpin": "loose part in the photo",
+     "leverspring": "loose part in the photo",
+     "leverspringend": "loose part in the photo",
+     "loom*": "loose part in the photo",
+     "loomplug*": "loose part in the photo",
+     "mainplug": "loose part in the photo",
+     "mouthseal": "loose part in the photo",
+     "neck": "loose part in the photo",
+     "neckarm": "loose part in the photo",
+     "neckbolt*": "loose part in the photo",
+     "neckbolt*_hex": "loose part in the photo",
+     "neckdome": "loose part in the photo",
+     "neckflange": "loose part in the photo",
+     "portbig": "loose part in the photo",
+     "portsmall": "loose part in the photo",
+     "postbush*": "loose part in the photo",
+     "rail*": "loose part in the photo",
+     "railbolt*": "loose part in the photo",
+     "railbolt*_hex": "loose part in the photo",
+     "railcup*": "loose part in the photo",
+     "railhose": "loose part in the photo",
+     "railinlet": "loose part in the photo",
+     "railtab*": "loose part in the photo",
+     "railtabfoot*": "loose part in the photo",
+     "regbody": "loose part in the photo",
+     "regbush*": "loose part in the photo",
+     "regcap": "loose part in the photo",
+     "regconn": "loose part in the photo",
+     "reglatch": "loose part in the photo",
+     "regnozzle": "loose part in the photo",
+     "regplug": "loose part in the photo",
+     "regscrew*": "loose part in the photo",
+     "regscrew*_hex": "loose part in the photo",
+     "regulator": "loose part in the photo",
+     "regwire": "loose part in the photo",
+     "returnbody": "loose part in the photo",
+     "returnbolt*": "loose part in the photo",
+     "returnbolt*_hex": "loose part in the photo",
+     "runbolt*": "loose part in the photo",
+     "runbolt*_hex": "loose part in the photo",
+     "sensorbody": "loose part in the photo",
+     "sensorbolt*": "loose part in the photo",
+     "sensorconnector": "loose part in the photo",
+     "stopscrew": "loose part in the photo",
+     "studthread": "loose part in the photo",
+     "templug": "loose part in the photo",
+     "tempsensor_hex": "loose part in the photo",
+     "throttle": "loose part in the photo",
+     "throttlebolt*": "loose part in the photo",
+     "throttlebolt*_hex": "loose part in the photo",
+     "throttletail*": "loose part in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "returnsleeve"
+      ],
+      "of": [
+       "returnpipe*",
+       "returnsleeve",
+       "returnfit",
+       "returnnut*",
+       "returnflare*"
+      ],
+      "wide": 0.78,
+      "high": 0.83,
+      "tol": 0.12
+     }
+    ]
+   },
+   "close_up": "egr_tube_fitting.png, https://www.1aauto.com/ford-lincoln-mercury-egr-tube-trq-esa46041/i/1aegt00085",
+   "features": [
+    {
+     "what": "black braided sleeve",
+     "on": "returnsleeve"
+    },
+    {
+     "what": "bare bent ends",
+     "on": "returnpipe*"
+    },
+    {
+     "what": "threaded collar with its hexagon",
+     "on": "returnfit"
+    },
+    {
+     "what": "union nut",
+     "on": "returnflare*"
+    }
+   ],
+   "does": "brings exhaust from the pipe below up to the return valve",
+   "held_by": [
+    "exhaust gas return valve"
+   ],
+   "number": "3W7Z-9D477-BA",
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/egr_ford_b.png",
+     "source": "https://www.ford.com/parts/product/images/photo-images/591/13591.jpg",
+     "shows": "Ford's own picture of the exhaust gas return pipe 3W7Z-9D477-BA, whole part, side b"
+    },
+    {
+     "file": "@PHOTOS@/single/egr_tube.png",
+     "source": "https://www.1aauto.com/ford-lincoln-mercury-egr-tube-trq-esa46041/i/1aegt00085",
+     "shows": "exhaust gas return pipe 2003-2011 (TRQ ESA46041, replaces 3W7Z-9D477-BA), whole part from above"
+    },
+    {
+     "file": "@PHOTOS@/single/egr_tube_b.png",
+     "source": "https://www.1aauto.com/ford-lincoln-mercury-egr-tube-trq-esa46041/i/1aegt00085",
+     "shows": "the same pipe from another side"
+    },
+    {
+     "file": "@PHOTOS@/single/egr_tube_fitting.png",
+     "source": "https://www.1aauto.com/ford-lincoln-mercury-egr-tube-trq-esa46041/i/1aegt00085",
+     "shows": "its threaded collar for the valve, close up"
+    },
+    {
+     "file": "@PHOTOS@/single/egr_tube_nut.png",
+     "source": "https://www.1aauto.com/ford-lincoln-mercury-egr-tube-trq-esa46041/i/1aegt00085",
+     "shows": "its flare nut for the exhaust pipe, close up"
+    }
+   ],
+   "made": {
+    "returnpipe*": "tube",
+    "returnsleeve": "tube",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "returnpipe*",
+     "mm": 7.1,
+     "seen": "round pipe"
+    },
+    {
+     "on": "returnsleeve",
+     "mm": 14.4,
+     "seen": "round braided sleeve"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "returnflare_hex",
+     "span": "flats",
+     "mm": 27.0,
+     "source": "https://www.1aauto.com/how-to-replace-egr-tube-2003-2010-mercury-grand-marquis/video/59249",
+     "says": "union nut 1-1/16 inch",
+     "tol": 0.04,
+     "other": "collar at the valve 1 inch, same page"
+    }
+   ]
+  },
+  {
+   "part": "fuel rails",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "rail[01]",
+    "railcup*",
+    "railtab*",
+    "railinlet",
+    "railbolt*"
+   ],
+   "joins": "plated pressing a side, a cup pushed over every injector, two tabs screwed to brass-lined posts of the manifold, joined by a hose behind",
+   "seen_in": "5W7Z-9F792-AC",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-manifold-asy-fuel_5w7z-9f792-ac.html",
+    "shows": "5W7Z-9F792-AC",
+    "file": "@PHOTOS@/single/shop_5w7z9f792ac_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_5w7z9f792ac_1.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     0,
+     0,
+     -1
+    ],
+    "level": [
+     {
+      "a": "railtab[01][01]",
+      "b": "rail[01]",
+      "mm": 4.5,
+      "tol": 3,
+      "seen": "tabs are bent over the top of the strip"
+     },
+     {
+      "a": "railcup*",
+      "b": "rail[01]",
+      "mm": 16,
+      "tol": 5,
+      "seen": "cups stand on the strip"
+     },
+     {
+      "a": "rail[01]",
+      "b": "railinlet",
+      "mm": 18,
+      "tol": 8,
+      "seen": "inlet bent away from the strip"
+     },
+     {
+      "a": "rail[01]",
+      "b": "railtabfoot*",
+      "mm": -2,
+      "tol": 3,
+      "seen": "foot of the tab bent back past the strip"
+     },
+     {
+      "a": "railtab[01][01]",
+      "b": "railtabfoot*",
+      "mm": -3.5,
+      "tol": 3,
+      "seen": "tab folded over its foot"
+     }
+    ],
+    "without": {
+     "intake*": "loose rail in the photo",
+     "inj*": "loose rail in the photo",
+     "run*": "loose rail in the photo",
+     "railb*": "loose rail in the photo",
+     "plenum": "loose rail in the photo",
+     "port*": "loose rail in the photo",
+     "loom*": "loose rail in the photo",
+     "coil*": "loose rail in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "railcup00"
+      ],
+      "mm": [
+       17.5,
+       null
+      ],
+      "tol": 0.16
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w7z9f792ac_1.png"
+    ],
+    "pose_pieces": [
+     "rail0",
+     "railcup0*",
+     "railtab0*",
+     "railbush0*"
+    ],
+    "pose_why": "the photo shows both rails with their hose laid flat, one rail is compared here",
+    "pose_leave": {
+     "shop_5w7z9f792ac_1": [
+      [
+       0.08,
+       0,
+       1,
+       0.42
+      ],
+      [
+       0.35,
+       0,
+       1,
+       0.6
+      ],
+      [
+       0.7,
+       0,
+       1,
+       0.8
+      ]
+     ]
+    },
+    "pose_from": {
+     "shop_5w7z9f792ac_1": [
+      [
+       -0.5,
+       0,
+       1
+      ],
+      [
+       -1,
+       0,
+       -0.5
+      ]
+     ]
+    }
+   },
+   "close_up": "shop_5w7z9f792ac_1.png, https://www.fordpartsgiant.com/parts/ford-manifold-asy-fuel_5w7z-9f792-ac.html",
+   "features": [
+    {
+     "what": "cups for the injectors",
+     "on": "railcup*"
+    },
+    {
+     "what": "stepped edge",
+     "on": "rail[01]"
+    },
+    {
+     "what": "screw tabs",
+     "on": "railtab*"
+    },
+    {
+     "what": "fuel inlet on the passenger side",
+     "on": "railinlet"
+    }
+   ],
+   "does": "bring petrol to the eight injectors",
+   "held_by": [
+    "intake manifold"
+   ],
+   "number": "5W7Z-9F792-AC",
+   "paint": [
+    {
+     "on": [
+      "rail0",
+      "rail1"
+     ],
+     "px": [
+      75,
+      121,
+      83,
+      126
+     ],
+     "what": "pale yellow-zinc pressing, read off its own photo",
+     "shine": "bright metal",
+     "tinted": true
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/fuel_rail0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-fuel-rail",
+     "shows": "fuel rail 5W7Z-9F792-AC, picture 1"
+    },
+    {
+     "file": "@PHOTOS@/single/coils_fitted.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0716, driver side: coils screwed to the manifold with their plugs outwards, injectors, fuel rail"
+    }
+   ],
+   "made": "pressed",
+   "curves": [
+    {
+     "on": "railcup*",
+     "mm": 8.7,
+     "seen": "round cup over an injector"
+    },
+    {
+     "on": "rail[01]",
+     "mm": 3.0,
+     "seen": "soft edge of the pressing"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "railcup00",
+     "span": "round",
+     "mm": 17.5,
+     "source": "https://www.bosch-motorsport.com/media/downloads/injection_valve_ev_6_datasheet_51_en_2775912459.pdf, page 4",
+     "says": "steel rail cup, rim 17.5 mm"
+    }
+   ]
+  },
+  {
+   "part": "fuel rail hose",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "railhose"
+   ],
+   "joins": "rubber hose from rail to rail round the back",
+   "seen_in": "pipes and hose behind the throttle, w2_15",
+   "own_photo": {
+    "source": "https://bids.fordbrothersinc.com/auctions/47591/lot/7869497-ford-crown-victoria-police-interceptor-vehicle",
+    "shows": "pipes and hose behind the throttle, w2_15",
+    "file": "@PHOTOS@/single/rail_hose_on.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "the pipes beside it go on"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/rail_hose_on.png",
+    "box": [
+     0,
+     0,
+     110,
+     230
+    ],
+    "front": [
+     0,
+     0,
+     1
+    ],
+    "size": [
+     {
+      "on": [
+       "railhose"
+      ],
+      "mm": [
+       338,
+       null
+      ],
+      "tol": 0.05
+     }
+    ]
+   },
+   "does": "joins the fuel rails of both sides",
+   "held_by": [
+    "fuel rails"
+   ],
+   "paint": [
+    {
+     "on": [
+      "railhose"
+     ],
+     "px": [
+      75,
+      72,
+      79,
+      76
+     ],
+     "what": "black hose, dusty, read off its own photo",
+     "photo": "@PHOTOS@/single/fuel_rail0.png",
+     "shine": "matt"
+    }
+   ],
+   "only_photo": {
+    "why": "crimped to the rail and never sold alone, the shop picture of the whole rail shows it smaller still",
+    "looked": [
+     "fordpartsgiant.com, page of 5W7Z-9F792-AC",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 5W7Z-9F792-AC",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/fuel_rail0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-fuel-rail",
+     "shows": "fuel rail 5W7Z-9F792-AC, picture 1"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_5w7z9f792ac_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-manifold-asy-fuel_5w7z-9f792-ac.html",
+     "shows": "5W7Z-9F792-AC"
+    }
+   ],
+   "made": "tube",
+   "no_size": {
+    "number": "none: crimped to the rail 5W7Z-9F792-AC, not sold alone",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Fuel%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-manifold-asy-fuel_5w7z-9f792-ac.html",
+      "found": "the hose comes with rail 5W7Z-9F792-AC, picture only"
+     }
+    ],
+    "measured": "shop_5w7z9f792ac_1.png: hose beside the cups of the rail",
+    "against": [
+     {
+      "mm": 17.5,
+      "px": 15,
+      "source": "https://www.bosch-motorsport.com/media/downloads/injection_valve_ev_6_datasheet_51_en_2775912459.pdf, page 4",
+      "says": "steel rail cup, rim 17.5 mm"
+     },
+     {
+      "mm": 100.0,
+      "px": 84,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  {
+   "part": "fuel pressure sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "reg*"
+   ],
+   "joins": "thick black moulding on the passenger side rail, two bolts through its brass bushes, hose nozzle one way and four-pin plug the other",
+   "seen_in": "CM5229 / 3F2Z-9G756-AC from below",
+   "own_photo": {
+    "source": "https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+    "shows": "CM5229 / 3F2Z-9G756-AC from below",
+    "file": "@PHOTOS@/single/ford_cm5229.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/ford_cm5229.png",
+    "box": [
+     0,
+     0,
+     830,
+     1012
+    ],
+    "front": [
+     0,
+     0,
+     1
+    ],
+    "side": [
+     "reg*"
+    ],
+    "level": [
+     {
+      "a": "regbody",
+      "b": "regulator",
+      "mm": 3,
+      "tol": 2.5,
+      "seen": "raised middle field on the flat moulding"
+     },
+     {
+      "a": "regnozzle",
+      "b": "regcap",
+      "mm": -3.6,
+      "tol": 3,
+      "seen": "nozzle grows out of the side of the cap, below its top"
+     },
+     {
+      "a": "reglatch",
+      "b": "regplug",
+      "mm": 2,
+      "tol": 2,
+      "seen": "latch stands on the plug housing"
+     },
+     {
+      "a": "regplug",
+      "b": "regbody",
+      "mm": 3,
+      "tol": 5,
+      "seen": "plug housing thicker than the field behind it"
+     },
+     {
+      "a": "regcap",
+      "b": "regulator",
+      "mm": 14,
+      "tol": 4,
+      "seen": "cap stands as high as the moulding is thick"
+     },
+     {
+      "a": "regbush*",
+      "b": "regulator",
+      "mm": 0.6,
+      "tol": 1.5,
+      "seen": "bushes a hair above the plastic"
+     }
+    ],
+    "buttons": "none: a sensor on the rail, nothing to press",
+    "without": {
+     "rail*": "loose sensor in the photo",
+     "inj*": "loose sensor in the photo",
+     "run*": "loose sensor in the photo",
+     "loom*": "loose sensor in the photo",
+     "port*": "loose sensor in the photo",
+     "regscrew*": "its bolts are not on the loose part",
+     "regconn": "nothing plugged in on the photo",
+     "regwire": "nothing plugged in on the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "regulator"
+      ],
+      "mm": [
+       60.4,
+       30.6
+      ],
+      "tol": 0.08
+     },
+     {
+      "on": [
+       "regbush0"
+      ],
+      "mm": [
+       13.8,
+       13.8
+      ],
+      "tol": 0.08
+     },
+     {
+      "on": [
+       "regcap"
+      ],
+      "of": [
+       "regulator"
+      ],
+      "wide": 0.24,
+      "tol": 0.15
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/ford_cm5229.png",
+     "@PHOTOS@/single/ford_cm5229_d.png",
+     "@PHOTOS@/single/ford_cm5229_b.png",
+     "@PHOTOS@/single/ford_cm5229_c.png"
+    ],
+    "pose_pieces": [
+     "regulator",
+     "regbody",
+     "regbush*",
+     "regcap",
+     "regnozzle",
+     "regplug",
+     "reglatch"
+    ]
+   },
+   "close_up": "ford_cm5229.png, https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+   "features": [
+    {
+     "what": "six-sided black moulding",
+     "on": "regulator"
+    },
+    {
+     "what": "two brass bushes with the bolts through them",
+     "on": "regbush*"
+    },
+    {
+     "what": "round cap standing on the body",
+     "on": "regcap"
+    },
+    {
+     "what": "hose nozzle with a barbed end",
+     "on": "regnozzle"
+    },
+    {
+     "what": "wide plug housing",
+     "on": "regplug"
+    },
+    {
+     "what": "latch on the plug housing",
+     "on": "reglatch"
+    },
+    {
+     "what": "raised middle field",
+     "on": "regbody"
+    }
+   ],
+   "does": "measures the pressure in the fuel rail",
+   "held_by": [
+    "fuel rails"
+   ],
+   "paint": [
+    {
+     "on": [
+      "regulator",
+      "regcap"
+     ],
+     "px": [
+      390,
+      600,
+      440,
+      640
+     ],
+     "what": "black nylon with a fine grain, off its own photo",
+     "shine": "half gloss"
+    },
+    {
+     "on": [
+      "regbush"
+     ],
+     "px": [
+      727,
+      544,
+      741,
+      552
+     ],
+     "what": "turned brass bush, off its own photo",
+     "shine": "bright metal",
+     "tinted": true
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/ford_cm5229_b.png",
+     "source": "https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+     "shows": "CM5229 / 3F2Z-9G756-AC from another side"
+    },
+    {
+     "file": "@PHOTOS@/single/ford_cm5229_c.png",
+     "source": "https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+     "shows": "CM5229 / 3F2Z-9G756-AC from another side"
+    },
+    {
+     "file": "@PHOTOS@/single/ford_cm5229_d.png",
+     "source": "https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+     "shows": "CM5229 / 3F2Z-9G756-AC from another side"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "regulator",
+     "mm": 7.9,
+     "seen": "round end at a bolt"
+    },
+    {
+     "on": "regnozzle",
+     "mm": 3.8,
+     "seen": "hose nozzle"
+    },
+    {
+     "on": "regcap",
+     "mm": 7.5,
+     "seen": "round chamber in the middle"
+    }
+   ],
+   "no_size": {
+    "number": "3F2Z-9G756-AC",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Fuel%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.ford.com/product/fuel-injection-pressure-sensor-p4000130827",
+      "found": "page of 3F2Z-9G756-AC: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "ford_cm5229.png: moulding 795 px across, bushes 186, cap, nozzle and plug housing against the bolt holes in the bushes",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 88,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "fuel injectors",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "injector*"
+   ],
+   "joins": "pushed into the manifold with a rubber ring, held down by the rail",
+   "seen_in": "5W7Z-9F593-AA",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-injector-asy_5w7z-9f593-aa.html",
+    "shows": "5W7Z-9F593-AA",
+    "file": "@PHOTOS@/single/shop_5w7z9f593aa_2.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "blue and green sealing rings, its own"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_5w7z9f593aa_2.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "injector0*"
+      ],
+      "mm": [
+       null,
+       null
+      ],
+      "tol": 0.3
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w7z9f593aa_2.png"
+    ],
+    "pose_pieces": [
+     "injector00",
+     "injplug00"
+    ],
+    "pose_why": "the two sealing rings sit inside the fuel rail cup and the manifold socket",
+    "pose_leave": {
+     "shop_5w7z9f593aa_2": [
+      [
+       0,
+       0,
+       0.13,
+       0.4
+      ],
+      [
+       0.9,
+       0,
+       1,
+       1
+      ]
+     ]
+    }
+   },
+   "does": "spray petrol in front of the inlet valves",
+   "held_by": [
+    "intake manifold"
+   ],
+   "number": "5W7Z-9F593-AA",
+   "paint": [
+    {
+     "on": [
+      "injector*"
+     ],
+     "px": [
+      165,
+      125,
+      215,
+      165
+     ],
+     "photo": "@PHOTOS@/single/shop_5w7z9f593aa_2.png",
+     "what": "black nylon body, matt with a soft sheen on its flat",
+     "shine": "half gloss",
+     "light": "white studio, a pale sheen lies over the black nylon"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_5w7z9f593aa_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-injector-asy_5w7z-9f593-aa.html",
+     "shows": "5W7Z-9F593-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/fuel_injector0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-fuel-injector",
+     "shows": "fuel injector 6W7Z-9F593-AA, picture 1"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "injector*",
+     "mm": 7.6,
+     "seen": "thick collar above the tip"
+    },
+    {
+     "on": "injector*",
+     "mm": 5.9,
+     "seen": "long round body"
+    },
+    {
+     "on": "injector*",
+     "mm": 6.6,
+     "seen": "collar behind the blue ring"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "injector00",
+     "span": "round",
+     "mm": 15.2,
+     "source": "https://www.lingenfelter.com/images/Injection_Valve_EV_14_Datasheet_51_en_2775993867.pdf, page 4",
+     "says": "lower collar diameter 15.2 mm"
+    }
+   ]
+  },
+  {
+   "part": "injector plugs",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "injplug*",
+    "injsocket*",
+    "injseal*",
+    "injlock*",
+    "injwire*"
+   ],
+   "joins": "plug clipped sideways on every injector, two wires down from the loom",
+   "seen_in": "injector plug, Ford repair kit, square from the side: housing, two wire barrels, blue seals, orange wedges",
+   "own_photo": {
+    "source": "https://www.ford.com/parts/product/images/photo-images/303/150303.jpg (https://www.ford.com/product/fuel-injector-connector-p4000141078)",
+    "shows": "injector plug, Ford repair kit, square from the side: housing, two wire barrels, blue seals, orange wedges",
+    "file": "@PHOTOS@/single/injplug_side.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "its own wires at the back",
+     "marks": "none",
+     "edge": "only the wires are cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/injplug_side.png",
+    "box": [
+     0,
+     0,
+     325,
+     260
+    ],
+    "front": [
+     0.7,
+     0,
+     -0.7
+    ],
+    "level": [
+     {
+      "a": "injsocket*",
+      "b": "injwire*",
+      "mm": 6,
+      "tol": 4,
+      "seen": "thin wires come out of the middle of the housing"
+     },
+     {
+      "a": "injseal*",
+      "b": "injsocket*",
+      "mm": -0.5,
+      "tol": 1.5,
+      "seen": "blue seal fills its barrel, a hair smaller"
+     }
+    ],
+    "without": {
+     "bracketbolt*": "loose plug in the photo",
+     "bracketbolt*_hex": "loose plug in the photo",
+     "bracketnut": "loose plug in the photo",
+     "bracketnut_hex": "loose plug in the photo",
+     "bracketpost": "loose plug in the photo",
+     "bracketstud": "loose plug in the photo",
+     "bracketstud_hex": "loose plug in the photo",
+     "butterfly": "loose plug in the photo",
+     "cablebracket": "loose plug in the photo",
+     "canister": "loose plug in the photo",
+     "canisterbase": "loose plug in the photo",
+     "canistercap": "loose plug in the photo",
+     "canistercoil": "loose plug in the photo",
+     "canistercrimp": "loose plug in the photo",
+     "canistercup": "loose plug in the photo",
+     "canisterferrule": "loose plug in the photo",
+     "canisterfilter": "loose plug in the photo",
+     "canisterhose": "loose plug in the photo",
+     "canisterlatch": "loose plug in the photo",
+     "canisterlid": "loose plug in the photo",
+     "canisterpipe": "loose plug in the photo",
+     "canisterplug": "loose plug in the photo",
+     "canisterport*": "loose plug in the photo",
+     "canistersensor": "loose plug in the photo",
+     "canisterturret": "loose plug in the photo",
+     "coilplug*": "loose plug in the photo",
+     "coilwire*": "loose plug in the photo",
+     "crashbolt": "loose plug in the photo",
+     "crashbolt_hex": "loose plug in the photo",
+     "crashbracket": "loose plug in the photo",
+     "crashclip*": "loose plug in the photo",
+     "crashnut": "loose plug in the photo",
+     "crashnut_hex": "loose plug in the photo",
+     "crashstud": "loose plug in the photo",
+     "crossbolt*": "loose plug in the photo",
+     "crossbolt*_hex": "loose plug in the photo",
+     "crossover": "loose plug in the photo",
+     "crossplug_hex": "loose plug in the photo",
+     "crossplugseat": "loose plug in the photo",
+     "elbowbolt*": "loose plug in the photo",
+     "elbowbolt*_hex": "loose plug in the photo",
+     "flangelabel": "loose plug in the photo",
+     "flapscrew*": "loose plug in the photo",
+     "flapshaft": "loose plug in the photo",
+     "hosesleeve": "loose plug in the photo",
+     "idlebead*": "loose plug in the photo",
+     "idlebody": "loose plug in the photo",
+     "idlebolt*": "loose plug in the photo",
+     "idlebolt*_hex": "loose plug in the photo",
+     "idlecollar": "loose plug in the photo",
+     "idlelatch": "loose plug in the photo",
+     "idlemotor": "loose plug in the photo",
+     "idleneck": "loose plug in the photo",
+     "idlenipple": "loose plug in the photo",
+     "idlepipe": "loose plug in the photo",
+     "idleplug": "loose plug in the photo",
+     "idlewire": "loose plug in the photo",
+     "injector*": "loose plug in the photo",
+     "injplug*": "loose plug in the photo",
+     "intakebody": "loose plug in the photo",
+     "intakehead": "loose plug in the photo",
+     "leverarm": "loose plug in the photo",
+     "levercam": "loose plug in the photo",
+     "levergrommet": "loose plug in the photo",
+     "leverhub": "loose plug in the photo",
+     "leverpin": "loose plug in the photo",
+     "leverspring": "loose plug in the photo",
+     "leverspringend": "loose plug in the photo",
+     "loom*": "loose plug in the photo",
+     "loomplug*": "loose plug in the photo",
+     "mainplug": "loose plug in the photo",
+     "mouthseal": "loose plug in the photo",
+     "neck": "loose plug in the photo",
+     "neckarm": "loose plug in the photo",
+     "neckbolt*": "loose plug in the photo",
+     "neckbolt*_hex": "loose plug in the photo",
+     "neckdome": "loose plug in the photo",
+     "neckflange": "loose plug in the photo",
+     "portbig": "loose plug in the photo",
+     "portsmall": "loose plug in the photo",
+     "postbush*": "loose plug in the photo",
+     "rail*": "loose plug in the photo",
+     "railbolt*": "loose plug in the photo",
+     "railbolt*_hex": "loose plug in the photo",
+     "railcup*": "loose plug in the photo",
+     "railhose": "loose plug in the photo",
+     "railinlet": "loose plug in the photo",
+     "railtab*": "loose plug in the photo",
+     "railtabfoot*": "loose plug in the photo",
+     "regbody": "loose plug in the photo",
+     "regbush*": "loose plug in the photo",
+     "regcap": "loose plug in the photo",
+     "regconn": "loose plug in the photo",
+     "reglatch": "loose plug in the photo",
+     "regnozzle": "loose plug in the photo",
+     "regplug": "loose plug in the photo",
+     "regscrew*": "loose plug in the photo",
+     "regscrew*_hex": "loose plug in the photo",
+     "regulator": "loose plug in the photo",
+     "regwire": "loose plug in the photo",
+     "returnbody": "loose plug in the photo",
+     "returnbolt*": "loose plug in the photo",
+     "returnbolt*_hex": "loose plug in the photo",
+     "returnfit": "loose plug in the photo",
+     "returnflare_hex": "loose plug in the photo",
+     "returnnut_hex": "loose plug in the photo",
+     "returnpipe*": "loose plug in the photo",
+     "returnsleeve": "loose plug in the photo",
+     "runbolt*": "loose plug in the photo",
+     "runbolt*_hex": "loose plug in the photo",
+     "sensorbody": "loose plug in the photo",
+     "sensorbolt*": "loose plug in the photo",
+     "sensorconnector": "loose plug in the photo",
+     "stopscrew": "loose plug in the photo",
+     "studthread": "loose plug in the photo",
+     "templug": "loose plug in the photo",
+     "tempsensor_hex": "loose plug in the photo",
+     "throttle": "loose plug in the photo",
+     "throttlebolt*": "loose plug in the photo",
+     "throttlebolt*_hex": "loose plug in the photo",
+     "throttletail*": "loose plug in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "injsocket00"
+      ],
+      "mm": [
+       18.7,
+       21.4
+      ],
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/injplug_side_cut.png",
+     "@PHOTOS@/single/injplug_front_cut.png"
+    ],
+    "pose_pieces": [
+     "injsocket00",
+     "injseal00",
+     "injlock00*"
+    ],
+    "pose_why": "plug of the repair kit on the maker's own page; its two wires and the paper behind it are painted out in the photo"
+   },
+   "close_up": "injplug_front.png, https://www.ford.com/parts/product/images/photo-images/304/150304.jpg (https://www.ford.com/product/fuel-injector-connector-p4000141078)",
+   "features": [
+    {
+     "what": "plug on the side of the injector",
+     "on": "injplug*"
+    },
+    {
+     "what": "grey housing with a block of two wire barrels",
+     "on": "injsocket*"
+    },
+    {
+     "what": "blue seals round the wires",
+     "on": "injseal*"
+    },
+    {
+     "what": "orange locking wedge on either side",
+     "on": "injlock*"
+    },
+    {
+     "what": "two wires running down from the loom",
+     "on": "injwire*"
+    }
+   ],
+   "does": "bring the switching current to the injectors",
+   "held_by": [
+    "fuel injectors"
+   ],
+   "paint": [
+    {
+     "on": [
+      "injsocket*"
+     ],
+     "px": [
+      182,
+      72,
+      260,
+      124
+     ],
+     "what": "light grey nylon, read off its own photo (injplug_side.png)",
+     "shine": "matt"
+    },
+    {
+     "on": [
+      "injseal*"
+     ],
+     "px": [
+      30,
+      98,
+      43,
+      120
+     ],
+     "what": "violet-blue rubber seals",
+     "shine": "satin"
+    },
+    {
+     "on": [
+      "injlock*"
+     ],
+     "px": [
+      130,
+      55,
+      143,
+      65
+     ],
+     "what": "orange-red locking wedges",
+     "shine": "satin"
+    }
+   ],
+   "only_photo": {
+    "why": "plug on this very engine; the maker shows the same plug large, with the other half of its latch (ford_injplug)",
+    "looked": [
+     "fordpartsgiant.com, page of WPT1282",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for WPT1282",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/injplug_front.png",
+     "source": "https://www.ford.com/parts/product/images/photo-images/304/150304.jpg (https://www.ford.com/product/fuel-injector-connector-p4000141078)",
+     "shows": "injector plug, Ford repair kit, mouth with the two contacts and the red seal"
+    },
+    {
+     "file": "@PHOTOS@/single/injplug_rear.png",
+     "source": "https://www.ford.com/parts/product/images/photo-images/305/150305.jpg (https://www.ford.com/product/fuel-injector-connector-p4000141078)",
+     "shows": "injector plug, Ford repair kit, from behind: two barrels, blue seals, wedge, wire slot"
+    }
+   ],
+   "made": {
+    "injwire*": "tube",
+    "*": "moulded"
+   },
+   "curves": [
+    {
+     "on": "injsocket*",
+     "mm": 2.5,
+     "seen": "round wire barrels"
+    },
+    {
+     "on": "injsocket*",
+     "mm": 3.4,
+     "seen": "soft corners of the housing"
+    },
+    {
+     "on": "injseal*",
+     "mm": 2.2,
+     "seen": "round blue seals"
+    }
+   ],
+   "no_size": {
+    "number": "none: part of the wiring loom, no number read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Fuel%20Delivery%20and%20Air%20Induction/Description%20and%20Operation/Fuel%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.lingenfelter.com/images/Injection_Valve_EV_14_Datasheet_51_en_2775993867.pdf, page 4",
+      "found": "the drawing gives the socket the plug goes on, 28.1 mm out from the axis"
+     }
+    ],
+    "measured": "coil_plugs.png and shop_5w7z9f593aa_2.png: plug fitted to the socket of the injector",
+    "against": [
+     {
+      "mm": 15.2,
+      "px": 37,
+      "source": "https://www.lingenfelter.com/images/Injection_Valve_EV_14_Datasheet_51_en_2775993867.pdf, page 4",
+      "says": "lower collar diameter 15.2 mm"
+     }
+    ],
+    "one_only": "the socket on the injector is the only drawn part it touches"
+   }
+  },
+  {
+   "part": "engine wiring loom",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "loom*",
+    "coilplug*",
+    "coilwire*",
+    "mainplug"
+   ],
+   "joins": "taped loom along both cam covers, a branch to every coil, main plug at the back",
+   "seen_in": "wiring loom beside the inlet manifold of a used police car, w2_15",
+   "own_photo": {
+    "source": "https://bids.fordbrothersinc.com/auctions/47591/lot/7869497-ford-crown-victoria-police-interceptor-vehicle",
+    "shows": "wiring loom beside the inlet manifold of a used police car, w2_15",
+    "file": "@PHOTOS@/single/engine_loom.png",
+    "shown": {
+     "share": 0.7,
+     "covered": "wires and hoses over it",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/engine_loom.png",
+    "box": [
+     0,
+     0,
+     125,
+     260
+    ],
+    "front": [
+     0,
+     0,
+     1
+    ],
+    "size": [
+     {
+      "on": [
+       "loomplug0"
+      ],
+      "mm": [
+       30,
+       36
+      ],
+      "tol": 0.2
+     }
+    ]
+   },
+   "does": "carries all wires of the engine to the main plug",
+   "held_by": [
+    "injector plugs",
+    "world"
+   ],
+   "paint": [
+    {
+     "on": [
+      "loom0",
+      "loom1"
+     ],
+     "px": [
+      60,
+      120,
+      72,
+      138
+     ],
+     "what": "split sleeve grey with dust, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "only_photo": {
+    "why": "a loom has its shape only while it lies on the engine, a loose one is a tangle; every engine bay photo has hoses across it",
+    "looked": [
+     "shop pictures by part number 3W7Z-9D930 and 3W7Z-14401-YA",
+     "engine bay photos of the used police cars, w2_15 to w2_17",
+     "intake manifold gallery of idmsvcs.com, PICT0786 to PICT1048"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/coil_plugs.png",
+     "source": "https://bids.fordbrothersinc.com/auctions/47591/lot/7869497-ford-crown-victoria-police-interceptor-vehicle",
+     "shows": "plugs and wires at the coils, w2_15"
+    }
+   ],
+   "made": "tube",
+   "no_size": {
+    "number": "none: loom of the whole engine bay, no number read",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+      "found": "the coils it plugs into are listed, the loom is not"
+     }
+    ],
+    "measured": "engine_loom.png: sleeve beside the coils, which stand one bore apart",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 90,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the coils, one bore apart, are the only printed distance beside it"
+   }
+  },
+  {
+   "part": "exhaust oxygen sensors",
+   "number": "5C5Z-9F472-BA",
+   "drawing": "parts list, page 8",
+   "left_out": "screwed into the exhaust pipes, built with the exhaust of the frame model"
+  }
+ ]
+}

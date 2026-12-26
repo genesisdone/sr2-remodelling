@@ -1,0 +1,155 @@
+[
+ {
+  "id": "valve-cover-bolt",
+  "pieces": [
+   "cbolt#"
+  ],
+  "type": "bolt M6 with sealing collar",
+  "head": "hex",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   7
+  ],
+  "count": 22,
+  "where": "eleven round each cam cover, every one in its own pocket",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html"
+  ],
+  "known": "published",
+  "source": [
+   "https://images.carid.com/miscellaneous/bbk-performance/bbk-1802-installation-instructions.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "coil-bolt",
+  "pieces": [
+   "coilbolt#"
+  ],
+  "type": "screw M5, one per ignition coil",
+  "head": "hex flange",
+  "drive": "hex 7 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   7,
+   7,
+   7
+  ],
+  "count": 8,
+  "where": "ignition coils on the valve covers",
+  "photos": [
+   "five-o-photos/parts/coil.jpg",
+   "five-o-photos/parts/cover.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://images.carid.com/miscellaneous/bbk-performance/bbk-1802-installation-instructions.pdf"
+  ],
+  "washer_mm": 10.1
+ },
+ {
+  "id": "manifold-nut",
+  "pieces": [
+   "stubnut#"
+  ],
+  "type": "nut M8 on stud",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "rusted",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 16,
+  "where": "exhaust manifold flanges, two per port",
+  "photos": [
+   "five-o-photos/parts/manifold.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "front-cover-bolt",
+  "pieces": [
+   "tbolt#"
+  ],
+  "type": "bolt M8",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 15,
+  "where": "rim of the front cover, the lower rim is held by the bolts of the sump",
+  "photos": [
+   "five-o-photos/parts/timing.jpg",
+   "five-o-photos/parts/longblock.jpg"
+  ],
+  "known": "published",
+  "source": [
+   "https://www.diyford.com/disassemble-ford-4-6l-5-4l-engines-step-step/"
+  ]
+ },
+ {
+  "id": "dipstick-tube-bolt",
+  "pieces": [
+   "dipbolt"
+  ],
+  "type": "flange bolt M6, class from 9 Nm",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   7
+  ],
+  "count": 1,
+  "where": "eye of the dipstick tube, on the head",
+  "photos": [
+   "five-o-photos/parts/engineside_left.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ },
+ {
+  "id": "sensor-bolt",
+  "pieces": [
+   "cranksensorbolt",
+   "camsensorbolt"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   5
+  ],
+  "count": 2,
+  "where": "crank and cam sensor",
+  "photos": [
+   "web: https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-camshaft-position-sensor"
+  ],
+  "known": "standard",
+  "source": [
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 11.5
+ }
+]

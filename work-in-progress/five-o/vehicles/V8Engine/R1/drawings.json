@@ -1,0 +1,1889 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts diagrams, engine, mounts, cooling and air conditioning",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 2, 3 and 7-9 of the file",
+   "shows": "water pump pulley, belt, compressor, hoses"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, engine and mounts",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 7-9 of the file",
+   "shows": "engine and transmission mounts, exhaust, alternator, starter with their bolts"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Cam cover replacement, picture by picture",
+   "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+   "page": "pictures PICT8537-PICT8845",
+   "shows": "cover, gasket, eleven bolts with their grommets, order of taking apart"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Engine mounts and bare engine",
+   "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+   "page": "PICT5196-PICT7098",
+   "shows": "mount from every side, where it bolts to the block, both engine sides"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Water pump and belt drive",
+   "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "page": "all pictures and the belt drawing",
+   "shows": "pump, its bolts, tensioner, idler, belt run"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Intake manifold replacement",
+   "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "page": "all pictures",
+   "shows": "runners, crossover, throttle body, coils, injectors, rail"
+  },
+  {
+   "kind": "service manual",
+   "title": "Tightening figures",
+   "source": "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "page": "engine",
+   "shows": "torque of every engine bolt, from which the bolt sizes follow"
+  }
+ ],
+ "parts": [
+  {
+   "part": "cylinder heads",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "head[0-9]"
+   ],
+   "joins": "bolted to the block under the cam covers, exhaust branches outside, inlet ports inside",
+   "seen_in": "right side of the engine without covers or manifold: head, block, oil pan with drain plug",
+   "own_photo": {
+    "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+    "shows": "right side of the engine without covers or manifold: head, block, oil pan with drain plug",
+    "file": "@PHOTOS@/single/longblock_left.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "nothing of the head is cut, the bars at the sides come from the viewer"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/longblock_left.png",
+    "box": [
+     0,
+     0,
+     1138,
+     966
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "head0"
+      ],
+      "mm": [
+       504,
+       null
+      ],
+      "tol": 0.03
+     }
+    ]
+   },
+   "close_up": "longblock_left.png, https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+   "features": [
+    {
+     "what": "row of round-cornered exhaust ports in a raised face",
+     "on": "head[0-9]"
+    },
+    {
+     "what": "pressed plugs between the ports",
+     "on": "head[0-9]"
+    },
+    {
+     "what": "cast pads and upright ribs",
+     "on": "head[0-9]"
+    },
+    {
+     "what": "eyes along the edge for the cam cover",
+     "on": "head[0-9]"
+    }
+   ],
+   "does": "close the cylinders and carry valves, ports and spark plugs",
+   "held_by": [
+    "world"
+   ],
+   "paint": [
+    {
+     "on": [
+      "head0",
+      "head1"
+     ],
+     "px": [
+      520,
+      335,
+      560,
+      360
+     ],
+     "what": "pale sand-cast aluminium, open grain, read off its own photo",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/longblock_right.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-3.jpg",
+     "shows": "left side of the engine without covers or manifold: head with four exhaust ports, block, oil pan"
+    },
+    {
+     "file": "@PHOTOS@/single/longblock_rear.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-2.jpg",
+     "shows": "rear of the engine: block flange with its ribs, starter opening, seal carrier, crankshaft end, both head ends"
+    },
+    {
+     "file": "@PHOTOS@/single/longblock_top.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-1.jpg",
+     "shows": "top of the engine: valley of the block, both intake faces, cam ends"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "head*",
+     "mm": 17.4,
+     "seen": "round exhaust port in the side"
+    },
+    {
+     "on": "head*",
+     "mm": 8.7,
+     "seen": "turned seat of a stud beside the ports"
+    },
+    {
+     "on": "head*",
+     "mm": 34.8,
+     "seen": "long scallop of the casting between two ports"
+    }
+   ],
+   "no_size": {
+    "number": "none: cast or fitted on the engine, Ford sells it only with the whole engine",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "ford_engine_dimensions.pdf, page 2",
+      "found": "the 4.6L row gives the bore spacing, no outside size of the head"
+     }
+    ],
+    "measured": "head_right.png: length and height of the head, manifold bolts one bore apart",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 71,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the ports, one bore apart, are the only printed distance on this photo"
+   }
+  },
+  {
+   "part": "cam covers",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "cover[0-9]",
+    "coverlip*",
+    "coverpad*",
+    "cbolt*"
+   ],
+   "joins": "moulded cover on a rubber gasket, eleven bolts through grommets, each standing in its own pocket",
+   "seen_in": "PICT8734, driver side cam cover alone, seen from above; .393 mm a pixel",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+    "shows": "PICT8734, driver side cam cover alone, seen from above; .393 mm a pixel",
+    "file": "@PHOTOS@/single/camcover_top.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/camcover_top.png",
+    "box": [
+     0,
+     0,
+     1211,
+     410
+    ],
+    "front": [
+     0.707,
+     0,
+     0.707
+    ],
+    "side": [
+     "cover0",
+     "coverlip0",
+     "coverpad0*",
+     "cbolt0*"
+    ],
+    "size": [
+     {
+      "on": [
+       "cover0"
+      ],
+      "of": [
+       "coverlip0"
+      ],
+      "high": 0.95,
+      "tol": 0.15
+     },
+     {
+      "on": [
+       "coverlip0"
+      ],
+      "mm": [
+       556,
+       null
+      ],
+      "tol": 0.04
+     }
+    ]
+   },
+   "does": "keep the oil on the camshafts and the dirt out",
+   "held_by": [
+    "cylinder heads"
+   ],
+   "number": "2C2Z-6582-EA right, 2C2Z-6582-CB left",
+   "paint": [
+    {
+     "on": [
+      "cover0",
+      "cover1"
+     ],
+     "px": [
+      520,
+      290,
+      580,
+      320
+     ],
+     "what": "satin black mineral-filled nylon, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/camcover.png",
+     "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+     "shows": "PICT8845, driver side cam cover from inside"
+    },
+    {
+     "file": "@PHOTOS@/single/covergaskets.png",
+     "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+     "shows": "PICT8715, gaskets and bolt grommets"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "cover*",
+     "mm": 24.0,
+     "seen": "seat of the filler hole"
+    },
+    {
+     "on": "cover*",
+     "mm": 14.0,
+     "seen": "pocket round every bolt"
+    },
+    {
+     "on": "cover*",
+     "mm": 10.0,
+     "seen": "soft long edge where the top turns into the side"
+    }
+   ],
+   "no_size": {
+    "number": "none: sold as a cover with gasket, no number read on it",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=2165400",
+      "found": "the catalogue of the 4.6L lists covers without sizes, only the oil pan of this engine has them"
+     }
+    ],
+    "measured": "camcover_top.png from straight above: outline, ribs, bolt holes, oil hole",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 200,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the bolts stand one bore apart, nothing else on this photo has a printed size"
+   }
+  },
+  {
+   "part": "oil filler neck and cap",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "fillneck*",
+    "oilcap*"
+   ],
+   "joins": "screwed on the tower of the driver side cover",
+   "seen_in": "oil filler cap F3AZ-6766-B, picture 1",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-filler-cap",
+    "shows": "oil filler cap F3AZ-6766-B, picture 1",
+    "file": "@PHOTOS@/single/oil_filler_cap0.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "the yellow print is the cap's own"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/oil_filler_cap0.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     0.707,
+     0,
+     0.707
+    ],
+    "side": [
+     "oilcap*",
+     "fillneck",
+     "cover0"
+    ],
+    "level": [
+     {
+      "a": "oilcap",
+      "b": "cover0",
+      "mm": 30,
+      "tol": 12,
+      "seen": "cap stands on its tower well over the cover"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "oilcap"
+      ],
+      "mm": [
+       79,
+       71
+      ],
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_8f1z6766a_1.png",
+     "@PHOTOS@/single/shop_8f1z6766a_2.png",
+     "@PHOTOS@/single/shop_1f1z6766aa_1.png"
+    ],
+    "pose_pieces": [
+     "oilcap",
+     "oilcapneck"
+    ]
+   },
+   "close_up": "oil_filler_cap0.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-oil-filler-cap",
+   "features": [
+    {
+     "what": "flat round face with a raised rim",
+     "on": "oilcap"
+    },
+    {
+     "what": "two finger grips at the rim",
+     "on": "oilcap"
+    },
+    {
+     "what": "yellow ring with an oil can",
+     "on": "paint: capblack"
+    }
+   ],
+   "does": "where fresh engine oil is poured in",
+   "held_by": [
+    "cam covers"
+   ],
+   "number": "1F1Z-6766-AA",
+   "paint": [
+    {
+     "on": [
+      "oilcap"
+     ],
+     "px": [
+      116,
+      125,
+      140,
+      132
+     ],
+     "what": "polished blue-black resin, read off its own photo",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_1f1z6766aa_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-cap-assy-oil-filler_1f1z-6766-aa.html",
+     "shows": "1F1Z-6766-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_8f1z6766a_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-cap-assy-oil-filler_8f1z-6766-a.html",
+     "shows": "8F1Z-6766-A"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "oilcap*",
+     "mm": 39.5,
+     "seen": "round rim of the cap"
+    },
+    {
+     "on": "oilcap*",
+     "mm": 5.8,
+     "seen": "rounded ears for the fingers"
+    },
+    {
+     "on": "oilcap*",
+     "mm": 2.4,
+     "seen": "soft edge between face and skirt"
+    }
+   ],
+   "no_size": {
+    "number": "8F1Z-6766-A",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-cap-assy-oil-filler_8f1z-6766-a.html",
+      "found": "page of 8F1Z-6766-A: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "camcover_top.png: the neck and the hole for the cap in the cover, then the cap on its own shop photo",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 200,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the cover bolts, one bore apart, are the only printed distance beside it"
+   }
+  },
+  {
+   "part": "crankcase breather",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "grommet",
+    "breather*"
+   ],
+   "joins": "elbow pushed through a rubber ring in the top of the driver side cover, its arm points to the inlet side",
+   "seen_in": "breather elbow in the cam cover, full-size picture PICT8734",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/PICT8734.jpg",
+    "shows": "breather elbow in the cam cover, full-size picture PICT8734",
+    "file": "@PHOTOS@/single/full_breather.png",
+    "shown": {
+     "share": 0.95,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "the cover round it goes on, the breather is whole"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/full_breather.png",
+    "box": [
+     0,
+     0,
+     413,
+     427
+    ],
+    "front": [
+     0.707,
+     0,
+     0.707
+    ],
+    "level": [
+     {
+      "a": "breatherarm",
+      "b": "breather",
+      "mm": 4,
+      "tol": 4,
+      "seen": "pipe stands proud of the steps"
+     },
+     {
+      "a": "breatherlip",
+      "b": "breatherarm",
+      "mm": 3.5,
+      "tol": 2.5,
+      "seen": "open end thicker than the pipe"
+     },
+     {
+      "a": "grommet",
+      "b": "cover0",
+      "mm": 4,
+      "tol": 4,
+      "seen": "plate sits in the cover with its rim just proud"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "grommet"
+      ],
+      "mm": [
+       46,
+       46
+      ],
+      "tol": 0.12
+     },
+     {
+      "on": [
+       "breatherarm"
+      ],
+      "of": [
+       "grommet"
+      ],
+      "wide": 0.37,
+      "tol": 0.25
+     }
+    ]
+   },
+   "close_up": "full_breather.png, https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/PICT8734.jpg",
+   "features": [
+    {
+     "what": "round plate in three steps",
+     "on": "breather"
+    },
+    {
+     "what": "pipe laid across the plate",
+     "on": "breatherarm"
+    },
+    {
+     "what": "thicker open end of the pipe",
+     "on": "breatherlip"
+    },
+    {
+     "what": "open mouth",
+     "on": "breathermouth"
+    }
+   ],
+   "does": "lets blow-by gases out of the engine into the intake",
+   "held_by": [
+    "cam covers"
+   ],
+   "paint": [
+    {
+     "on": [
+      "breatherarm"
+     ],
+     "px": [
+      160,
+      60,
+      225,
+      250
+     ],
+     "photo": "@PHOTOS@/single/full_breather.png",
+     "what": "blue-black resin of the pipe across the plate",
+     "shine": "half gloss"
+    }
+   ],
+   "only_photo": {
+    "why": "close-up of the police car itself; the shops sell the elbow on it, not the grommet and disc",
+    "looked": [
+     "fordpartsgiant.com, page of 2W7Z-6762-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 2W7Z-6762-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/pcv_valve0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-pcv-valve",
+     "shows": "pcv valve 2L3Z-6A666-AA, picture 1"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_4l2z6762aa_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-elbow-crankcase-ventilation-tube_4l2z-6762-aa.html",
+     "shows": "4L2Z-6762-AA"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "breather*",
+     "mm": 24.1,
+     "seen": "round base in the cover"
+    },
+    {
+     "on": "breather*",
+     "mm": 7.7,
+     "seen": "round elbow pipe"
+    },
+    {
+     "on": "breather*",
+     "mm": 2.6,
+     "seen": "soft rim of the base"
+    }
+   ],
+   "no_size": {
+    "number": "2W7Z-6762-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Emission%20Control%20Systems/Positive%20Crankcase%20Ventilation/Description%20and%20Operation/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-elbow_2w7z-6762-aa.html",
+      "found": "page of 2W7Z-6762-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "camcover_top.png: round breather plate 92 px across, details off full_breather.png",
+    "against": [
+     {
+      "mm": 100.0,
+      "px": 200,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ],
+    "one_only": "the cover bolts, one bore apart, are the only printed distance beside it"
+   }
+  },
+  {
+   "part": "ignition coils",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "coil[0-9]*",
+    "coiltop*",
+    "coilneck*",
+    "coilbolt*"
+   ],
+   "joins": "pushed over the spark plug in its well, one screw through the ear beside it, wire plug on the socket",
+   "seen_in": "one ignition coil on the engine, from above",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+    "shows": "3W7Z-12029-AA",
+    "file": "@PHOTOS@/single/shop_3w7z12029aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/coil_on.png",
+    "box": [
+     0,
+     0,
+     888,
+     870
+    ],
+    "front": [
+     0,
+     0,
+     1
+    ],
+    "side": [
+     "coil0*",
+     "coiltop0*",
+     "coilneck0*",
+     "coilbolt0*"
+    ],
+    "turn": 206,
+    "level": [
+     {
+      "a": "coil[0-9]*",
+      "b": "coiltop*",
+      "mm": 0.8,
+      "tol": 1.2,
+      "seen": "rim of the can stands just over the resin"
+     },
+     {
+      "a": "coilbolt*",
+      "b": "coil[0-9]*",
+      "mm": 7,
+      "tol": 4,
+      "seen": "screw head on the ear"
+     }
+    ],
+    "buttons": "none: nothing to press on a coil",
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w7z12029aa_1.png",
+     "@PHOTOS@/single/shop_3w7z12029aa_4.png"
+    ],
+    "pose_pieces": [
+     "coil00",
+     "coiltop00"
+    ],
+    "pose_why": "the rubber boot stands down in the spark plug well and is not seen on the engine",
+    "pose_leave": {
+     "shop_3w7z12029aa_1": [
+      [
+       0.43,
+       0,
+       1,
+       0.62
+      ]
+     ],
+     "shop_3w7z12029aa_4": [
+      [
+       0,
+       0,
+       0.75,
+       0.66
+      ]
+     ]
+    }
+   },
+   "close_up": "coil_on.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "round can with a rim",
+     "on": "coil[0-9]*"
+    },
+    {
+     "what": "resin filling, cream or black with print",
+     "on": "coiltop*"
+    },
+    {
+     "what": "plug housing with its latch block on the nose of the can",
+     "on": "coil[0-9]*"
+    },
+    {
+     "what": "flat ear with the screw and a sloping web",
+     "on": "coil[0-9]*"
+    },
+    {
+     "what": "narrow neck into the well",
+     "on": "coilneck*"
+    }
+   ],
+   "does": "make the high voltage for the spark plug below each of them",
+   "held_by": [
+    "world"
+   ],
+   "paint": [
+    {
+     "on": [
+      "coiltop01"
+     ],
+     "px": [
+      500,
+      300,
+      540,
+      420
+     ],
+     "what": "cream potting resin, dull, read off its own photo",
+     "shine": "matt"
+    },
+    {
+     "on": [
+      "coil01"
+     ],
+     "px": [
+      88,
+      244,
+      148,
+      264
+     ],
+     "what": "glossy black can, read off its own photo",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w7z12029aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+     "shows": "3W7Z-12029-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w7z12029aa_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+     "shows": "3W7Z-12029-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_3w7z12029aa_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+     "shows": "3W7Z-12029-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/coil_on.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "one ignition coil on the engine, from above"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "coil[0-9]*",
+     "mm": 20.0,
+     "seen": "round can of the coil"
+    },
+    {
+     "on": "coil[0-9]*",
+     "mm": 9.0,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "coilneck*",
+     "mm": 8.0,
+     "seen": "rubber neck into the well"
+    }
+   ],
+   "no_size": {
+    "number": "3W7Z-12029-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-coil-asy-ignition_3w7z-12029-aa.html",
+      "found": "page of 3W7Z-12029-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_3w7z12029aa_2.png from the side: can 68 px, ear, boot 23 px wide",
+    "against": [
+     {
+      "mm": 5.5,
+      "px": 11,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M5, normal fit, hole 5.5 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "timing cover",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "timing",
+    "tbolt*",
+    "tstud*",
+    "seal"
+   ],
+   "joins": "shell bolted round its rim to block and heads, crank seal pressed in at the bottom, notch for the water pump",
+   "seen_in": "steve8300enginetrans5, front with belt drive",
+   "own_photo": {
+    "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-5.jpg",
+    "shows": "front of the engine: timing cover with all its studs, water pump hole, block top",
+    "file": "@PHOTOS@/single/longblock_front.png",
+    "shown": {
+     "share": 0.9,
+     "covered": "the water pump in its middle and the damper hub",
+     "marks": "none",
+     "edge": "nothing of the cover is cut, the bars at the sides come from the viewer"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/enginefront.png",
+    "box": [
+     0,
+     0,
+     510,
+     440
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "timing"
+      ],
+      "mm": [
+       660,
+       null
+      ],
+      "tol": 0.04
+     }
+    ],
+    "pose_skip": "photographed on the engine behind belt and pulleys; compared by eye beside enginefront"
+   },
+   "does": "closes the front of the engine over the timing chains, carries belt drive and front crank seal",
+   "held_by": [
+    "cylinder heads"
+   ],
+   "number": "2W7Z-6019-AB",
+   "paint": [
+    {
+     "on": [
+      "timing"
+     ],
+     "px": [
+      203,
+      226,
+      222,
+      241
+     ],
+     "what": "even grey pressure casting, dusty, read off its own photo",
+     "light": "taken in a dark garage with the flash falling off to the sides",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/timing_cover0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-timing-cover",
+     "shows": "timing cover 2W7Z-6019-AB, picture 1"
+    },
+    {
+     "file": "@PHOTOS@/single/timing_cover1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-timing-cover",
+     "shows": "timing cover 2W7Z-6019-AB, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/longblock_left.png",
+     "source": "https://www.powertrainproducts.net/wp-content/uploads/2022/03/ford-cng-4.6l-v8-remanufactured-engine-1996-2002-4.jpg",
+     "shows": "right side of the engine without covers or manifold: head, block, oil pan with drain plug"
+    }
+   ],
+   "made": {
+    "timing": "cast",
+    "*": "turned"
+   },
+   "flat": {
+    "timing": "the whole front is one broad flat plate, only its rim, the bosses, two pockets at the bottom and the pads stand out of it (longblock_front.png)"
+   },
+   "curves": [
+    {
+     "on": "timing",
+     "mm": 40.3,
+     "seen": "collar round the seal of the crank"
+    },
+    {
+     "on": "timing",
+     "mm": 11.7,
+     "seen": "round boss at every bolt"
+    },
+    {
+     "on": "timing",
+     "mm": 16.9,
+     "seen": "bottom corner"
+    }
+   ],
+   "no_size": {
+    "number": "2W7Z-6019-AB",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+      "found": "page of 2W7Z-6019-AB: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "enginefront.png: outline of the cover, bolt places, pulley places",
+    "against": [
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     },
+     {
+      "mm": 81.5,
+      "px": 48,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+      "says": "SKP SK89051 idler pulley, Outside Diameter: 81.5 mm"
+     }
+    ]
+   }
+  },
+  {
+   "part": "crankshaft position sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "cranksensor*"
+   ],
+   "joins": "stem pushed into its hole, one bolt through the ear across the stem, connector with two wires on its end",
+   "seen_in": "1W7Z-6C315-AB",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-crankshaft-position-sensor",
+    "shows": "crankshaft position sensor 1W7Z-6C315-AB, picture 1",
+    "file": "@PHOTOS@/single/crankshaft_position_sensor0.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_1w7z6c315ab_3.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     -0.2,
+     0.33,
+     -0.92
+    ],
+    "side": [
+     "cranksensor*"
+    ],
+    "without": {
+     "breather": "photo of the loose part, nothing else in it",
+     "breatherarm": "photo of the loose part, nothing else in it",
+     "breatherlip": "photo of the loose part, nothing else in it",
+     "breathermouth": "photo of the loose part, nothing else in it",
+     "camsensor": "photo of the loose part, nothing else in it",
+     "camsensorbolt_hex": "photo of the loose part, nothing else in it",
+     "camsensorbush": "photo of the loose part, nothing else in it",
+     "camsensorconnector": "photo of the loose part, nothing else in it",
+     "camsensorwire": "photo of the loose part, nothing else in it",
+     "cbolt*": "photo of the loose part, nothing else in it",
+     "cbolt*_hex": "photo of the loose part, nothing else in it",
+     "coil*": "photo of the loose part, nothing else in it",
+     "coilbolt*": "photo of the loose part, nothing else in it",
+     "coilbolt*_hex": "photo of the loose part, nothing else in it",
+     "coilneck*": "photo of the loose part, nothing else in it",
+     "coiltop*": "photo of the loose part, nothing else in it",
+     "cover*": "photo of the loose part, nothing else in it",
+     "coverlip*": "photo of the loose part, nothing else in it",
+     "coverpad*": "photo of the loose part, nothing else in it",
+     "cranksensorbolt_hex": "photo of the loose part, nothing else in it",
+     "cranksensorconnector": "photo of the loose part, nothing else in it",
+     "cranksensorwire": "photo of the loose part, nothing else in it",
+     "dipbolt": "photo of the loose part, nothing else in it",
+     "dipbolt_hex": "photo of the loose part, nothing else in it",
+     "dipclip": "photo of the loose part, nothing else in it",
+     "dipcliparm": "photo of the loose part, nothing else in it",
+     "dipcork": "photo of the loose part, nothing else in it",
+     "dipfoot": "photo of the loose part, nothing else in it",
+     "diphandle": "photo of the loose part, nothing else in it",
+     "dipmouth": "photo of the loose part, nothing else in it",
+     "dipseal*": "photo of the loose part, nothing else in it",
+     "diptube": "photo of the loose part, nothing else in it",
+     "fillneck": "photo of the loose part, nothing else in it",
+     "grommet": "photo of the loose part, nothing else in it",
+     "head*": "photo of the loose part, nothing else in it",
+     "manifold*": "photo of the loose part, nothing else in it",
+     "manshield": "photo of the loose part, nothing else in it",
+     "oilcap": "photo of the loose part, nothing else in it",
+     "oilcapneck": "photo of the loose part, nothing else in it",
+     "seal": "photo of the loose part, nothing else in it",
+     "stubnut*_hex": "photo of the loose part, nothing else in it",
+     "tbolt*": "photo of the loose part, nothing else in it",
+     "tbolt*_hex": "photo of the loose part, nothing else in it",
+     "timing": "photo of the loose part, nothing else in it",
+     "tstud*": "photo of the loose part, nothing else in it"
+    },
+    "level": [
+     {
+      "a": "cranksensorbush",
+      "b": "cranksensor",
+      "mm": 0,
+      "tol": 4,
+      "seen": "metal bush let into the ear"
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_1w7z6c315ab_1.png",
+     "@PHOTOS@/single/shop_1w7z6c315ab_2.png",
+     "@PHOTOS@/single/shop_1w7z6c315ab_3.png",
+     "@PHOTOS@/single/shop_1w7z6c315ab_4.png",
+     "@PHOTOS@/single/crankshaft_position_sensor0.png"
+    ],
+    "pose_pieces": [
+     "cranksensor",
+     "cranksensorbush"
+    ]
+   },
+   "close_up": "shop_1w7z6c315ab_3.png, https://www.fordpartsgiant.com/parts/ford-sensor-crankshaft_1w7z-6c315-ab.html",
+   "features": [
+    {
+     "what": "collar over the hole",
+     "on": "cranksensor"
+    },
+    {
+     "what": "flat ear with a metal bush across the stem",
+     "on": "cranksensorbush"
+    },
+    {
+     "what": "arm that bends up to the plug housing with its latch rails",
+     "on": "cranksensor"
+    }
+   ],
+   "does": "tells the engine computer where the crankshaft stands",
+   "held_by": [
+    "timing cover"
+   ],
+   "paint": [
+    {
+     "on": [
+      "cranksensor"
+     ],
+     "px": [
+      112,
+      130,
+      125,
+      160
+     ],
+     "what": "dull black resin, read off its own photo",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/crankshaft_position_sensor1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-crankshaft-position-sensor",
+     "shows": "crankshaft position sensor 1W7Z-6C315-AB, picture 2"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "cranksensor",
+     "mm": 5.6,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "cranksensor",
+     "mm": 6.1,
+     "seen": "collar over the hole"
+    },
+    {
+     "on": "cranksensor",
+     "mm": 1.8,
+     "seen": "soft edges of the socket"
+    }
+   ],
+   "no_size": {
+    "number": "1W7Z-6C315-AB",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-crankshaft_1w7z-6c315-ab.html",
+      "found": "page of 1W7Z-6C315-AB: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_1w7z6c315ab_1.png: stem, ear and arm against the hole in the ear",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 26,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "camshaft position sensor",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "camsensor*"
+   ],
+   "joins": "stem pushed into its hole, one bolt through the ear across the stem, connector with two wires on its end",
+   "seen_in": "1W7Z-6B288-AB",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-camshaft-position-sensor",
+    "shows": "camshaft position sensor 1W7Z-6B288-AB, picture 1",
+    "file": "@PHOTOS@/single/camshaft_position_sensor0.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_1w7z6b288ab_2.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     -0.7,
+     0.63,
+     0.32
+    ],
+    "side": [
+     "camsensor*"
+    ],
+    "without": {
+     "breather": "photo of the loose part, nothing else in it",
+     "breatherarm": "photo of the loose part, nothing else in it",
+     "breatherlip": "photo of the loose part, nothing else in it",
+     "breathermouth": "photo of the loose part, nothing else in it",
+     "camsensorbolt_hex": "photo of the loose part, nothing else in it",
+     "camsensorconnector": "photo of the loose part, nothing else in it",
+     "camsensorwire": "photo of the loose part, nothing else in it",
+     "cbolt*": "photo of the loose part, nothing else in it",
+     "cbolt*_hex": "photo of the loose part, nothing else in it",
+     "coil*": "photo of the loose part, nothing else in it",
+     "coilbolt*": "photo of the loose part, nothing else in it",
+     "coilbolt*_hex": "photo of the loose part, nothing else in it",
+     "coilneck*": "photo of the loose part, nothing else in it",
+     "coiltop*": "photo of the loose part, nothing else in it",
+     "cover*": "photo of the loose part, nothing else in it",
+     "coverlip*": "photo of the loose part, nothing else in it",
+     "coverpad*": "photo of the loose part, nothing else in it",
+     "cranksensor": "photo of the loose part, nothing else in it",
+     "cranksensorbolt_hex": "photo of the loose part, nothing else in it",
+     "cranksensorbush": "photo of the loose part, nothing else in it",
+     "cranksensorconnector": "photo of the loose part, nothing else in it",
+     "cranksensorwire": "photo of the loose part, nothing else in it",
+     "dipbolt": "photo of the loose part, nothing else in it",
+     "dipbolt_hex": "photo of the loose part, nothing else in it",
+     "dipclip": "photo of the loose part, nothing else in it",
+     "dipcliparm": "photo of the loose part, nothing else in it",
+     "dipcork": "photo of the loose part, nothing else in it",
+     "dipfoot": "photo of the loose part, nothing else in it",
+     "diphandle": "photo of the loose part, nothing else in it",
+     "dipmouth": "photo of the loose part, nothing else in it",
+     "dipseal*": "photo of the loose part, nothing else in it",
+     "diptube": "photo of the loose part, nothing else in it",
+     "fillneck": "photo of the loose part, nothing else in it",
+     "grommet": "photo of the loose part, nothing else in it",
+     "head*": "photo of the loose part, nothing else in it",
+     "manifold*": "photo of the loose part, nothing else in it",
+     "manshield": "photo of the loose part, nothing else in it",
+     "oilcap": "photo of the loose part, nothing else in it",
+     "oilcapneck": "photo of the loose part, nothing else in it",
+     "seal": "photo of the loose part, nothing else in it",
+     "stubnut*_hex": "photo of the loose part, nothing else in it",
+     "tbolt*": "photo of the loose part, nothing else in it",
+     "tbolt*_hex": "photo of the loose part, nothing else in it",
+     "timing": "photo of the loose part, nothing else in it",
+     "tstud*": "photo of the loose part, nothing else in it"
+    },
+    "level": [
+     {
+      "a": "camsensorbush",
+      "b": "camsensor",
+      "mm": 0,
+      "tol": 4,
+      "seen": "metal bush let into the ear"
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_1w7z6b288ab_1.png",
+     "@PHOTOS@/single/shop_1w7z6b288ab_2.png",
+     "@PHOTOS@/single/shop_1w7z6b288ab_3.png",
+     "@PHOTOS@/single/shop_1w7z6b288ab_4.png",
+     "@PHOTOS@/single/camshaft_position_sensor0.png"
+    ],
+    "pose_pieces": [
+     "camsensor",
+     "camsensorbush"
+    ]
+   },
+   "close_up": "shop_1w7z6b288ab_2.png, https://www.fordpartsgiant.com/parts/ford-sensor-asy_1w7z-6b288-ab.html",
+   "features": [
+    {
+     "what": "collar over the hole",
+     "on": "camsensor"
+    },
+    {
+     "what": "flat ear with a metal bush across the stem",
+     "on": "camsensorbush"
+    },
+    {
+     "what": "plug housing straight on along the stem, latch rails on the side away from the ear",
+     "on": "camsensor"
+    }
+   ],
+   "does": "tells the engine computer which cylinder fires next",
+   "held_by": [
+    "timing cover"
+   ],
+   "paint": [
+    {
+     "on": [
+      "camsensor"
+     ],
+     "px": [
+      120,
+      120,
+      135,
+      130
+     ],
+     "what": "charcoal resin, satin skin, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/camshaft_position_sensor1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-camshaft-position-sensor",
+     "shows": "camshaft position sensor 1W7Z-6B288-AB, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/camshaft_position_sensor2.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-camshaft-position-sensor",
+     "shows": "camshaft position sensor 1F3Z-6B288-AB, picture 3"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "camsensor",
+     "mm": 5.5,
+     "seen": "round end of the ear"
+    },
+    {
+     "on": "camsensor",
+     "mm": 7.3,
+     "seen": "collar over the hole"
+    },
+    {
+     "on": "camsensor",
+     "mm": 1.6,
+     "seen": "soft edges of the socket"
+    }
+   ],
+   "no_size": {
+    "number": "1W7Z-6B288-AB",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Powertrain%20Management/Ignition%20System/Description%20and%20Operation/Ignition%20Systems/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-sensor-asy_1w7z-6b288-ab.html",
+      "found": "page of 1W7Z-6B288-AB: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "shop_1w7z6b288ab_4.png: stem 68 px, ear and plug against the hole in the ear",
+    "against": [
+     {
+      "mm": 6.6,
+      "px": 36,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M6, normal fit, hole 6.6 mm"
+     }
+    ],
+    "one_only": "its bolt hole is the only thing on this photo with a printed size, no maker prints another"
+   }
+  },
+  {
+   "part": "dipstick with its tube",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "dip*"
+   ],
+   "joins": "tube pressed into the block, held to the head by a clip, runs between two branches of the manifold",
+   "seen_in": "3W7Z-6754-EA",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-tube-oil-level-indicator_3w7z-6754-ea.html",
+    "shows": "3W7Z-6754-EA",
+    "file": "@PHOTOS@/single/shop_3w7z6754ea_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_3w7z6754ea_4.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     0.24,
+     -0.85,
+     -0.46
+    ],
+    "without": {
+     "breather": "photo of the loose part, nothing else in it",
+     "breatherarm": "photo of the loose part, nothing else in it",
+     "breatherlip": "photo of the loose part, nothing else in it",
+     "breathermouth": "photo of the loose part, nothing else in it",
+     "camsensor": "photo of the loose part, nothing else in it",
+     "camsensorbolt_hex": "photo of the loose part, nothing else in it",
+     "camsensorbush": "photo of the loose part, nothing else in it",
+     "camsensorconnector": "photo of the loose part, nothing else in it",
+     "camsensorwire": "photo of the loose part, nothing else in it",
+     "cbolt*": "photo of the loose part, nothing else in it",
+     "cbolt*_hex": "photo of the loose part, nothing else in it",
+     "coil*": "photo of the loose part, nothing else in it",
+     "coilbolt*": "photo of the loose part, nothing else in it",
+     "coilbolt*_hex": "photo of the loose part, nothing else in it",
+     "coilneck*": "photo of the loose part, nothing else in it",
+     "coiltop*": "photo of the loose part, nothing else in it",
+     "cover*": "photo of the loose part, nothing else in it",
+     "coverlip*": "photo of the loose part, nothing else in it",
+     "coverpad*": "photo of the loose part, nothing else in it",
+     "cranksensor": "photo of the loose part, nothing else in it",
+     "cranksensorbolt_hex": "photo of the loose part, nothing else in it",
+     "cranksensorbush": "photo of the loose part, nothing else in it",
+     "cranksensorconnector": "photo of the loose part, nothing else in it",
+     "cranksensorwire": "photo of the loose part, nothing else in it",
+     "dipbolt": "photo of the loose part, nothing else in it",
+     "dipbolt_hex": "photo of the loose part, nothing else in it",
+     "dipcork": "photo of the loose part, nothing else in it",
+     "dipfoot": "photo of the loose part, nothing else in it",
+     "diphandle": "photo of the loose part, nothing else in it",
+     "dipmouth": "photo of the loose part, nothing else in it",
+     "dipseal*": "photo of the loose part, nothing else in it",
+     "fillneck": "photo of the loose part, nothing else in it",
+     "grommet": "photo of the loose part, nothing else in it",
+     "head*": "photo of the loose part, nothing else in it",
+     "manifold*": "photo of the loose part, nothing else in it",
+     "manshield": "photo of the loose part, nothing else in it",
+     "oilcap": "photo of the loose part, nothing else in it",
+     "oilcapneck": "photo of the loose part, nothing else in it",
+     "seal": "photo of the loose part, nothing else in it",
+     "stubnut*_hex": "photo of the loose part, nothing else in it",
+     "tbolt*": "photo of the loose part, nothing else in it",
+     "tbolt*_hex": "photo of the loose part, nothing else in it",
+     "timing": "photo of the loose part, nothing else in it",
+     "tstud*": "photo of the loose part, nothing else in it"
+    },
+    "level": [
+     {
+      "a": "dipclip",
+      "b": "dipcliparm",
+      "mm": 6,
+      "tol": 8,
+      "seen": "eye stands up beside the sleeve that is pressed round the tube"
+     },
+     {
+      "a": "dipcliparm",
+      "b": "diptube",
+      "mm": 3,
+      "tol": 3,
+      "seen": "sleeve lies close round the tube"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "diphandle"
+      ],
+      "mm": [
+       18,
+       25
+      ],
+      "tol": 0.4
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w7z6754ea_1.png",
+     "@PHOTOS@/single/shop_3w7z6754ea_4.png"
+    ],
+    "pose_pieces": [
+     "diptube",
+     "dipclip"
+    ]
+   },
+   "close_up": "shop_3w7z6754ea_4.png, https://www.fordpartsgiant.com/parts/ford-tube-oil-level-indicator_3w7z-6754-ea.html",
+   "features": [
+    {
+     "what": "steel tube outside the cover",
+     "on": "diptube"
+    },
+    {
+     "what": "yellow ring handle",
+     "on": "diphandle"
+    },
+    {
+     "what": "clip on the head",
+     "on": "dipclip"
+    },
+    {
+     "what": "eye for the bolt",
+     "on": "dipclip"
+    }
+   ],
+   "does": "shows how much oil is in the pan",
+   "held_by": [
+    "exhaust manifolds",
+    "cylinder heads"
+   ],
+   "number": "3W7Z-6750-EA, tube 3W7Z-6754-EA",
+   "paint": [
+    {
+     "on": [
+      "diphandle"
+     ],
+     "px": [
+      303,
+      122,
+      308,
+      131
+     ],
+     "what": "yellow plastic, greasy, read off its own photo",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w7z6754ea_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-tube-oil-level-indicator_3w7z-6754-ea.html",
+     "shows": "3W7Z-6754-EA"
+    },
+    {
+     "file": "@PHOTOS@/single/dipstick1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-dipstick",
+     "shows": "dipstick YW7Z-6750-AA, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/engineside_left.png",
+     "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+     "shows": "steve8300enginetrans8, driver side"
+    }
+   ],
+   "made": {
+    "diptube": "tube",
+    "diphandle*": "moulded",
+    "*": "pressed"
+   },
+   "curves": [
+    {
+     "on": "diphandle",
+     "mm": 10.5,
+     "seen": "ring for the finger"
+    },
+    {
+     "on": "diphandle",
+     "mm": 2.5,
+     "seen": "rounded section of the ring"
+    },
+    {
+     "on": "diptube",
+     "mm": 4.3,
+     "seen": "round tube"
+    }
+   ],
+   "no_size": {
+    "number": "3W7Z-6754-EA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-tube-oil-level-indicator_3w7z-6754-ea.html",
+      "found": "page of 3W7Z-6754-EA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "engineblock_left.png: the tube on the engine, from the block up past the manifold",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  {
+   "part": "exhaust manifolds",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "manifold[0-9]",
+    "manshield",
+    "stubnut*"
+   ],
+   "joins": "one iron casting a side, two studs with nuts at every port, two-bolt outlet with a cone at the back for the pipe; the driver's one carries a pressed heat shield",
+   "seen_in": "exhaust manifold 4W7Z-9430-AA, picture 2",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-exhaust-manifold",
+    "shows": "exhaust manifold 4W7Z-9430-AA, picture 2",
+    "file": "@PHOTOS@/single/exhaust_manifold1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/exhaust_manifold1.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "stubnut*",
+      "b": "manifold*",
+      "mm": 4,
+      "tol": 40,
+      "seen": "nuts stand on their turned seats beside every port, inside the pipe"
+     },
+     {
+      "a": "manshield",
+      "b": "manifold0",
+      "mm": 2,
+      "tol": 6,
+      "seen": "shield lies close round the pipe"
+     }
+    ],
+    "size": [
+     {
+      "on": [
+       "manifold1"
+      ],
+      "mm": [
+       452,
+       null
+      ],
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_4w7z9430aa_3.png",
+     "@PHOTOS@/single/shop_4w7z9430aa_1.png",
+     "@PHOTOS@/single/shop_4w7z9430aa_2.png",
+     "@PHOTOS@/single/shop_4w7z9431aa_1.png",
+     "@PHOTOS@/single/exhaust_manifold1.png"
+    ],
+    "pose_pieces": [
+     "manifold0",
+     "stub0*",
+     "stubplate0*",
+     "manflange0",
+     "mancollar0",
+     "manmouth0"
+    ]
+   },
+   "close_up": "exhaust_manifold1.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-exhaust-manifold",
+   "features": [
+    {
+     "what": "fat wavy pipe that swells at every port",
+     "on": "manifold[0-9]"
+    },
+    {
+     "what": "short branches bent up into oval flanges with two bolt eyes and a square ear",
+     "on": "manifold[0-9]"
+    },
+    {
+     "what": "two-bolt outlet block with a cone round the open mouth",
+     "on": "manifold[0-9]"
+    },
+    {
+     "what": "eight nuts a side",
+     "on": "stubnut*"
+    },
+    {
+     "what": "pressed shield round the driver's one",
+     "on": "manshield"
+    }
+   ],
+   "does": "gather the hot exhaust of four cylinders into one pipe",
+   "held_by": [
+    "cylinder heads"
+   ],
+   "number": "4W7Z-9430-AA right, 4W7Z-9431-AA left",
+   "paint": [
+    {
+     "on": [
+      "manifold0",
+      "manifold1"
+     ],
+     "px": [
+      138,
+      75,
+      158,
+      86
+     ],
+     "what": "iron burnt to dark plum-brown, read off its own photo",
+     "shine": "dull metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_4w7z9430aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-manifold-assy-exhaust_4w7z-9430-aa.html",
+     "shows": "4W7Z-9430-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_4w7z9430aa_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-manifold-assy-exhaust_4w7z-9430-aa.html",
+     "shows": "4W7Z-9430-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_4w7z9431aa_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-manifold-assy-exhaust_4w7z-9431-aa.html",
+     "shows": "4W7Z-9431-AA"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "manifold*",
+     "mm": 31.0,
+     "seen": "fat pipe that collects the gas (shop_4w7z9430aa_2, by the 64 mm between two studs)"
+    },
+    {
+     "on": "manifold*",
+     "mm": 11.0,
+     "seen": "eye round every stud"
+    },
+    {
+     "on": "manifold*",
+     "mm": 6.0,
+     "seen": "fillet where the flanges run into the branches"
+    }
+   ],
+   "no_size": {
+    "number": "4W7Z-9431-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-manifold-assy-exhaust_4w7z-9431-aa.html",
+      "found": "page of 4W7Z-9431-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "engineblock_left.png: length, runners and flange of the manifold on the head",
+    "against": [
+     {
+      "mm": 93.2,
+      "px": 53,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=13771905",
+      "says": "PRO-TEC PXL51372 oil filter, Outer Diameter Top: 3.668 IN"
+     },
+     {
+      "mm": 100.0,
+      "px": 56,
+      "source": "ford_engine_dimensions.pdf, page 2",
+      "says": "4.6L SOHC, bore spacing 3.937 inches"
+     }
+    ]
+   }
+  },
+  {
+   "part": "engine cover",
+   "number": "4W1Z-9E766-AA, fasteners N808455-S100",
+   "drawing": "parts list, page 7",
+   "left_out": "not fitted on the police car we follow: w2_15 and w2_16 look straight down on the bare intake"
+  },
+  {
+   "part": "manifold heat shield",
+   "number": "3W7Z-9Y427-AA",
+   "drawing": "parts list, page 8",
+   "left_out": "stands on the passenger side of the engine bay, built with the engine bay model"
+  },
+  {
+   "part": "oil pump, chains, gaskets and seals",
+   "number": "5L3Z-6600-AA, 2C2Z-6584-AA, 3L3Z-6710-AA",
+   "drawing": "parts list, page 7",
+   "left_out": "inside the closed engine or squeezed between two parts, nothing to see"
+  }
+ ]
+}

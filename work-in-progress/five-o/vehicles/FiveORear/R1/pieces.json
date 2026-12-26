@@ -1,0 +1,297 @@
+{
+ "rotorR[LR]": {
+  "photo": "@PHOTOS@/single/rear_disc.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-disc",
+  "shows": "brake disc with drum: slides over the five studs of the axle shaft and is held by the wheel"
+ },
+ "caliperR[LR]house": {
+  "photo": "@PHOTOS@/single/rear_caliper.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+  "shows": "brake caliper: slides on two pins in the anchor plate"
+ },
+ "caliperR[LR]finger": {
+  "photo": "@PHOTOS@/single/rear_caliper.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+  "shows": "brake caliper: slides on two pins in the anchor plate"
+ },
+ "caliperR[LR]bridge": {
+  "photo": "@PHOTOS@/single/rear_caliper.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+  "shows": "brake caliper: slides on two pins in the anchor plate"
+ },
+ "caliperR[LR]piston*": {
+  "photo": "@PHOTOS@/single/rear_caliper.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+  "shows": "brake caliper: slides on two pins in the anchor plate"
+ },
+ "caliperR[LR]bleed": {
+  "photo": "@PHOTOS@/single/rear_caliper.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+  "shows": "brake caliper: slides on two pins in the anchor plate"
+ },
+ "caliperR[LR]pin*": {
+  "photo": "@PHOTOS@/single/rear_caliper.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-caliper",
+  "shows": "brake caliper: slides on two pins in the anchor plate"
+ },
+ "caliperR[LR]pad*": {
+  "photo": "@PHOTOS@/single/rear_pads.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-brake-pads",
+  "shows": "brake pads: stand in the anchor on both sides of the disc"
+ },
+ "hubR[LR]": {
+  "photo": "@PHOTOS@/single/axle_flange.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-axle-shaft",
+  "shows": "axle shaft flange with studs: end of the axle shaft, five studs pressed in from behind"
+ },
+ "studR[LR]*": {
+  "photo": "@PHOTOS@/single/axle_flange.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-axle-shaft",
+  "shows": "axle shaft flange with studs: end of the axle shaft, five studs pressed in from behind"
+ },
+ "dustR[LR]*": {
+  "photo": "@PHOTOS@/single/rear_shield.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-backing-plate",
+  "shows": "caliper anchor plate with shield: four bolts on the end flange of the axle tube"
+ },
+ "caliperR[LR]anchor": {
+  "photo": "@PHOTOS@/single/rear_shield.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-backing-plate",
+  "shows": "caliper anchor plate with shield: four bolts on the end flange of the axle tube"
+ },
+ "caliperR[LR]bolt*": {
+  "photo": "@PHOTOS@/single/rear_shield.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-backing-plate",
+  "shows": "caliper anchor plate with shield: four bolts on the end flange of the axle tube"
+ },
+ "housing": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "housrib*": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "axletube": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "axleend[LR]": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "upear[LR]*": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "bracketR[LR]": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "bracketRi[LR]": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "fill": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "ventline": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "shockbr[LR]": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "springperch[LR]": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "pinionflange": {
+  "photo": "@PHOTOS@/single/diff_case.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential",
+  "shows": "axle housing: cast middle with a steel tube pressed in on each side; ears, spring seats and brackets are welded on"
+ },
+ "diffcover": {
+  "photo": "@PHOTOS@/single/diff_cover.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential-cover",
+  "shows": "cover of the housing: ten bolts on the back of the housing"
+ },
+ "coverbolt*": {
+  "photo": "@PHOTOS@/single/diff_cover.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-differential-cover",
+  "shows": "cover of the housing: ten bolts on the back of the housing"
+ },
+ "linehub[LR]": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake hoses and lines on the axle: along the axle tube in clips to the calipers"
+ },
+ "lineclip[LR]*": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "brake hoses and lines on the axle: along the axle tube in clips to the calipers"
+ },
+ "parkcable[LR]": {
+  "photo": "@PHOTOS@/single/brake_cable_rear.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-parking-brake-cable",
+  "shows": "parking brake cable: into the lever behind the anchor plate"
+ },
+ "shockR[LR]": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock absorber: stem through the frame above, eye on a stud of the axle bracket below"
+ },
+ "shockReye[LR]": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock absorber: stem through the frame above, eye on a stud of the axle bracket below"
+ },
+ "shocktop[LR]": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock absorber: stem through the frame above, eye on a stud of the axle bracket below"
+ },
+ "shocktopnut[LR]*": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock absorber: stem through the frame above, eye on a stud of the axle bracket below"
+ },
+ "shocknut[LR]*": {
+  "photo": "undercarriage PICT9165",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "shock absorber: stem through the frame above, eye on a stud of the axle bracket below"
+ },
+ "springR[LR]": {
+  "photo": "@PHOTOS@/single/rear_spring.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-coil-springs",
+  "shows": "coil spring: between the seat on the axle and the rubber under the frame"
+ },
+ "armU[LR]": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "upper control arm: bolted between two ears on the axle and in a pocket of the frame"
+ },
+ "armU[LR]bush*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "upper control arm: bolted between two ears on the axle and in a pocket of the frame"
+ },
+ "armU[LR]eye*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "upper control arm: bolted between two ears on the axle and in a pocket of the frame"
+ },
+ "armboltU[LR]*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "upper control arm: bolted between two ears on the axle and in a pocket of the frame"
+ },
+ "armnutU[LR]*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "upper control arm: bolted between two ears on the axle and in a pocket of the frame"
+ },
+ "armR[LR]": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "lower control arm: bolted under the axle tube and in the frame bracket ahead of it"
+ },
+ "armR[LR]bush*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "lower control arm: bolted under the axle tube and in the frame bracket ahead of it"
+ },
+ "armR[LR]eye*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "lower control arm: bolted under the axle tube and in the frame bracket ahead of it"
+ },
+ "armboltR[LR]*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "lower control arm: bolted under the axle tube and in the frame bracket ahead of it"
+ },
+ "armnutR[LR]*": {
+  "photo": "@PHOTOS@/single/trailing_arm.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-trailing-arm",
+  "shows": "lower control arm: bolted under the axle tube and in the frame bracket ahead of it"
+ },
+ "watts[LR]": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattsbush[LR]": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattsbolt[LR]*": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattsnut[LR]*": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "crankbolt[LR]*": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattsplate": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattspin": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattspinnut*": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "wattsbracket[LR]*": {
+  "photo": "undercarriage PICT9170 and PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "lateral link: middle lever turns on a pin of the housing cover, a rod on each side goes out to the frame"
+ },
+ "swayR": {
+  "photo": "@PHOTOS@/single/swaybar_bush_rear.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+  "shows": "rear stabilizer bar: clamped on the axle in two rubber bushes"
+ },
+ "swaybracketR[LR]": {
+  "photo": "@PHOTOS@/single/swaybar_bush_rear.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+  "shows": "rear stabilizer bar: clamped on the axle in two rubber bushes"
+ },
+ "swayclampR[LR]": {
+  "photo": "@PHOTOS@/single/swaybar_bush_rear.png",
+  "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-sway-bar-bushing",
+  "shows": "rear stabilizer bar: clamped on the axle in two rubber bushes"
+ },
+ "swaylinkR[LR]": {
+  "photo": "undercarriage PICT9175",
+  "source": "https://www.idmsvcs.com/2vmod/undercarriage/pictures/2008policep71/index.html",
+  "shows": "stabilizer link: from the end of the bar up to the frame"
+ }
+}

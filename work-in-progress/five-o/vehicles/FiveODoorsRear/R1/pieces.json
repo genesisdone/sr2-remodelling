@@ -1,0 +1,207 @@
+{
+ "door[FR]*": {
+  "photo": "w1_10.jpg, hinge pictures 4 and 79-82",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "door shell with window frame: one welded pressing: skin folded round the edge of the inner panel, window frame part of it, roof edge covered by the door"
+ },
+ "frame*": {
+  "photo": "w1_10.jpg, hinge pictures 4 and 79-82",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "door shell with window frame: one welded pressing: skin folded round the edge of the inner panel, window frame part of it, roof edge covered by the door"
+ },
+ "shoulder*": {
+  "photo": "w1_10.jpg, hinge pictures 4 and 79-82",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "door shell with window frame: one welded pressing: skin folded round the edge of the inner panel, window frame part of it, roof edge covered by the door"
+ },
+ "doorin*": {
+  "photo": "w1_10.jpg, hinge pictures 4 and 79-82",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "door shell with window frame: one welded pressing: skin folded round the edge of the inner panel, window frame part of it, roof edge covered by the door"
+ },
+ "mould*": {
+  "photo": "cv067.jpg, cd00.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Victoria_en_Kr%C3%A4klingbo_02.jpg",
+  "shows": "side moulding: softly rounded strip glued to the skin, square where the doors meet, a round end towards the wheel arch"
+ },
+ "belt[FR]*": {
+  "photo": "cd00.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_interior_close-up_(1).jpg",
+  "shows": "outer belt moulding: clipped over the top edge of the skin, its lip lies on the glass"
+ },
+ "beltin*": {
+  "photo": "w1_11.jpg",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inner belt weatherstrip: pushed onto the top edge of the inner panel, its lip lies on the glass"
+ },
+ "winstrip*": {
+  "photo": "cd00.jpg, cd13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_interior_close-up_(1).jpg",
+  "shows": "upper door moulding: black strip clipped round the window opening, ends at the belt moulding"
+ },
+ "glass*": {
+  "photo": "hinge pictures 79-82",
+  "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "shows": "door window glass and run: glass slides in a rubber run seated in the frame, bottom edge goes down behind the belt strips"
+ },
+ "run*": {
+  "photo": "hinge pictures 79-82",
+  "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "shows": "door window glass and run: glass slides in a rubber run seated in the frame, bottom edge goes down behind the belt strips"
+ },
+ "seal*": {
+  "photo": "w1_10.jpg, hinge pictures 121 and 122",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "weatherstrip on the door: one closed rubber loop pressed into the step of the inner panel"
+ },
+ "card*": {
+  "photo": "w1_11.jpg",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "trim panel: moulded card held to the inner panel by push pins, hooked over the inner belt edge; padded fields sit in it with open seams"
+ },
+ "pad*": {
+  "photo": "w1_11.jpg",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "trim panel: moulded card held to the inner panel by push pins, hooked over the inner belt edge; padded fields sit in it with open seams"
+ },
+ "cornercover*": {
+  "photo": "w1_11.jpg",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "trim panel: moulded card held to the inner panel by push pins, hooked over the inner belt edge; padded fields sit in it with open seams"
+ },
+ "cornerpress*": {
+  "photo": "w1_11.jpg",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "trim panel: moulded card held to the inner panel by push pins, hooked over the inner belt edge; padded fields sit in it with open seams"
+ },
+ "clip*": {
+  "photo": "hinge pictures 79 and 80",
+  "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "shows": "trim panel push pins: pushed through the card into square holes of the inner panel"
+ },
+ "lockknob*": {
+  "photo": "w1_11.jpg at (559,945)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "lock knob and grommet: knob screwed on the lock rod, slides through the grommet snapped into the top of the card"
+ },
+ "lockgrommet*": {
+  "photo": "w1_11.jpg at (559,945)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "lock knob and grommet: knob screwed on the lock rod, slides through the grommet snapped into the top of the card"
+ },
+ "bezel*": {
+  "photo": "w1_10.jpg at (760,850)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inside handle with bezel: bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod"
+ },
+ "innercup*": {
+  "photo": "w1_10.jpg at (760,850)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inside handle with bezel: bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod"
+ },
+ "cupplate*": {
+  "photo": "w1_10.jpg at (760,850)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inside handle with bezel: bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod"
+ },
+ "cupscrew*": {
+  "photo": "w1_10.jpg at (760,850)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inside handle with bezel: bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod"
+ },
+ "innerlever*": {
+  "photo": "w1_10.jpg at (760,850)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inside handle with bezel: bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod"
+ },
+ "leverpin*": {
+  "photo": "w1_10.jpg at (760,850)",
+  "source": "https://www.gavelroads.com/auctions/489/lot/53-2003-Ford-Crown-Victoria-Police-Interceptor-Package",
+  "shows": "inside handle with bezel: bezel snaps into the card, lever turns on a pin at its front end and pulls the latch rod"
+ },
+ "handle*": {
+  "photo": "cd00.jpg at (1150,935)",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_interior_close-up_(1).jpg",
+  "shows": "outside handle: pad bolted through the skin over a rubber gasket, flap hinged at its upper edge, finger room pressed into the skin below"
+ },
+ "hinge*": {
+  "photo": "hinge picture 97, https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "shows": "door hinges, upper and lower: two ears bolted to the front edge of the door, turning on a pin in the bracket on the body"
+ },
+ "boot*": {
+  "photo": "hinge pictures 91 and 148",
+  "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "shows": "harness boot: rubber boot in soft folds, its flared collar snapped into the round hole between the hinges, broad flange on the body"
+ },
+ "latch*": {
+  "photo": "dcp_2202.jpg, https://www.idmsvcs.com/2vmod/doorlatch/",
+  "source": "https://www.idmsvcs.com/2vmod/doorhinge/replace/pictures/index.html",
+  "shows": "door latch: latch inside the door, held by three flat star-socket screws through the edge; its mouth lies sunk behind an opening in the painted edge, towards the cabin"
+ },
+ "bar[LR]*": {
+  "photo": "cd00.jpg, cd13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_interior_close-up_(1).jpg",
+  "shows": "division bar and small rear pane: rubber-lined bar from the frame down behind the belt strip, between the two panes"
+ },
+ "barin*": {
+  "photo": "cd00.jpg, cd13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_interior_close-up_(1).jpg",
+  "shows": "division bar and small rear pane: rubber-lined bar from the frame down behind the belt strip, between the two panes"
+ },
+ "blank*": {
+  "photo": "police modifier guide, rear door controls",
+  "source": "https://www.policeinterceptor.com/pdf/2009CrownVicModifierguide.pdf",
+  "shows": "blanked hole of the rear window control: pill-shaped plug pushed into the hole where the civilian car has its window key"
+ },
+ "windowbar*": {
+  "photo": "cd13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg",
+  "shows": "window bars: six bars welded to a flat lower rail bolted to the inner panel and to a rail under the roof edge"
+ },
+ "barrail*": {
+  "photo": "cd13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg",
+  "shows": "window bars: six bars welded to a flat lower rail bolted to the inner panel and to a rail under the roof edge"
+ },
+ "barbolt*": {
+  "photo": "cd13.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1999-2002_Ford_Crown_Victoria_Police_Interceptor,_roof_close-up_(1).jpg",
+  "shows": "window bars: six bars welded to a flat lower rail bolted to the inner panel and to a rail under the roof edge"
+ },
+ "kickplate*": {
+  "photo": "original of the game: mesh field on the rear door cards",
+  "source": "Saints Row 2, vehicle model car_4dr_police01",
+  "shows": "kick plate: steel mesh plate over the carpeted field of the lower card, eight bolts through its edge into the inner panel"
+ },
+ "kickbolt*": {
+  "photo": "original of the game: mesh field on the rear door cards",
+  "source": "Saints Row 2, vehicle model car_4dr_police01",
+  "shows": "kick plate: steel mesh plate over the carpeted field of the lower card, eight bolts through its edge into the inner panel"
+ },
+ "kickfield*": {
+  "photo": "original of the game: mesh field on the rear door cards",
+  "source": "Saints Row 2, vehicle model car_4dr_police01",
+  "shows": "kick plate: steel mesh plate over the carpeted field of the lower card, eight bolts through its edge into the inner panel"
+ },
+ "ashplate*": {
+  "photo": "rearcard_whole.png",
+  "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+  "shows": "ashtray plate: cover snapped into the hole of the ashtray in the lower moulding"
+ },
+ "ashlid*": {
+  "photo": "rearcard_whole.png",
+  "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+  "shows": "ashtray plate: cover snapped into the hole of the ashtray in the lower moulding"
+ },
+ "armpad*": {
+  "photo": "rearcard_whole.png",
+  "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+  "shows": "armrest: soft pad and hard front half screwed to the card, a seam between them, pull cup on top and finger recess below"
+ },
+ "armfront*": {
+  "photo": "rearcard_whole.png",
+  "source": "https://www.idmsvcs.com/2vmod/reardoorrods/index.html",
+  "shows": "armrest: soft pad and hard front half screwed to the card, a seam between them, pull cup on top and finger recess below"
+ }
+}

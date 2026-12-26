@@ -1,0 +1,392 @@
+[
+ {
+  "id": "pump-pulley-bolt",
+  "pieces": [
+   "pumpbolt#"
+  ],
+  "type": "bolt M8, class from 25 Nm",
+  "head": "hex",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 4,
+  "where": "water pump pulley",
+  "photos": [
+   "five-o-photos/parts/waterpump.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "alternator-bolt",
+  "pieces": [
+   "altbolt#"
+  ],
+  "type": "flange bolt M8 x 25, class from 25 Nm",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 2,
+  "where": "open feet of the alternator into the block",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "compressor-bolt",
+  "pieces": [
+   "compbolt#"
+  ],
+  "type": "flange bolt M8, class from 25 Nm",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 4,
+  "where": "compressor to block, as far as visible",
+  "photos": [
+   "five-o-photos/parts/compressor.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "idler-bolt",
+  "pieces": [
+   "idler_n"
+  ],
+  "type": "bolt M10",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 1,
+  "where": "idler pulley",
+  "photos": [
+   "five-o-photos/parts/belt.jpg"
+  ],
+  "known": "photo",
+  "source": [],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "clutch-bolt",
+  "pieces": [
+   "acpulley_n"
+  ],
+  "type": "bolt M6 with washer",
+  "head": "hex",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 1,
+  "where": "compressor clutch plate",
+  "photos": [
+   "five-o-photos/parts/compressor.jpg"
+  ],
+  "known": "photo",
+  "source": [],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "water-pump-bolt",
+  "pieces": [
+   "lugbolt#"
+  ],
+  "type": "flange bolt M8 x 60",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 4,
+  "where": "arms of the water pump",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/waterpump/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "tensioner-bolt",
+  "pieces": [
+   "tensionbolt#"
+  ],
+  "type": "flange bolt M8, long",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 1,
+  "where": "middle of the belt tensioner into the timing cover",
+  "photos": [
+   "five-o-photos/single/enginefront.png"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "tensioner-pulley-bolt",
+  "pieces": [
+   "tensionerbolt"
+  ],
+  "type": "bolt M8",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   6
+  ],
+  "count": 1,
+  "where": "pulley of the belt tensioner, from the engine side",
+  "photos": [
+   "five-o-photos/single/tensioner2_back2.png"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "steering-pump-bolt",
+  "pieces": [
+   "steerbolt#"
+  ],
+  "type": "flange bolt M8, class from 25 Nm",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 4,
+  "where": "four long sleeves of the steering pump",
+  "photos": [
+   "web: https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-power-steering-pump"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "steering-pipe-nut",
+  "pieces": [
+   "steernut"
+  ],
+  "type": "tube nut of the pressure pipe",
+  "head": "hex",
+  "drive": "hex 21 mm",
+  "finish": "yellow zinc",
+  "size_mm": [
+   21,
+   21,
+   11
+  ],
+  "count": 1,
+  "where": "top of the steering pump",
+  "photos": [
+   "five-o-photos/parts/steerpump.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "compressor-screw",
+  "pieces": [
+   "compscrew#"
+  ],
+  "type": "screw M6",
+  "head": "hex",
+  "drive": "hex 8 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   8,
+   8,
+   5
+  ],
+  "count": 6,
+  "where": "joint of the compressor body",
+  "photos": [
+   "five-o-photos/parts/compressor.jpg"
+  ],
+  "known": "photo",
+  "source": []
+ },
+ {
+  "id": "alternator-ear-bolt",
+  "pieces": [
+   "altearbolt#"
+  ],
+  "type": "flange bolt M8",
+  "head": "hex flange",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   8
+  ],
+  "count": 2,
+  "where": "bracket arms on the rear ears of the alternator",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 18.7
+ },
+ {
+  "id": "alternator-post-bolt",
+  "pieces": [
+   "altpostbolt#"
+  ],
+  "type": "flange bolt M6",
+  "head": "hex flange",
+  "drive": "hex 10 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   10,
+   10,
+   7
+  ],
+  "count": 2,
+  "where": "bracket on the posts of the water pipe",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 14.4
+ },
+ {
+  "id": "alternator-long-screw",
+  "pieces": [
+   "altlong#"
+  ],
+  "type": "long pan head screw M5 through both shells",
+  "head": "pan",
+  "drive": "cross recess",
+  "finish": "yellow zinc",
+  "size_mm": [
+   10.7,
+   10.7,
+   4
+  ],
+  "count": 4,
+  "where": "round the alternator",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ]
+ },
+ {
+  "id": "bearing-plate-screw",
+  "pieces": [
+   "althubscrew#"
+  ],
+  "type": "pan head screw M4",
+  "head": "pan",
+  "drive": "cross recess",
+  "finish": "yellow zinc",
+  "size_mm": [
+   7.4,
+   7.4,
+   2
+  ],
+  "count": 3,
+  "where": "hub of the alternator beside its pulley",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ]
+ },
+ {
+  "id": "regulator-screw",
+  "pieces": [
+   "altseatscrew#"
+  ],
+  "type": "pan head screw M5",
+  "head": "pan",
+  "drive": "cross recess",
+  "finish": "yellow zinc",
+  "size_mm": [
+   8.3,
+   8.3,
+   3
+  ],
+  "count": 3,
+  "where": "back plate of the alternator",
+  "photos": [
+   "web: https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html"
+  ]
+ }
+]

@@ -1,0 +1,2964 @@
+{
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "2003-2007 parts diagrams, engine, mounts, cooling and air conditioning",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 2, 3 and 7-9 of the file",
+   "shows": "water pump pulley, belt, compressor, hoses"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "2003-2007 parts diagrams, engine and mounts",
+   "source": "http://cvpi.club/library/2003-2007%20Parts%20Diagrams.pdf",
+   "page": "pages 7-9 of the file",
+   "shows": "engine and transmission mounts, exhaust, alternator, starter with their bolts"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Cam cover replacement, picture by picture",
+   "source": "https://www.idmsvcs.com/2vmod/valvecovers/removereinstall/lh/index.html",
+   "page": "pictures PICT8537-PICT8845",
+   "shows": "cover, gasket, eleven bolts with their grommets, order of taking apart"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Engine mounts and bare engine",
+   "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+   "page": "PICT5196-PICT7098",
+   "shows": "mount from every side, where it bolts to the block, both engine sides"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Water pump and belt drive",
+   "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "page": "all pictures and the belt drawing",
+   "shows": "pump, its bolts, tensioner, idler, belt run"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Intake manifold replacement",
+   "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "page": "all pictures",
+   "shows": "runners, crossover, throttle body, coils, injectors, rail"
+  },
+  {
+   "kind": "service manual",
+   "title": "Tightening figures",
+   "source": "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "page": "engine",
+   "shows": "torque of every engine bolt, from which the bolt sizes follow"
+  }
+ ],
+ "parts": [
+  {
+   "part": "drive belt",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "belt"
+   ],
+   "joins": "one ribbed belt round every pulley, its back on idler, tensioner and water pump",
+   "seen_in": "drive belt 6W7Z-8620-BA, picture 1",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-drive-belt",
+    "shows": "drive belt 6W7Z-8620-BA, picture 1",
+    "file": "@PHOTOS@/single/drive_belt0.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/drive_belt0.png",
+    "box": [
+     0,
+     0,
+     238,
+     210
+    ],
+    "front": [
+     1,
+     0,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "belt"
+      ],
+      "mm": [
+       21.4,
+       null
+      ],
+      "tol": 0.1
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w7z8620aa_1.png",
+     "@PHOTOS@/single/shop_3w7z8620aa_2.png"
+    ],
+    "pose_skip": "a loose belt hangs in another curve than one that runs over the pulleys; its length and width are the published ones"
+   },
+   "does": "drives alternator, pumps and compressor from the crankshaft",
+   "held_by": [
+    "idler pulley"
+   ],
+   "number": "3W7Z-8620-AA",
+   "paint": [
+    {
+     "on": [
+      "belt"
+     ],
+     "px": [
+      159,
+      66.5,
+      164,
+      71
+     ],
+     "what": "dead black rubber, ribs run a little grey",
+     "shine": "matt"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/belt_side.png",
+     "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+     "shows": "ribbed belt on the pulleys at the front of the engine, seen from the side"
+    }
+   ],
+   "made": "tube",
+   "sizes": [
+    {
+     "on": "belt",
+     "span": "y",
+     "mm": 20.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=4305",
+     "says": "GATES K060908, Top Width: .807 IN; 20 mm",
+     "tol": 0.05
+    }
+   ]
+  },
+  {
+   "part": "belt tensioner",
+   "drawing": "2003-07 parts drawings, pages 2 and 7, part 2W7Z-6B209-AA",
+   "pieces": [
+    "tensionarm",
+    "tensionband",
+    "tensionclip",
+    "tensionaxle",
+    "tensiondial",
+    "tensionsleeve"
+   ],
+   "joins": "one long bolt through its middle into the timing cover, a spring in the drum presses the arm and its pulley against the back of the belt",
+   "seen_in": "belt tensioner 2W7Z-6B209-AA, from the front",
+   "own_photo": {
+    "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+    "shows": "belt tensioner 2W7Z-6B209-AA, from the front",
+    "file": "@PHOTOS@/single/tensioner2_front.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/tensioner2_front.png",
+    "box": [
+     0,
+     0,
+     380,
+     200
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "level": [
+     {
+      "a": "tensiondial",
+      "b": "tensionarm",
+      "mm": 0,
+      "tol": 2.5,
+      "seen": "black dial flush with the ribs round it"
+     },
+     {
+      "a": "tensionsleeve",
+      "b": "tensiondial",
+      "mm": 2,
+      "tol": 1.5,
+      "seen": "toothed sleeve stands a little out of the dial"
+     },
+     {
+      "a": "tensionarm",
+      "b": "tensioner",
+      "mm": 12,
+      "tol": 9,
+      "seen": "the arm lies in front of the pulley"
+     },
+     {
+      "a": "tensionaxle",
+      "b": "tensionarm",
+      "mm": -2,
+      "tol": 6,
+      "seen": "end of the axle sunk in the square hole"
+     },
+     {
+      "a": "tensionclip",
+      "b": "tensionarm",
+      "mm": -14,
+      "tol": 9,
+      "seen": "black clip sticks out behind the front rim of the drum"
+     },
+     {
+      "a": "tensionband",
+      "b": "tensionarm",
+      "mm": -21,
+      "tol": 5,
+      "seen": "light band lies in the gap behind the front half of the drum (seen in tensioner2_side)"
+     }
+    ],
+    "without": {
+     "belt": "loose tensioner in the photo",
+     "tensionbolt*": "the bolt is not in the loose part that the shop photo shows"
+    },
+    "size": [
+     {
+      "on": [
+       "tensiondial"
+      ],
+      "mm": [
+       62,
+       63
+      ],
+      "tol": 0.06
+     },
+     {
+      "on": [
+       "tensionsleeve"
+      ],
+      "of": [
+       "tensiondial"
+      ],
+      "wide": 0.315,
+      "high": 0.32,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/tensioner2_front.png",
+     "@PHOTOS@/single/tensioner2_back.png",
+     "@PHOTOS@/single/tensioner2_side.png"
+    ],
+    "pose_pieces": [
+     "tension*",
+     "!tensionbolt*"
+    ],
+    "pose_from": {
+     "tensioner2_back": [
+      [
+       0.11,
+       -0.98,
+       0.1
+      ],
+      [
+       -0.97,
+       -0.13,
+       -0.2
+      ]
+     ],
+     "tensioner2_side": [
+      [
+       0.11,
+       -0.98,
+       0.1
+      ],
+      [
+       -0.97,
+       -0.13,
+       -0.2
+      ]
+     ]
+    }
+   },
+   "close_up": "tensioner2_front.png, https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+   "features": [
+    {
+     "what": "crossed ribs with deep pockets between them",
+     "on": "tensionarm"
+    },
+    {
+     "what": "round boss with a square hole for the wrench",
+     "on": "tensionarm"
+    },
+    {
+     "what": "fan with two sunk fields and two holes",
+     "on": "tensionarm"
+    },
+    {
+     "what": "five sunk fields on the back of the drum",
+     "on": "tensionarm"
+    },
+    {
+     "what": "black dial",
+     "on": "tensiondial"
+    },
+    {
+     "what": "toothed sleeve round the bolt",
+     "on": "tensionsleeve"
+    },
+    {
+     "what": "end of the pulley axle in the square hole",
+     "on": "tensionaxle"
+    }
+   ],
+   "does": "keeps the belt tight with its spring",
+   "held_by": [
+    "world"
+   ],
+   "number": "2W7Z-6B209-AA",
+   "paint": [
+    {
+     "on": [
+      "tensionarm",
+      "tensionback"
+     ],
+     "px": [
+      198,
+      149,
+      204,
+      154
+     ],
+     "what": "pressure-cast aluminium, even mid grey, fine matt skin",
+     "shine": "satin metal"
+    },
+    {
+     "on": [
+      "tensiondial"
+     ],
+     "px": [
+      255.0,
+      136.4,
+      274.4,
+      155.8
+     ],
+     "what": "satin black moulded cap with faint turning rings",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/tensioner2_back.png",
+     "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+     "shows": "belt tensioner 2W7Z-6B209-AA, from the engine side"
+    },
+    {
+     "file": "@PHOTOS@/single/tensioner2_back2.png",
+     "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+     "shows": "belt tensioner 2W7Z-6B209-AA, straight from the engine side"
+    },
+    {
+     "file": "@PHOTOS@/single/tensioner2_side.png",
+     "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+     "shows": "belt tensioner 2W7Z-6B209-AA, engine side, turned"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "tensionarm",
+     "mm": 42.0,
+     "seen": "round drum"
+    },
+    {
+     "on": "tensionarm",
+     "mm": 20.7,
+     "seen": "boss of the pulley behind the arm"
+    },
+    {
+     "on": "tensionarm",
+     "mm": 4.7,
+     "seen": "corners of the pockets between the ribs"
+    }
+   ],
+   "no_size": {
+    "number": "2W7Z-6B209-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "found": "page of 2W7Z-6B209-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "enginefront.png and tensioner2_front.png: arm, drum and tail",
+    "against": [
+     {
+      "mm": 76.0,
+      "px": 44,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "says": "GATES 38189, Outside Diameter 1 (mm): 76"
+     },
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     }
+    ]
+   }
+  },
+  {
+   "part": "belt tensioner bolt",
+   "drawing": "2003-07 parts drawings, page 7",
+   "pieces": [
+    "tensionbolt*"
+   ],
+   "joins": "long bolt through the drum of the tensioner into the timing cover",
+   "seen_in": "steve8300enginetrans5, front with belt drive",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+    "shows": "steve8300enginetrans5, front with belt drive",
+    "file": "@PHOTOS@/single/enginefront.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "the engine round the bolt goes on, the bolt is whole"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/enginefront.png",
+    "box": [
+     0,
+     0,
+     510,
+     440
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "without": {
+     "belt": "the bare engine in the photo has no belt on"
+    },
+    "size": [
+     {
+      "on": [
+       "tensionbolt*_hex"
+      ],
+      "of": [
+       "tensiondial"
+      ],
+      "wide": 0.24,
+      "tol": 0.3
+     }
+    ]
+   },
+   "does": "holds the tensioner to the engine",
+   "held_by": [
+    "belt tensioner"
+   ],
+   "paint": {
+    "hidden": "its only photo shows the head eight pixels wide; same yellow zinc as the flange bolts beside it"
+   },
+   "sides": [],
+   "made": "turned",
+   "no_size": {
+    "number": "none: comes with the tensioner 2W7Z-6B209-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "found": "the tensioner is listed with its pulley only, the bolt is not named"
+     }
+    ],
+    "measured": "enginefront.png: head of the long bolt in the middle of the drum",
+    "against": [
+     {
+      "mm": 76.0,
+      "px": 44,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+      "says": "GATES 38189, Outside Diameter 1 (mm): 76"
+     },
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     }
+    ]
+   }
+  },
+  {
+   "part": "tensioner pulley",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "tensioner",
+    "tensionboss",
+    "tensionrace",
+    "tensionseal",
+    "tensioncore",
+    "tensionerbolt*"
+   ],
+   "joins": "turns on a bearing on the end of the arm, bolted on from the engine side",
+   "seen_in": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+   "own_photo": {
+    "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+    "shows": "belt tensioner 2W7Z-6B209-AA, straight from the engine side",
+    "file": "@PHOTOS@/single/tensioner2_back2.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/tensioner2_back2.png",
+    "box": [
+     0,
+     0,
+     380,
+     200
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "tensionseal",
+      "b": "tensioner",
+      "mm": 5,
+      "tol": 3,
+      "seen": "bearing in its hub stands up from the floor of the deep cup"
+     },
+     {
+      "a": "tensionerbolt*",
+      "b": "tensioncore",
+      "mm": 4,
+      "tol": 3,
+      "seen": "hexagon head on the middle of the bearing"
+     },
+     {
+      "a": "tensioncore",
+      "b": "tensionseal",
+      "mm": 1.5,
+      "tol": 1.5,
+      "seen": "inner ring just proud of the seal"
+     },
+     {
+      "a": "tensionrace",
+      "b": "tensionseal",
+      "mm": 0,
+      "tol": 1,
+      "seen": "seal flush in the ring"
+     }
+    ],
+    "without": {
+     "belt": "the pulley is off the engine in the photo",
+     "tensionweb": "behind the pulley, dark in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "tensionseal"
+      ],
+      "of": [
+       "tensioner"
+      ],
+      "wide": 0.49,
+      "high": 0.49,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/tensioner2_back2.png"
+    ],
+    "pose_pieces": [
+     "tension*",
+     "!tensionbolt*"
+    ],
+    "pose_from": {
+     "tensioner2_back2": [
+      [
+       0.11,
+       -0.98,
+       0.1
+      ],
+      [
+       -0.97,
+       -0.13,
+       -0.2
+      ]
+     ]
+    }
+   },
+   "close_up": "tensioner2_back2.png, https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+   "features": [
+    {
+     "what": "open cup",
+     "on": "tensioner"
+    },
+    {
+     "what": "orange seal of the bearing",
+     "on": "tensionseal"
+    },
+    {
+     "what": "steel race",
+     "on": "tensionrace"
+    },
+    {
+     "what": "hexagon bolt",
+     "on": "tensionerbolt*"
+    }
+   ],
+   "does": "rolls on the back of the belt and presses it tight",
+   "held_by": [
+    "belt tensioner"
+   ],
+   "number": "none: comes with the tensioner 2W7Z-6B209-AA",
+   "paint": [
+    {
+     "on": [
+      "tensioner"
+     ],
+     "px": [
+      41.5,
+      99.3,
+      58.7,
+      120
+     ],
+     "what": "deep cup of glossy black resin",
+     "shine": "gloss"
+    },
+    {
+     "on": [
+      "tensionseal"
+     ],
+     "px": [
+      74,
+      104,
+      83,
+      116
+     ],
+     "what": "ochre rubber seal of the bearing",
+     "shine": "half gloss"
+    },
+    {
+     "on": [
+      "tensionerbolt*"
+     ],
+     "px": [
+      98.4,
+      101,
+      115.7,
+      118.3
+     ],
+     "what": "clean satin hexagon head",
+     "shine": "bright metal"
+    }
+   ],
+   "only_photo": {
+    "why": "largest picture of the pulley side that was found, the shops only show the tensioner from the front",
+    "looked": [
+     "fordpartsgiant.com, page of 3W7Z-6B209-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 3W7Z-6B209-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/tensioner2_side.png",
+     "source": "https://www.autopartsprime.com/ford/tensioner/oe-2w7z6b209aa",
+     "shows": "belt tensioner 2W7Z-6B209-AA, engine side, turned"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "tensioner",
+     "span": "round",
+     "mm": 76,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+     "says": "GATES 38189, Outside Diameter 1 (mm): 76"
+    },
+    {
+     "on": "tensioner",
+     "span": "y",
+     "mm": 30.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=393705",
+     "says": "GATES 38189, Width 1 (mm): 30.5"
+    }
+   ]
+  },
+  {
+   "part": "idler pulley",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "idler*"
+   ],
+   "joins": "one bolt through its bearing into the post of the timing cover",
+   "seen_in": "tensionernpump1, idler pulley taken off",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-pulley-asy-idler_yw7z-8678-aa.html",
+    "shows": "YW7Z-8678-AA",
+    "file": "@PHOTOS@/single/shop_yw7z8678aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/idlerpulley.png",
+    "box": [
+     0,
+     0,
+     130,
+     130
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "level": [
+     {
+      "a": "idlerrace",
+      "b": "idlerseal",
+      "mm": 1.5,
+      "tol": 2,
+      "seen": "bearing ring just proud of the seal"
+     },
+     {
+      "a": "idlerseal",
+      "b": "idler",
+      "mm": 1,
+      "tol": 2.5,
+      "seen": "seal low in the middle of the wheel"
+     }
+    ],
+    "without": {
+     "belt": "the wheel lies on the ground in the photo",
+     "idler_n*": "the wheel lies on the ground in the photo, bolt out",
+     "idler_n": "the wheel lies on the ground in the photo, bolt out"
+    },
+    "size": [
+     {
+      "on": [
+       "idlerseal"
+      ],
+      "of": [
+       "idler"
+      ],
+      "wide": 0.38,
+      "high": 0.38,
+      "tol": 0.12
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_yw7z8678aa_1.png",
+     "@PHOTOS@/single/shop_yw7z8678aa_2.png",
+     "@PHOTOS@/single/shop_yw7z8678aa_3.png",
+     "@PHOTOS@/single/shop_yw7z8678aa_4.png"
+    ],
+    "pose_pieces": [
+     "idler",
+     "idlerseal",
+     "idlerrace"
+    ]
+   },
+   "close_up": "idlerpulley.png, https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "features": [
+    {
+     "what": "rolled rim",
+     "on": "idler"
+    },
+    {
+     "what": "sunk and raised rings",
+     "on": "idler"
+    },
+    {
+     "what": "red seal",
+     "on": "idlerseal"
+    },
+    {
+     "what": "bright bearing ring",
+     "on": "idlerrace"
+    }
+   ],
+   "does": "leads the belt round the corner",
+   "held_by": [
+    "world"
+   ],
+   "number": "YW7Z-8678-AA",
+   "paint": [
+    {
+     "on": [
+      "idler"
+     ],
+     "px": [
+      17,
+      60.6,
+      21.5,
+      72.4
+     ],
+     "what": "black resin with a violet cast, dust in its rings",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_yw7z8678aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pulley-asy-idler_yw7z-8678-aa.html",
+     "shows": "YW7Z-8678-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_yw7z8678aa_4.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pulley-asy-idler_yw7z-8678-aa.html",
+     "shows": "YW7Z-8678-AA"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "idler",
+     "span": "round",
+     "mm": 81.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+     "says": "SKP SK89051, Outside Diameter: 81.5 mm"
+    },
+    {
+     "on": "idler",
+     "span": "y",
+     "mm": 29.5,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+     "says": "SKP SK89051, Width: 29.5 mm"
+    }
+   ]
+  },
+  {
+   "part": "water pump",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "pump",
+    "pumpseal",
+    "pumpflange",
+    "pumpnose",
+    "pumpcup",
+    "lugbolt*"
+   ],
+   "joins": "four long bolts through its arms into the timing cover, pulley flange in front",
+   "seen_in": "PICT1161, new water pump beside its bolts",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/waterpump/index.html",
+    "shows": "PICT1161, new water pump beside its bolts",
+    "file": "@PHOTOS@/single/waterpump_new.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/waterpump_new.png",
+    "box": [
+     0,
+     0,
+     295,
+     280
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "level": [
+     {
+      "a": "pumpnose",
+      "b": "pumpflange",
+      "mm": 10,
+      "tol": 4,
+      "seen": "turned hub stands out of the flange"
+     },
+     {
+      "a": "pumpcup",
+      "b": "pump",
+      "mm": -1.8,
+      "tol": 1.8,
+      "seen": "cup plug pressed in below the rim of its boss"
+     }
+    ],
+    "without": {
+     "lugbolt*": "new pump on the ground, its bolts lie beside it",
+     "belt": "new pump on the ground",
+     "waterpulley": "new pump on the ground, its pulley is not on yet",
+     "pumpbolt*": "new pump on the ground, the four pulley bolt holes are empty"
+    },
+    "size": [
+     {
+      "on": [
+       "pumpnose"
+      ],
+      "of": [
+       "pumpflange"
+      ],
+      "wide": 0.48,
+      "tol": 0.1
+     },
+     {
+      "on": [
+       "pumpflange"
+      ],
+      "of": [
+       "pump"
+      ],
+      "wide": 0.53,
+      "tol": 0.12
+     }
+    ]
+   },
+   "close_up": "waterpump_new.png, https://www.idmsvcs.com/2vmod/waterpump/index.html",
+   "features": [
+    {
+     "what": "round base with a rim round a sunk ring",
+     "on": "pump"
+    },
+    {
+     "what": "four tall bolt bosses, unevenly spread",
+     "on": "pump"
+    },
+    {
+     "what": "long ribs to the bosses and two short ones between, all running up the neck",
+     "on": "pump"
+    },
+    {
+     "what": "boss with a pressed-in plug",
+     "on": "pumpcup"
+    },
+    {
+     "what": "two square tabs beside bolt bosses",
+     "on": "pump"
+    },
+    {
+     "what": "flange with four threaded holes",
+     "on": "pumpflange"
+    },
+    {
+     "what": "turned hub with the shaft end in it",
+     "on": "pumpnose"
+    },
+    {
+     "what": "rubber ring in the groove of the insert",
+     "on": "pumpseal"
+    }
+   ],
+   "does": "pushes the coolant through the engine",
+   "held_by": [
+    "world"
+   ],
+   "number": "5W7Z-8501-AA",
+   "paint": [
+    {
+     "on": [
+      "pumpplate"
+     ],
+     "px": [
+      133.7,
+      210.4,
+      153.4,
+      230.1
+     ],
+     "what": "bright silver pressure casting with a satin skin",
+     "shine": "satin metal"
+    },
+    {
+     "on": [
+      "pumpflange"
+     ],
+     "px": [
+      113,
+      146,
+      124,
+      154
+     ],
+     "what": "turned steel flange, fine rings, almost white in the light",
+     "shine": "bright metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/water_pump1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump",
+     "shows": "water pump 3L3Z-8501-CA, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/water_pump2.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump",
+     "shows": "water pump 5W7Z-8501-AA, picture 3"
+    },
+    {
+     "file": "@PHOTOS@/single/water_pump0.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump",
+     "shows": "water pump 3L3Z-8501-CA, picture 1"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "pump",
+     "mm": 54.1,
+     "seen": "round housing"
+    },
+    {
+     "on": "pump",
+     "mm": 8.8,
+     "seen": "eye round a bolt"
+    },
+    {
+     "on": "pumpflange",
+     "mm": 36.9,
+     "seen": "flange of the pulley"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "pumpflange",
+     "span": "round",
+     "mm": 73.9,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=3096537",
+     "says": "GMB 1255970, Hub Diameter (IN): 2.91 IN"
+    }
+   ]
+  },
+  {
+   "part": "water pump pulley",
+   "drawing": "2003-07 parts drawings, page 2",
+   "pieces": [
+    "waterpulley",
+    "pumpbolt*"
+   ],
+   "joins": "four bolts on the flange of the pump",
+   "seen_in": "water pump pulley 9W7Z-8509-A, picture 2",
+   "own_photo": {
+    "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump-pulley",
+    "shows": "water pump pulley 9W7Z-8509-A, picture 2",
+    "file": "@PHOTOS@/single/water_pump_pulley1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/water_pump_pulley1.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "pumpbolt*_hex"
+      ],
+      "of": [
+       "waterpulley"
+      ],
+      "wide": 0.46,
+      "tol": 0.2
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_3w7z8509aa_1.png"
+    ],
+    "pose_pieces": [
+     "waterpulley"
+    ]
+   },
+   "does": "drives the water pump from the belt",
+   "held_by": [
+    "water pump"
+   ],
+   "number": "3W7Z-8509-AA",
+   "paint": [
+    {
+     "on": [
+      "waterpulley"
+     ],
+     "px": [
+      57,
+      72,
+      66,
+      90
+     ],
+     "what": "thick glossy black dip coat, mirror-like",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_3w7z8509aa_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pulley-fan_3w7z-8509-aa.html",
+     "shows": "3W7Z-8509-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/water_pump_pulley2.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-water-pump-pulley",
+     "shows": "water pump pulley F3LY-8509-A, picture 3"
+    }
+   ],
+   "made": "turned",
+   "no_size": {
+    "number": "3W7Z-8509-AA",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.fordpartsgiant.com/parts/ford-pulley-fan_3w7z-8509-aa.html",
+      "found": "page of 3W7Z-8509-AA: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "enginefront.png: rim 78 px across, 25 mm nearer to the camera than the damper; checked by the belt length 2304 mm",
+    "against": [
+     {
+      "mm": 179.0,
+      "px": 101,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=5431515",
+      "says": "DAYCO PB1516N, Overall Outside Diameter: 179.00 mm"
+     },
+     {
+      "mm": 81.5,
+      "px": 48,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=12031901",
+      "says": "SKP SK89051 idler pulley, Outside Diameter: 81.5 mm"
+     }
+    ]
+   }
+  },
+  {
+   "part": "alternator",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "alternator",
+    "altdark",
+    "altlong[0-9]*",
+    "althubscrew*",
+    "altcore",
+    "altrod*",
+    "altbolt*",
+    "altshank*"
+   ],
+   "joins": "front housing with four long screws to the rear one, core clamped between them; hangs with two hooks on long bolts in the beam of the block, bracket on top",
+   "seen_in": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+    "shows": "200 A police alternator 4W7Z-10346-AA, straight from the front",
+    "file": "@PHOTOS@/single/alternator200_front.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "only the edge of a second alternator is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alternator200_front.png",
+    "box": [
+     0,
+     0,
+     350,
+     358
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "level": [
+     {
+      "a": "alternator",
+      "b": "altcore",
+      "mm": 20,
+      "tol": 12,
+      "seen": "dark core lies deep behind the opening beside each eye"
+     },
+     {
+      "a": "altrod*",
+      "b": "altcore",
+      "mm": 21,
+      "tol": 12,
+      "seen": "long screw passes in front of the core"
+     },
+     {
+      "a": "altlong*",
+      "b": "alternator",
+      "mm": 3,
+      "tol": 3,
+      "seen": "screw heads stand on the eyes"
+     },
+     {
+      "a": "alternator",
+      "b": "altdark",
+      "mm": 9,
+      "tol": 5,
+      "seen": "spokes and ring stand well in front of the dark fan"
+     },
+     {
+      "a": "althubscrew*",
+      "b": "alternator",
+      "mm": 1.5,
+      "tol": 2,
+      "seen": "flat screws on the hub"
+     }
+    ],
+    "without": {
+     "belt": "loose alternator in the photo, belt off",
+     "altbracket": "loose alternator in the photo, bracket off",
+     "altearbolt*": "loose alternator in the photo, bracket off",
+     "altpostbolt*": "loose alternator in the photo, bracket off",
+     "altbolt*": "loose alternator in the photo, its bolts out",
+     "altshank*": "loose alternator in the photo, its bolts out"
+    },
+    "size": [
+     {
+      "on": [
+       "alternator"
+      ],
+      "mm": [
+       181,
+       null
+      ],
+      "tol": 0.05
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/alternator200_front_cut.png"
+    ],
+    "pose_pieces": [
+     "alt*",
+     "!altbracket",
+     "!altearbolt*",
+     "!altpostbolt*",
+     "!altbolt*",
+     "!altshank*",
+     "!altboot",
+     "!altpost"
+    ],
+    "pose_why": "the cable boot far behind the front face is painted out in the photo, it has its own",
+    "pose_from": {
+     "alternator200_front_cut": [
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "close_up": "alternator200_front.png, https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+   "features": [
+    {
+     "what": "flat ring round the pulley",
+     "on": "alternator"
+    },
+    {
+     "what": "four spokes, each with a sunk slot and a hole",
+     "on": "alternator"
+    },
+    {
+     "what": "thin vanes between the spokes",
+     "on": "alternator"
+    },
+    {
+     "what": "slanted louvres round the shoulder",
+     "on": "alternator"
+    },
+    {
+     "what": "four eyes with their long screws",
+     "on": "altlong*"
+    },
+    {
+     "what": "two blocks on top for the bracket",
+     "on": "alternator"
+    },
+    {
+     "what": "two open hooks for the long bolts",
+     "on": "alternator"
+    },
+    {
+     "what": "screws of the bearing plate beside the pulley",
+     "on": "althubscrew*"
+    },
+    {
+     "what": "ribbed core between the housings",
+     "on": "altcore"
+    }
+   ],
+   "does": "makes the electricity and charges the battery",
+   "held_by": [
+    "alternator bracket with heat shield"
+   ],
+   "number": "4W7Z-10346-AD (200 A)",
+   "paint": [
+    {
+     "on": [
+      "alternator"
+     ],
+     "px": [
+      56.1,
+      169.1,
+      63.6,
+      179.0
+     ],
+     "what": "blasted cast aluminium, even mid grey",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/alternator200_side.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, side with the upper block towards the camera"
+    },
+    {
+     "file": "@PHOTOS@/single/alternator200_back.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, straight from behind"
+    },
+    {
+     "file": "@PHOTOS@/single/alternator200_hooks.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "close-up of the two hooks from the front"
+    },
+    {
+     "file": "@PHOTOS@/single/alternator200_ears.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, hooks, blocks and pulley"
+    }
+   ],
+   "made": {
+    "altcore": "cut",
+    "altdark": "cut",
+    "*": "cast"
+   },
+   "made_seen": "ribbed dark core of stacked sheets between the housings",
+   "curves": [
+    {
+     "on": "alternator",
+     "mm": 69.0,
+     "seen": "edge of the front shell"
+    },
+    {
+     "on": "alternator",
+     "mm": 8.4,
+     "seen": "eye of a long bolt"
+    },
+    {
+     "on": "alternator",
+     "mm": 2.3,
+     "seen": "soft edges of the spokes"
+    },
+    {
+     "on": "alternator",
+     "mm": 14.0,
+     "seen": "round hook"
+    }
+   ],
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_front.png: housing, feet and fan openings",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  {
+   "part": "alternator pulley",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "altpulley"
+   ],
+   "joins": "freewheel pulley screwed on the shaft with a splined tool, six grooves",
+   "seen_in": "200 A police alternator, side with the upper block towards the camera",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+    "shows": "200 A police alternator, side with the upper block towards the camera",
+    "file": "@PHOTOS@/single/alternator200_side.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alternator200_side.png",
+    "box": [
+     0,
+     0,
+     358,
+     358
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "without": {
+     "belt": "loose alternator in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "altpulley"
+      ],
+      "mm": [
+       33,
+       62
+      ],
+      "tol": 0.16
+     }
+    ],
+    "pose_skip": "only photographed on its alternator; the whole alternator is laid over that photo under \"alternator\""
+   },
+   "close_up": "alternator200_side.png, https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+   "features": [
+    {
+     "what": "six belt grooves",
+     "on": "altpulley"
+    },
+    {
+     "what": "smooth lip in front",
+     "on": "altpulley"
+    },
+    {
+     "what": "stepped seat for the tool",
+     "on": "altpulley"
+    }
+   ],
+   "does": "drives the alternator from the belt",
+   "held_by": [
+    "alternator"
+   ],
+   "number": "none: comes with the alternator 4W7Z-10346-AD",
+   "paint": [
+    {
+     "on": [
+      "altpulley"
+     ],
+     "px": [
+      331,
+      148,
+      339,
+      160
+     ],
+     "what": "bright turned steel lip",
+     "light": "polished steel in a white studio: the lip mirrors the dark camera in one half and burns white in the other",
+     "shine": "bright metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/alternator200_front.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator 4W7Z-10346-AA, straight from the front"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "altpulley",
+     "span": "round",
+     "mm": 61,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+     "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+    }
+   ]
+  },
+  {
+   "part": "alternator rear shell",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "altshell",
+    "altfin*",
+    "altpit",
+    "altsink*",
+    "altseatscrew*",
+    "altwind"
+   ],
+   "joins": "cast cover over the winding, close fins on one half, screwed to the front housing by four long screws",
+   "seen_in": "200 A police alternator, straight from behind",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+    "shows": "200 A police alternator, straight from behind",
+    "file": "@PHOTOS@/single/alternator200_back.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alternator200_back.png",
+    "box": [
+     0,
+     0,
+     310,
+     368
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "altshell",
+      "b": "altwind",
+      "mm": 14,
+      "tol": 8,
+      "seen": "winding lies deep behind the slots"
+     },
+     {
+      "a": "altsink*",
+      "b": "altpit",
+      "mm": 7,
+      "tol": 4,
+      "seen": "cooling plates stand on the dark floor"
+     },
+     {
+      "a": "altshell",
+      "b": "altsink*",
+      "mm": 3,
+      "tol": 3,
+      "seen": "cooling plates lie a little under the ridges"
+     },
+     {
+      "a": "altseatscrew*",
+      "b": "altshell",
+      "mm": 0,
+      "tol": 2,
+      "seen": "screws lie sunk in their round seats, about level"
+     }
+    ],
+    "without": {
+     "belt": "loose alternator in the photo, belt off",
+     "altbracket": "loose alternator in the photo, bracket off",
+     "altearbolt*": "loose alternator in the photo, bracket off",
+     "altpostbolt*": "loose alternator in the photo, bracket off",
+     "altbolt*": "loose alternator in the photo, its bolts out",
+     "altshank*": "loose alternator in the photo, its bolts out"
+    },
+    "size": [
+     {
+      "on": [
+       "altshell"
+      ],
+      "mm": [
+       152,
+       null
+      ],
+      "tol": 0.06
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/alternator200_back_cut.png"
+    ],
+    "pose_pieces": [
+     "alt*",
+     "!altbracket",
+     "!altearbolt*",
+     "!altpostbolt*",
+     "!altbolt*",
+     "!altshank*"
+    ],
+    "pose_from": {
+     "alternator200_back_cut": [
+      [
+       0,
+       -1,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   },
+   "close_up": "alternator200_back.png, https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+   "features": [
+    {
+     "what": "fins running over the edge",
+     "on": "altfin*"
+    },
+    {
+     "what": "eight windows round the hub with ridges between them",
+     "on": "altshell"
+    },
+    {
+     "what": "six curved slots round the hub",
+     "on": "altshell"
+    },
+    {
+     "what": "slots with the winding behind",
+     "on": "altshell"
+    },
+    {
+     "what": "three round screw seats",
+     "on": "altshell"
+    },
+    {
+     "what": "raised smooth field on the other half",
+     "on": "altshell"
+    },
+    {
+     "what": "thin cooling plates in the windows",
+     "on": "altsink*"
+    }
+   ],
+   "does": "covers the back of the alternator and cools it through its slots",
+   "held_by": [
+    "alternator"
+   ],
+   "paint": [
+    {
+     "on": [
+      "altrear"
+     ],
+     "px": [
+      142,
+      188,
+      160,
+      206
+     ],
+     "what": "blasted cast aluminium, crisp and even",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/alternator200_plug.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, plug seat and cable boot"
+    },
+    {
+     "file": "@PHOTOS@/single/alternator200_side.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, side with the upper block towards the camera"
+    }
+   ],
+   "made": {
+    "altwind": "woven",
+    "altsink*": "cut",
+    "altpit": "cut",
+    "*": "cast"
+   },
+   "made_seen": "rows of thin stamped cooling fins stand in the windows on a dark floor",
+   "curves": [
+    {
+     "on": "altshell",
+     "mm": 88.6,
+     "seen": "round rear shell"
+    },
+    {
+     "on": "altshell",
+     "mm": 11.4,
+     "seen": "round seat of a bolt"
+    },
+    {
+     "on": "altshell",
+     "mm": 5.3,
+     "seen": "rounded corners of the windows"
+    }
+   ],
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  {
+   "part": "alternator regulator grille",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "altregpit",
+    "altgrille*",
+    "altreghole"
+   ],
+   "joins": "window in the smooth field of the rear housing, ten bright bars over the regulator",
+   "seen_in": "close-up of the regulator grille from behind",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+    "shows": "close-up of the regulator grille from behind",
+    "file": "@PHOTOS@/single/alternator200_grille.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alternator200_grille.png",
+    "box": [
+     0,
+     0,
+     405,
+     375
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "altgrille*",
+      "b": "altregpit",
+      "mm": 5.4,
+      "tol": 2,
+      "seen": "bars stand in the window"
+     },
+     {
+      "a": "altshell",
+      "b": "altgrille*",
+      "mm": 0.8,
+      "tol": 2,
+      "seen": "bars end just below the rim"
+     }
+    ],
+    "without": {
+     "belt": "loose alternator in the photo, belt off",
+     "altbracket": "loose alternator in the photo, bracket off",
+     "altearbolt*": "loose alternator in the photo, bracket off",
+     "altpostbolt*": "loose alternator in the photo, bracket off",
+     "altbolt*": "loose alternator in the photo, its bolts out",
+     "altshank*": "loose alternator in the photo, its bolts out"
+    },
+    "size": [
+     {
+      "on": [
+       "altgrille*"
+      ],
+      "mm": [
+       18.4,
+       33
+      ],
+      "tol": 0.2
+     }
+    ]
+   },
+   "close_up": "alternator200_grille.png, https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+   "features": [
+    {
+     "what": "ten bars",
+     "on": "altgrille*"
+    },
+    {
+     "what": "dark floor behind the bars",
+     "on": "altregpit"
+    },
+    {
+     "what": "hole of the rivet inside the ridge",
+     "on": "altreghole"
+    }
+   ],
+   "does": "lets air to the voltage regulator",
+   "held_by": [
+    "alternator rear shell"
+   ],
+   "paint": [
+    {
+     "on": [
+      "altreg"
+     ],
+     "px": [
+      112,
+      76,
+      140,
+      100
+     ],
+     "what": "blasted cast aluminium, crisp and even",
+     "shine": "satin metal"
+    },
+    {
+     "on": [
+      "altgrille*"
+     ],
+     "px": [
+      212,
+      150,
+      226,
+      176
+     ],
+     "what": "cooling bars bright as polished tin",
+     "shine": "bright metal"
+    }
+   ],
+   "only_photo": {
+    "why": "close-up of the police alternator; the maker shows the grille larger on a sister alternator with another cover (ford_gl8665_rear)",
+    "looked": [
+     "fordpartsgiant.com, page of 4W7Z-10346-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 4W7Z-10346-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [],
+   "made": {
+    "altgrille*": "cut",
+    "altregpit": "cut",
+    "altreghole": "cut"
+   },
+   "made_seen": "bright flat cooling fins behind the window; the rivet hole is a round hole with a flat dark floor",
+   "flat": {
+    "altreghole": "the dark bottom of a small round hole, only its floor shows"
+   },
+   "curves": [
+    {
+     "on": "altreghole",
+     "mm": 1.0,
+     "seen": "round hole of the rivet"
+    }
+   ],
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  {
+   "part": "alternator plug seat",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "altplug",
+    "altpin*"
+   ],
+   "joins": "socket in a niche of the rear housing, open to the top, for the plug of the loom",
+   "seen_in": "200 A police alternator, plug seat and cable boot",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+    "shows": "200 A police alternator, plug seat and cable boot",
+    "file": "@PHOTOS@/single/alternator200_plug.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alternator200_plug.png",
+    "box": [
+     0,
+     0,
+     358,
+     358
+    ],
+    "front": [
+     0,
+     0.55,
+     0.85
+    ],
+    "level": [
+     {
+      "a": "altplug",
+      "b": "altshell",
+      "mm": 1,
+      "tol": 3,
+      "seen": "mouth of the socket about level with the frame round it"
+     },
+     {
+      "a": "altpin*",
+      "b": "altplug",
+      "mm": 1,
+      "tol": 4,
+      "seen": "pins stand free beside the tongue, about as high"
+     }
+    ],
+    "without": {
+     "belt": "loose alternator in the photo, belt off",
+     "altbracket": "loose alternator in the photo, bracket off",
+     "altearbolt*": "loose alternator in the photo, bracket off",
+     "altpostbolt*": "loose alternator in the photo, bracket off",
+     "altbolt*": "loose alternator in the photo, its bolts out",
+     "altshank*": "loose alternator in the photo, its bolts out"
+    },
+    "size": [
+     {
+      "on": [
+       "altplug"
+      ],
+      "mm": [
+       27,
+       null
+      ],
+      "tol": 0.3
+     }
+    ]
+   },
+   "close_up": "alternator200_plug.png, https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+   "features": [
+    {
+     "what": "open socket",
+     "on": "altplug"
+    },
+    {
+     "what": "tongue inside",
+     "on": "altplug"
+    },
+    {
+     "what": "three pins",
+     "on": "altpin*"
+    }
+   ],
+   "does": "takes the plug with the control wires",
+   "held_by": [
+    "alternator rear shell"
+   ],
+   "paint": [
+    {
+     "on": [
+      "altplug"
+     ],
+     "px": [
+      160,
+      137,
+      171,
+      149
+     ],
+     "what": "dark grey nylon, satin, lighter at the edges",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "altplug",
+     "mm": 4.0,
+     "seen": "corner of the seat"
+    },
+    {
+     "on": "altplug",
+     "mm": 2.8,
+     "seen": "corner of the mouth"
+    },
+    {
+     "on": "altplug",
+     "mm": 1.6,
+     "seen": "soft edge of the socket"
+    }
+   ],
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  {
+   "part": "alternator cable boot",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "altboot",
+    "altpost"
+   ],
+   "joins": "rubber cap over the battery post, its neck leads the threaded post straight up for the cable eye",
+   "seen_in": "close-up of the cable boot and its threaded post from behind",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+    "shows": "close-up of the cable boot and its threaded post from behind",
+    "file": "@PHOTOS@/single/alternator200_boot.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "the shell it stands on goes on"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alternator200_boot.png",
+    "box": [
+     0,
+     0,
+     210,
+     390
+    ],
+    "front": [
+     0,
+     1,
+     0
+    ],
+    "level": [
+     {
+      "a": "altboot",
+      "b": "altfin*",
+      "mm": 24,
+      "tol": 7,
+      "seen": "cap stands 18 mm over the end plate and still more over the fins beside it (alternator200_side)"
+     },
+     {
+      "a": "altboot",
+      "b": "altpost",
+      "mm": 10,
+      "tol": 5,
+      "seen": "thin post out of the collar"
+     }
+    ],
+    "without": {
+     "altbracket": "loose alternator in the photo, bracket off"
+    },
+    "size": [
+     {
+      "on": [
+       "altpost"
+      ],
+      "of": [
+       "altboot"
+      ],
+      "wide": 0.29,
+      "tol": 0.2
+     },
+     {
+      "on": [
+       "altboot"
+      ],
+      "mm": [
+       29.6,
+       null
+      ],
+      "tol": 0.1
+     }
+    ]
+   },
+   "close_up": "alternator200_boot.png, https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+   "features": [
+    {
+     "what": "round cap",
+     "on": "altboot"
+    },
+    {
+     "what": "flat neck with cross ridges",
+     "on": "altboot"
+    },
+    {
+     "what": "thick collar with a groove",
+     "on": "altboot"
+    },
+    {
+     "what": "threaded post",
+     "on": "altpost"
+    }
+   ],
+   "does": "keeps the live battery post covered",
+   "held_by": [
+    "alternator rear shell"
+   ],
+   "paint": [
+    {
+     "on": [
+      "altboot"
+     ],
+     "px": [
+      70.9,
+      270.4,
+      124.1,
+      332.4
+     ],
+     "what": "soft black rubber with a satin bloom",
+     "shine": "matt"
+    }
+   ],
+   "only_photo": {
+    "why": "close-up of the police alternator; the maker shows the same boot larger on a sister alternator (ford_gl8665_rear)",
+    "looked": [
+     "fordpartsgiant.com, page of 4W7Z-10346-AA",
+     "rockauto.com, 2005 Crown Victoria 4.6L, same part",
+     "ford.com, search for 4W7Z-10346-AA",
+     "idmsvcs.com, picture galleries of the 2003-08 police cars"
+    ]
+   },
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/alternator200_side.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, side with the upper block towards the camera"
+    },
+    {
+     "file": "@PHOTOS@/single/alternator200_plug.png",
+     "source": "https://www.idmsvcs.com/2vmod/alternator/modelnumbers/11026/index.html",
+     "shows": "200 A police alternator, plug seat and cable boot"
+    }
+   ],
+   "made": "moulded",
+   "curves": [
+    {
+     "on": "altboot",
+     "mm": 11.4,
+     "seen": "round foot of the boot"
+    },
+    {
+     "on": "altboot",
+     "mm": 14.1,
+     "seen": "thick collar"
+    },
+    {
+     "on": "altboot",
+     "mm": 2.3,
+     "seen": "cross ridges of the neck"
+    }
+   ],
+   "no_size": {
+    "number": "Lester 8315",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "page of Lester 8315: picture and fit, only the size of the carton"
+     }
+    ],
+    "measured": "alternator200_back.png and its close-ups, on the scale of the same alternator in alternator200_front.png",
+    "against": [
+     {
+      "mm": 61.0,
+      "px": 131,
+      "source": "https://www.rockauto.com/en/moreinfo.php?pk=1295337",
+      "says": "TERREPOWER 8472, Outside Pulley Diameter: 61 mm"
+     },
+     {
+      "mm": 74.0,
+      "px": 164,
+      "source": "https://hc-cargo.com/gb/en/article/f032113709/alternator",
+      "says": "Mounting Bracket Distance 74.00"
+     }
+    ]
+   }
+  },
+  {
+   "part": "alternator bracket with heat shield",
+   "drawing": "2003-07 parts drawings, page 8",
+   "pieces": [
+    "altbracket",
+    "altearbolt*",
+    "altpostbolt*"
+   ],
+   "joins": "one pressed sheet: two arms bolted down on the ears of the alternator and on the posts of the water pipe, round shield behind them over the first inlet pipes",
+   "seen_in": "PICT0820, alternator top bracket: the original one on the left (F8AE-10153-AF), a later copy on the right",
+   "own_photo": {
+    "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+    "shows": "PICT0820, alternator top bracket: the original one on the left (F8AE-10153-AF), a later copy on the right",
+    "file": "@PHOTOS@/single/alt_brackets_oem.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/alt_brackets_oem.png",
+    "box": [
+     95,
+     95,
+     605,
+     725
+    ],
+    "front": [
+     0,
+     0.05,
+     1
+    ],
+    "level": [],
+    "without": {
+     "alternator": "loose bracket on the ground in the photo",
+     "altshell": "loose bracket on the ground in the photo",
+     "altcore": "loose bracket on the ground in the photo",
+     "altrod*": "loose bracket on the ground in the photo",
+     "altlong*": "loose bracket on the ground in the photo",
+     "altboot": "loose bracket on the ground in the photo",
+     "altplug": "loose bracket on the ground in the photo",
+     "altpin*": "loose bracket on the ground in the photo",
+     "altpost": "loose bracket on the ground in the photo",
+     "altpit": "loose bracket on the ground in the photo",
+     "altsink*": "loose bracket on the ground in the photo",
+     "altwind": "loose bracket on the ground in the photo",
+     "altdark": "loose bracket on the ground in the photo",
+     "altearbolt*": "bolts are out in the photo",
+     "altpostbolt*": "bolts are out in the photo",
+     "altfin*": "loose bracket on the ground in the photo",
+     "altgrille*": "loose bracket on the ground in the photo",
+     "altregpit": "loose bracket on the ground in the photo",
+     "altreghole": "loose bracket on the ground in the photo",
+     "altseatscrew*": "loose bracket on the ground in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "altbracket"
+      ],
+      "mm": [
+       185,
+       null
+      ],
+      "tol": 0.08
+     }
+    ]
+   },
+   "close_up": "alt_brackets_oem.png, https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+   "features": [
+    {
+     "what": "finger in front of each arm",
+     "on": "altbracket"
+    },
+    {
+     "what": "one hole in each arm",
+     "on": "altbracket"
+    },
+    {
+     "what": "pressed rib along one arm and along the neck",
+     "on": "altbracket"
+    },
+    {
+     "what": "small ear with a hole beside one arm",
+     "on": "altbracket"
+    },
+    {
+     "what": "shield that rises in a round hump",
+     "on": "altbracket"
+    },
+    {
+     "what": "two bolts into the alternator",
+     "on": "altearbolt*"
+    },
+    {
+     "what": "two bolts into the water pipe",
+     "on": "altpostbolt*"
+    }
+   ],
+   "does": "ties the top of the alternator to the engine and shields it from heat",
+   "held_by": [
+    "alternator"
+   ],
+   "number": "1W7Z-10153-DA (police)",
+   "paint": [
+    {
+     "on": [
+      "altshield*"
+     ],
+     "px": [
+      88.2,
+      272.2,
+      146.1,
+      301.3
+     ],
+     "what": "pressed steel with a glossy blue-black dip coat",
+     "shine": "gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/front_top_in_car.png",
+     "source": "https://www.idmsvcs.com/2vmod/intakemanifold/replace/pictures/index.html",
+     "shows": "PICT0457, cable bracket down to its stud, alternator bracket with its drip lip, fuel pressure regulator"
+    },
+    {
+     "file": "@PHOTOS@/single/alternator_bracket_drawing.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-alternator-bracket",
+     "shows": "9W7Z-10153-A, shop photo of the part alone"
+    }
+   ],
+   "made": {
+    "altbracket": "pressed",
+    "*": "turned"
+   },
+   "curves": [
+    {
+     "on": "altbracket",
+     "mm": 11.5,
+     "seen": "round end at the bolts"
+    },
+    {
+     "on": "altbracket",
+     "mm": 20.5,
+     "seen": "round hump of the shield"
+    }
+   ],
+   "no_size": {
+    "number": "none: listed as 1W7Z-10153-DA without any size",
+    "looked": [
+     {
+      "kind": "drawing",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Diagrams/",
+      "found": "the exploded factory drawing shows it in its place, without a single figure"
+     },
+     {
+      "kind": "manual",
+      "where": "https://charm.li/Ford/2005/Crown%20Victoria%20V8-4.6L%20SOHC%20VIN%20W/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Service%20and%20Repair/Removal/",
+      "found": "text and torque of this part are given, no size"
+     },
+     {
+      "kind": "catalogue",
+      "where": "https://www.rockauto.com/en/moreinfo.php?pk=1053371",
+      "found": "the alternator is listed, its bracket and heat shield are not"
+     }
+    ],
+    "measured": "alt_brackets_oem.png laid flat over its four bolt holes, which are as far apart as the ears of the alternator and the posts of the water pipe; hump off alternator_bracket_drawing.png",
+    "against": [
+     {
+      "mm": 9.0,
+      "px": 14,
+      "source": "https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx",
+      "says": "M8, normal fit, hole 9 mm"
+     }
+    ],
+    "one_only": "the four bolt holes are the only thing on the plate with a printed size"
+   }
+  },
+  {
+   "part": "power steering pump",
+   "drawing": "2003-07 parts drawings, page 6",
+   "pieces": [
+    "steer*"
+   ],
+   "joins": "four long bolts go through its barrels sideways into the engine, pulley pressed on its shaft, return hose on the tilted fitting",
+   "seen_in": "5W1Z-3A674-AA",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-pump-assy-power-steering_5w1z-3a674-aa.html",
+    "shows": "5W1Z-3A674-AA",
+    "file": "@PHOTOS@/single/shop_5w1z3a674aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none",
+     "edge": "nothing of the pump is cut"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/shop_5w1z3a674aa_1.png",
+    "box": [
+     0,
+     0,
+     400,
+     300
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "turn": 135,
+    "level": [
+     {
+      "a": "steerplate",
+      "b": "steerpump",
+      "mm": 2.5,
+      "tol": 2,
+      "seen": "thin steel plate lies on the black nose of the pump"
+     },
+     {
+      "a": "steercap*",
+      "b": "steerpump",
+      "mm": -2,
+      "tol": 3,
+      "seen": "six-sided plug a little smaller than the round housing it closes"
+     },
+     {
+      "a": "steernut*",
+      "b": "steerpump",
+      "mm": 0,
+      "tol": 3,
+      "seen": "brass block about as wide as the stem under it"
+     },
+     {
+      "a": "steerneck",
+      "b": "steernut*",
+      "mm": -1,
+      "tol": 3,
+      "seen": "hose neck comes out of the middle of the block, a little thinner"
+     }
+    ],
+    "without": {
+     "belt": "loose pump in the photo",
+     "steerbolt*": "loose pump in the photo, bolts beside it",
+     "steerpulley*": "loose pump without its pulley in the photo",
+     "steershaft": "hidden in the photo",
+     "water*": "loose pump in the photo",
+     "pump*": "loose pump in the photo"
+    },
+    "size": [
+     {
+      "on": [
+       "steerplate"
+      ],
+      "of": [
+       "steerpump"
+      ],
+      "wide": 0.32,
+      "tol": 0.15
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w1z3a674aa_1.png",
+     "@PHOTOS@/single/shop_5w1z3a674aa_2.png",
+     "@PHOTOS@/single/shop_5w1z3a674aa_3.png"
+    ],
+    "pose_pieces": [
+     "steer*",
+     "!steerpulley*",
+     "!steerneck"
+    ]
+   },
+   "close_up": "shop_5w1z3a674aa_1.png, https://www.fordpartsgiant.com/parts/ford-pump-assy-power-steering_5w1z-3a674-aa.html",
+   "features": [
+    {
+     "what": "steel plate like a keyhole round the seal",
+     "on": "steerplate"
+    },
+    {
+     "what": "ring of the shaft seal",
+     "on": "steerseal"
+    },
+    {
+     "what": "tall bolt blocks on both sides",
+     "on": "steerpump"
+    },
+    {
+     "what": "squared bore housing across, web below it",
+     "on": "steerpump"
+    },
+    {
+     "what": "raised pad beside the stem",
+     "on": "steerpump"
+    },
+    {
+     "what": "hex plug in the end of the bore",
+     "on": "steercap*"
+    },
+    {
+     "what": "six-sided fitting leaning back",
+     "on": "steernut*"
+    },
+    {
+     "what": "ridged hose neck",
+     "on": "steerneck"
+    },
+    {
+     "what": "sunk round cover in a rim behind",
+     "on": "steercover"
+    }
+   ],
+   "does": "makes the oil pressure that helps to steer",
+   "held_by": [
+    "world"
+   ],
+   "number": "5W1Z-3A674-AA",
+   "paint": [
+    {
+     "on": [
+      "steerpump"
+     ],
+     "px": [
+      80,
+      195,
+      115,
+      215
+     ],
+     "what": "black satin paint over a cast cover",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_5w1z3a674aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pump-assy-power-steering_5w1z-3a674-aa.html",
+     "shows": "5W1Z-3A674-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_5w1z3a674aa_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pump-assy-power-steering_5w1z-3a674-aa.html",
+     "shows": "5W1Z-3A674-AA"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "steerpump",
+     "mm": 21.0,
+     "seen": "round nose of the shaft"
+    },
+    {
+     "on": "steerpump",
+     "mm": 6.7,
+     "seen": "bolt barrel at the side"
+    },
+    {
+     "on": "steerpump",
+     "mm": 37.8,
+     "seen": "round body behind the nose"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "steerpulley",
+     "span": "round",
+     "mm": 143,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=13068097",
+     "says": "AAE PU100051, Outside Diameter: 143.00 mm"
+    }
+   ]
+  },
+  {
+   "part": "air conditioning compressor",
+   "drawing": "2003-07 parts drawings, page 3",
+   "pieces": [
+    "compressor",
+    "comp[bcns]*"
+   ],
+   "joins": "four long bolts through its ears into the block, two hose necks at the back",
+   "seen_in": "a c compressor 5W1Z-19V703-AA, picture 3",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-compressor-asy_5w1z-19v703-aa.html",
+    "shows": "5W1Z-19V703-AA",
+    "file": "@PHOTOS@/single/shop_5w1z19v703aa_1.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/a_c_compressor2.png",
+    "box": [
+     0,
+     0,
+     239,
+     210
+    ],
+    "front": [
+     -1,
+     0,
+     0
+    ],
+    "level": [
+     {
+      "a": "compcoil",
+      "b": "compressor",
+      "mm": 7,
+      "tol": 6,
+      "seen": "coil ring is wider than the neck of the casting behind it"
+     },
+     {
+      "a": "compcoil",
+      "b": "acpulley",
+      "mm": -1.5,
+      "tol": 4,
+      "seen": "coil sits just inside the back of the pulley"
+     },
+     {
+      "a": "compcoilplug",
+      "b": "compcoil",
+      "mm": -3.5,
+      "tol": 5,
+      "seen": "plug hangs on the ring"
+     },
+     {
+      "a": "compneck*",
+      "b": "compressor",
+      "mm": -6,
+      "tol": 6,
+      "seen": "hose necks stand on top, back from the edge of the ears"
+     },
+     {
+      "a": "compscrew*",
+      "b": "compressor",
+      "mm": -6,
+      "tol": 14,
+      "seen": "small screws stand on the bosses of the joint, inside the widest edge"
+     }
+    ],
+    "without": {
+     "compbolt*": "loose compressor in the photo, its bolts out"
+    },
+    "size": [
+     {
+      "on": [
+       "compressor"
+      ],
+      "mm": [
+       118,
+       null
+      ],
+      "tol": 0.4
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_5w1z19v703aa_1.png"
+    ],
+    "pose_pieces": [
+     "comp*",
+     "acpulley*",
+     "clutch*",
+     "!compbolt*"
+    ]
+   },
+   "close_up": "a_c_compressor2.png, https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-a-c-compressor",
+   "features": [
+    {
+     "what": "barrel with a rim at the rear cover",
+     "on": "compressor"
+    },
+    {
+     "what": "squared joint flange with bosses",
+     "on": "compressor"
+    },
+    {
+     "what": "four ears for the long bolts",
+     "on": "compressor"
+    },
+    {
+     "what": "six small screws",
+     "on": "compscrew*"
+    },
+    {
+     "what": "plug of the clutch coil",
+     "on": "compcoilplug"
+    }
+   ],
+   "does": "pumps the cooling gas of the air conditioning",
+   "held_by": [
+    "world"
+   ],
+   "number": "1L2Z-19703-DA",
+   "paint": [
+    {
+     "on": [
+      "compressor"
+     ],
+     "px": [
+      132.5,
+      53.6,
+      152.4,
+      69.6
+     ],
+     "what": "cast aluminium, pale grey-green, smooth as an egg shell",
+     "shine": "satin metal"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/a_c_compressor1.png",
+     "source": "https://www.fordpartsdeal.com/parts-select/ford-crown-victoria-a-c-compressor",
+     "shows": "a c compressor 8L2Z-19703-C, picture 2"
+    },
+    {
+     "file": "@PHOTOS@/single/enginefront.png",
+     "source": "https://www.idmsvcs.com/2vmod/enginemounts/pictures/index.html",
+     "shows": "steve8300enginetrans5, front with belt drive"
+    }
+   ],
+   "made": "cast",
+   "curves": [
+    {
+     "on": "compressor",
+     "mm": 51.1,
+     "seen": "round barrel"
+    },
+    {
+     "on": "compressor",
+     "mm": 11.0,
+     "seen": "ear of a long bolt"
+    },
+    {
+     "on": "compressor",
+     "mm": 6.9,
+     "seen": "boss of a joint screw"
+    }
+   ],
+   "sizes": [
+    {
+     "on": "acpulley",
+     "span": "round",
+     "mm": 106,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=9794796",
+     "says": "UAC CO2486AC, Pulley Outside Diameter: 106"
+    }
+   ]
+  },
+  {
+   "part": "compressor clutch",
+   "drawing": "2003-07 parts drawings, page 3",
+   "pieces": [
+    "acpulley*",
+    "clutch*"
+   ],
+   "joins": "pulley turning on the nose of the compressor, plate with three rubber feet in front",
+   "seen_in": "clutch end of compressor 5W1Z-19V703-AA",
+   "own_photo": {
+    "source": "https://www.fordpartsgiant.com/parts/ford-disc-assy-clutch_2l2z-19d786-aa.html",
+    "shows": "2L2Z-19D786-AA",
+    "file": "@PHOTOS@/single/shop_2l2z19d786aa_3.png",
+    "shown": {
+     "share": 1.0,
+     "covered": "nothing",
+     "marks": "none"
+    }
+   },
+   "match": {
+    "photo": "@PHOTOS@/single/ac_clutch.png",
+    "box": [
+     0,
+     0,
+     102,
+     97
+    ],
+    "front": [
+     0,
+     -1,
+     0
+    ],
+    "size": [
+     {
+      "on": [
+       "clutch"
+      ],
+      "of": [
+       "acpulley"
+      ],
+      "wide": 0.8,
+      "tol": 0.2
+     }
+    ],
+    "pose_photos": [
+     "@PHOTOS@/single/shop_8l2z19d784b_1.png"
+    ],
+    "pose_pieces": [
+     "acpulley"
+    ]
+   },
+   "does": "couples the compressor to the belt only when cold air is wanted",
+   "held_by": [
+    "air conditioning compressor"
+   ],
+   "number": "6C2Z-19D786-A, pulley 5C2Z-19D784-A, coil 1L2Z-19D798-AA",
+   "paint": [
+    {
+     "on": [
+      "acpulley"
+     ],
+     "px": [
+      34.8,
+      16.2,
+      44,
+      25.5
+     ],
+     "what": "black paint with a blue sheen over the belt grooves",
+     "shine": "half gloss"
+    }
+   ],
+   "sides": [
+    {
+     "file": "@PHOTOS@/single/shop_2l2z19d786aa_2.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-disc-assy-clutch_2l2z-19d786-aa.html",
+     "shows": "2L2Z-19D786-AA"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_8l2z19d784b_1.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-pulley-compressor_8l2z-19d784-b.html",
+     "shows": "8L2Z-19D784-B"
+    },
+    {
+     "file": "@PHOTOS@/single/shop_1l2z19d798aa_3.png",
+     "source": "https://www.fordpartsgiant.com/parts/ford-disc-magnetic_1l2z-19d798-aa.html",
+     "shows": "1L2Z-19D798-AA"
+    }
+   ],
+   "made": "turned",
+   "sizes": [
+    {
+     "on": "acpulley",
+     "span": "round",
+     "mm": 106,
+     "source": "https://www.rockauto.com/en/moreinfo.php?pk=9794796",
+     "says": "UAC CO2486AC, Pulley Outside Diameter: 106"
+    }
+   ]
+  },
+  {
+   "part": "water pump gasket",
+   "number": "F1VY-8507-A",
+   "drawing": "parts list, page 2",
+   "left_out": "squeezed behind the pump, nothing to see"
+  }
+ ]
+}

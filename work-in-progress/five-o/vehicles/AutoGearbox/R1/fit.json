@@ -1,0 +1,673 @@
+{
+ "loose": [],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "plugged": [],
+ "prints": [],
+ "tucked": [],
+ "facets": [
+  {
+   "at": [
+    0.149,
+    -0.1,
+    -0.24
+   ],
+   "within": 0.006,
+   "photo": "single/range_sensor.png",
+   "why": "the housing of the position sensor has straight edges with real corners, traced off its photo"
+  },
+  {
+   "at": [
+    -0.0361,
+    0,
+    -2.332
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0,
+    -0.0361,
+    -2.332
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0,
+    0.0361,
+    -2.332
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0.0361,
+    0,
+    -2.332
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    -0.0361,
+    0,
+    -0.941
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0,
+    -0.0361,
+    -0.941
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0,
+    0.0361,
+    -0.941
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0.0361,
+    0,
+    -0.941
+   ],
+   "within": 0.009,
+   "photo": "single/shop_5w7z4602a_3.png",
+   "why": "the ears of the fork are round at the end and run out in two straight flanks, as in the photo"
+  },
+  {
+   "at": [
+    0.17,
+    -0.118,
+    -0.26
+   ],
+   "within": 0.007,
+   "photo": "single/range_sensor.png",
+   "why": "the housing of the position sensor has straight edges with real corners, traced off its photo"
+  },
+  {
+   "at": [
+    0.067,
+    0.22,
+    -0.0403
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.067,
+    0.22,
+    -0.0403
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.207,
+    0.075,
+    -0.0343
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.191,
+    0.076,
+    -0.0343
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.217,
+    0.009,
+    -0.0343
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.194,
+    -0.072,
+    -0.0343
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.192,
+    -0.067,
+    -0.0343
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1745,
+    -0.097,
+    -0.332
+   ],
+   "within": 0.0044,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1735,
+    -0.098,
+    -0.307
+   ],
+   "within": 0.0044,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1715,
+    -0.1,
+    -0.263
+   ],
+   "within": 0.0044,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1455,
+    -0.088,
+    -0.521
+   ],
+   "within": 0.0044,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.116,
+    -0.12,
+    -0.195
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.052,
+    -0.12,
+    -0.195
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.057,
+    -0.12,
+    -0.195
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.13,
+    -0.12,
+    -0.199
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.159,
+    -0.12,
+    -0.256
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.161,
+    -0.12,
+    -0.346
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.161,
+    -0.12,
+    -0.446
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.134,
+    -0.12,
+    -0.533
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.127,
+    -0.12,
+    -0.535
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.161,
+    -0.12,
+    -0.446
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.166,
+    -0.12,
+    -0.351
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.167,
+    -0.12,
+    -0.258
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.055,
+    -0.12,
+    -0.549
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.04,
+    -0.12,
+    -0.549
+   ],
+   "within": 0.0048,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.072,
+    0.072,
+    -0.5799
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.071,
+    0.072,
+    -0.5799
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.097,
+    -0.03,
+    -0.5799
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.091,
+    -0.032,
+    -0.5799
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.07,
+    -0.094,
+    -0.5799
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.017,
+    -0.094,
+    -0.5799
+   ],
+   "within": 0.0064,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0706,
+    -0.085,
+    -0.6241
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0706,
+    -0.085,
+    -0.6241
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0344,
+    -0.1361,
+    -0.6241
+   ],
+   "within": 0.0088,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0344,
+    -0.1361,
+    -0.6241
+   ],
+   "within": 0.0088,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0774,
+    0.0072,
+    -0.7
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2075,
+    -0.106,
+    -0.314
+   ],
+   "within": 0.006,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1885,
+    -0.1079,
+    -0.2718
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1885,
+    -0.1116,
+    -0.3531
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2019,
+    -0.1002,
+    -0.0387
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2019,
+    -0.0922,
+    -0.1057
+   ],
+   "within": 0.0056,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1565,
+    -0.008,
+    -0.2148
+   ],
+   "within": 0.0088,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1659,
+    -0.008,
+    -0.2131
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1535,
+    -0.057,
+    -0.2118
+   ],
+   "within": 0.0088,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1629,
+    -0.057,
+    -0.2101
+   ],
+   "within": 0.008,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1284,
+    -0.0293,
+    -0.477
+   ],
+   "within": 0.004,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0375,
+    0.0375,
+    -2.3702
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0375,
+    0.0375,
+    -2.3702
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.0375,
+    -0.0375,
+    -2.3702
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0375,
+    -0.0375,
+    -2.3702
+   ],
+   "within": 0.0072,
+   "photo": "alldata-2003-07-parts",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "finish": {
+  "Gear": {
+   "is": "smooth",
+   "why": "castings, machined and painted steel, moulded plastic and rubber"
+  }
+ },
+ "unseen": {},
+ "seated": {
+  "tailbolt4": "single/gear_tail.png and the parts drawing: the rubber mount stands under this bolt and goes on after it",
+  "tailnut#": "single/gear_crossmember.png: the crossmember of the frame lies between plate and nut, 4 mm of steel",
+  "bellbolt4": "single/gear_cable_bracket.png: the bracket of the shift cable goes on after this bolt, screwed to two bosses of its own"
+ }
+}

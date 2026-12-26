@@ -1,0 +1,259 @@
+[
+ {
+  "id": "wheel-stud",
+  "pieces": [
+   "studR#"
+  ],
+  "type": "wheel stud 1/2-20",
+  "head": "round, pressed in from behind",
+  "drive": "none",
+  "finish": "zinc, thread worn",
+  "size_mm": [
+   12.7,
+   12.7,
+   7
+  ],
+  "count": 10,
+  "where": "axle flanges, five each on a 4.5 inch circle",
+  "photos": [
+   "five-o-photos/parts/brakerear.jpg"
+  ],
+  "known": "photo",
+  "source": [
+   "https://www.bing.com/images/search?q=ford+crown+victoria+wheel+stud+1/2-20+front+hub"
+  ]
+ },
+ {
+  "id": "axle-cover-bolt",
+  "pieces": [
+   "coverbolt#"
+  ],
+  "type": "bolt 5/16-18",
+  "head": "hex flange",
+  "drive": "hex 1/2 in",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   12.7,
+   12.7,
+   7
+  ],
+  "count": 10,
+  "where": "rim of the axle cover",
+  "photos": [
+   "five-o-photos/parts/watts.jpg",
+   "five-o-photos/parts/axle.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://www.ford-trucks.com/forums/614777-diff-cover-bolt-specs.html"
+  ],
+  "washer_mm": 18.3
+ },
+ {
+  "id": "guide-bolt-rear",
+  "pieces": [
+   "caliperR#bolt#"
+  ],
+  "type": "bolt M8 of the caliper guide pins, class from 25 Nm",
+  "head": "hex",
+  "drive": "hex 13 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   13,
+   13,
+   7
+  ],
+  "count": 4,
+  "where": "back of the rear calipers",
+  "photos": [
+   "five-o-photos/parts/brakerear.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ]
+ },
+ {
+  "id": "arm-bolt",
+  "pieces": [
+   "armbolt#"
+  ],
+  "type": "flange bolt M12, class from 90 to 150 Nm",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   11
+  ],
+  "count": 4,
+  "where": "arms at the axle",
+  "photos": [
+   "five-o-photos/parts/trailing.jpg",
+   "five-o-photos/parts/axle.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "arm-nut",
+  "pieces": [
+   "armnut#"
+  ],
+  "type": "flange nut M12",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   13
+  ],
+  "count": 4,
+  "where": "arms at the axle",
+  "photos": [
+   "five-o-photos/parts/trailing.jpg",
+   "five-o-photos/parts/axle.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "watts-bolt",
+  "pieces": [
+   "wattsbolt#",
+   "crankbolt#"
+  ],
+  "type": "flange bolt M12, class from 90 Nm",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   11
+  ],
+  "count": 4,
+  "where": "both ends of the Watts bars",
+  "photos": [
+   "five-o-photos/parts/watts.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "watts-nut",
+  "pieces": [
+   "wattsnut#"
+  ],
+  "type": "flange nut M12",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   13
+  ],
+  "count": 2,
+  "where": "Watts bars at the frame",
+  "photos": [
+   "five-o-photos/parts/watts.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "watts-pivot-nut",
+  "pieces": [
+   "wattspinnut"
+  ],
+  "type": "flange nut M16, class from 90 Nm",
+  "head": "hex flange",
+  "drive": "hex 24 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   24,
+   24,
+   14
+  ],
+  "count": 1,
+  "where": "middle of the Watts crank",
+  "photos": [
+   "five-o-photos/parts/watts.jpg"
+  ],
+  "known": "photo",
+  "source": [],
+  "washer_mm": 34.6
+ },
+ {
+  "id": "shock-nut",
+  "pieces": [
+   "shocknut#"
+  ],
+  "type": "flange nut M12",
+  "head": "hex flange",
+  "drive": "hex 18 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   18,
+   18,
+   12
+  ],
+  "count": 2,
+  "where": "lower end of the rear shocks",
+  "photos": [
+   "five-o-photos/parts/shockrear.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 25.9
+ },
+ {
+  "id": "shock-top-nut",
+  "pieces": [
+   "shocktopnut#"
+  ],
+  "type": "flange nut M10, class from 30 Nm",
+  "head": "hex flange",
+  "drive": "hex 15 mm",
+  "finish": "zinc, dull and stained",
+  "size_mm": [
+   15,
+   15,
+   10
+  ],
+  "count": 2,
+  "where": "upper end of the rear shocks",
+  "photos": [
+   "five-o-photos/parts/shockrear.jpg"
+  ],
+  "known": "standard",
+  "source": [
+   "https://tighttorque.com/cars/ford/crown-victoria-2",
+   "https://www.aspenfasteners.com/content/pdf/Metric_DIN_6921_spec.pdf"
+  ],
+  "washer_mm": 21.6
+ }
+]

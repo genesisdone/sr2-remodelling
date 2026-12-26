@@ -1,0 +1,117 @@
+CMP v8pump         L0 |   2474 off 0.28/0.89 turn 10.1 bent  6.4% ragged 2 edges 0 |   2104 off 0.31/1.05 turn  9.2 bent  5.4% ragged 0 edges 4
+CMP v8pump         L1 |   1298 off 0.73/4.94 turn 26.2 bent 25.2% |    748 off 0.74/4.53 turn 27.1 bent 27.5%
+CMP v8pump         L2 |    410 off 0.61/2.27 turn 16.5 bent 24.1% |    406 off 0.71/2.39 turn 17.9 bent 27.8%
+CMP v8adapter      L0 |   2600 off 0.27/0.89 turn  7.0 bent  4.1% ragged 1 edges 0 |   2468 off 0.35/1.21 turn  7.1 bent  4.3% ragged 0 edges 0
+CMP v8adapter      L1 |   1008 off 0.48/4.97 turn 12.2 bent 11.3% |    954 off 0.63/5.00 turn 13.4 bent 10.6%
+CMP v8adapter      L2 |    400 off 0.64/2.47 turn 14.9 bent 18.3% |    400 off 0.99/5.14 turn 18.3 bent 27.0%
+CMP v8crossover    L0 |   1878 off 0.27/0.65 turn  6.0 bent  2.7% ragged 0 edges 0 |   1882 off 0.67/3.44 turn  9.6 bent 10.9% ragged 0 edges 0
+CMP v8crossover    L1 |    860 off 0.58/5.47 turn 15.2 bent 11.2% |    800 off 0.96/5.21 turn 18.4 bent 20.7%
+CMP v8crossover    L2 |    418 off 0.61/2.64 turn 13.9 bent 15.3% |    524 off 1.05/4.18 turn 17.9 bent 26.4%
+CMP enginemount    L0 |   1726 off 0.46/1.79 turn  7.1 bent  5.6% ragged 1 edges 0 |   1726 off 0.47/2.34 turn  7.1 bent  7.0% ragged 1 edges 0
+CMP enginemount    L1 |    706 off 0.88/3.78 turn 12.6 bent 16.0% |    606 off 0.68/4.58 turn 11.0 bent 14.2%
+CMP enginemount    L2 |    358 off 0.72/2.91 turn 11.3 bent 13.1% |    336 off 0.83/7.32 turn 11.9 bent 16.0%
+CMP idlebody       L0 |    544 off 0.21/0.95 turn  9.2 bent  5.0% ragged 1 edges 0 |    562 off 0.14/0.50 turn  6.5 bent  2.9% ragged 0 edges 0
+CMP idlebody       L1 |    228 off 0.34/2.22 turn 11.2 bent 13.8% |    234 off 0.22/1.57 turn  9.7 bent 10.9%
+CMP idlebody       L2 |     98 off 0.46/2.64 turn 12.7 bent 16.7% |     92 off 0.66/5.36 turn 15.4 bent 21.8%
+CMP intakehead     L0 |   2356 off 0.38/0.87 turn  6.8 bent  3.5% ragged 2 edges 1 |   2376 off 0.45/1.69 turn  6.9 bent  3.5% ragged 0 edges 2
+CMP intakehead     L1 |    940 off 0.65/3.64 turn 11.1 bent 11.6% |    940 off 0.77/3.74 turn 13.3 bent 14.3%
+CMP intakehead     L2 |    414 off 1.11/4.50 turn 16.0 bent 19.6% |    418 off 1.42/7.05 turn 21.3 bent 27.3%
+CMP returnvalve    L0 |    850 off 0.20/0.57 turn  8.4 bent  5.7% ragged 1 edges 1 |    848 off 0.34/1.72 turn  8.8 bent  5.6% ragged 0 edges 0
+CMP returnvalve    L1 |    398 off 0.60/4.61 turn 19.0 bent 22.7% |    294 off 0.55/4.35 turn 16.7 bent 18.2%
+CMP returnvalve    L2 |    118 off 1.09/3.53 turn 26.2 bent 40.0% |    116 off 1.44/5.62 turn 29.8 bent 42.7%
+CMP throttle       L0 |   1848 off 0.28/0.65 turn  8.4 bent  6.7% ragged 1 edges 0 |   1778 off 0.27/0.67 turn  9.4 bent  9.6% ragged 0 edges 1
+CMP throttle       L1 |    690 off 0.64/4.62 turn 19.3 bent 23.2% |    710 off 0.58/4.32 turn 18.6 bent 22.4%
+CMP throttle       L2 |    266 off 1.04/4.38 turn 26.3 bent 31.2% |    266 off 1.06/4.87 turn 31.6 bent 37.5%
+CMP startercase    L0 |   2298 off 0.28/1.54 turn  7.9 bent  4.8% ragged 0 edges 2 |   2170 off 0.28/0.76 turn  6.7 bent  2.5% ragged 0 edges 0
+CMP startercase    L1 |    718 off 0.65/5.36 turn 16.3 bent 16.6% |    750 off 0.75/4.80 turn 18.6 bent 20.9%
+CMP startercase    L2 |    360 off 0.62/2.30 turn 15.1 bent 18.6% |    426 off 0.93/3.08 turn 17.9 bent 25.7%
+CMP gearcase       L0 |  10354 off 1.20/7.08 turn  8.1 bent  7.1% ragged 2 edges 3 |  10276 off 1.42/4.66 turn  9.3 bent 11.0% ragged 5 edges 8
+CMP gearcase       L1 |   5584 off 1.41/8.32 turn 11.3 bent 12.1% |   2628 off 2.99/18.37 turn 23.6 bent 25.0%
+CMP gearcase       L2 |   1986 off 1.61/8.09 turn 13.9 bent 17.0% |   2124 off 4.43/21.90 turn 38.5 bent 41.0%
+CMP waterpump      L0 |   1896 off 0.27/0.67 turn  7.6 bent  6.1% ragged 0 edges 0 |   2186 off 0.30/0.93 turn  8.1 bent  8.3% ragged 0 edges 0
+CMP waterpump      L1 |    752 off 0.60/2.57 turn 14.3 bent 16.9% |    680 off 0.53/2.34 turn 12.6 bent 15.8%
+CMP waterpump      L2 |    330 off 0.72/3.41 turn 17.2 bent 23.6% |    326 off 0.99/5.43 turn 18.4 bent 25.8%
+CMP compbody       L0 |   2386 off 0.44/1.31 turn 10.2 bent  7.9% ragged 1 edges 1 |   2460 off 0.71/2.77 turn 13.1 bent 17.3% ragged 0 edges 2
+CMP compbody       L1 |   1332 off 0.78/3.46 turn 14.0 bent 16.8% |   1244 off 1.10/3.89 turn 17.2 bent 21.3%
+CMP compbody       L2 |    302 off 1.20/5.73 turn 20.0 bent 24.4% |    304 off 1.70/5.33 turn 23.6 bent 33.9%
+CMP exmanl         L0 |   2090 off 0.52/2.23 turn  5.3 bent  2.6% ragged 5 edges 0 |   2066 off 0.73/4.89 turn  7.0 bent  4.6% ragged 0 edges 0
+CMP exmanl         L1 |    622 off 0.88/3.47 turn 11.6 bent  9.6% |    674 off 1.39/5.87 turn 15.6 bent 15.3%
+CMP exmanl         L2 |    214 off 1.95/8.29 turn 22.5 bent 30.0% |    210 off 3.28/15.88 turn 25.3 bent 38.6%
+CMP exmanr         L0 |   2092 off 0.53/2.24 turn  5.3 bent  2.5% ragged 3 edges 0 |   2112 off 0.76/6.07 turn  7.4 bent  4.6% ragged 0 edges 0
+CMP exmanr         L1 |    680 off 1.03/3.86 turn 13.5 bent 12.1% |    662 off 1.59/6.70 turn 16.7 bent 15.5%
+CMP exmanr         L2 |    210 off 2.23/15.15 turn 22.8 bent 29.2% |    230 off 2.97/14.83 turn 24.5 bent 35.5%
+CMP exshield       L0 |    700 off 0.54/1.43 turn 20.5 bent 10.7% ragged 0 edges 0 |    688 off 0.70/2.71 turn 19.1 bent 10.2% ragged 0 edges 0
+CMP exshield       L1 |    258 off 0.66/1.98 turn 19.9 bent  9.6% |    230 off 1.17/6.54 turn 48.1 bent 30.0%
+CMP exshield       L2 |     90 off 1.30/6.43 turn 50.3 bent 33.5% |     80 off 2.77/19.39 turn 52.9 bent 44.9%
+CMP tensionarm     L0 |   1594 off 0.23/0.54 turn  8.4 bent  7.7% ragged 0 edges 0 |   1580 off 0.27/1.20 turn  8.3 bent  6.9% ragged 0 edges 6
+CMP tensionarm     L1 |    688 off 0.60/2.29 turn 14.9 bent 20.2% |    688 off 0.62/4.25 turn 14.8 bent 19.8%
+CMP tensionarm     L2 |    228 off 0.98/3.52 turn 20.7 bent 27.9% |    248 off 1.51/12.65 turn 23.5 bent 34.0%
+CMP altregtri      L0 |    300 off 0.05/0.16 turn  6.9 bent  2.1% ragged 0 edges 0 |    266 off 0.07/0.34 turn  8.2 bent  8.0% ragged 0 edges 0
+CMP altregtri      L1 |    122 off 0.09/0.36 turn 10.5 bent  9.1% |    112 off 0.21/2.63 turn 16.7 bent 19.8%
+CMP altregtri      L2 |     40 off 0.23/1.24 turn 14.0 bent 20.8% |     48 off 0.27/2.67 turn 17.9 bent 22.5%
+CMP altplug        L0 |    252 off 0.08/0.21 turn  9.4 bent  1.2% ragged 0 edges 0 |    326 off 0.18/0.57 turn 10.1 bent  5.0% ragged 0 edges 0
+CMP altplug        L1 |    122 off 0.14/0.44 turn 10.5 bent  6.2% |    126 off 0.87/3.04 turn 17.7 bent 28.2%
+CMP altplug        L2 |     56 off 0.36/1.12 turn 12.6 bent 19.3% |     54 off 0.76/2.46 turn 17.4 bent 23.7%
+CMP altfront       L0 |   4130 off 0.31/0.72 turn  7.7 bent  4.8% ragged 0 edges 0 |   4140 off 0.50/3.02 turn  8.7 bent  7.3% ragged 0 edges 4
+CMP altfront       L1 |   1730 off 0.53/5.18 turn 13.4 bent 14.3% |   1430 off 0.93/6.33 turn 17.4 bent 21.0%
+CMP altfront       L2 |    676 off 1.26/8.54 turn 29.5 bent 36.2% |    698 off 1.65/8.12 turn 29.9 bent 38.3%
+CMP altrear1       L0 |   4318 off 0.29/0.68 turn  7.2 bent  4.4% ragged 2 edges 1 |   3828 off 0.34/1.36 turn  7.6 bent  6.9% ragged 0 edges 4
+CMP altrear1       L1 |   1570 off 0.53/3.14 turn 14.4 bent 16.2% |   1764 off 0.62/2.95 turn 13.3 bent 15.1%
+CMP altrear1       L2 |    666 off 1.26/8.41 turn 26.4 bent 34.4% |    760 off 1.85/9.64 turn 32.5 bent 40.4%
+CMP altblocks      L0 |    658 off 0.18/0.44 turn  9.0 bent  2.5% ragged 0 edges 0 |    776 off 0.54/2.71 turn  7.9 bent  4.5% ragged 0 edges 1
+CMP altblocks      L1 |    252 off 0.47/2.02 turn 12.0 bent 15.1% |    430 off 0.63/2.83 turn 10.8 bent 14.4%
+CMP altblocks      L2 |    276 off 25.71/61.47 turn 48.5 bent 69.0% |    118 off 1.24/6.04 turn 15.4 bent 21.2%
+CMP altrear        L0 |   5146 off 0.31/0.72 turn  7.7 bent  6.0% ragged 0 edges 1 |   5104 off 0.35/1.24 turn  8.2 bent  8.2% ragged 0 edges 5
+CMP altrear        L1 |   2636 off 0.43/3.10 turn 11.6 bent 11.4% |   2808 off 0.56/2.98 turn 12.5 bent 13.7%
+CMP altrear        L2 |    778 off 1.28/7.39 turn 30.6 bent 42.6% |    770 off 1.98/10.19 turn 36.1 bent 45.7%
+CMP altboot        L0 |    558 off 0.10/0.25 turn  7.8 bent  2.5% ragged 1 edges 0 |    510 off 0.17/0.45 turn 10.2 bent  7.0% ragged 0 edges 0
+CMP altboot        L1 |    258 off 0.19/0.56 turn  9.7 bent  7.0% |    256 off 0.26/1.02 turn 16.5 bent 22.0%
+CMP altboot        L2 |    110 off 0.42/1.49 turn 16.2 bent 21.8% |    110 off 0.41/1.42 turn 18.9 bent 29.7%
+CMP cablebracket   L0 |    688 off 0.18/0.56 turn  5.7 bent  5.0% ragged 0 edges 0 |    648 off 0.18/0.47 turn  5.2 bent  4.4% ragged 0 edges 0
+CMP cablebracket   L1 |    298 off 0.21/0.89 turn  7.9 bent  7.2% |    246 off 0.22/0.92 turn  7.4 bent  6.8%
+CMP cablebracket   L2 |    126 off 0.51/3.06 turn 14.1 bent 13.2% |    116 off 0.47/4.69 turn 10.6 bent 10.7%
+CMP cranksensor    L0 |    368 off 0.16/0.67 turn 10.7 bent  9.3% ragged 0 edges 0 |    368 off 0.21/1.11 turn 11.9 bent 13.6% ragged 1 edges 0
+CMP cranksensor    L1 |    140 off 0.49/2.24 turn 21.0 bent 29.6% |    146 off 0.45/2.71 turn 19.5 bent 26.4%
+CMP cranksensor    L2 |     60 off 1.11/4.41 turn 33.4 bent 49.7% |     58 off 1.40/9.61 turn 32.0 bent 47.7%
+CMP camsensor      L0 |    382 off 0.09/0.26 turn  8.9 bent  5.3% ragged 0 edges 0 |    354 off 0.18/0.93 turn 11.2 bent 10.5% ragged 0 edges 2
+CMP camsensor      L1 |    126 off 0.31/1.91 turn 17.9 bent 21.8% |    150 off 0.39/2.39 turn 18.2 bent 22.9%
+CMP camsensor      L2 |     64 off 0.62/1.91 turn 25.1 bent 36.4% |     64 off 0.73/3.17 turn 23.2 bent 29.1%
+CMP coilbody0      L0 |    336 off 0.16/0.50 turn  7.6 bent  3.8% ragged 1 edges 0 |    328 off 0.33/1.24 turn  8.5 bent  7.6% ragged 0 edges 0
+CMP coilbody0      L1 |    120 off 0.36/1.30 turn 12.4 bent 12.2% |    120 off 0.74/2.35 turn 16.0 bent 19.6%
+CMP coilbody0      L2 |     44 off 1.19/4.93 turn 23.1 bent 32.8% |     46 off 1.52/4.40 turn 21.5 bent 33.2%
+CMP crashbracket   L0 |    686 off 0.22/0.54 turn  6.5 bent  3.4% ragged 0 edges 0 |    710 off 0.26/0.78 turn  7.2 bent  4.0% ragged 0 edges 0
+CMP crashbracket   L1 |    330 off 0.52/3.32 turn 16.3 bent 11.4% |    328 off 0.48/3.33 turn 16.1 bent 11.4%
+CMP crashbracket   L2 |    146 off 1.09/10.22 turn 15.1 bent 17.0% |    146 off 0.93/4.11 turn 14.2 bent 16.2%
+CMP altbracket     L0 |   1208 off 0.20/0.48 turn  3.3 bent  2.0% ragged 0 edges 0 |    934 off 0.21/0.51 turn  4.0 bent  3.5% ragged 0 edges 0
+CMP altbracket     L1 |    510 off 0.24/0.66 turn  5.3 bent  3.5% |    408 off 0.23/0.56 turn  6.0 bent  5.3%
+CMP altbracket     L2 |    236 off 0.62/4.77 turn 11.4 bent 10.4% |    232 off 0.28/0.98 turn  7.7 bent  7.1%
+CMP coilbody1      L0 |    338 off 0.16/0.48 turn  7.6 bent  3.1% ragged 1 edges 0 |    334 off 0.36/1.73 turn  9.7 bent 10.4% ragged 0 edges 0
+CMP coilbody1      L1 |    120 off 0.36/2.09 turn 12.3 bent 11.8% |    120 off 0.74/2.40 turn 16.6 bent 19.9%
+CMP coilbody1      L2 |     46 off 0.97/3.90 turn 20.3 bent 30.2% |     46 off 1.56/5.72 turn 22.9 bent 35.3%
+CMP oilsensorbody  L0 |    206 off 0.11/0.50 turn 10.9 bent 12.3% ragged 0 edges 0 |    236 off 0.09/0.31 turn  9.6 bent  9.7% ragged 0 edges 0
+CMP oilsensorbody  L1 |    110 off 0.27/1.10 turn 17.8 bent 23.8% |    108 off 0.20/0.62 turn 14.1 bent 19.5%
+CMP oilsensorbody  L2 |     40 off 0.43/1.69 turn 20.8 bent 30.8% |     38 off 0.67/2.28 turn 27.0 bent 34.2%
+CMP leverplate     L0 |    480 off 0.09/0.22 turn  6.1 bent  3.6% ragged 0 edges 0 |    362 off 0.13/0.98 turn  5.4 bent  6.9% ragged 0 edges 0
+CMP leverplate     L1 |    150 off 0.12/0.65 turn  6.3 bent  7.4% |    204 off 0.24/2.75 turn  8.6 bent 12.5%
+CMP leverplate     L2 |     92 off 0.21/1.36 turn  9.0 bent 12.3% |     86 off 0.43/3.89 turn 11.5 bent 15.4%
+CMP levercam       L0 |    478 off 0.10/0.27 turn  6.5 bent  3.8% ragged 0 edges 0 |    418 off 0.17/1.35 turn  7.4 bent  7.7% ragged 0 edges 0
+CMP levercam       L1 |    210 off 0.18/2.14 turn  8.7 bent  9.5% |    156 off 0.29/2.88 turn 10.2 bent 12.2%
+CMP levercam       L2 |     82 off 0.32/1.71 turn 10.8 bent 13.9% |     96 off 0.74/5.46 turn 18.9 bent 24.0%
+CMP geartail       L0 |   3778 off 0.45/1.11 turn  5.2 bent  2.2% ragged 2 edges 0 |   2842 off 0.52/1.20 turn  5.8 bent  2.6% ragged 0 edges 0
+CMP geartail       L1 |   1770 off 0.55/3.81 turn  8.3 bent  6.4% |   1786 off 0.69/3.90 turn  7.7 bent  5.8%
+CMP geartail       L2 |    776 off 0.66/2.30 turn  9.5 bent 10.3% |    956 off 2.24/10.21 turn 16.0 bent 23.3%
+CMP oilpan         L0 |   2492 off 0.59/1.41 turn  4.0 bent  0.3% ragged 0 edges 0 |   2266 off 0.69/1.49 turn  4.6 bent  0.8% ragged 0 edges 0
+CMP oilpan         L1 |    830 off 0.64/1.53 turn  5.3 bent  1.4% |    758 off 0.72/1.61 turn  5.1 bent  1.4%
+CMP oilpan         L2 |    324 off 0.75/2.27 turn  6.4 bent  3.0% |    386 off 0.79/2.44 turn  6.1 bent  2.4%
+CMP v8sealplate    L0 |   1916 off 0.26/0.61 turn  5.0 bent  0.9% ragged 0 edges 1 |   1628 off 0.27/0.63 turn  5.2 bent  1.6% ragged 0 edges 2
+CMP v8sealplate    L1 |    698 off 0.30/0.91 turn  5.1 bent  4.0% |    754 off 0.33/1.04 turn  5.1 bent  6.8%
+CMP v8sealplate    L2 |    274 off 0.39/1.70 turn  6.2 bent  6.6% |    316 off 0.39/1.83 turn  6.8 bent  7.8%
+CMP mountcup       L0 |    402 off 0.17/0.40 turn  5.0 bent  0.2% ragged 0 edges 0 |    212 off 0.19/0.48 turn  4.9 bent  1.5% ragged 0 edges 0
+CMP mountcup       L1 |    160 off 0.18/0.42 turn  4.6 bent  0.8% |    136 off 0.26/1.67 turn  4.2 bent  5.1%
+CMP mountcup       L2 |     78 off 0.21/0.74 turn  4.3 bent  2.3% |    100 off 0.28/1.67 turn  4.3 bent  5.1%
+CMP mountrubber    L0 |    340 off 0.17/0.41 turn  5.4 bent  0.2% ragged 0 edges 0 |    250 off 0.23/0.68 turn  5.8 bent  2.3% ragged 0 edges 0
+CMP mountrubber    L1 |    154 off 0.20/0.46 turn  7.6 bent  1.2% |    166 off 0.26/0.92 turn  6.9 bent  5.0%
+CMP mountrubber    L2 |     76 off 0.29/0.88 turn  6.7 bent  4.3% |     76 off 0.50/1.32 turn  8.0 bent 11.7%
+CMP v8cover        L0 |   5120 off 0.63/1.52 turn  6.0 bent  2.9% ragged 0 edges 0 |   4964 off 0.71/3.11 turn  5.2 bent  2.9% ragged 0 edges 1
+CMP v8cover        L1 |   2574 off 0.82/7.79 turn  9.0 bent  7.8% |   2170 off 0.91/7.70 turn  8.8 bent  8.3%
+CMP v8cover        L2 |    896 off 0.87/3.52 turn  9.4 bent 11.2% |    854 off 1.21/8.86 turn 10.8 bent 14.1%
