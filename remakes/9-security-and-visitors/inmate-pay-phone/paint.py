@@ -104,16 +104,16 @@ def doodles(sd):
  else:
   U=write(U,'call me',30,280,26,1.7,g,.25,.95,.028,.06,.04);B=tag(B,60,470,36,2.6,g,-.1,2);B=write(B,'TINO',36,640,34,2.8,g,.05,1.,.03,.04,.24,.5);R=write(R,'0',150,360,30,1.6,g)
  return B,U,R
-def alu(p,w,tone=(164,167,166),rough=.44):
- c,r,m,h,s=brushed(p,w,tone,rough,7.,1.1);b=soft(12,p.u/2.2,p.v/70);c=c*(1+.018*b)[...,None];r=r+.012*b
+def alu(p,w,tone=(188,191,191),rough=.50):
+ c,r,m,h,s=brushed(p,w,tone,rough,7.,1.1);m=m*.45;b=soft(12,p.u/2.2,p.v/70);c=c*(1+.018*b)[...,None];r=r+.012*b
  return c,r,m,h,s
 def shell(p,w):
  k,nm=p.key.split('/')[:2];nm=nm.split('.')[0];c,r,m,h,s=alu(p,w);x,y,z=p.x,p.y,p.z;G0,G1,G2,G3,G4=G_(p);side=step(np.abs(p.N[...,0]),.8,.95)*(k=='shell')*(nm in('out','in'));sg=np.sign(x)
  im=once('holes',holes);H=look(im,4.,-(y-56)+110,890-z)*side;H=H*(np.abs(y-56)<109);c=mix(c,.95*H,(13,13,13));m=m*(1-H);r=r*(1-H)+.9*H;h=h-.35*H;s=s*(1-H)[...,None]+folds(p,-1.3*H)
  if not w:return c,r,m,h,s
- p.ao=np.maximum(p.ao,.38);q=soil(p);rim=sat(cv.GaussianBlur(H,(0,0),max(.8,1.5*p.s))*2.)*(1-H);c=mix(c,.35*rim,(108,106,100))
+ p.ao=np.maximum(p.ao,.55);q=soil(p);rim=sat(cv.GaussianBlur(H,(0,0),max(.8,1.5*p.s))*2.)*(1-H);c=mix(c,.35*rim,(108,106,100))
  # oxide clouds, dull film, dark runs below the holes
- ox=step(.7*G1+.6*G2+.35*G3+.9*step(z,300,90)+.3*(k=='step'),.6,2.9);c=mix(c,.36*ox,(186,187,182));r=r+.22*ox;m=m*(1-.35*ox);film=step(G0+.5*G1,-.6,1.4);c=mix(c,.34*film,(126,126,120));r=r+.08*film
+ ox=step(.7*G1+.6*G2+.35*G3+.9*step(z,300,90)+.3*(k=='step'),.6,2.9);c=mix(c,.36*ox,(186,187,182));r=r+.22*ox;m=m*(1-.35*ox);film=step(G0+.5*G1,-.6,1.4);c=mix(c,.30*film,(162,162,155));r=r+.08*film
  run=side*step(soft(33,y/7.,z/240),.7,1.9)*step(np.abs(y-56),110,85)*step(z,860,760);c=mix(c,.36*run,(96,90,80));r=r+.1*run
  # marker writing, each side by other hands; a side seen from within runs the other way
  inn=nm=='in';sd=(1 if x.mean()>0 else 2)+(4 if inn else 0);ims=once(f'pen{sd}',lambda:doodles(sd));u=(y+113) if (sd%2==1)!=inn else (113-y)
@@ -122,11 +122,11 @@ def shell(p,w):
  # front lip: rubbed bright by hands
  lp=step(-y,84,104)*step(np.abs(z-450),330,220)*(k=='shell');c=mix(c,.45*lp,(192,194,192));r=r-.15*lp;hd_=step(-y,40,100)*step(q.hand,.3,.8)*(k=='shell');c=mix(c,.30*hd_,(112,106,96));r=r+.08*hd_
  # floor and step: dust, coin scratches, spill, rust stains at the screws
- fl=step(p.N[...,2],.6,.95)*(z<200);c=mix(c,.62*fl*step(G1+.7*G2+.5*G3+.6,-.5,1.3),(98,92,80));r=r+.22*fl
+ fl=step(p.N[...,2],.6,.95)*(z<200);c=mix(c,.45*fl*step(G1+.7*G2+.5*G3+.6,-.5,1.3),(122,116,104));r=r+.22*fl
  for a,b in((-150,-70),(150,-70),(-150,60),(150,60)):d=np.hypot(x-a,y-b);kk=ga(np.maximum(d-5,0),6)*fl;c=mix(c,.7*kk*step(G4+.6,-.3,.9),(112,70,44));m=m*(1-.6*kk)
  d=np.abs(np.hypot((x-62)/1.4,y-10)-30-4*G2)-1.2;kk=ga(np.maximum(d,0),1.6)*fl*(z<100);c=mix(c,.6*kk,(66,50,34))
  for a,b,o in((-196.,-40,430),(196.,30,360),(196.,-62,700)):d=np.hypot(y-b,z-o)+1.6*G3;kk=step(d,9,7)*side*(nm=='in')*(np.sign(x)==np.sign(a));c=mix(c,.95*kk,(172,132,132));m=m*(1-kk);r=r*(1-kk)+.7*kk;s=s+folds(p,2.2*kk) # chewing gum
- up_=step(p.N[...,2],.6,.95)*(z>1000);c=mix(c,.55*up_*step(G1+.6*G2+.8,-.5,1.),(116,110,98));r=r+.25*up_
+ up_=step(p.N[...,2],.6,.95)*(z>1000);c=mix(c,.42*up_*step(G1+.6*G2+.8,-.5,1.),(148,143,131));r=r+.25*up_
  return dirt(p,q,c,sat(np.clip(r,.2,.95)),sat(m),h,s,grime=(62,56,46),dust=(142,136,122))
 def signim():
  "The word on the sign, 440 by 140 mm, 4 pixels per mm."
