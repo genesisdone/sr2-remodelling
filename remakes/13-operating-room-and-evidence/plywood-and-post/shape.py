@@ -27,9 +27,9 @@ def ply():
 def ply_nails():
  for i,(x,y,t) in enumerate(((-1180.,-772.,60.),(-180.,-778.,200.),(610.,770.,-40.),(1270.,-300.,110.))):
   d=A(cos(np.radians(t)),sin(np.radians(t)),0);B=lambda a,h:A(x,y,40.)+d*a+A(0,0,h)
-  with part(f'pin{i}',2,share='nail'):
-   r=2.4;k=4 if lod<1 else 3;th=np.linspace(0,2*pi,k+1);P_=[B(0,-4),B(0,9),B(5,17),B(14,22)] if lod<1 else [B(0,-4),B(0,12),B(14,22)] if lod<2 else [B(0,-4),B(14,22)];along('n','nail',np.column_stack([r*np.cos(th),r*np.sin(th)]),np.array(P_),np.cross(d,A(0,0,1)),tol=.001,least=(len(P_),k+1),dens=1.5,caps=False)
-   if lod<2:ax=unit(A(*(d*9+A(0,0,5))));turn('h','nail',[(0,-1.4),(5.6,-1.4),(5.6,.7),(0,1.)],Fr(B(14,22),np.cross(ax,A(0,0,1)),np.cross(ax,np.cross(ax,A(0,0,1)))),6,dens=1.5)
+  with part(f'pin{i}',1,share='nail'):
+   r=2.4;k=4 if lod<1 else 3;th=np.linspace(0,2*pi,k+1);P_=[B(0,-4),B(0,9),B(5,17),B(14,22)] if lod<1 else [B(0,-4),B(0,12),B(14,22)] if lod<3 else [B(0,-4),B(14,22)];along('n','nail',np.column_stack([r*np.cos(th),r*np.sin(th)]),np.array(P_),np.cross(d,A(0,0,1)),tol=.001,least=(len(P_),k+1),dens=1.5,caps=False)
+   if lod<3:ax=unit(A(*(d*9+A(0,0,5))));turn('h','nail',[(0,-1.4),(5.6,-1.4),(5.6,.7),(0,1.)],Fr(B(14,22),np.cross(ax,A(0,0,1)),np.cross(ax,np.cross(ax,A(0,0,1)))),6,dens=1.5)
 LEN,WI,HI=2937.,110.,90.
 def post():
  rn=np.random.default_rng(23);S=np.array([0,55,420,900,1330,1800,2240,2640,2850,LEN]);J=(range(10),(0,1,3,5,7,8,9),(0,4,8,9),(0,9))[lod];n=len(J)
@@ -45,8 +45,8 @@ def post():
 def nails():
  for i,(s,y,t) in enumerate(((380.,1022.,35.),(905.,1052.,160.),(2300.,1018.,-70.))):
   X=s-LEN/2;d=A(cos(np.radians(t)),sin(np.radians(t)),0);B=lambda a,h:A(X,y,88.)+d*a+A(0,0,h)
-  with part(f'nail{i}',2,share='nail'):
-   r=2.6;k=4 if lod<1 else 3;th=np.linspace(0,2*pi,k+1);P_=[B(0,-4),B(0,11),B(6,22),B(17,29)] if lod<1 else [B(0,-4),B(0,14),B(17,29)] if lod<2 else [B(0,-4),B(17,29)];along('n','nail',np.column_stack([r*np.cos(th),r*np.sin(th)]),np.array(P_),np.cross(d,A(0,0,1)),tol=.001,least=(len(P_),k+1),dens=1.5,caps=False)
-   if lod<2:ax=unit(A(*(d*11+A(0,0,7))));turn('h','nail',[(0,-1.4),(5.6,-1.4),(5.6,.7),(0,1.)],Fr(B(17,29),np.cross(ax,A(0,0,1)),np.cross(ax,np.cross(ax,A(0,0,1)))),6,dens=1.5)
+  with part(f'nail{i}',1,share='nail'):
+   r=2.6;k=4 if lod<1 else 3;th=np.linspace(0,2*pi,k+1);P_=[B(0,-4),B(0,11),B(6,22),B(17,29)] if lod<1 else [B(0,-4),B(0,14),B(17,29)] if lod<3 else [B(0,-4),B(17,29)];along('n','nail',np.column_stack([r*np.cos(th),r*np.sin(th)]),np.array(P_),np.cross(d,A(0,0,1)),tol=.001,least=(len(P_),k+1),dens=1.5,caps=False)
+   if lod<3:ax=unit(A(*(d*11+A(0,0,7))));turn('h','nail',[(0,-1.4),(5.6,-1.4),(5.6,.7),(0,1.)],Fr(B(17,29),np.cross(ax,A(0,0,1)),np.cross(ax,np.cross(ax,A(0,0,1)))),6,dens=1.5)
 def model():
  ply();ply_nails();post();nails()
