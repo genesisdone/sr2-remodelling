@@ -2,9 +2,9 @@
  "what": "16-fences-gates-and-street/pole-transformer",
  "status": "finished",
  "by": "Bowling4Kleers",
- "class": "furniture",
+ "class": "device",
  "triangles": [
-  7976,
+  9072,
   3404,
   1350,
   496

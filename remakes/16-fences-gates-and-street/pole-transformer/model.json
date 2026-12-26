@@ -1,6 +1,6 @@
 {
  "name": "PoleTransformer",
- "class": "furniture",
+ "class": "device",
  "sheets": {
   "Can": 4096
  },
