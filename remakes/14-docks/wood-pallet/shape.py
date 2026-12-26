@@ -20,7 +20,7 @@ def lumber(name,b,q,z0,z1,length,flip=False,sink=0.):
  q=np.array(q,float);z0=np.broadcast_to(np.array(z0,float),4);z1=np.array(np.broadcast_to(z1,4),float);width=np.linalg.norm(q[3]-q[0]);thick=float((z1-z0).mean())
  st=sorted({*BASE}|{a for _,at,_ in CUT[b] for a in at}|({2145} if length>2000 else set()));st=[s for s in st if s<=length and not(length>2000 and s==1880)]
  if lod==1:st=[s for s in st if s in(0,length) or any(h>8 and s==a for _,at,d in CUT[b] for a,h in zip(at,d)) or any(max(d)>18 and s in(at[0],at[-1]) for _,at,d in CUT[b])]
- if lod==2:st=[0]+[s for s in st if b=='B' and s in(820,930,1090,1180)]+[length]
+ if lod==2:st=[0]+[s for s in st if s in dict(A=(1560,),B=(820,930,1090,1180)).get(b,())]+[length]
  if lod==3:st=[0,length]
  s=np.array(st,float);n=len(s);c=(5.,0,0,0)[lod];o=[gone(b,0,s),gone(b,1,s)] if lod<3 else [0*s,0*s];W=width;H=thick
  sec=[(o[0]+c,0*s),(o[0],0*s+c),(o[0],0*s+H-c),(o[0]+c,0*s+H),(W-o[1]-c,0*s+H),(W-o[1],0*s+H-c),(W-o[1],0*s+c),(W-o[1]-c,0*s)]
@@ -46,9 +46,10 @@ def nails():
    for j,t in enumerate((.16,.52,.85)):
     X=x if x is not None else -61+75*(1077-(q[0,1]*(1-t)+q[3,1]*t))/2143;X=X+(14,-16,9)[(j+i)%3];a=(X-q[0,0])/(q[1,0]-q[0,0]);w=np.array([(1-a)*(1-t),a*(1-t),a*t,(1-a)*t]);y=float(w@q[:,1]);h=float(w@np.array(z,float))
     if b=='B' and i==1 and j==2:continue # the wedge took this one along
+    if lod>1 and abs(X-842)<9 and abs(y+819)<9:continue # stands over a worn edge that is straight at this distance
     if lod:
      f=Fr((X,y,h),(1,0,(z[1]-z[0])/1880),(0,1,(z[3]-z[0])/284));t=np.arange(6 if lod<2 else 4)*2*pi/(6 if lod<2 else 4);q6=np.stack([6.2*np.cos(t),6.2*np.sin(t)],1)
-     with part(f'nail{b}{i}{j}',2,share='nail',face=(0,0,1)):add(f(q6[:,0],q6[:,1],2.5),[tuple(range(len(t)))],q6+6.2,island('n1',12.4,12.4,'nail','round',1,M0))
+     with part(f'nail{b}{i}{j}',2,share='nail',face=(0,0,1)):add(f(q6[:,0],q6[:,1],1.1 if lod<2 else .5),[tuple(range(len(t)))],q6+6.2,island('n1',12.4,12.4,'nail','round',1,M0))
      continue
     with part(f'nail{b}{i}{j}',2,share='nail'):turn('n','nail',[(6.4,-1.5),(6.2,1.1),(0,2.9)],Fr((X,y,h),(1,0,(z[1]-z[0])/1880),(0,1,(z[3]-z[0])/284)),n=8)
 def model():
