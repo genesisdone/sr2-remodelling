@@ -72,7 +72,8 @@ def liner():
 def bar(name,P,torn=False,seed=0):
  "Round bar 78 mm thick, a little bowed and eaten by rust."
  g=np.random.default_rng(seed);P=np.array(P,float);n=len(P);f=1-np.abs(g.normal(0,.02,n)) if torn else np.full(n,1-abs(g.normal(0,.025)));sec=circle(39.,n=((26 if torn else 20),10,6,4)[lod])
- if torn:f[:]=1;f[-3:]=(.97,.84,.55)
+ if torn: # the broken end is worn round
+  a=np.sin(np.linspace(0,1,9)*pi/2)[1:];P=np.vstack([P[:-3],P[-4]+(P[-1]-P[-4])*a[:,None]]);n=len(P);f=np.ones(n);f[-8:]=.55+.45*np.sqrt(1-a*a)
  with part(name):along('b','bar',sec,R(P[:,0],P[:,1],P[:,2]),R.y if abs(P[1,1]-P[0,1])<abs(P[1]-P[0]).max()*.5 else R.x,scale=lambda i,q:np.array(q)*f[i],caps=True,tol=.24 if lod<1 else .8,least=(2,len(sec)))
 def bend(K,n=9):
  "Smooth line through a few places."
