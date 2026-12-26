@@ -4545,8 +4545,9 @@
   "status": "older"
  },
  "3-ward-fittings/sample-bottle": {
-  "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
-  "status": "older"
+  "note": "Specimen bottle: rebuilt from real bottles, own label, cap ribs, tape and wear",
+  "scripts": "remakes/3-ward-fittings/sample-bottle",
+  "status": "finished"
  },
  "3-ward-fittings/scrub-station": {
   "note": "All parts kept at every distance; far arms and strainer no longer clash",
@@ -4585,22 +4586,22 @@
   "folder": "remakes/37-police-rooms-and-science-museum/orange-traffic-cone",
   "note": "",
   "pictures": [
+   "latest_front.webp",
+   "latest_back.webp",
+   "latest_side.webp",
    "front.webp",
    "rear.webp",
-   "compare_front.webp",
-   "compare_underside.webp",
    "top.webp",
    "bandv.webp",
-   "below.webp",
-   "levels.webp"
+   "below.webp"
   ],
   "scripts": "remakes/37-police-rooms-and-science-museum/orange-traffic-cone",
   "status": "finished",
   "tris": [
-   2198,
-   752,
-   208,
-   76
+   1430,
+   500,
+   308,
+   68
   ]
  },
  "4-building/ashtray": {
