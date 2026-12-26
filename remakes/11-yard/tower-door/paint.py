@@ -10,6 +10,13 @@ def grain(p,seed,mm):
  o=np.zeros(p.shape,'f')
  for ax in range(3):a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*soft(seed,a/mm,b/mm)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def folds(p,H):
  "Relief of a height field in millimetres."
  gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.6));return np.stack([-gx,gy],-1)*p.s
@@ -48,7 +55,7 @@ def plank(p,w):
  for y in(-385,385):d=np.hypot(np.maximum(np.abs(p.y-y)-28,0),np.maximum(p.x-170,0));st=np.maximum(st,ga(d,9)*(.55+.3*G2))
  c=mix(c,.62*sat(st),(44,37,31));k=ga(np.hypot((p.x-596)/70,p.y/150),1.)*step(G2+.6*G3+.5,-.4,1.2);c=mix(c,.34*k,(66,54,42));r=r-.12*k # hands
  k=step(soft(17,p.x/90,p.y/90)+.5*G2,1.5,1.75)*ga(np.maximum(np.minimum(646-np.abs(p.y),692-np.abs(p.x)),0),190);c=mix(c,.20*k,(128,128,116)) # old damp
- q=soil(p);q.dust=.35*q.dust;return lift(dirt(p,q,c,sat(np.clip(r,.4,.97)),mt,h,s,grime=(40,34,27),dust=(128,118,98)),1.6)
+ q=soil(p);q.dust=.35*q.dust;return lift(dirt(p,q,c,sat(np.clip(r,.4,.97)),mt,h,s,grime=(40,34,27),dust=(128,118,98)),1.2)
 def frame(p,w):
  "Long grain on every side, laid out by which side of the frame it is."
  side=np.abs(p.x)/767.-np.abs(p.y)/721.>0;sd=int(np.median(np.where(side,np.sign(p.x)+1,np.sign(p.y)+6)));a=np.where(side,p.y,p.x);b=np.where(side,767-np.abs(p.x),721-np.abs(p.y))+np.maximum(p.z-19,0)*(np.abs(p.N[...,2])<.4);far='_far' in p.key
