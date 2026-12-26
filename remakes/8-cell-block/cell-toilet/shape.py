@@ -31,7 +31,7 @@ def bowl():
   Z=(0.,12.,14.2,17.,21.,28,62,94,108,122,137,155,178,205,236,270,310,384) if lod<1 else (0,15,92,150,210,276,345) if lod<2 else (0,92,150,210,330) if lod<3 else (0,92,210,330)
   R=[(body(z,{0.:-8.,12.:-8.,14.2:-6.,17.:-3.1,21.:-1.,15:-5.}.get(z,0) if lod<2 else 0),z) for z in Z]+([(body(420,0),z) for z in(410.,)]+[(body(420,i),z) for i,z in((1.2,415.4),(4.4,418.8),(9,420))] if lod<1 else [(body(420,0),411),(body(420,6),420)] if lod<2 else [(body(420,0),420)])
   P,c=loops('out','china',R,split=(0,N));a=R[-1][0][c]
-  M=(48,24,18,12)[lod];e=lambda k,o=0:egg(-376+k*250-o,166-k*66+o,(222+o)*(1-k)+k*92,-128+k*96,M)
+  M=(46,24,18,12)[lod];e=lambda k,o=0:egg(-376+k*250-o,166-k*66+o,(222+o)*(1-k)+k*92,-128+k*96,M)
   I0=[(e(0,8),420),(e(0,3.6),418.4),(e(0,.8),414.4),(e(0),404),(e(.03,4),384),(e(.09),364),(e(.18),345),(e(.29),327),(e(.41),310),(e(.54),295.5),(e(.67),284.5),(e(.80),276),(e(.93),270)];I=I0 if lod<1 else [(e(0,5),420),(e(0),411),(e(.03),384),(e(.24),334),(e(.55),294),(e(.93),270)] if lod<2 else [(e(0),420),(e(.24),334),(e(.55),294),(e(.93),270)] if lod<3 else [(e(0),420),(e(.24),334),(e(.55),294),(e(.93),270)]
   b=I[0][0];Q=np.array([up(q[::-1],z) for q,z in I]);w=np.array([0,-32.]);d=Q[...,:2]-w;g=np.linalg.norm(d,axis=2);Q0=np.array([up(q[::-1],z) for q,z in I0]);g0=np.linalg.norm(Q0[...,:2]-w,axis=2)
   far=g0[-1]+np.r_[np.zeros((1,g0.shape[1])),np.linalg.norm(np.diff(Q0[::-1],axis=0),axis=2).cumsum(0)][::-1]
@@ -46,7 +46,7 @@ def slab(name,kind,R,w,h,r,cx,cy,n,low=True,top=True,dens=1.,tri=None):
  for v in R:q=ring(w-2*v[0],h-2*v[0],max(r-v[0],2),n);P.append(np.stack([cx+q[:,0],cy+q[:,1],0*q[:,0]+v[1]],1))
  P=np.array(P);_,c=sheet(name,kind,P,tol=.01,rows=range(len(P)),grain='u',split=tuple(k*(n+1)+e for k in range(4) for e in(0,n) if k*(n+1)+e),dens=dens)
  for on,k,m in((low,0,'low'),(top,-1,'top')):
-  if on:q=P[k][c[:-1]];poly(name+m,kind,q,q[:,:2],dens=dens*(.5 if k==0 else 1.))
+  if on:q=P[k][c[:-1]][::1 if k else -1];poly(name+m,kind,q,q[:,:2],dens=dens*(.5 if k==0 else 1.))
 def tank():
  n=(6,3,1,1)[lod]
  with part('shelf'):slab('s','china',[(0,416),(0,447),(1.8,450.6),(6,452)] if lod<1 else [(0,416),(0,447),(5,452)] if lod<2 else [(0,416),(0,452)],196,162,20,0,341.5,(5,2,1,1)[lod],low=False)
@@ -73,7 +73,7 @@ def seat():
  def side(H,half):
   D=dense(H*A(1,-1))*A(1,-1);return D # left front end, back, right front end
  I,O=side(ins,0),side(out,0);k=spread(.5*(I+O),m,.5);t=np.array([np.argmin(np.hypot(*(.5*(I+O)-q).T)) for q in k]);I,O=I[t],O[t]
- nose=((-13.,.80),(-20.5,.52),(-24.,.26)) if lod<1 else ((-16.,.6),) if lod<2 else () # rounded ends
+ nose=((-9.,.927),(-16.4,.731),(-20.8,.5),(-23.1,.276)) if lod<1 else ((-16.,.6),) if lod<2 else () # rounded ends
  def end(k,s):
   a,b=I[k],O[k];c=(a+b)/2;d=unit((I[k]+O[k])/2-(I[k-s]+O[k-s])/2);o=[(c+(a-c)*w-d*(-g),c+(b-c)*w-d*(-g)) for g,w in [(-x,y) for x,y in nose]];return o
  a=end(0,-1);b=end(-1,1);S=(-24. if lod<1 else -16.) if nose else 0
