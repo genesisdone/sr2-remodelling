@@ -1294,7 +1294,7 @@
   "scripts": "remakes/12-staff-and-kitchen/dolly",
   "status": "finished",
   "tris": [
-   5808,
+   7952,
    2692,
    1468,
    492
@@ -4867,7 +4867,7 @@
   "scripts": "remakes/8-cell-block/broken-security-camera",
   "status": "finished",
   "tris": [
-   5707,
+   5887,
    3077,
    1221,
    525
@@ -5220,7 +5220,7 @@
   "scripts": "remakes/8-cell-block/cell-toilet",
   "status": "finished",
   "tris": [
-   7990,
+   7994,
    2466,
    992,
    490
