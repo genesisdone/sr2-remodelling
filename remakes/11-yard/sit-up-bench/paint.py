@@ -29,16 +29,16 @@ def welds(p):
  elif 'stem' in k or 'holder' in k:d=np.minimum(np.abs(l.z-25),box(l.x,l.y-1329,l.z-202,28,24,1))
  return d
 def tube(p,w,hook=False):
- o=n(p.S('PaintedMetal014','Roughness',3,4));c=full(p,(110,113,118))*(1+.025*o)[...,None];r=.52+.05*o;m=np.zeros(p.shape,'f');h=.55+.015*o;s=p.slope('PaintedMetal009',3.,16.,4);k='spine' in p.key;l=slope_(p)
+ o=n(p.S('PaintedMetal014','Roughness',3,4));c=full(p,(74,78,85))*(1+.025*o)[...,None];r=.52+.05*o;m=np.zeros(p.shape,'f');h=.55+.015*o;s=p.slope('PaintedMetal009',3.,16.,4);k='spine' in p.key;l=slope_(p)
  if k:u=(-(l.y-1203)+95)*6;ink=cv.remap(print_(),np.float32(u),np.float32((17-l.z)*6),cv.INTER_LINEAR,borderMode=cv.BORDER_CONSTANT)*(p.N[...,0]<-.7)
  if not w:return (mix(c,.85*ink,(214,212,204)) if k else c),r,m,h,s
  p.ao=np.maximum(p.ao,.35);G0,G1,G2,G3,G4=[grain(p,a,b) for a,b in((3,240),(5,90),(6,32),(7,11),(8,4.))];up=step(p.N[...,2],.3,.9)
- c=mix(c,.40*step(G0+.5*G1,-.3,1.5),(133,135,136));c=mix(c,.35*step(-G0+.5*G1,.1,1.6),(86,89,93));c=mix(c,.30*up,(146,147,145));r=r+.14*up
+ c=mix(c,.40*step(G0+.5*G1,-.3,1.5),(93,97,102));c=mix(c,.35*step(-G0+.5*G1,.1,1.6),(56,60,66));c=mix(c,.30*up,(108,110,110));r=r+.14*up
  if k:c=mix(c,.85*ink*(1-.8*step(G2+.7*G3+.5*G4,.5,1.1)),(206,204,196))
  d=welds(p);low=np.exp(-np.maximum(p.z,0)/45.);e=1.0*p.crest+.42*G2+.36*G3+.22*G4+1.0*np.exp(-d/11.)+.55*low-.35;gone=step(e,.98,1.12);R=rusted(p,G2,G3,G4);bare=full(p,(124,119,112));ru=step(.6*G2+.5*G3+.4*G4+1.2*np.exp(-d/16.)+.8*low,-.3,.6)
  if hook:
   seat=step(p.z,1001,1004)*step(-p.z,-1046,-1020)*step(p.N[...,2]-.45*p.N[...,1],.1,.6);gone=np.maximum(gone,seat*step(G2+.6*G3+1.5,-.2,.5));ru=ru*(1-.85*seat)
- ring_=sat(cv.GaussianBlur(gone,(0,0),max(1.,1.3*p.s))*1.8)*(1-gone);c=mix(c,.4*ring_,(150,148,143));halo=sat(cv.GaussianBlur(gone,(0,0),max(1.,5*p.s))*1.5)*(1-gone)*ru;c=mix(c,.38*halo,(128,92,66))
+ ring_=sat(cv.GaussianBlur(gone,(0,0),max(1.,1.3*p.s))*1.8)*(1-gone);c=mix(c,.4*ring_,(112,112,110));halo=sat(cv.GaussianBlur(gone,(0,0),max(1.,5*p.s))*1.5)*(1-gone)*ru;c=mix(c,.38*halo,(128,92,66))
  c=c*(1-gone)[...,None]+mix(bare,ru,R)*gone[...,None];r=r*(1-gone)+(.45+.35*ru)*gone;m=.8*gone*(1-ru);h=h-.13*gone
  side=step(np.abs(p.N[...,2]),.5,.3);run=side*step(.7*G2+.6*tex(11,p.x+p.y,p.z*.25,9),.3,1.6)
  z0=0.
@@ -77,12 +77,12 @@ def crack(p,seed,mm,wd):
  a=tex(seed,p.x+9*tex(seed+1,p.x,p.y,mm*.7),p.y,mm);gx=np.hypot(cv.Sobel(a,cv.CV_32F,1,0,scale=.125),cv.Sobel(a,cv.CV_32F,0,1,scale=.125))*p.s;return np.clip(1-np.abs(a)/np.maximum(gx,.02)/wd,0,1)
 def vinyl(p,w,top=True):
  W=p;p=slope_(p)
- o=n(p.S('Leather026','Roughness',4,3));c=full(p,(70,71,73))*(1+.03*o)[...,None];r=.50+.05*o;m=np.zeros(p.shape,'f');h=.55+.03*o;s=p.slope('Leather026',4.,20.,3)
+ o=n(p.S('Leather026','Roughness',4,3));c=full(p,(56,58,62))*(1+.03*o)[...,None];r=.40+.05*o;m=np.zeros(p.shape,'f');h=.55+.03*o;s=p.slope('Leather026',4.,26.,3)
  if not w:return c,r,m,h,s
  p.ao=np.maximum(p.ao,.4);G0,G1,G2,G3,G4=[grain(p,a,b) for a,b in((13,260),(15,95),(16,34),(17,12),(18,4.5))];q=soil(W);x,y=p.x-CX,p.y
- up=step(p.N[...,2],.2,.85);sun=up*(.75+.2*G0);c=mix(c,.55*sat(sun),(104,102,99));c=mix(c,.28*step(G1+.5*G2,-.2,1.5)*(.35+.65*up),(124,120,112));c=mix(c,.30*step(-G1+.6*G2,.1,1.6),(62,61,61));r=r+.16*sat(sun)
+ q.dust=.35*q.dust;q.film=.6*q.film;up=step(p.N[...,2],.2,.85);sun=up*(.75+.2*G0);c=mix(c,.38*sat(sun),(82,82,82));c=mix(c,.16*step(G1+.5*G2,-.2,1.5)*(.35+.65*up),(124,120,112));c=mix(c,.30*step(-G1+.6*G2,.1,1.6),(62,61,61));r=r+.05*sat(sun)
  if top:
-  body=sum(t*ga(x-a,rx)*ga(y-b,ry) for a,b,rx,ry,t in((0,640,150,190,1.),(8,250,165,170,1.)));body=sat(body*(.8+.3*G2));c=mix(c,.50*body,(66,65,65));r=r-.20*body;h=h-.02*body
+  body=sum(t*ga(x-a,rx)*ga(y-b,ry) for a,b,rx,ry,t in((0,640,150,190,1.),(8,250,165,170,1.)));body=sat(body*(.8+.3*G2));c=mix(c,.50*body,(48,49,51));r=r-.20*body;h=h-.02*body
   # fine crackle where the back lies, one long split with yellow foam
   zone=step(.9*ga(y-660,190)+.6*ga(y-230,150)+.5*ga(y-1040,50)+.35*G1+.2*G2,.45,1.1);cr=np.maximum(crack(p,21,21.,1.6),.7*crack(p,25,10.,1.3)*step(G2,-.2,.9))*zone;c=mix(c,.75*cr,(46,42,38));h=h-.16*cr;pale=sat(cv.GaussianBlur(cr,(0,0),max(1.,1.2*p.s))*1.6)*(1-cr);c=mix(c,.30*pale,(142,138,130))
   sx=x-118+5*np.sin(y/19+1)+4.*tex(43,y,0*y,26);L=1-((y-455)/58)**2;wd=4.6*np.sqrt(np.clip(L,0,1))+.8*tex(44,y,0*y,9)*(L>0);sp=step(wd-np.abs(sx),-.4,.5)*(L>0);lip=np.exp(-((np.abs(sx)-wd-2.2)/2.2)**2)*step(L,0,.15)*(1-sp)

@@ -53,7 +53,7 @@ def model():
   f=Fr(SL(-3+s*64.,1329.,225.),n,np.cross((s,0,0),n)) # third direction points outward
   with part(f'sleeve{s}',share='sleeve'):turn('s','foam',[(23.5,4.),(36.,0.),(42.,3.),(45.,10.),(45.,205.),(42.,212.),(36.,215.),(22.,216.)] if lod<1 else [(23.5,2.),(38.,0.),(45.,8.),(45.,207.),(38.,215.),(22.,216.)] if lod<2 else [(0.,0.),(45.,0.),(45.,216.),(0.,216.)],f,32,tol=1. if lod<2 else 1.3)
   if 1:
-   with part(f'endwasher{s}',3,share='endwasher'):turn('w','bolt',[(29.,214.),(30.,215.),(30.,218.),(28.8,219.),(0,219.)] if lod<1 else [(30.,214.),(30.,219.),(0,219.)],f,24,tol=.8)
+   with part(f'endwasher{s}',3,share='endwasher'):turn('w','bolt',[(29.,214.),(30.,215.),(30.,218.),(28.8,219.),(0,219.)] if lod<1 else [(30.,214.),(30.,219.),(0,219.)],f,(24,24,32,64)[lod],tol=.001 if lod else .8,shape=(lambda t,r:1.) if lod else None)
    bolt(f'endbolt{s}',f.at(0,0,219.,17),af=17.,h=6.4,washer=False,kind='bolt',upto=1)
  R=Fr((-190.,RY,RZ),(0,1,0),(0,0,1))
  with part('rod'):turn('r','rod',[(0,0),(15.,0),(17.,2.),(17.,374.),(15.,376.),(0,376.)] if lod<1 else [(0,0),(17.,0),(17.,376.),(0,376.)],R,24 if lod<2 else 8,tol=.8 if lod<2 else 1.5)
