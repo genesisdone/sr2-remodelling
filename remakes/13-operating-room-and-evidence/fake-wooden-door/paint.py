@@ -15,6 +15,13 @@ def grain(p,seed,mm):
  o=np.zeros(p.shape,'f')
  for ax in range(3):a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*soft(seed+1000*ax,a/mm,b/mm)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def folds(p,H):
  "Relief of a height field in millimetres."
  gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.6));return np.stack([-gx,gy],-1)*p.s
@@ -23,7 +30,7 @@ def end(p,c,r,m,h,s,dust=.3,ao=.35):
 def leaf(p,w):
  straight(p);x,z=p.x,p.z;q=z+16*soft(1,x/900,z/240)+5*soft(2,x/260,z/80);G=[grain(p,i,g) for i,g in((3,300),(5,90),(7,26))]
  b1,b2,b3,b4=soft(11,x/1500,q/46),soft(12,x/620,q/15),soft(13,x/240,q/5.),soft(14,x/60,q/1.9);pore=step(soft(15,x/17,q/1.25)+.3*b2,1.0,2.1)
- c=full(p,(99,76,57))*(1+.030*b1+.030*b2+.034*b3+.032*b4)[...,None];r=.56+.03*b3;m=np.zeros(p.shape,'f');H=.05*b2+.07*b3+.10*b4-.24*pore;c=mix(c,.34*pore,(56,41,30))
+ c=full(p,(99,76,57))*(1+.030*b1+.030*b2+.034*b3+.032*b4)[...,None];r=.56+.03*b3;m=np.zeros(p.shape,'f');fib=n(p.S('Wood051','Color',2.2,3,True));fine=soft(18,x/26,q/.8);c=c*(1+.10*fib+.05*fine)[...,None];H=.05*b2+.07*b3+.10*b4-.24*pore+.10*fib+.06*fine;c=mix(c,.34*pore,(56,41,30))
  if not w:return c,r,m,.5+.02*H,folds(p,H)
  worn=soft(16,x/230,q/13)+.55*soft(17,x/75,q/4.5)+.30*G[1];k=step(worn,1.0,2.3);c=mix(c,.30*k,(128,97,69));r=r+.12*k # finish worn thin along the grain
  k=step(-worn+.3*G[0],1.05,2.4);c=mix(c,.16*k,(72,54,41))
