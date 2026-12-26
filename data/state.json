@@ -4340,8 +4340,9 @@
   "status": "finished"
  },
  "2-ward-equipment/examination-lamp": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "Parts, screws and lamp holes rebuilt after the maker's papers and close-ups; reflectors, dimmer knob and vents corrected; seven more checks passed",
+  "scripts": "remakes/2-ward-equipment/examination-lamp",
+  "status": "finished"
  },
  "2-ward-equipment/four-shelf-cart": {
   "note": "drawer cards, frames, front edges and round wheels now hold at every distance",
