@@ -2,6 +2,8 @@
  python tools/check_remake.py FOLDER... [--by LOGIN]"""
 import json,re,struct,sys
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from proof import read,faults,stamp
 R=Path(__file__).resolve().parent.parent;TOP=dict(sheet=(500,160,50,12),simple=(1500,800,350,120),furniture=(8000,4000,1600,500),device=(12000,5000,2200,700),complex=(35000,15000,6000,2000))
 def triangles(p):
     with open(p,'rb') as f:
@@ -17,6 +19,7 @@ def look(d,by=None):
     if by and C.get(k,{}).get('by','').lower()!=by.lower():bad.append(f'{k} is not claimed by {by}')
     if s.get('status') not in('finished','fixes'):bad.append('"status" must be finished or fixes')
     if s.get('status')=='fixes' and not s.get('note'):bad.append('"note" must say what is still open')
+    if s.get('status')=='finished':bad+=[f'parts.json: {x}' for x in faults(read(d),stamp(d))]
     if s.get('class') not in TOP:bad.append('"class" must be one of '+', '.join(TOP))
     pics=[x for x in s.get('pictures',[]) if (d/str(x)).is_file()]
     V={x.split('_',1)[1].rsplit('.',1)[0] for x in pics if x.startswith('latest_')};H={x.rsplit('.',1)[0] for x in pics}

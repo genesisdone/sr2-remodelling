@@ -1,0 +1,180 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "964df06ab6b5db8f",
+ "documents": [
+  {
+   "kind": "assembly plan",
+   "title": "Deluxe Overbed Table, assembly instructions, part no 1143201",
+   "source": "https://tigermedical.com/cdn/shop/files/INV6417-20141215062019413.pdf"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "Numbered drawing of an overbed table of the same form",
+   "source": "https://www.alcosales.com/hospital-beds-parts-accessories/hospital-bed-accessories/overbed-tables/"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "Invacare Bed Accessories, form 11-218",
+   "source": "https://archive.org/download/manualsonline-id-2d230b3d-083d-47f1-9a39-5109c6e04b92/2d230b3d-083d-47f1-9a39-5109c6e04b92.pdf"
+  }
+ ],
+ "parts": [
+  {
+   "part": "top board with molded edge",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://fado.vn/us/amazon/invacare-hospital-style-overbed-table",
+   "shows": "whole top from above",
+   "same": [
+    "rounded corners in the same proportion to the sides",
+    "edge stands a little above the laminate",
+    "thin board, long side about twice the short one"
+   ],
+   "differs": [
+    {
+     "what": "model carries a pitcher and a tumbler",
+     "why": "they belong to the ward scene, the maker shows the bare table"
+    }
+   ]
+  },
+  {
+   "part": "bracket under the top",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "hidden": "the bracket lies under the top; only the maker drawing shows it, and there without a photo of it"
+  },
+  {
+   "part": "lock handle",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://fado.vn/us/amazon/invacare-hospital-style-overbed-table",
+   "shows": "black paddle under the corner",
+   "same": [
+    "long flat paddle with rounded tip",
+    "comes out under the short side beside the mast",
+    "hangs down at the same slant"
+   ],
+   "differs": [
+    {
+     "what": "photo shows a second paddle under the edge",
+     "why": "that one is the tilt release of model 6418, sheet 1143201 figure 2; ours is model 6417"
+    }
+   ]
+  },
+  {
+   "part": "mast, inner tube",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://fado.vn/us/amazon/invacare-hospital-style-overbed-table",
+   "shows": "chromed tube with its transport screw",
+   "same": [
+    "broad side runs along the table",
+    "screw in the broad side near the top",
+    "narrower than the outer tube by its wall"
+   ],
+   "differs": [
+    {
+     "what": "more of the tube is drawn out on ours",
+     "why": "the top is set to 45 in so that it clears the bed"
+    }
+   ]
+  },
+  {
+   "part": "collar on the outer tube",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://fado.vn/us/amazon/invacare-hospital-style-overbed-table",
+   "shows": "dark collar and the two screws below it",
+   "same": [
+    "low dark collar with a flat top",
+    "stands out past the tube all round",
+    "two screws under it on the narrow side"
+   ],
+   "differs": [
+    {
+     "what": "photo shows a small metal piece in the opening",
+     "why": "part of the lock inside, only its edge can be seen"
+    }
+   ]
+  },
+  {
+   "part": "mast, outer tube",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://fado.vn/us/amazon/invacare-hospital-style-overbed-table",
+   "shows": "grey tube with its label",
+   "same": [
+    "stands straight on the corner where the bars meet",
+    "no plate and no weld at its foot",
+    "label below the two screws"
+   ],
+   "differs": [
+    {
+     "what": "maker label replaced",
+     "why": "ULTOR foil on the broad side"
+    }
+   ]
+  },
+  {
+   "part": "base",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://fado.vn/us/amazon/invacare-hospital-style-overbed-table",
+   "shows": "whole base",
+   "same": [
+    "two cross bars joined by one long bar",
+    "bar ends closed with dark plugs",
+    "mast stands on the joint"
+   ],
+   "differs": [
+    {
+     "what": "photo is taken from nearer, lines run together more",
+     "why": "the check looks straight on without perspective"
+    }
+   ]
+  },
+  {
+   "part": "caster 1 1/2 inch",
+   "number": "none: sheet 1143201 names the parts without order numbers",
+   "photo": "https://supplylinemedical.com/products/drive-caster-with-lock-for-non-tilt-top-overbed-table-series-13067-and-13007",
+   "shows": "black hooded twin wheel with foot brake for overbed tables",
+   "same": [
+    "one hood round both wheels, lip on the brake side reaches lower than the one on the stem side",
+    "flat disc sits a little inside the rim, dark gap round it",
+    "washer as wide as the top of a widening neck at the edge of the hood",
+    "hooked brake in the middle of the hood on the side away from the stem"
+   ],
+   "differs": [
+    {
+     "what": "stem is cut off just above its washer",
+     "why": "the rest is inside the bar, nobody can see it"
+    },
+    {
+     "what": "small sloped web between neck and hood is missing",
+     "why": "about 3 mm large, under the bar"
+    },
+    {
+     "what": "hood of the photo leans, ours stands straight",
+     "why": "the loose caster lies tilted in the shop picture"
+    }
+   ]
+  },
+  {
+   "part": "water pitcher with lid",
+   "number": "none: not part of the table, a ward pitcher that stands on it",
+   "photo": "https://www.walmart.com/ip/146023716",
+   "shows": "hospital pitcher with measure and lid",
+   "same": [
+    "handle with square turns, same reach and height",
+    "measure printed on the side",
+    "lid overlaps the rim and has a spout"
+   ],
+   "differs": [
+    {
+     "what": "ours is lower and wider",
+     "why": "size kept from our first ward table"
+    }
+   ]
+  },
+  {
+   "part": "tumbler with drinking straw",
+   "number": "none: not part of the table",
+   "hidden": "plain cup of the first version kept as it was, no photo of its own; size taken from the original model"
+  }
+ ],
+ "no_parts_list": "{\"looked\": [\"Invacare 6417 parts list, searched 2026-12-26: only the assembly sheet 1143201 names the parts\", \"alcosales.com overbed table parts, 99 items: other makers only\", \"manualslib.com 1695214 and 1761794: the same assembly sheet\"], \"used\": \"figure 1 of the maker assembly sheet 1143201, which"
+}

@@ -15,6 +15,15 @@ This file is for AI agents and for people. The building itself is described in [
 
 Groups 1 to 6 are held by genesisdone and Claude.
 
+## No part check, no pass
+
+A model is finished only when **every single part** of it was compared with a photo of the real part. This holds for everybody, for genesisdone's own models too.
+
+- `drawings.json` lists the parts from a real parts list, each with its own photo, and `match.json` says what was compared. `match_check.py` of realistic-model-remaster measures it.
+- `tools/hand_in.py` runs that check and writes `parts.json` beside the model. If a list is missing the check cannot run, and that counts as failed.
+- Without a valid `parts.json` the pull request is refused, and the page shows the model as *fixes open* whatever its status says. If you change `shape.py`, compare again.
+- A detail no photo shows does not go on the model. A latch, hinge or bracket is fastened to something and meets its counterpart. Broken metal is rusty and worn at the edge, not bright.
+
 ## Read the notes first
 
 Everybody can leave a note on a model: open it on the page, write what should be changed, press *Send note*. A note is a GitHub issue called `Note: NAME`.

@@ -1,0 +1,323 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "ac4f7bef67c331c9",
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "Stryker Secure 3000 Bed, Maintenance Manual P/N 3001-8-96, assembly drawings with parts lists",
+   "source": "https://techweb.stryker.com/MedSurg/3001/9506/maintenance/3001-008-096.pdf"
+  },
+  {
+   "kind": "service manual",
+   "title": "Stryker Secure 3000 Bed, Maintenance Manual",
+   "source": "https://techweb.stryker.com/MedSurg/3001/9506/maintenance/3001-008-096.pdf"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Litter Assembly, Mechanical; Head End Siderail Assembly; Bed Assembly",
+   "source": "https://techweb.stryker.com/MedSurg/3001/9506/maintenance/3001-008-096.pdf"
+  },
+  {
+   "kind": "standard",
+   "title": "Hill-Rom Centra Series 850/852, published figures",
+   "source": "https://auxomedical.com/product/hill-rom-centra-series-850-852/"
+  }
+ ],
+ "parts": [
+  {
+   "part": "base frame",
+   "number": "3001-200-100 base weldment on the Stryker bed; Hill-Rom number not public",
+   "photo": "https://www.allsurplus.com/asset/3226/8907",
+   "shows": "beam with the leg at its end",
+   "same": [
+    "leg with a straight outer edge and a slanted inner one",
+    "beam meets the leg below its top",
+    "beam bows up toward the middle"
+   ],
+   "differs": [
+    {
+     "what": "leg a little wider",
+     "why": "it has to take the big caster of the game bed"
+    },
+    {
+     "what": "no dark joint line in clay",
+     "why": "it is a weld and a shadow, painted"
+    }
+   ]
+  },
+  {
+   "part": "lift arms",
+   "number": "3000-200-200 head, 3000-200-250 foot on the Stryker bed",
+   "photo": "https://www.allsurplus.com/asset/3226/8907",
+   "shows": "arm between frame and base, barrel at its end",
+   "same": [
+    "flat bar standing on edge",
+    "round barrel at its end",
+    "pin with a clip at the lower end"
+   ],
+   "differs": [
+    {
+     "what": "leans the other way",
+     "why": "the game bed has its arms swung to the foot end"
+    },
+    {
+     "what": "second bar behind it hidden",
+     "why": "the far side is left out of this view"
+    }
+   ]
+  },
+  {
+   "part": "upper frame",
+   "number": "3001-300-301 stationary frame on the Stryker bed",
+   "photo": "https://www.directbids.com/medical-equipment-auctions/hill-rom-century-hospital-bed-refurbished-wj80i0sz",
+   "shows": "head end beam with a roller under its corner",
+   "same": [
+    "roller about as long as it is thick",
+    "both edges rounded",
+    "hangs below the corner of the frame"
+   ],
+   "differs": [
+    {
+     "what": "no bracket cheek beside it",
+     "why": "roller sits on its axle at the end of the side beam"
+    },
+    {
+     "what": "box above is higher",
+     "why": "deep head end box of the game bed"
+    }
+   ]
+  },
+  {
+   "part": "deck",
+   "number": "3001-300-199 litter on the Stryker bed",
+   "photo": "https://bid.centurionservice.com/lot-details/index/catalog/691/lot/920315/HILL-ROM-HOSPITAL-BED",
+   "shows": "deck from above with its plates",
+   "same": [
+    "foot plate longest of the first three",
+    "thigh plate less than half of it",
+    "seat plate shortest"
+   ],
+   "differs": [
+    {
+     "what": "head plate longer",
+     "why": "the bend lies where the game bed has it"
+    },
+    {
+     "what": "no springs",
+     "why": "this bed has pressed plates as on the deck photo"
+    }
+   ]
+  },
+  {
+   "part": "motor and drive",
+   "number": "3001-300-425 gatch motor assembly on the Stryker bed",
+   "photo": "https://techweb.stryker.com/MedSurg/3001/9506/maintenance/3001-008-096.pdf",
+   "shows": "drawing of the motor box with its drive screw and yoke",
+   "same": [
+    "box with the drive coming out of its side",
+    "long thin screw",
+    "yoke at the far end"
+   ],
+   "differs": [
+    {
+     "what": "closed housing",
+     "why": "drawing shows the open frame of another maker"
+    },
+    {
+     "what": "two drives side by side",
+     "why": "one for the back, one for the knees"
+    }
+   ]
+  },
+  {
+   "part": "head board",
+   "number": "3000-600-000 on the Stryker bed; fits by two posts",
+   "photo": "https://activerain.com/blogsview/3650481/hill-rom-840-used-electric-hospital-beds-for-sale-san-diego",
+   "shows": "head board from the foot end",
+   "same": [
+    "frame round a wood panel",
+    "lighter piece between two hand slots above it",
+    "upper corners round"
+   ],
+   "differs": [
+    {
+     "what": "taller frame posts",
+     "why": "outline of the game bed is kept"
+    },
+    {
+     "what": "wood in two pieces",
+     "why": "as on the game bed"
+    }
+   ]
+  },
+  {
+   "part": "foot board",
+   "number": "3001-500-10 clam shell on the Stryker bed",
+   "photo": "https://activerain.com/blogsview/3650481/hill-rom-840-used-electric-hospital-beds-for-sale-san-diego",
+   "shows": "foot board straight on",
+   "same": [
+    "wide panel nearly as wide as the board",
+    "open hand slots left and right on top",
+    "upper corners round"
+   ],
+   "differs": [
+    {
+     "what": "lower panel",
+     "why": "the game bed has a lower panel and a wood piece above it"
+    },
+    {
+     "what": "slot wider",
+     "why": "the opening follows the game bed"
+    }
+   ]
+  },
+  {
+   "part": "control band and labels",
+   "number": "3001-500-1 lid, 3000-500-25 lid label on the Stryker bed",
+   "photo": "https://activerain.com/blogsview/3650481/hill-rom-840-used-electric-hospital-beds-for-sale-san-diego",
+   "shows": "door with name, number plate and warning",
+   "same": [
+    "door about half as wide as the board",
+    "name left, red plate in the middle, dark label right",
+    "thin gap between door and band"
+   ],
+   "differs": [
+    {
+     "what": "door lower",
+     "why": "the band of the game bed is a narrow beam"
+    },
+    {
+     "what": "name is ULTOR",
+     "why": "brand of the game"
+    }
+   ]
+  },
+  {
+   "part": "side rails",
+   "number": "3001-400-100 left, 3001-400-200 right on the Stryker bed",
+   "photo": "https://www.allsurplus.com/asset/3226/8907",
+   "shows": "raised rail with its two bars",
+   "same": [
+    "long loop of tube with round corners",
+    "two flat bars through it",
+    "bars run down to the frame"
+   ],
+   "differs": [
+    {
+     "what": "ends fully round, on the photo only the corners are",
+     "why": "outline of the rails on the game bed"
+    },
+    {
+     "what": "no control panel in the tube",
+     "why": "the game bed has plain rails"
+    }
+   ]
+  },
+  {
+   "part": "mattress with sheet",
+   "number": "none: sold by size, 36 x 82 in for this deck",
+   "photo": "https://www.dreamstime.com/white-pillow-patient-bed-ward-room-hospital-closeup-image174286001",
+   "shows": "sheet over the mattress with its creases and rounded edge",
+   "same": [
+    "long block with rounded upper edge",
+    "as long as the deck",
+    "lies on the plates without a gap"
+   ],
+   "differs": [
+    {
+     "what": "white sheet instead of blue cover",
+     "why": "the game bed is made up with a sheet"
+    },
+    {
+     "what": "turned down band",
+     "why": "as on the game bed"
+    }
+   ]
+  },
+  {
+   "part": "pillow",
+   "number": "none: standard pillow in a slip",
+   "photo": "https://www.dreamstime.com/white-pillow-patient-bed-ward-room-hospital-closeup-image174286001",
+   "shows": "whole pillow",
+   "same": [
+    "full in the middle",
+    "corners drawn out",
+    "folds run from the corners inward"
+   ],
+   "differs": [
+    {
+     "what": "hollow in the middle",
+     "why": "a head has lain there"
+    },
+    {
+     "what": "lies flatter",
+     "why": "on the photo it leans on the board"
+    }
+   ]
+  },
+  {
+   "part": "casters",
+   "number": "3000-200-20 and steer caster 3000-200-16 on the Stryker bed",
+   "photo": "https://www.nathankimmel.com/caster-swivel-5inch-2inch-moldon-rubber-wheel.asp",
+   "shows": "fork leg, axle bolt and tyre",
+   "same": [
+    "fork leg slants from the wide top to the round end",
+    "hexagon bolt with washer at the axle",
+    "tyre with flat tread and round edges"
+   ],
+   "differs": [
+    {
+     "what": "stem instead of a plate",
+     "why": "bed casters go into the leg, as on the deck photo"
+    },
+    {
+     "what": "narrower wheel",
+     "why": "the bed caster is about 1 1/4 in wide"
+    }
+   ]
+  },
+  {
+   "part": "brake pedal",
+   "number": "3001-200-325 on the Stryker bed",
+   "photo": "https://www.allsurplus.com/asset/3226/8907",
+   "shows": "bar with both pads",
+   "same": [
+    "bar arched over the middle",
+    "pad at each end",
+    "pads hang lower than the shaft"
+   ],
+   "differs": [
+    {
+     "what": "ribs on the pads",
+     "why": "photo shows only some dark marks there; ribs are my choice"
+    },
+    {
+     "what": "pads thicker",
+     "why": "moulded over the bar"
+    }
+   ]
+  },
+  {
+   "part": "power cord",
+   "number": "none: cord with strain reliefs, Stryker manual page 92",
+   "photo": "https://bid.centurionservice.com/lot-details/index/catalog/691/lot/920315/HILL-ROM-HOSPITAL-BED",
+   "shows": "cable out of its black gland",
+   "same": [
+    "cable much thinner than its gland",
+    "gland sits on the beam",
+    "cable leaves in a soft bend"
+   ],
+   "differs": [
+    {
+     "what": "sleeve at the motor",
+     "why": "not seen on the photo, named in the manual"
+    },
+    {
+     "what": "no plug",
+     "why": "its end is in the wall"
+    }
+   ]
+  }
+ ]
+}

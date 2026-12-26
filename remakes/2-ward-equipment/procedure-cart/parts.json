@@ -1,0 +1,377 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "0fdae3d6b086e54f",
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "Harloff healthcare products catalogue, accessories and replacement parts",
+   "source": "https://www.acomee.com.mx/catalogos/catalogosh/HARLOFF%20HEALTHCARE%20PRODUCTS%20CATALOG.pdf"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Harloff V30-4K treatment cart, sheet",
+   "source": "https://argo.webstaurantstore.com/documents/specsheets/293v304k_spec.pdf"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "Tente ALPHA 3477UFR100P62",
+   "source": "https://docs.rs-online.com/9083/A700000011718488.pdf"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "Accuride 2132DO",
+   "source": "https://hs-europe.accuride.com/hubfs/Datasheets/2132DO_de.pdf"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "CompX National disc tumbler cam locks",
+   "source": "https://compx.com/resources/compxnational_sept2020.pdf"
+  }
+ ],
+ "parts": [
+  {
+   "part": "cabinet",
+   "number": "none: the welded body of the cart is never sold alone",
+   "photo": "https://stxmedicalsupply.com/",
+   "shows": "cabinet from the front and side",
+   "same": [
+    "straight sheet box with a strip above the drawers",
+    "drawers lie inside the opening with a thin gap all round",
+    "front corners bent round"
+   ],
+   "differs": [
+    {
+     "what": "taller and narrower than the photo cart",
+     "why": "size of the game cart"
+    },
+    {
+     "what": "second drawer stands open",
+     "why": "so the content can be seen"
+    }
+   ]
+  },
+  {
+   "part": "back sheet",
+   "number": "none: riveted part of the body",
+   "photo": "https://www.dotmed.com/listing/pharmacy-med-cart/harloff/unknown/236972",
+   "shows": "whole back",
+   "same": [
+    "one flat sheet between the bent corners of the case",
+    "screws along both edges",
+    "sleeves on the corners below it"
+   ],
+   "differs": [
+    {
+     "what": "plate sits at the right, on the photo in the middle",
+     "why": "it is the property label, the maker plate is in front"
+    },
+    {
+     "what": "ours is higher than wide",
+     "why": "size of the game cart"
+    }
+   ]
+  },
+  {
+   "part": "top tray",
+   "number": "40106MG",
+   "photo": "https://mfimedical.com/products/harloff-m3ds1824k05-m-series-short-procedure-cart",
+   "shows": "tray from the front corner",
+   "same": [
+    "raised rim all round with round corners",
+    "rim hangs down over the case",
+    "flat floor"
+   ],
+   "differs": [
+    {
+     "what": "rim is a little lower inside",
+     "why": "height kept from the game cart"
+    }
+   ]
+  },
+  {
+   "part": "side rail and push handle",
+   "number": "none: listed as aluminium side rail / push handle",
+   "photo": "https://stxmedicalsupply.com/",
+   "shows": "rail with posts and plugs",
+   "same": [
+    "round tube on three sides, open in front",
+    "flat posts that step out over the tray edge",
+    "one screw in the round foot of each post"
+   ],
+   "differs": [
+    {
+     "what": "push handle on the side is a second handle",
+     "why": "it belongs to the game cart"
+    }
+   ]
+  },
+  {
+   "part": "side handle",
+   "number": "none: push handle of the V24 and V30 carts",
+   "photo": "https://www.med-supply.net/products/m-series-small-medical-cart-standard-width-x-short-height-four-drawers-key-lock",
+   "shows": "handle on the side of the cart",
+   "same": [
+    "tube bent at both ends into the case",
+    "sleeve with waves over the middle",
+    "round flange at both ends"
+   ],
+   "differs": [
+    {
+     "what": "stands level instead of upright",
+     "why": "as on the game cart"
+    },
+    {
+     "what": "sleeve is grey",
+     "why": "the photo cart is painted beige"
+    }
+   ]
+  },
+  {
+   "part": "drawer",
+   "number": "none: drawers belong to the cart",
+   "photo": "https://bid.rollerauction.com/auctions/7969/lot/52587",
+   "shows": "open drawer from above",
+   "same": [
+    "front plate wider than the box behind it",
+    "slide on both sides of the box",
+    "open box with low walls"
+   ],
+   "differs": [
+    {
+     "what": "only one drawer has a box behind it",
+     "why": "the others are shut and never seen inside"
+    }
+   ]
+  },
+  {
+   "part": "drawer slide",
+   "number": "40000259",
+   "photo": "https://hs-europe.accuride.com/hubfs/Datasheets/2132DO_de.pdf",
+   "shows": "slide alone, half open",
+   "same": [
+    "rail with lips above and below",
+    "inner rail runs out in front",
+    "stop at the rear end"
+   ],
+   "differs": [
+    {
+     "what": "small oblong holes are left out",
+     "why": "they lie behind the drawer box"
+    }
+   ]
+  },
+  {
+   "part": "strap pull",
+   "number": "none: pull of the narrow V carts",
+   "photo": "https://mfimedical.com/products/harloff-m3ds1824k05-m-series-short-procedure-cart",
+   "shows": "whole strap",
+   "same": [
+    "flat strap bent to an even bow",
+    "both ends lie on the drawer front",
+    "bow about a tenth as deep as it is long"
+   ],
+   "differs": [
+    {
+     "what": "no plate behind it",
+     "why": "the name plate sits in the strip above on ours"
+    }
+   ]
+  },
+  {
+   "part": "lock",
+   "number": "40406",
+   "photo": "https://www.lsc.com.au/locks/cabinet-and-furniture-locks/cam-locks/lock-focus/round-face-cam-locks/22mm-round-face-cam-lock",
+   "shows": "cam lock alone, head to the front",
+   "same": [
+    "domed ring round a flat plug",
+    "plug lies deeper than the ring",
+    "key slot with a step in the middle"
+   ],
+   "differs": [
+    {
+     "what": "thread behind the ring is not made",
+     "why": "it is inside the closed cabinet"
+    }
+   ]
+  },
+  {
+   "part": "keys on a ring with tag",
+   "number": "40693",
+   "photo": "https://clksupplies.com/products/hon-f24-or-f28-2185-replacement-filing-cabinet-lock-kit-kd",
+   "shows": "two keys on their ring",
+   "same": [
+    "round bow with a hole near its edge",
+    "shoulder below the bow, then a narrow blade",
+    "cuts along one side of the blade"
+   ],
+   "differs": [
+    {
+     "what": "groove along the blade is painted",
+     "why": "it is half a millimetre deep"
+    },
+    {
+     "what": "a tag hangs in front",
+     "why": "number of the cart, not on the photo"
+    }
+   ]
+  },
+  {
+   "part": "name plate and drawer labels",
+   "number": "none: maker plate of the brand, no spare part",
+   "photo": "https://stxmedicalsupply.com/",
+   "shows": "maker plate",
+   "same": [
+    "plate with round corners and a thin pale border",
+    "name across the whole width",
+    "lies flat on the sheet"
+   ],
+   "differs": [
+    {
+     "what": "our own maker name",
+     "why": "the game has its own brands"
+    }
+   ]
+  },
+  {
+   "part": "base pan",
+   "number": "none: listed as bumper frame",
+   "photo": "https://bid.rollerauction.com/auctions/7969/lot/52587",
+   "shows": "base from the front",
+   "same": [
+    "folded edge below the case all round",
+    "stands out a little past the case",
+    "grey sleeve on each corner"
+   ],
+   "differs": [
+    {
+     "what": "caster arms point another way",
+     "why": "a caster swings freely, so the arms may point anywhere"
+    }
+   ]
+  },
+  {
+   "part": "corner bumper",
+   "number": "none: listed as (4) corner bumpers",
+   "photo": "https://stxmedicalsupply.com/",
+   "shows": "one bumper with its four screws",
+   "same": [
+    "round sleeve over both edges of the corner",
+    "round outer corner",
+    "two sunk dark screws in each leg"
+   ],
+   "differs": [
+    {
+     "what": "sleeve is a little flatter on top",
+     "why": "it lies on the pan, radius of the edge is 8 mm"
+    }
+   ]
+  },
+  {
+   "part": "caster",
+   "number": "3477UFR100P62",
+   "photo": "https://docs.rs-online.com/9083/A700000011718488.pdf",
+   "shows": "caster with brake alone",
+   "same": [
+    "plate with four holes on a round race",
+    "pressed housing with two legs to the axle",
+    "arm with the brake over the wheel"
+   ],
+   "differs": [
+    {
+     "what": "small embossed letters on the wheel are painted",
+     "why": "under half a millimetre high"
+    }
+   ]
+  },
+  {
+   "part": "box of gauze sponges",
+   "number": "3033",
+   "photo": "https://www.carewell.com/product/cardinal-health-curity-gauze-sponge-sterile-12-ply-4-x-4/?sku=3033-PK50",
+   "shows": "open box with the packs standing in it",
+   "same": [
+    "open box with packs standing higher than its front wall",
+    "packs lean a little against each other",
+    "front wall is lower than the packs"
+   ],
+   "differs": [
+    {
+     "what": "fewer packs",
+     "why": "some have been used"
+    }
+   ]
+  },
+  {
+   "part": "kidney dish",
+   "number": "43-1-017",
+   "photo": "https://carewell.com/product/mckesson-reusable-stainless-steel-emesis-basin-20-oz",
+   "shows": "empty dish",
+   "same": [
+    "bean shape, one side pulled in",
+    "rolled rim all round",
+    "walls lean out from a flat floor"
+   ],
+   "differs": [
+    {
+     "what": "inward bend is a little weaker",
+     "why": "the outline still fits within a few millimetres"
+    }
+   ]
+  },
+  {
+   "part": "roll of cloth tape",
+   "number": "03-2001",
+   "photo": "https://firstaidsuppliesonline.com/?p=16468",
+   "shows": "roll from above",
+   "same": [
+    "even roll with a paper core",
+    "core about half as wide as the roll",
+    "free end lies at the edge"
+   ],
+   "differs": [
+    {
+     "what": "core stands level with the tape",
+     "why": "same on the photo"
+    }
+   ]
+  },
+  {
+   "part": "clipboard",
+   "number": "83259",
+   "photo": "https://www.victortech.com/wp-content/uploads/sell-sheet_83259.pdf",
+   "shows": "whole clipboard",
+   "same": [
+    "round corners",
+    "clip at the top edge with two rivets",
+    "board larger than a letter sheet"
+   ],
+   "differs": [
+    {
+     "what": "a form is clipped on",
+     "why": "the photo shows it empty"
+    },
+    {
+     "what": "hanging loop is folded down",
+     "why": "it folds in real life"
+    }
+   ]
+  },
+  {
+   "part": "ball pen",
+   "number": "none: give-away pen of any make",
+   "photo": "https://www.customwizard.com.au/plastic-pens/plastic-pen-ballpoint-gloss-black-clip-tia",
+   "shows": "whole pen",
+   "same": [
+    "long round barrel that narrows to the tip",
+    "separate end piece with the clip on it",
+    "clip runs along the barrel"
+   ],
+   "differs": [
+    {
+     "what": "ribs on the end piece are painted",
+     "why": "they are 0.3 mm high"
+    }
+   ]
+  }
+ ]
+}

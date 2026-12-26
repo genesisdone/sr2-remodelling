@@ -1,0 +1,323 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "0313aef7074c5be6",
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "Wall Transformer 76710, parts",
+   "source": "https://www.getmaintainx.com/assets/welch-allyn/wall-transformer-76710"
+  },
+  {
+   "kind": "service manual",
+   "title": "Welch Allyn 767 Diagnostic System, part no. 705219 ver. D",
+   "source": "https://www.hillrom.com/content/dam/hillrom-aem/us/en/sap-documents/LIT/80011/80011323LITPDF.pdf"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Welch Allyn 767, Mounting Instructions",
+   "source": "https://www.hillrom.com/content/dam/hillrom-aem/us/en/sap-documents/LIT/80011/80011323LITPDF.pdf"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "Amico ADX diagnostic equipment wall board",
+   "source": "https://docs.amico.com/amico-adx-diagnostic-equipment-wall-board-specs.pdf"
+  }
+ ],
+ "parts": [
+  {
+   "part": "wall board",
+   "number": "none: board of our own size, made like the Amico wall boards",
+   "photo": "https://www.directbids.com/medical-equipment-auctions/welch-allyn-767-integrated-diagnostic-systems-and-wall-transformer-set-y9t761xz",
+   "shows": "bare board with its round corners",
+   "same": [
+    "one flat board with rounded corners",
+    "gauge at the left, housing with both handles on the rest of the width",
+    "cords hang down below the board"
+   ],
+   "differs": [
+    {
+     "what": "basket and pump instead of the speculum box",
+     "why": "layout of the Amico board, which carries them in this order"
+    },
+    {
+     "what": "caps in the corners",
+     "why": "cover the screws of the board, seen on the bench photo"
+    }
+   ]
+  },
+  {
+   "part": "transformer",
+   "number": "767001-502 with back 767002-501",
+   "photo": "https://www.chicago-hvac.com/product/welch-allyn-767-series-transformer/",
+   "shows": "whole unit with empty cradles",
+   "same": [
+    "deep half with a sloping front, shallow half with two cradles",
+    "step between them runs back in a round",
+    "socket for the mains plug in the underside, rows of vents beside it"
+   ],
+   "differs": [
+    {
+     "what": "outline a little narrower at the left end",
+     "why": "the photo is taken from close by and widens what is near"
+    },
+    {
+     "what": "stickers left out",
+     "why": "inspection stickers of the seller"
+    }
+   ]
+  },
+  {
+   "part": "power switch",
+   "number": "236707-1",
+   "photo": "https://www.ebay.com/itm/234867539113",
+   "shows": "switch in its band",
+   "same": [
+    "oblong frame with soft edge",
+    "key with two halves tilting against each other",
+    "green window in the right half of the key"
+   ],
+   "differs": [
+    {
+     "what": "ring sign not in the shape",
+     "why": "it is printed in the paint"
+    },
+    {
+     "what": "window is smooth",
+     "why": "its small grid lies in the texture"
+    }
+   ]
+  },
+  {
+   "part": "power cord",
+   "number": "none: IEC cord, comes with the unit",
+   "photo": "https://www.chicago-hvac.com/product/welch-allyn-767-series-transformer/",
+   "shows": "plug, neck and cable",
+   "same": [
+    "moulded plug with a short collar below it",
+    "cord a good deal thinner than the collar",
+    "one slow bend down to its end"
+   ],
+   "differs": [
+    {
+     "what": "runs back into the board",
+     "why": "on the wall it goes through the board, the photo shows it hanging"
+    },
+    {
+     "what": "collar smooth",
+     "why": "ribs of the plug are under a millimetre and are painted"
+    }
+   ]
+  },
+  {
+   "part": "handle",
+   "number": "none: comes with transformer 76710",
+   "photo": "https://www.ebay.com/itm/234867539113",
+   "shows": "grip, chrome cone and knurled ring",
+   "same": [
+    "wide ring above a narrower cone",
+    "cone passes into the longer black grip with a fine seam",
+    "cone sits in the cradle of the band"
+   ],
+   "differs": [
+    {
+     "what": "ribs of the ring not in the shape",
+     "why": "they are half a millimetre and lie in the texture"
+    },
+    {
+     "what": "grip a little shorter in this view",
+     "why": "the photo looks down on it from close by"
+    }
+   ]
+  },
+  {
+   "part": "coiled cord",
+   "number": "none: comes with the unit, two coiled cords",
+   "photo": "https://www.chicago-hvac.com/product/welch-allyn-767-series-transformer/",
+   "shows": "sleeve, straight end and first turns",
+   "same": [
+    "ribbed sleeve that gets thinner downward",
+    "straight cord out of the sleeve",
+    "winding begins a hand below the housing"
+   ],
+   "differs": [
+    {
+     "what": "winding pulled less far apart",
+     "why": "hangs without load, on the photo the handle lies on a table"
+    },
+    {
+     "what": "sleeve has fewer ribs",
+     "why": "as many as the triangles allow, the spacing is that of the photo"
+    }
+   ]
+  },
+  {
+   "part": "otoscope head",
+   "number": "25020",
+   "photo": "https://www.ebay.com/itm/234867539113",
+   "shows": "whole head with neck",
+   "same": [
+    "body gets wider toward the window end",
+    "neck with two chromed rings below",
+    "cone comes out of a round collar"
+   ],
+   "differs": [
+    {
+     "what": "turned the other way round",
+     "why": "on the photo the window looks at the viewer, here the cone"
+    },
+    {
+     "what": "window end hidden in this view",
+     "why": "it is compared from the back in the clay picture"
+    }
+   ]
+  },
+  {
+   "part": "ophthalmoscope head",
+   "number": "11720",
+   "photo": "https://www.ebay.com/itm/234867539113",
+   "shows": "whole head from the front",
+   "same": [
+    "flat head, narrower at the top",
+    "brow rest, sunken eye hole, name plate and one screw above each other",
+    "edge of the lens wheel looks out at both sides"
+   ],
+   "differs": [
+    {
+     "what": "wheel edge without waves",
+     "why": "they are half a millimetre deep and lie in the texture"
+    },
+    {
+     "what": "plate says ULTOR",
+     "why": "brand of the game"
+    }
+   ]
+  },
+  {
+   "part": "pressure gauge",
+   "number": "7670-01",
+   "photo": "https://www.ebay.com/itm/225560335522",
+   "shows": "whole gauge from the front",
+   "same": [
+    "square frame with round corners",
+    "window set back inside a sloping rim",
+    "hose comes out below"
+   ],
+   "differs": [
+    {
+     "what": "photo is slightly skewed",
+     "why": "it is taken by hand from the lower left"
+    },
+    {
+     "what": "dial not visible in clay",
+     "why": "it lies behind the window and is painted"
+    }
+   ]
+  },
+  {
+   "part": "cuff holder behind the gauge",
+   "number": "none: comes with the gauge",
+   "photo": "https://www.cmecorp.com/welch-allyn-7670-02-767-wall-gage-with-8-tubing.html",
+   "shows": "holder behind the frame",
+   "same": [
+    "box behind the frame, less high than the frame",
+    "cheek with a raised border round a sunken field",
+    "cheek leans back a little toward the top"
+   ],
+   "differs": [
+    {
+     "what": "photo is small and pale",
+     "why": "no larger picture of this side was found"
+    },
+    {
+     "what": "hoses pass beside it",
+     "why": "they belong to the set and hang where the basket is"
+    }
+   ]
+  },
+  {
+   "part": "coiled hose",
+   "number": "7670-02: gauge with 8 ft of tubing",
+   "photo": "https://www.ebay.com/itm/225560335522",
+   "shows": "coil in its loop, seen closer than on the Amico photo",
+   "same": [
+    "straight hose out of the gauge into a metal joint",
+    "close winding that hangs in one loop",
+    "goes up again beside the gauge"
+   ],
+   "differs": [
+    {
+     "what": "second straight piece at the end",
+     "why": "it runs on to the cuff in the basket"
+    },
+    {
+     "what": "loop somewhat narrower",
+     "why": "room between gauge and basket on our board"
+    }
+   ]
+  },
+  {
+   "part": "cuff basket",
+   "number": "none: sold with the wall gauge 7670-01",
+   "photo": "https://www.amico.com/products/diagnostic-equipment/wallboard-mounted-diagnostic-station",
+   "shows": "whole basket from the front",
+   "same": [
+    "wide upper hoop and narrower foot",
+    "eight upright rods in front, bent in at the foot",
+    "plate with two screws at the back"
+   ],
+   "differs": [
+    {
+     "what": "hoop straighter in front",
+     "why": "the photo is taken from above, so the round of the hoop shows"
+    },
+    {
+     "what": "black instead of white",
+     "why": "black is the one sold with this gauge"
+    }
+   ]
+  },
+  {
+   "part": "cuff",
+   "number": "none: two-piece adult cuff, 29 to 42 cm",
+   "photo": "https://www.ebay.com/itm/225560335522",
+   "shows": "print and stitching of the cuff",
+   "same": [
+    "folded cloth that fills the basket",
+    "end hangs over the front with a wavy edge",
+    "hoses come out at the top"
+   ],
+   "differs": [
+    {
+     "what": "print stands upright",
+     "why": "the photo shows the cuff upside down"
+    },
+    {
+     "what": "fewer creases in the shape",
+     "why": "small creases lie in the texture"
+    }
+   ]
+  },
+  {
+   "part": "bulb with valve",
+   "number": "5088-01",
+   "photo": "https://www.ebay.com/itm/156284109538",
+   "shows": "bulb, valve and wheel",
+   "same": [
+    "egg form with its thick half away from the valve",
+    "short neck at both ends",
+    "metal valve with a round wheel at its side"
+   ],
+   "differs": [
+    {
+     "what": "hose on the valve",
+     "why": "the photo shows the loose bulb"
+    },
+    {
+     "what": "wheel points at the viewer",
+     "why": "so it can be reached when the bulb hangs"
+    }
+   ]
+  }
+ ]
+}

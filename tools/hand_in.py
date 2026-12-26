@@ -5,6 +5,8 @@ PROP_FOLDER is the folder in realistic-model-remaster/props. GROUP/NAME is only 
 realistic-model-remaster runs this by itself after `finish` when its rules.json names it: "hand_in": "../sr2-remodelling/tools/hand_in.py"."""
 import json,os,re,shutil,subprocess,sys
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import proof
 R=Path(__file__).resolve().parent.parent;REPO='genesisdone/sr2-remodelling'
 PRIVATE=re.compile(r"[A-Za-z]:[\\/]+Users[\\/]+[^\\/'\"\n]+|/(?:home|Users)/[^/'\"\s]+")
 def scripts(src,to):
@@ -30,6 +32,8 @@ def main(a):
     by=o.get('--by') or run('gh','api','user','-q','.login',capture_output=True).stdout.strip()
     if not by:sys.exit('Give your GitHub name with --by')
     d=R/'remakes'/k;new=not d.exists();before=json.loads((d/'status.json').read_text(encoding='utf8')).get('pictures',[]) if (d/'status.json').is_file() else [];C=json.loads((src/'model.json').read_text(encoding='utf8'));print('scripts:',*scripts(src,d))
+    b=[] if '--fixes' in flags else proof.make(src,d,src.parent.parent if (src.parent.parent/'checks/match_check.py').is_file() else None)
+    if b:sys.exit('Not finished: every part must be compared with a photo of the real one first.\n  - '+'\n  - '.join(b))
     q=[x for n in('--views','--turn') if n in o for x in(n,o[n])]+[x for n in('--original','--first') if n in o for x in(n,Path(o[n]).resolve())]
     if run(blender(),'-b','--factory-startup','--python','tools/pictures.py','--',d,src/'game',*q,*(['--wall'] if '--wall' in flags else []),capture_output=True).returncode or not (d/'status.json').is_file():sys.exit('The pictures failed. Run tools/pictures.py by hand to see why')
     s=json.loads((d/'status.json').read_text(encoding='utf8'));s['pictures']+=[x for x in before if x.startswith(('original_','first_')) and x not in s['pictures'] and (d/x).is_file()];s.update(what=k,by=by,status='fixes' if '--fixes' in flags else 'finished',note=o.get('--note',s.get('note','')));s['class']=C.get('class','');s.update({n:C[n] for n in('budget_why',) if n in C})

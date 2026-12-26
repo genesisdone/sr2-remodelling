@@ -2,7 +2,7 @@
 
 Every model of Saints Row 2, remade as the real thing. This is where the plans, the pictures and the list are, and where you say which one you take.
 
-<!--count-->**0.426 % finished:** 259 of 60,770 models. 4,453 have a plan, 116 are claimed.<!--/count-->
+<!--count-->**0.015 % finished:** 9 of 60,770 models. 4,453 have a plan, 169 are claimed.<!--/count-->
 
 **[Open the list](https://genesisdone.github.io/sr2-remodelling/)**: search every model, see plans and pictures, claim one.
 
@@ -20,7 +20,7 @@ The tools we build with are in [realistic-model-remaster](https://github.com/gen
 - Not counted: far-away copies the game shows from a distance, and invisible helpers such as triggers. A remake brings its own far versions.
 - The kinds (props, buildings, ground and so on) were sorted by name, size and texture, so a few are in the wrong drawer.
 - Which models a plan covers was matched by object number, name and position. A few plans are not matched yet, and say so.
-- *Finished* means all checks pass today. The percentage is finished models out of all counted ones.
+- *Finished* means all checks pass today and every single part was compared with a photo of the real one (`parts.json` beside the model). Everything else stays *fixes open*, whoever built it. The percentage is finished models out of all counted ones.
 
 `data/` updates itself after each claim and merge, and once a day. `remakes/` contains scripts from others: read them before you run them.
 

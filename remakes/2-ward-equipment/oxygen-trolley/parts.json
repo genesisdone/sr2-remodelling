@@ -1,0 +1,303 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "61bdce733b7d4948",
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "Roscoe Medical, Adjustable Oxygen Carts, Replacement Parts for Oxygen Cart",
+   "source": "https://cdn.shopify.com/s/files/1/1403/8729/t/22/assets/ecart.pdf"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "ISO 407, small medical gas cylinders, yoke-type valve connections",
+   "source": "https://cdn.standards.iteh.ai/samples/4409/d6096c038fce46748a7db9dafc97213c/ISO-407-1983.pdf"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "Size picture of the cart",
+   "source": "https://airemed.com/product/dual-d-e-oxygen-cylinder-cart-w-adjustable-handle-durable-powder-coated-finish/"
+  },
+  {
+   "kind": "parts list",
+   "title": "Mada Medical, Carts and Stands, sheet CSC 8/1/01",
+   "source": "https://web.archive.org/web/20030406152034/http://www.madamedical.com:80/pdf/Carts_Stands.pdf"
+  }
+ ],
+ "parts": [
+  {
+   "part": "oxygen cylinder",
+   "number": "none: size E cylinder, supplied by the gas dealer",
+   "photo": "https://shbene.en.made-in-china.com/product/tEOrsYTPVncH",
+   "shows": "whole bare cylinder",
+   "same": [
+    "round shoulder runs into a short neck",
+    "straight wall below",
+    "chromed flange sits on top of the neck"
+   ],
+   "differs": [
+    {
+     "what": "ours is grey green with one band, the photo is green over bare metal",
+     "why": "color of the game bottle"
+    },
+    {
+     "what": "ours is 162 mm thick, a real E cylinder 111 mm",
+     "why": "size of the game bottle"
+    }
+   ]
+  },
+  {
+   "part": "post valve",
+   "number": "none: CGA 870 post valve, comes with the cylinder",
+   "photo": "https://www.nellisauction.com/p/ResOne-Portable-Aluminum-Medical-Oxygen-Cylinder-E-Size-with-CGA/59092325",
+   "shows": "chromed body, collar, nut, relief plug and flange",
+   "same": [
+    "tall square body with cut corners, sloped shoulders",
+    "collar, hexagon nut and stem get narrower step by step",
+    "hexagon plug low on the right side, flange at the foot"
+   ],
+   "differs": [
+    {
+     "what": "no toggle on the stem",
+     "why": "that is loose equipment, our wrench hangs on the hook"
+    },
+    {
+     "what": "shoulders are straight facets, on the photo they are slightly round",
+     "why": "2 mm of difference"
+    }
+   ]
+  },
+  {
+   "part": "status tag",
+   "number": "H3925",
+   "photo": "https://www.safetysign.com/products/5173/3-part-oxygen-cylinder-status-tag",
+   "shows": "front and back of the tag",
+   "same": [
+    "cut upper corners",
+    "hole with string near the top edge",
+    "two lines of text under the black field, tear line between"
+   ],
+   "differs": [
+    {
+     "what": "FULL strip is torn off",
+     "why": "bottle is in service, as the tag is meant to be used"
+    },
+    {
+     "what": "string goes round the neck",
+     "why": "the seller shows only its knot"
+    }
+   ]
+  },
+  {
+   "part": "post, lower tube",
+   "number": "none: the frame is one welding, Roscoe lists only feet, screw, grip and wheel",
+   "photo": "https://respnyc.com/products/oxygen-cylinder-cart",
+   "shows": "straight tube with its row of holes",
+   "same": [
+    "straight round tube",
+    "black collar at its top end",
+    "row of small holes below the collar, painted on ours"
+   ],
+   "differs": [
+    {
+     "what": "model picture is taken from far",
+     "why": "the check shows the whole height of the tube"
+    }
+   ]
+  },
+  {
+   "part": "upper tube with hook",
+   "number": "none: the frame is one welding, Roscoe lists only feet, screw, grip and wheel",
+   "photo": "https://respnyc.com/products/oxygen-cylinder-cart",
+   "shows": "bent tube, hook with cap, collar",
+   "same": [
+    "tube bends back at the top into the grip",
+    "hook on the back of the tube below the bend with a black cap",
+    "collar where it enters the lower tube"
+   ],
+   "differs": [
+    {
+     "what": "grip lies flatter than on the photo",
+     "why": "angle of the game model"
+    },
+    {
+     "what": "hook stands a little farther out",
+     "why": "the wrench hangs between hook and tube"
+    }
+   ]
+  },
+  {
+   "part": "rubber grip",
+   "number": "90181",
+   "photo": "https://cdn.shopify.com/s/files/1/1403/8729/t/22/assets/ecart.pdf",
+   "shows": "loose grip 90181",
+   "same": [
+    "plain straight sleeve with round closed end",
+    "open lower end with the tube coming out",
+    "plain band at both ends of the rings"
+   ],
+   "differs": [
+    {
+     "what": "grip lies flatter",
+     "why": "angle of the game model"
+    },
+    {
+     "what": "rings are painted, not cut",
+     "why": "2.6 mm apart, too fine for the shape"
+    }
+   ]
+  },
+  {
+   "part": "upper ring with bail",
+   "number": "none: the frame is one welding, Roscoe lists only feet, screw, grip and wheel",
+   "photo": "https://respnyc.com/products/oxygen-cylinder-cart",
+   "shows": "ring and bail from the side",
+   "same": [
+    "rod stands upright on the outside of the strip, then slants forward and up",
+    "round corners, straight cross piece",
+    "ring welded to the post below the collar"
+   ],
+   "differs": [
+    {
+     "what": "screw sits in front, on the photo on the far side",
+     "why": "place in the game"
+    },
+    {
+     "what": "ring is larger against the post",
+     "why": "it holds the thicker game bottle"
+    }
+   ]
+  },
+  {
+   "part": "thumb screw",
+   "number": "E-SCREW10",
+   "photo": "https://cdn.shopify.com/s/files/1/1403/8729/t/22/assets/ecart.pdf",
+   "shows": "loose thumb screw",
+   "same": [
+    "star with round lobes",
+    "hub about two thirds as wide as the star",
+    "threaded stud out of the hub"
+   ],
+   "differs": [
+    {
+     "what": "hub is flat round the stud, on the photo hollow",
+     "why": "that face looks at the ring from 1 mm away"
+    },
+    {
+     "what": "lobes a little rounder",
+     "why": "photo is only 75 px wide"
+    }
+   ]
+  },
+  {
+   "part": "lower ring",
+   "number": "none: the frame is one welding, Roscoe lists only feet, screw, grip and wheel",
+   "photo": "https://airemed.com/product/dual-d-e-oxygen-cylinder-cart-w-adjustable-handle-durable-powder-coated-finish/",
+   "shows": "ring of the lower end",
+   "same": [
+    "plain strip bent to a ring",
+    "leg comes out below it",
+    "welded to the post at the back"
+   ],
+   "differs": [
+    {
+     "what": "bottle stands in it",
+     "why": "the photo shows the empty cart"
+    }
+   ]
+  },
+  {
+   "part": "front leg",
+   "number": "none: the frame is one welding, Roscoe lists only feet, screw, grip and wheel",
+   "photo": "https://airemed.com/product/dual-d-e-oxygen-cylinder-cart-w-adjustable-handle-durable-powder-coated-finish/",
+   "shows": "bent leg from weld to foot",
+   "same": [
+    "runs level under the ring, one bend, then straight down",
+    "weld beads at the ring",
+    "goes into the open mouth of the foot"
+   ],
+   "differs": [
+    {
+     "what": "leg stands a little higher above the floor",
+     "why": "height of the ring in the game"
+    }
+   ]
+  },
+  {
+   "part": "rubber foot",
+   "number": "E-FOOTPK",
+   "photo": "https://airemed.com/product/dual-d-e-oxygen-cylinder-cart-w-adjustable-handle-durable-powder-coated-finish/",
+   "shows": "foot on the leg",
+   "same": [
+    "cone on a cylindrical rim with a step",
+    "rim takes about four tenths of the height",
+    "open mouth round the leg"
+   ],
+   "differs": [
+    {
+     "what": "no torn edge at the mouth",
+     "why": "that is mold flash of one piece"
+    }
+   ]
+  },
+  {
+   "part": "axle tube",
+   "number": "none: the frame is one welding, Roscoe lists only feet, screw, grip and wheel",
+   "photo": "https://airemed.com/product/dual-d-e-oxygen-cylinder-cart-w-adjustable-handle-durable-powder-coated-finish/",
+   "shows": "end of the axle with washer and spring clip",
+   "same": [
+    "thick washer flat on the disc",
+    "thin open ring with two ears and holes",
+    "bar end with a cut edge stands out in the middle"
+   ],
+   "differs": [
+    {
+     "what": "bar is round without the flat worn places",
+     "why": "wear is in the paint"
+    }
+   ]
+  },
+  {
+   "part": "wheel",
+   "number": "90183",
+   "photo": "https://airemed.com/product/dual-d-e-oxygen-cylinder-cart-w-adjustable-handle-durable-powder-coated-finish/",
+   "shows": "wheel from outside",
+   "same": [
+    "shallow cone inside a deep round gutter",
+    "narrow flat rim inside the tyre",
+    "grooves round the tread"
+   ],
+   "differs": [
+    {
+     "what": "ours is grey",
+     "why": "color of the game wheel"
+    },
+    {
+     "what": "gutter is a little narrower",
+     "why": "disc takes 0.84 of the wheel on both"
+    }
+   ]
+  },
+  {
+   "part": "cylinder wrench",
+   "number": "HCS870W",
+   "photo": "https://www.bettymills.com/medline-wrenches-for-d-and-e-oxygen-cylinder-tanks-10-each-per-bag-hcs870w-medhcs870w",
+   "shows": "whole wrench",
+   "same": [
+    "flat bar, one end wider, both ends round",
+    "one opening across and one along in a raised field with a point",
+    "round hang hole in the narrow end"
+   ],
+   "differs": [
+    {
+     "what": "hangs upside down against the photo",
+     "why": "it hangs by its hole"
+    },
+    {
+     "what": "small mold dot between the openings is missing",
+     "why": "under 3 mm, flat"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,288 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "02e561f3aedb65c7",
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "Hanaulux 2000 series, standard components numbered 1 to 7",
+   "source": "https://www.getinge.com/dam/hospital/documents/english/hlx2000_userman_56351039-40533-en.pdf"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "L7412 operating lamp with 12 reflectors, data",
+   "source": "https://www.chinamedevice.com/product/detail-464496-ColdLightShadowlessOperatingLampwith12ReflectorsL741211.html"
+  },
+  {
+   "kind": "service manual",
+   "title": "Hanaulux 2000 series operating instructions 56351039/E, 2002",
+   "source": "https://www.getinge.com/dam/hospital/documents/english/hlx2000_userman_56351039-40533-en.pdf"
+  },
+  {
+   "kind": "assembly plan",
+   "title": "Hanaulux 2000 series, figure 2.2 standard components",
+   "source": "https://www.getinge.com/dam/hospital/documents/english/hlx2000_userman_56351039-40533-en.pdf"
+  },
+  {
+   "kind": "patent",
+   "title": "US 4651257, multiple source lighting fixture",
+   "source": "https://patents.google.com/patent/US4651257A/en"
+  }
+ ],
+ "parts": [
+  {
+   "part": "ceiling column",
+   "number": "1 flange tube, 2 central axle, 4 spacer",
+   "photo": "https://www.alibaba.com/product-detail/x_1600960564251.html",
+   "shows": "column with its collars and set screws",
+   "same": [
+    "round collars stacked on one tube",
+    "fine dark groove between two collars",
+    "two set bolts one over the other"
+   ],
+   "differs": [
+    {
+     "what": "four collars instead of three",
+     "why": "size and seat kept from the lamp in SR2"
+    },
+    {
+     "what": "bolts have hexagon heads",
+     "why": "as SR2's own column shows them"
+    }
+   ]
+  },
+  {
+   "part": "extension arm",
+   "number": "3 extension arm",
+   "photo": "https://perlong.en.made-in-china.com/product/YjmJGPBbHHhs/China-Medical-Equipment-Halogen-Bulb-Ceiling-Medical-Surgical-Lamp.html",
+   "shows": "box arm from the side",
+   "same": [
+    "straight box with flat sides",
+    "lower edge rises toward the end",
+    "round head at the end is higher than the arm"
+   ],
+   "differs": [
+    {
+     "what": "arm is slimmer for its length",
+     "why": "size and seat kept from the lamp in SR2"
+    }
+   ]
+  },
+  {
+   "part": "turning head and drop tube",
+   "number": "5 arm end with joint",
+   "photo": "https://perlong.en.made-in-china.com/product/YjmJGPBbHHhs/China-Medical-Equipment-Halogen-Bulb-Ceiling-Medical-Surgical-Lamp.html",
+   "shows": "head of the arm and the tube with its set screws",
+   "same": [
+    "wide round head over a narrow tube",
+    "ring where the tube leaves the head",
+    "small screws one below the other under the head"
+   ],
+   "differs": [
+    {
+     "what": "tube is longer for its width",
+     "why": "size and seat kept from the lamp in SR2"
+    },
+    {
+     "what": "two bolts on the side of the head",
+     "why": "hold the tube in the head, SR2 shows bolts there"
+    }
+   ]
+  },
+  {
+   "part": "tilt joint",
+   "number": "7 bracket of the light head",
+   "photo": "https://www.maxim-med.com/product/heraeus-hanaulux-2003-standard-single-surgical-light-system/",
+   "shows": "steel axle that goes into the round housing",
+   "same": [
+    "bright axle that goes into a round enamelled housing",
+    "housing is a little wider than the axle",
+    "plain faces without decoration"
+   ],
+   "differs": [
+    {
+     "what": "housing stands upright on the tube",
+     "why": "this lamp hangs on a tube, the photo shows a spring arm"
+    },
+    {
+     "what": "black drums at both sides of the head",
+     "why": "they are SR2's own, dark there too"
+    }
+   ]
+  },
+  {
+   "part": "tilt knob",
+   "number": "none: brake knob of the twelve lamp head",
+   "photo": "https://perlong.en.made-in-china.com/product/YjmJGPBbHHhs/China-Medical-Equipment-Halogen-Bulb-Ceiling-Medical-Surgical-Lamp.html",
+   "shows": "knob from above",
+   "same": [
+    "black ring with ribs on its side",
+    "grey cap sunk in the ring",
+    "ring groove round the middle of the cap"
+   ],
+   "differs": [
+    {
+     "what": "one groove less than in the photo",
+     "why": "the outer one is broken into arcs and under a millimetre deep"
+    },
+    {
+     "what": "ring is lower",
+     "why": "size and seat kept from the lamp in SR2"
+    }
+   ]
+  },
+  {
+   "part": "light head housing",
+   "number": "7 light head",
+   "photo": "https://www.maxim-med.com/product/heraeus-hanaulux-2005-standard-lighthead/",
+   "shows": "one lamp cover with soft shoulder and seam",
+   "same": [
+    "round cover behind every lamp",
+    "flat top with a soft shoulder",
+    "covers stand on a flat back"
+   ],
+   "differs": [
+    {
+     "what": "covers are lower than in the photo",
+     "why": "the photo is the five lamp head, SR2 has a flat head with twelve"
+    },
+    {
+     "what": "no seam round the cover",
+     "why": "SR2's back is one piece"
+    }
+   ]
+  },
+  {
+   "part": "front panel",
+   "number": "none: front of the twelve lamp head",
+   "photo": "https://perlong.en.made-in-china.com/product/YjmJGPBbHHhs/China-Medical-Equipment-Halogen-Bulb-Ceiling-Medical-Surgical-Lamp.html",
+   "shows": "front with rims and plugs",
+   "same": [
+    "twelve round openings, eight outside and four inside",
+    "black round plugs between the lamps",
+    "smooth sheet up to the rim"
+   ],
+   "differs": [
+    {
+     "what": "hub with the handle in the middle",
+     "why": "SR2 has a handle there, the photo lamp lacks it"
+    },
+    {
+     "what": "eight small screws near the rim",
+     "why": "they hold the sheet, seen on the front cover photo"
+    }
+   ]
+  },
+  {
+   "part": "lamp rim with lens",
+   "number": "none: rim, lens and two catches of one lamp",
+   "photo": "https://perlong.en.made-in-china.com/product/YjmJGPBbHHhs/China-Medical-Equipment-Halogen-Bulb-Ceiling-Medical-Surgical-Lamp.html",
+   "shows": "one rim with both catches",
+   "same": [
+    "wide rim with a rounded top",
+    "lens lies deep inside the rim",
+    "two black round catches on opposite sides"
+   ],
+   "differs": [
+    {
+     "what": "lens is one domed piece with prisms painted in",
+     "why": "the prisms are finer than the model can carry"
+    }
+   ]
+  },
+  {
+   "part": "lamp insert",
+   "number": "1 cover, 2 push button, 3 clips, 4 socket, 5 bulb",
+   "photo": "https://www.maxim-med.com/product/heraeus-hanaulux-2003-standard-single-surgical-light-system/",
+   "shows": "loose insert with shade, bulb and bowl",
+   "same": [
+    "round white shade over the bulb",
+    "three narrow legs to the edge of the bowl",
+    "polished bowl"
+   ],
+   "differs": [
+    {
+     "what": "no red clips",
+     "why": "they are hidden by the lens rim on the finished lamp"
+    },
+    {
+     "what": "bowl is deeper",
+     "why": "fills the cover behind it, SR2's head is flat"
+    }
+   ]
+  },
+  {
+   "part": "hand rail",
+   "number": "1 outer handles, chrome plated",
+   "photo": "https://www.maxim-med.com/product/heraeus-hanaulux-2005-standard-lighthead/",
+   "shows": "one foot between rail and head, bar beside it",
+   "same": [
+    "black foot wide at the bar and narrow at the head",
+    "open pocket with walls round it",
+    "smooth bar lies against the foot"
+   ],
+   "differs": [
+    {
+     "what": "pocket is flat inside",
+     "why": "no slanted rib, it cannot be seen from the floor"
+    }
+   ]
+  },
+  {
+   "part": "handle pillar",
+   "number": "2 sterilisable handle goes over it",
+   "photo": "https://www.maxim-med.com/product/heraeus-hanaulux-2005-standard-lighthead/",
+   "shows": "pillar with cup, ball and ring",
+   "same": [
+    "tube that stands in a round cup",
+    "steel ball in the side of the cup",
+    "yellow ring below the cup",
+    "end of the tube is open and rounded"
+   ],
+   "differs": [
+    {
+     "what": "tube is a little longer",
+     "why": "size and seat kept from the lamp in SR2"
+    }
+   ]
+  },
+  {
+   "part": "dimmer dial",
+   "number": "none: dimmer of the twelve lamp head",
+   "photo": "https://perlong.en.made-in-china.com/product/YjmJGPBbHHhs/China-Medical-Equipment-Halogen-Bulb-Ceiling-Medical-Surgical-Lamp.html",
+   "shows": "blue film with knob, two fuses beside it",
+   "same": [
+    "blue film with rounded corners on the slanted edge",
+    "white round knob that stands well up",
+    "two dark square caps in a row beside it"
+   ],
+   "differs": [
+    {
+     "what": "no lens symbol on the rail above it",
+     "why": "the photo sticker is a warning, ours is on the back"
+    }
+   ]
+  },
+  {
+   "part": "cable and plates",
+   "number": "none: rating plate, warning label and lead",
+   "photo": "https://www.maxim-med.com/product/heraeus-hanaulux-2005-standard-lighthead/",
+   "shows": "printed plate on the back of the head",
+   "same": [
+    "flat label with round corners on the back of the head",
+    "label lies almost level with the enamel",
+    "printed lines across the whole label"
+   ],
+   "differs": [
+    {
+     "what": "two rivets",
+     "why": "it is the metal rating plate, the photo shows the paper label"
+    },
+    {
+     "what": "turned to the middle of the head",
+     "why": "so it is read from the side of the arm"
+    }
+   ]
+  }
+ ]
+}

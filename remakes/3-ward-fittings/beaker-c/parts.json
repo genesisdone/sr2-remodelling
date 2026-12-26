@@ -1,0 +1,36 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "f09973f3a207fb33",
+ "documents": [
+  {
+   "kind": "dimension drawing",
+   "title": "Specification sheet A866-2000, beaker with spout 2000 ml",
+   "source": "https://sampling.com/download/specification_sheets/A866-2000_spec_sheet.pdf"
+  }
+ ],
+ "parts": [
+  {
+   "part": "steel beaker",
+   "number": "A866-2000",
+   "photo": "https://sampling.com/316-stainless-beakers-with-spouts.html",
+   "shows": "spout and rolled rim close up",
+   "same": [
+    "rim rolled outward",
+    "short pointed spout with a crease on both sides",
+    "small round at the foot"
+   ],
+   "differs": [
+    {
+     "what": "lower in proportion",
+     "why": "height and width are kept from the game model"
+    },
+    {
+     "what": "spout a little wider",
+     "why": "its reach is kept from the game model"
+    }
+   ]
+  }
+ ],
+ "no_parts_list": "{\"looked\": [\"httpown copy, no parts\", \"httpown copy, no parts\", \"Polar Ware 2000B page of 2004: one pressing, no parts\"], \"used\": \"the beaker is drawn from one sheet, rim and spout are formed from it\"}"
+}

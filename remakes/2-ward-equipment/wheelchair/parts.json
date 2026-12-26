@@ -1,0 +1,357 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "d40d0f57209a6eaf",
+ "documents": [
+  {
+   "kind": "parts list",
+   "title": "Everest & Jennings Traveler SE, Parts Catalog GF0800179RevK18",
+   "source": "https://shop.grahamfield.com/nosync/productimagesV2/ProductAdditionalInfoItemOriginal5816.PDF"
+  },
+  {
+   "kind": "parts drawing",
+   "title": "Everest & Jennings Traveler L4, Parts Catalog",
+   "source": "https://shop.grahamfield.com/nosync/productimagesV2/ProductAdditionalInfoItemOriginal5817.PDF"
+  },
+  {
+   "kind": "service manual",
+   "title": "Everest & Jennings Traveler SE Owner's Manual 3E01-INS-LAB-RevB08",
+   "source": "https://manualzilla.com/doc/7400721/eandj-traveler-se-user-manual"
+  },
+  {
+   "kind": "patent",
+   "title": "US D304,815, Everest & Jennings, wheelchair wheel, 1986",
+   "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D304815"
+  },
+  {
+   "kind": "patent",
+   "title": "US 4,768,797, Everest & Jennings, folding wheelchair, 1988",
+   "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4768797"
+  }
+ ],
+ "parts": [
+  {
+   "part": "side frame",
+   "number": "90763001 right, 90763002 left; stem bearing 90763043, dust cap 90763044",
+   "photo": "https://www.propertyroom.com/l/everest-jennings-wheelchair/11039220",
+   "shows": "near side frame with its bent arm tube",
+   "same": [
+    "arm tube bends down in one wide arc into the front post",
+    "seat rail and lower rail run from post to post",
+    "back tube leans back and turns into the handle"
+   ],
+   "differs": [
+    {
+     "what": "round tubes, eight and more sides",
+     "why": "the original has square looking tubes only because of its few triangles"
+    },
+    {
+     "what": "caster housing stands out from the front post",
+     "why": "the real stem needs a housing beside or below the post"
+    }
+   ]
+  },
+  {
+   "part": "cross brace",
+   "number": "907630C1 and 907630C2 with center bolt and nut; seat rail guide 90763004; bottom inner rail kit 90763003",
+   "photo": "https://www.icollector.com/Everest-Jennings-Wheelchair_i42281058",
+   "shows": "both arms of the cross below the seat",
+   "same": [
+    "two straight tubes crossing in the middle",
+    "lower ends at the lower rails",
+    "upper ends below the seat rails"
+   ],
+   "differs": [
+    {
+     "what": "flatter than on the photographed chair",
+     "why": "the game chair is wider, the slope is the one of the original"
+    },
+    {
+     "what": "sleeves and saddles at the ends",
+     "why": "from the parts catalogue, the original just ends there"
+    }
+   ]
+  },
+  {
+   "part": "footrest hinge",
+   "number": "part of the footrest pair 90763030",
+   "photo": "https://bid.schmalzauctions.com/Vintage-Everest-Jennings-collapsible-wheel-chair_i48194553",
+   "shows": "both hinge plates with their pins",
+   "same": [
+    "two flat plates one above the other",
+    "round end with a pin head standing on it",
+    "plates carry the footrest tube at their far end"
+   ],
+   "differs": [
+    {
+     "what": "plates longer",
+     "why": "the footrest tube of the game chair stands farther from the post"
+    },
+    {
+     "what": "plate in two layers",
+     "why": "lug of the post below, plate of the footrest on top, as in the exploded drawing"
+    },
+    {
+     "what": "latch beside it",
+     "why": "on the photo it sits at the back of the post"
+    }
+   ]
+  },
+  {
+   "part": "footrest",
+   "number": "90763030 pair, footplate 90763033, heel loop 90763064",
+   "photo": "https://bid.schmalzauctions.com/Vintage-Everest-Jennings-collapsible-wheel-chair_i48194553",
+   "shows": "both cast footplates on their tubes",
+   "same": [
+    "four-cornered plate with round corners",
+    "plate turns on a tube barrel",
+    "bent tube comes down beside it"
+   ],
+   "differs": [
+    {
+     "what": "plate leans less",
+     "why": "on the photo it is folded another way, compared with a pull of up to a quarter"
+    },
+    {
+     "what": "ribs of the plate are painted with depth",
+     "why": "they stand up less than a millimetre"
+    },
+    {
+     "what": "plain plate without maker sign",
+     "why": "the sign on the photo is another brand"
+    }
+   ]
+  },
+  {
+   "part": "rear wheel",
+   "number": "90763050 with handrim, 24\" x 1\"; bearing 90763052, axle and nut 90763053, spacer 90763055",
+   "photo": "https://www.icollector.com/Everest-Jennings-Wheelchair_i42281058",
+   "shows": "wheel with all eight spokes and its hub",
+   "same": [
+    "eight broad spokes in one piece with the rim",
+    "ribs along the middle of every spoke",
+    "openings with round corners"
+   ],
+   "differs": [
+    {
+     "what": "brown black instead of black",
+     "why": "the red of the original after the tint of the game"
+    },
+    {
+     "what": "hub smaller than on the olive chair",
+     "why": "size read off the red vinyl chair"
+    }
+   ]
+  },
+  {
+   "part": "handrim",
+   "number": "sold with the wheel 90763050",
+   "photo": "https://bid.schmalzauctions.com/Vintage-Everest-Jennings-collapsible-wheel-chair_i48194553",
+   "shows": "chromed ring in front of the wheel",
+   "same": [
+    "one thin round ring",
+    "a little smaller than the tire",
+    "held by eight tabs"
+   ],
+   "differs": [
+    {
+     "what": "round instead of sixteen corners",
+     "why": "the real rim is a bent round tube"
+    },
+    {
+     "what": "bright chrome",
+     "why": "as on all photos, the original is dark"
+    }
+   ]
+  },
+  {
+   "part": "front caster",
+   "number": "90763040, 8\" x 1\"; wheel with axle and nut 90763041, fork 90763042, axle and nut 90763045",
+   "photo": "https://www.icollector.com/Everest-Jennings-Wheelchair_i42281058",
+   "shows": "caster with its fork from the outside",
+   "same": [
+    "fork leg wide at the top",
+    "leg sweeps back to the axle in one arc",
+    "round end with the bolt"
+   ],
+   "differs": [
+    {
+     "what": "five spokes",
+     "why": "as on the original, the photographed one has twelve thin ribs"
+    },
+    {
+     "what": "leg a little thicker",
+     "why": "the caster of the game chair is a fifth bigger"
+    }
+   ]
+  },
+  {
+   "part": "side plate",
+   "number": "part of the side frame 90763001 and 90763002",
+   "photo": "https://www.propertyroom.com/l/everest-jennings-wheelchair/11039220",
+   "shows": "plate with the maker label",
+   "same": [
+    "long plate between front and back post",
+    "maker label near the front end",
+    "upper edge rolled"
+   ],
+   "differs": [
+    {
+     "what": "grooves are painted with depth",
+     "why": "they are less than a millimetre deep"
+    },
+    {
+     "what": "held by straps",
+     "why": "as on the older chair in the side photo"
+    },
+    {
+     "what": "label reads ULTOR",
+     "why": "brand of the game"
+    }
+   ]
+  },
+  {
+   "part": "arm pad",
+   "number": "90763023, with mounting screws",
+   "photo": "https://bid.schmalzauctions.com/Vintage-Everest-Jennings-collapsible-wheel-chair_i48194553",
+   "shows": "pad from the side and above",
+   "same": [
+    "long pad with round ends",
+    "top arched over its width",
+    "dark base under it"
+   ],
+   "differs": [
+    {
+     "what": "hollow in the middle",
+     "why": "worn by the arm that lies there"
+    },
+    {
+     "what": "dark blue grey vinyl",
+     "why": "color of the original in the game"
+    }
+   ]
+  },
+  {
+   "part": "wheel lock",
+   "number": "90763070 push, 90763071 pull; rubber tip 90763063",
+   "photo": "https://www.propertyroom.com/l/everest-jennings-wheelchair/11039220",
+   "shows": "lever with rubber tip, plate, link and shoe",
+   "same": [
+    "flat lever with a thick rubber tip",
+    "tip widest below its upper end",
+    "link and shoe hang below toward the tire"
+   ],
+   "differs": [
+    {
+     "what": "plate clamped on the seat rail",
+     "why": "catalogue shows this kind, the photographed one sits on its own bar"
+    },
+    {
+     "what": "tip missing on the right lever",
+     "why": "lost long ago, as on many used chairs"
+    }
+   ]
+  },
+  {
+   "part": "push grip",
+   "number": "90763005",
+   "photo": "https://bid.schmalzauctions.com/Vintage-Everest-Jennings-collapsible-wheel-chair_i48194553",
+   "shows": "grip from the side with finger hollows",
+   "same": [
+    "four hollows for the fingers underneath",
+    "round closed end",
+    "fine rings toward the open end"
+   ],
+   "differs": [
+    {
+     "what": "hollows a little shallower",
+     "why": "read off the far grip as well, it is worn less"
+    },
+    {
+     "what": "rings are painted with depth",
+     "why": "they are half a millimetre deep"
+    }
+   ]
+  },
+  {
+   "part": "rubber cap",
+   "number": "tipping sleeve 90763006",
+   "photo": "https://www.icollector.com/Everest-Jennings-Wheelchair_i42281058",
+   "shows": "cap on the rear end of the rail",
+   "same": [
+    "round cap over the tube end",
+    "rounded edge at the closed end",
+    "a little wider than the tube"
+   ],
+   "differs": [
+    {
+     "what": "bead at the open end",
+     "why": "as drawn in the catalogue"
+    },
+    {
+     "what": "black",
+     "why": "new rubber color, the photographed one is grey with dust"
+    }
+   ]
+  },
+  {
+   "part": "seat",
+   "number": "907630B2, 18\"W x 16\"D",
+   "photo": "https://www.icollector.com/Everest-Jennings-Wheelchair_i42281058",
+   "shows": "seat from above with its screws and channels",
+   "same": [
+    "hangs down in the middle",
+    "stitched channels from back to front",
+    "four screws along each side"
+   ],
+   "differs": [
+    {
+     "what": "wider at the front on the photo",
+     "why": "the camera stood in front, on the model both ends are equal"
+    },
+    {
+     "what": "dark blue grey vinyl",
+     "why": "color of the original in the game"
+    }
+   ]
+  },
+  {
+   "part": "back",
+   "number": "907630A1 to 907630A3",
+   "photo": "https://www.propertyroom.com/l/everest-jennings-wheelchair/11039220",
+   "shows": "back sling from behind with its screws",
+   "same": [
+    "a little taller than wide",
+    "upper edge hangs lower in the middle",
+    "wrapped round both back tubes"
+   ],
+   "differs": [
+    {
+     "what": "stitching is painted with depth",
+     "why": "seams are a millimetre high"
+    },
+    {
+     "what": "dark vinyl with a stencil",
+     "why": "color of the original in the game, owner mark of the ward"
+    }
+   ]
+  },
+  {
+   "part": "calf band",
+   "number": "legrest panel 90763032",
+   "photo": "https://bid.schmalzauctions.com/Vintage-Everest-Jennings-collapsible-wheel-chair_i48194553",
+   "shows": "vinyl calf pads of the photographed chair",
+   "same": [
+    "one band from tube to tube",
+    "hangs back in the middle",
+    "ends go round the tubes"
+   ],
+   "differs": [
+    {
+     "what": "softer bow",
+     "why": "the original has three flat strips, cloth hangs in a curve"
+    }
+   ]
+  }
+ ]
+}

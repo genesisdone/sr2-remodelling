@@ -20,19 +20,22 @@
   "status": "fixes"
  },
  "1-office/computer-monitor": {
-  "note": "Within its triangle limit, dark vent openings, three versions: register, desktop and off",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/computer-monitor",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/cubicle-desks": {
-  "note": "Drawer pulls, round feet and every piece kept at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/cubicle-desks",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/desk-pedestal": {
-  "note": "Tidier far levels: the rail between the drawers, card holders, pulls and sides look the same at every distance.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/desk-pedestal",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/desk-phone": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -47,39 +50,46 @@
   "status": "older"
  },
  "1-office/file-cabinet": {
-  "note": "Four drawers with card holders, latches and lock at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/file-cabinet",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/keyboard": {
-  "note": "Ultor mark on the two logo keys; keys stand in their wells at every level",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/keyboard",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/mouse": {
-  "note": "Fewer triangles close up; wheel opening, feet, ball and screw kept at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/mouse",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/mouse-pad": {
-  "note": "Worn cloth over sponge rubber, 468 triangles",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/mouse-pad",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/office-chair": {
-  "note": "Cushions sit in closed frames at every distance, seams blended, smoother back cushion",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/office-chair",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/power-strip": {
-  "note": "Fewer than half the triangles; cords sit straight and deep in every plug, thinner strip cord",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/power-strip",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/printer": {
-  "note": "Half the triangles, every piece kept at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/1-office/printer",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "1-office/small-tv": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -104,7 +114,7 @@
  "10-prison-services/breaker-box": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/breaker-box",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -127,18 +137,19 @@
    "door.webp"
   ],
   "scripts": "remakes/10-prison-services/breaker-box",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1747,
    538,
    257,
    142
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/cast-iron-radiator": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/cast-iron-radiator",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -174,18 +185,19 @@
    "vent.webp"
   ],
   "scripts": "remakes/10-prison-services/cast-iron-radiator",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11684,
    4786,
    2112,
    1020
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/exhaust-fan": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/exhaust-fan",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -221,18 +233,19 @@
    "canopy.webp"
   ],
   "scripts": "remakes/10-prison-services/exhaust-fan",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7734,
    2034,
    866,
    462
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/fire-alarm-pull-station": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/fire-alarm-pull-station",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -256,18 +269,19 @@
    "handle.webp"
   ],
   "scripts": "remakes/10-prison-services/fire-alarm-pull-station",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1528,
    478,
    268,
    148
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/fire-hose-box": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/fire-hose-box",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -292,18 +306,19 @@
    "hinge.webp"
   ],
   "scripts": "remakes/10-prison-services/fire-hose-box",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1996,
    794,
    288,
    168
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/floor-grating": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/floor-grating",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -338,18 +353,19 @@
    "outer.webp"
   ],
   "scripts": "remakes/10-prison-services/floor-grating",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6672,
    1220,
    524,
    262
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/pipe-hangers": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/pipe-hangers",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -393,18 +409,19 @@
    "block.webp"
   ],
   "scripts": "remakes/10-prison-services/pipe-hangers",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1374,
    554,
    302,
    102
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/pipes": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/pipes",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -449,18 +466,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/10-prison-services/pipes",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    9940,
    4738,
    2014,
    622
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/power-box": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/power-box",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -487,18 +505,19 @@
    "elbow.webp"
   ],
   "scripts": "remakes/10-prison-services/power-box",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5246,
    1979,
    990,
    452
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/valve-wheel": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/valve-wheel",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -523,18 +542,19 @@
    "rim.webp"
   ],
   "scripts": "remakes/10-prison-services/valve-wheel",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4770,
    1362,
    424,
    276
-  ]
+  ],
+  "unproven": true
  },
  "10-prison-services/ventilation-fan": {
   "by": "Bowling4Kleers",
   "folder": "remakes/10-prison-services/ventilation-fan",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -567,18 +587,19 @@
    "blade.webp"
   ],
   "scripts": "remakes/10-prison-services/ventilation-fan",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7912,
    3392,
    1580,
    344
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/barbell": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/barbell",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -613,18 +634,19 @@
    "inside.webp"
   ],
   "scripts": "remakes/11-yard/barbell",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    10484,
    3180,
    1340,
    436
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/barbell-rack": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/barbell-rack",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -657,18 +679,19 @@
    "hook.webp"
   ],
   "scripts": "remakes/11-yard/barbell-rack",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    14376,
    5576,
    2224,
    808
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/bench-press": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/bench-press",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -702,18 +725,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/11-yard/bench-press",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5408,
    1872,
    708,
    200
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/hockey-stick-and-puck": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/hockey-stick-and-puck",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -749,18 +773,19 @@
    "grip.webp"
   ],
   "scripts": "remakes/11-yard/hockey-stick-and-puck",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1264,
    468,
    204,
    172
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/pull-up-bar": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/pull-up-bar",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -794,18 +819,19 @@
    "grip.webp"
   ],
   "scripts": "remakes/11-yard/pull-up-bar",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1276,
    660,
    292,
    168
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/sit-up-bench": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/sit-up-bench",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -839,18 +865,19 @@
    "pad.webp"
   ],
   "scripts": "remakes/11-yard/sit-up-bench",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4518,
    1756,
    604,
    232
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/stone-grate": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/stone-grate",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -886,18 +913,19 @@
    "cross.webp"
   ],
   "scripts": "remakes/11-yard/stone-grate",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11328,
    3148,
    1348,
    692
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/tower-door": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/tower-door",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -933,18 +961,19 @@
    "above.webp"
   ],
   "scripts": "remakes/11-yard/tower-door",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2828,
    1024,
    542,
    138
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/wood-post-and-cinder-block": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/wood-post-and-cinder-block",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -980,18 +1009,19 @@
    "wood.webp"
   ],
   "scripts": "remakes/11-yard/wood-post-and-cinder-block",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    679,
    302,
    242,
    93
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/wooden-barrel": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/wooden-barrel",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1025,18 +1055,19 @@
    "hoop.webp"
   ],
   "scripts": "remakes/11-yard/wooden-barrel",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7944,
    2470,
    1304,
    296
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/yard-drain": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/yard-drain",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1072,18 +1103,19 @@
    "crown.webp"
   ],
   "scripts": "remakes/11-yard/yard-drain",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2136,
    992,
    428,
    308
-  ]
+  ],
+  "unproven": true
  },
  "11-yard/yard-park-fence": {
   "by": "Bowling4Kleers",
   "folder": "remakes/11-yard/yard-park-fence",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1119,18 +1151,19 @@
    "rail.webp"
   ],
   "scripts": "remakes/11-yard/yard-park-fence",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3132,
    956,
    276,
    152
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/book-shelf": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/book-shelf",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1166,18 +1199,19 @@
    "recess.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/book-shelf",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1322,
    370,
    266,
    242
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/books-and-magazines": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/books-and-magazines",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1213,18 +1247,19 @@
    "pages.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/books-and-magazines",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    952,
    364,
    204,
    112
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/coat-rack": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/coat-rack",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1248,18 +1283,19 @@
    "end.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/coat-rack",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2673,
    921,
    413,
    263
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/dolly": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/dolly",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1292,18 +1328,19 @@
    "toe.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/dolly",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7952,
    2692,
    1468,
    492
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/filing-rack": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/filing-rack",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1338,18 +1375,19 @@
    "rim.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/filing-rack",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    740,
    260,
    108,
    70
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/hanging-and-folded-clothes": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/hanging-and-folded-clothes",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1385,18 +1423,19 @@
    "inside.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/hanging-and-folded-clothes",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6132,
    2162,
    1096,
    404
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/hanging-shelf": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/hanging-shelf",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1421,18 +1460,19 @@
    "edge.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/hanging-shelf",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2178,
    906,
    345,
    308
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/large-plant": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/large-plant",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1477,18 +1517,19 @@
    "tips.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/large-plant",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5926,
    1646,
    730,
    328
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/roll-cart": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/roll-cart",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1521,18 +1562,19 @@
    "hook.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/roll-cart",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7918,
    3528,
    1221,
    553
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/tall-locker": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/tall-locker",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1567,18 +1609,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/tall-locker",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4896,
    1168,
    432,
    184
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/wall-calendar": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/wall-calendar",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1605,18 +1648,19 @@
    "curl.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/wall-calendar",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    436,
    206,
    154,
    108
-  ]
+  ],
+  "unproven": true
  },
  "12-staff-and-kitchen/wooden-desk": {
   "by": "Bowling4Kleers",
   "folder": "remakes/12-staff-and-kitchen/wooden-desk",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1651,18 +1695,19 @@
    "corner.webp"
   ],
   "scripts": "remakes/12-staff-and-kitchen/wooden-desk",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5258,
    1266,
    492,
    242
-  ]
+  ],
+  "unproven": true
  },
  "13-operating-room-and-evidence/drug-bag": {
   "by": "Bowling4Kleers",
   "folder": "remakes/13-operating-room-and-evidence/drug-bag",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1716,18 +1761,19 @@
    "low.webp"
   ],
   "scripts": "remakes/13-operating-room-and-evidence/drug-bag",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1466,
    734,
    298,
    112
-  ]
+  ],
+  "unproven": true
  },
  "13-operating-room-and-evidence/fake-wooden-door": {
   "by": "Bowling4Kleers",
   "folder": "remakes/13-operating-room-and-evidence/fake-wooden-door",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1763,18 +1809,19 @@
    "nail.webp"
   ],
   "scripts": "remakes/13-operating-room-and-evidence/fake-wooden-door",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4306,
    1532,
    576,
    312
-  ]
+  ],
+  "unproven": true
  },
  "13-operating-room-and-evidence/gun-case": {
   "by": "Bowling4Kleers",
   "folder": "remakes/13-operating-room-and-evidence/gun-case",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1810,18 +1857,19 @@
    "skin.webp"
   ],
   "scripts": "remakes/13-operating-room-and-evidence/gun-case",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4156,
    730,
    364,
    240
-  ]
+  ],
+  "unproven": true
  },
  "13-operating-room-and-evidence/loose-trash": {
   "by": "Bowling4Kleers",
   "folder": "remakes/13-operating-room-and-evidence/loose-trash",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1874,18 +1922,19 @@
    "shoulder.webp"
   ],
   "scripts": "remakes/13-operating-room-and-evidence/loose-trash",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1408,
    510,
    254,
    94
-  ]
+  ],
+  "unproven": true
  },
  "13-operating-room-and-evidence/plywood-and-post": {
   "by": "Bowling4Kleers",
   "folder": "remakes/13-operating-room-and-evidence/plywood-and-post",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1921,18 +1970,19 @@
    "rot.webp"
   ],
   "scripts": "remakes/13-operating-room-and-evidence/plywood-and-post",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    898,
    340,
    290,
    30
-  ]
+  ],
+  "unproven": true
  },
  "13-operating-room-and-evidence/weapon-crate": {
   "by": "Bowling4Kleers",
   "folder": "remakes/13-operating-room-and-evidence/weapon-crate",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -1968,18 +2018,19 @@
    "corner.webp"
   ],
   "scripts": "remakes/13-operating-room-and-evidence/weapon-crate",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7738,
    1746,
    950,
    462
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/boat-winch": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/boat-winch",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2015,18 +2066,19 @@
    "plate.webp"
   ],
   "scripts": "remakes/14-docks/boat-winch",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    10912,
    3852,
    404,
    196
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/concrete-and-construction-dumpster": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/concrete-and-construction-dumpster",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2062,18 +2114,19 @@
    "lip.webp"
   ],
   "scripts": "remakes/14-docks/concrete-and-construction-dumpster",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1366,
    740,
    240,
    234
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/dock-railing": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/dock-railing",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2109,18 +2162,19 @@
    "mouth.webp"
   ],
   "scripts": "remakes/14-docks/dock-railing",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7840,
    2224,
    612,
    240
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/fuel-dispenser": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/fuel-dispenser",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2165,18 +2219,19 @@
    "diamond.webp"
   ],
   "scripts": "remakes/14-docks/fuel-dispenser",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11676,
    4822,
    2148,
    624
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/ground-light-inset": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/ground-light-inset",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2201,18 +2256,19 @@
    "dome.webp"
   ],
   "scripts": "remakes/14-docks/ground-light-inset",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2370,
    1028,
    432,
    192
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/guard-booth-radio-and-mini-tv": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/guard-booth-radio-and-mini-tv",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2255,18 +2311,19 @@
    "corner.webp"
   ],
   "scripts": "remakes/14-docks/guard-booth-radio-and-mini-tv",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    664,
    308,
    204,
    104
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/life-preserver": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/life-preserver",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2300,18 +2357,19 @@
    "canvas.webp"
   ],
   "scripts": "remakes/14-docks/life-preserver",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4548,
    1080,
    384,
    180
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/milk-crate": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/milk-crate",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2343,18 +2401,19 @@
    "handle.webp"
   ],
   "scripts": "remakes/14-docks/milk-crate",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2776,
    1504,
    816,
    256
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/pallet-b": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/pallet-b",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2390,18 +2449,19 @@
    "low.webp"
   ],
   "scripts": "remakes/14-docks/pallet-b",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3024,
    1016,
    516,
    144
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/portable-toilet": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/portable-toilet",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2437,18 +2497,19 @@
    "roof.webp"
   ],
   "scripts": "remakes/14-docks/portable-toilet",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7401,
    3471,
    1309,
    418
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/propane-shelf": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/propane-shelf",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2484,18 +2545,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/14-docks/propane-shelf",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    16316,
    5300,
    2252,
    900
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/rusty-dumpster": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/rusty-dumpster",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2531,18 +2593,19 @@
    "drain.webp"
   ],
   "scripts": "remakes/14-docks/rusty-dumpster",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2472,
    894,
    402,
    352
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/shipping-container": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/shipping-container",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2577,18 +2640,19 @@
    "rivets.webp"
   ],
   "scripts": "remakes/14-docks/shipping-container",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5656,
    2912,
    1592,
    700
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/small-boat": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/small-boat",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2624,18 +2688,19 @@
    "bolts.webp"
   ],
   "scripts": "remakes/14-docks/small-boat",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5316,
    2242,
    940,
    492
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/steel-barrel": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/steel-barrel",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2668,18 +2733,19 @@
    "low.webp"
   ],
   "scripts": "remakes/14-docks/steel-barrel",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7092,
    1792,
    746,
    400
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/traffic-signal": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/traffic-signal",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2715,18 +2781,19 @@
    "holes.webp"
   ],
   "scripts": "remakes/14-docks/traffic-signal",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    832,
    392,
    128,
    100
-  ]
+  ],
+  "unproven": true
  },
  "14-docks/wood-pallet": {
   "by": "Bowling4Kleers",
   "folder": "remakes/14-docks/wood-pallet",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2760,18 +2827,19 @@
    "low.webp"
   ],
   "scripts": "remakes/14-docks/wood-pallet",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2832,
    632,
    280,
    132
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/estate-iron-gate": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/estate-iron-gate",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2807,18 +2875,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/15-warden-garden/estate-iron-gate",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5524,
    1602,
    732,
    396
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/patio-chair": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/patio-chair",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2853,18 +2922,19 @@
    "joint.webp"
   ],
   "scripts": "remakes/15-warden-garden/patio-chair",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5810,
    1778,
    918,
    448
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/patio-table-with-umbrella": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/patio-table-with-umbrella",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2899,18 +2969,19 @@
    "base.webp"
   ],
   "scripts": "remakes/15-warden-garden/patio-table-with-umbrella",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11334,
    3464,
    1742,
    684
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/picket-fence": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/picket-fence",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2946,18 +3017,19 @@
    "feet.webp"
   ],
   "scripts": "remakes/15-warden-garden/picket-fence",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    370,
    214,
    214,
    214
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/sod-roll": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/sod-roll",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -2992,18 +3064,19 @@
    "cut.webp"
   ],
   "scripts": "remakes/15-warden-garden/sod-roll",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2216,
    264,
    264,
    56
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/stepping-stones": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/stepping-stones",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3039,18 +3112,19 @@
    "walk.webp"
   ],
   "scripts": "remakes/15-warden-garden/stepping-stones",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3150,
    738,
    144,
    144
-  ]
+  ],
+  "unproven": true
  },
  "15-warden-garden/stone-gargoyle": {
   "by": "Bowling4Kleers",
   "folder": "remakes/15-warden-garden/stone-gargoyle",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3086,18 +3160,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/15-warden-garden/stone-gargoyle",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11538,
    4594,
    1958,
    700
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/barrier-pole": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/barrier-pole",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3129,18 +3204,19 @@
    "low.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/barrier-pole",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1436,
    476,
    92,
    60
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/chain-gate-d": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/chain-gate-d",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3184,18 +3260,19 @@
    "net.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/chain-gate-d",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3060,
    1108,
    588,
    400
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/concrete-barrier": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/concrete-barrier",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3228,18 +3305,19 @@
    "hole.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/concrete-barrier",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1812,
    962,
    112,
    36
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/manhole-cover": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/manhole-cover",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3265,18 +3343,19 @@
    "low.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/manhole-cover",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3716,
    644,
    212,
    32
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/outdoor-power-box": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/outdoor-power-box",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3312,18 +3391,19 @@
    "foot.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/outdoor-power-box",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    8048,
    2493,
    1162,
    508
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/parking-block": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/parking-block",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3357,18 +3437,19 @@
    "middle.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/parking-block",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1344,
    344,
    100,
    32
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/pole-transformer": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/pole-transformer",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3403,18 +3484,19 @@
    "hangers.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/pole-transformer",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    9072,
    3404,
    1350,
    496
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/traffic-barrier-arm": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/traffic-barrier-arm",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3450,18 +3532,19 @@
    "rearboard.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/traffic-barrier-arm",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6146,
    2680,
    1114,
    332
-  ]
+  ],
+  "unproven": true
  },
  "16-fences-gates-and-street/utility-pole": {
   "by": "Bowling4Kleers",
   "folder": "remakes/16-fences-gates-and-street/utility-pole",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3488,18 +3571,19 @@
    "hanger.webp"
   ],
   "scripts": "remakes/16-fences-gates-and-street/utility-pole",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    10580,
    4676,
    2184,
    664
-  ]
+  ],
+  "unproven": true
  },
  "17-cranes-towers-and-roofs/roof-air-unit": {
   "by": "Bowling4Kleers",
   "folder": "remakes/17-cranes-towers-and-roofs/roof-air-unit",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3544,18 +3628,19 @@
    "rail.webp"
   ],
   "scripts": "remakes/17-cranes-towers-and-roofs/roof-air-unit",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    8312,
    3492,
    1884,
    700
-  ]
+  ],
+  "unproven": true
  },
  "17-cranes-towers-and-roofs/scaffolding": {
   "by": "Bowling4Kleers",
   "folder": "remakes/17-cranes-towers-and-roofs/scaffolding",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3609,18 +3694,19 @@
    "railing.webp"
   ],
   "scripts": "remakes/17-cranes-towers-and-roofs/scaffolding",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6816,
    2824,
    1280,
    496
-  ]
+  ],
+  "unproven": true
  },
  "17-cranes-towers-and-roofs/sewer-pipe": {
   "by": "Bowling4Kleers",
   "folder": "remakes/17-cranes-towers-and-roofs/sewer-pipe",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3656,18 +3742,19 @@
    "clip.webp"
   ],
   "scripts": "remakes/17-cranes-towers-and-roofs/sewer-pipe",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7852,
    3028,
    1116,
    480
-  ]
+  ],
+  "unproven": true
  },
  "17-cranes-towers-and-roofs/water-tower": {
   "by": "Bowling4Kleers",
   "folder": "remakes/17-cranes-towers-and-roofs/water-tower",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3712,18 +3799,19 @@
    "flange.webp"
   ],
   "scripts": "remakes/17-cranes-towers-and-roofs/water-tower",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11772,
    3612,
    1948,
    700
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/coal-air-duct": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/coal-air-duct",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3768,18 +3856,19 @@
    "cap.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/coal-air-duct",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7110,
    2326,
    1182,
    646
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/coal-cart": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/coal-cart",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3823,18 +3912,19 @@
    "castor.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/coal-cart",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    9434,
    3126,
    1390,
    586
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/ground-panel": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/ground-panel",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3888,18 +3978,19 @@
    "corner.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/ground-panel",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6700,
    2520,
    996,
    180
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/steel-exterior-door": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/steel-exterior-door",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3932,18 +4023,19 @@
    "latch.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/steel-exterior-door",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7468,
    1764,
    774,
    294
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/train-bumper": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/train-bumper",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -3979,18 +4071,19 @@
    "stencil.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/train-bumper",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6824,
    1714,
    674,
    400
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/tunnel-gate": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/tunnel-gate",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4026,18 +4119,19 @@
    "lockend.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/tunnel-gate",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7594,
    2606,
    510,
    298
-  ]
+  ],
+  "unproven": true
  },
  "18-coal-tunnel/warning-sign": {
   "by": "Bowling4Kleers",
   "folder": "remakes/18-coal-tunnel/warning-sign",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4062,18 +4156,19 @@
    "text.webp"
   ],
   "scripts": "remakes/18-coal-tunnel/warning-sign",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1480,
    660,
    276,
    156
-  ]
+  ],
+  "unproven": true
  },
  "19-cell-block-building/boiler-water-tank": {
   "by": "Bowling4Kleers",
   "folder": "remakes/19-cell-block-building/boiler-water-tank",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4118,18 +4213,19 @@
    "base.webp"
   ],
   "scripts": "remakes/19-cell-block-building/boiler-water-tank",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4836,
    2340,
    1228,
    644
-  ]
+  ],
+  "unproven": true
  },
  "19-cell-block-building/broken-drop-ladder": {
   "by": "Bowling4Kleers",
   "folder": "remakes/19-cell-block-building/broken-drop-ladder",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4173,18 +4269,19 @@
    "lug.webp"
   ],
   "scripts": "remakes/19-cell-block-building/broken-drop-ladder",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3528,
    1756,
    784,
    340
-  ]
+  ],
+  "unproven": true
  },
  "19-cell-block-building/door-awning": {
   "by": "Bowling4Kleers",
   "folder": "remakes/19-cell-block-building/door-awning",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4220,18 +4317,19 @@
    "screw.webp"
   ],
   "scripts": "remakes/19-cell-block-building/door-awning",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5074,
    2756,
    1502,
    440
-  ]
+  ],
+  "unproven": true
  },
  "19-cell-block-building/wall-vent-ducts": {
   "by": "Bowling4Kleers",
   "folder": "remakes/19-cell-block-building/wall-vent-ducts",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4276,63 +4374,74 @@
    "throat.webp"
   ],
   "scripts": "remakes/19-cell-block-building/wall-vent-ducts",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3754,
    989,
    504,
    384
-  ]
+  ],
+  "unproven": true
  },
  "2-ward-equipment/air-supply": {
-  "note": "Hose keeps its thickness and every piece stays at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/air-supply",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/bed-curtain": {
-  "note": "Rebuilt after the maker's data book: rail, lead post, hinge and handle to its sizes, real parts list and fasteners, cleaner far levels",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/bed-curtain",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/bed-curtain-a04": {
-  "note": "Rebuilt after the maker's data book: rail, lead post, hinge and handle to its sizes, real parts list and fasteners, cleaner far levels",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/bed-curtain-a04",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/bed-curtain-a05": {
-  "note": "Rebuilt after the maker's data book: rail, lead post, hinge and handle to its sizes, real parts list and fasteners, cleaner far levels",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/bed-curtain-a05",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/bed-trapeze": {
-  "note": "Texture seam on the upper tube blended",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/bed-trapeze",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/bedside-monitor": {
-  "note": "Texture runs on under the casing",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/bedside-monitor",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/bench-scale": {
-  "note": "Every part kept at every distance; back sockets no longer vanish",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/bench-scale",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/centrifuge": {
-  "note": "Every piece kept at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/centrifuge",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/compact-scale": {
-  "note": "Texture runs on where casing and trough meet",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/compact-scale",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/curtain-track": {
-  "note": "end caps, rail and the maker's name now stay at every distance; name is darker and sharper",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/curtain-track",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/diagnostic-station": {
   "note": "Rebuilt from the maker's manual and parts list: real coiled cords that stay coiled farther away, cleaner chrome, readable labels, parts measured against their own photos",
@@ -4345,14 +4454,16 @@
   "status": "finished"
  },
  "2-ward-equipment/four-shelf-cart": {
-  "note": "drawer cards, frames, front edges and round wheels now hold at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/four-shelf-cart",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/gurney": {
-  "note": "Belts lie on the mattress, handles stay attached and buckles stay at every level",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/gurney",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/hospital-bed": {
   "note": "New side rail arms, brake pedal, lift arms and motor drive after the maker's manual and photos; sheet and enamel no longer read flat; every part measured against its own photo",
@@ -4360,14 +4471,16 @@
   "status": "finished"
  },
  "2-ward-equipment/iv-stand": {
-  "note": "Rebuilt with every piece at every distance; hooks, collar and feet stay up to the farthest version",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/iv-stand",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/iv-stand-with-monitor": {
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/iv-stand-with-monitor",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/overbed-table": {
   "note": "Rebuilt after the maker's parts sheets: lever, lock block, casters and screws as listed, round shapes tidied, laminate and wear redone",
@@ -4380,9 +4493,10 @@
   "status": "finished"
  },
  "2-ward-equipment/privacy-screen": {
-  "note": "Half the triangles: sewn cloth rolls sit round their tubes, hinge straps clear the rails, laundry marks lie flat",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/privacy-screen",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/procedure-cart": {
   "note": "Rebuilt from maker's sheets: rail on strap posts, strap pulls, full-length drawer slides, total-lock casters, real keys, gauze box, clipboard and dish; far level keeps every visible part",
@@ -4390,24 +4504,28 @@
   "status": "finished"
  },
  "2-ward-equipment/reading-light": {
-  "note": "label no longer stretched and present at every distance; cords, tag and knobs whole far away",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/reading-light",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/suspension-canopy": {
-  "note": "rating plate and flange bolts stay at every distance, rounder far away, plate readable",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/suspension-canopy",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/utility-cart": {
-  "note": "round wheels, brake pedals and nameplate stay at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/utility-cart",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/ward-phone": {
-  "note": "Handset sticker keeps its shape at every distance",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/ward-phone",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "2-ward-equipment/wheelchair": {
   "note": "wheels cast as one piece with ribs, brake, hinges and clamps shaped after the maker's drawings, all checks passed",
@@ -4415,24 +4533,28 @@
   "status": "finished"
  },
  "2-ward-equipment/x-ray-illuminator": {
-  "note": "Films, switches, grips and screws show at the first three levels, and all levels wear the same paint in the same place.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/2-ward-equipment/x-ray-illuminator",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/alarm": {
-  "note": "Flares no longer stretch their paint, plug rims rounded, original's darker red, and every screw, web, cap and label now stays on the far versions.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/alarm",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/backup-lighting": {
-  "note": "Every part kept at every distance; name plate and rocker no longer hang off the end",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/backup-lighting",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/base-cabinet": {
-  "note": "Pale cases, grey fronts and pink-brown counter as in the original; real hinges, bow pulls, one drawer left open a crack, levelling feet. Underside lost its stretched strip and all small parts now stay on far versions.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/base-cabinet",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/beaker-b": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -4452,14 +4574,16 @@
   "status": "older"
  },
  "3-ward-fittings/extinguisher": {
-  "note": "Paint runs across the seams of the bottle without a jump",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/extinguisher",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/fire-cabinet": {
-  "note": "Glass door, pull, hinge, sticker and screws; fewer triangles far away",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/fire-cabinet",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/flask": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -4470,9 +4594,10 @@
   "status": "older"
  },
  "3-ward-fittings/hotplate": {
-  "note": "Rebuilt after a photographed double hotplate: folded steel box in grey hammer enamel, louvred ends, cast plates in bright skirts, heat dials, pilot lamps and a rocker switch. Its power cord is made for each place later.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/hotplate",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/instrument-tray": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -4481,7 +4606,7 @@
  "3-ward-fittings/kidney-dish": {
   "by": "genesisdone",
   "folder": "remakes/3-ward-fittings/kidney-dish",
-  "note": "Enameled steel basin with a dark fired rim, chipped and stained",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4515,18 +4640,20 @@
    "wire3_top.webp"
   ],
   "scripts": "remakes/3-ward-fittings/kidney-dish",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1400,
    724,
    284,
    108
-  ]
+  ],
+  "unproven": true
  },
  "3-ward-fittings/lab-desk": {
-  "note": "Every piece kept at every distance, livelier steel",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/lab-desk",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/landscape": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -4550,28 +4677,32 @@
   "status": "finished"
  },
  "3-ward-fittings/scrub-station": {
-  "note": "All parts kept at every distance; far arms and strainer no longer clash",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/scrub-station",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/sharps-bin": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
   "status": "older"
  },
  "3-ward-fittings/switch": {
-  "note": "One outline for every level, so the screws, edges and handle line up from near to far.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/switch",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/visitor-chair": {
-  "note": "Smoother back cushion; all four distances checked again",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/visitor-chair",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/wall-cabinet": {
-  "note": "White cases with grey doors as in the original, real five-knuckle hinges and bow pulls, recessed undersides; calmer runs and dust. Every hinge, screw, pull and label now stays on the middle distances.",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "scripts": "remakes/3-ward-fittings/wall-cabinet",
-  "status": "finished"
+  "status": "fixes",
+  "unproven": true
  },
  "3-ward-fittings/wall-guard": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -4584,7 +4715,7 @@
  "37-police-rooms-and-science-museum/orange-traffic-cone": {
   "by": "Bowling4Kleers",
   "folder": "remakes/37-police-rooms-and-science-museum/orange-traffic-cone",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4619,13 +4750,14 @@
    "below.webp"
   ],
   "scripts": "remakes/37-police-rooms-and-science-museum/orange-traffic-cone",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1430,
    500,
    308,
    68
-  ]
+  ],
+  "unproven": true
  },
  "4-building/ashtray": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
@@ -4822,7 +4954,7 @@
  "8-cell-block/alarm-speaker": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/alarm-speaker",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4846,18 +4978,19 @@
    "bolts.webp"
   ],
   "scripts": "remakes/8-cell-block/alarm-speaker",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    3768,
    1392,
    436,
    212
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/broken-security-camera": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/broken-security-camera",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4890,18 +5023,19 @@
    "lens.webp"
   ],
   "scripts": "remakes/8-cell-block/broken-security-camera",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5887,
    3077,
    1221,
    525
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/burning-barrel": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/burning-barrel",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4937,18 +5071,19 @@
    "bag.webp"
   ],
   "scripts": "remakes/8-cell-block/burning-barrel",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6876,
    1806,
    895,
    413
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/caged-light": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/caged-light",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -4982,18 +5117,19 @@
    "bulb.webp"
   ],
   "scripts": "remakes/8-cell-block/caged-light",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7670,
    3760,
    1846,
    680
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/cell-bars": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/cell-bars",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5027,18 +5163,19 @@
    "strike.webp"
   ],
   "scripts": "remakes/8-cell-block/cell-bars",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5152,
    700,
    374,
    280
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/cell-bunk-bed": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/cell-bunk-bed",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5072,18 +5209,19 @@
    "sheet.webp"
   ],
   "scripts": "remakes/8-cell-block/cell-bunk-bed",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5900,
    2196,
    1008,
    448
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/cell-door": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/cell-door",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5117,18 +5255,19 @@
    "joint.webp"
   ],
   "scripts": "remakes/8-cell-block/cell-door",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    5296,
    2146,
    316,
    192
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/cell-fluorescent": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/cell-fluorescent",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5163,18 +5302,19 @@
    "screw.webp"
   ],
   "scripts": "remakes/8-cell-block/cell-fluorescent",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2372,
    420,
    118,
    62
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/cell-sign": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/cell-sign",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5199,18 +5339,19 @@
    "rear_bolt.webp"
   ],
   "scripts": "remakes/8-cell-block/cell-sign",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1308,
    708,
    252,
    164
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/cell-toilet": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/cell-toilet",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5243,18 +5384,19 @@
    "bowl.webp"
   ],
   "scripts": "remakes/8-cell-block/cell-toilet",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    7994,
    2466,
    992,
    490
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/junk-mattress": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/junk-mattress",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5289,18 +5431,19 @@
    "corner.webp"
   ],
   "scripts": "remakes/8-cell-block/junk-mattress",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6364,
    1784,
    958,
    334
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/prison-picnic-table": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/prison-picnic-table",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5332,18 +5475,19 @@
    "carving.webp"
   ],
   "scripts": "remakes/8-cell-block/prison-picnic-table",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6764,
    2316,
    844,
    436
-  ]
+  ],
+  "unproven": true
  },
  "8-cell-block/round-trash-can-and-lid": {
   "by": "Bowling4Kleers",
   "folder": "remakes/8-cell-block/round-trash-can-and-lid",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5377,18 +5521,19 @@
    "stencil.webp"
   ],
   "scripts": "remakes/8-cell-block/round-trash-can-and-lid",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11612,
    2284,
    1028,
    432
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/alarm-keypad": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/alarm-keypad",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5412,18 +5557,19 @@
    "lamps.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/alarm-keypad",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4324,
    1268,
    352,
    286
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/big-whiteboard": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/big-whiteboard",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5459,18 +5605,19 @@
    "eraser.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/big-whiteboard",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    828,
    432,
    236,
    92
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/door-keypad": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/door-keypad",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5504,18 +5651,19 @@
    "slots.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/door-keypad",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2226,
    836,
    242,
    110
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/drinking-fountain": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/drinking-fountain",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5550,18 +5698,19 @@
    "louvers.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/drinking-fountain",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    4694,
    1678,
    842,
    456
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/emergency-switch": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/emergency-switch",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5584,18 +5733,19 @@
    "dial.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/emergency-switch",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6586,
    2418,
    700,
    380
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/hanging-sign": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/hanging-sign",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5629,18 +5779,19 @@
    "corner.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/hanging-sign",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1476,
    584,
    322,
    146
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/inmate-pay-phone": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/inmate-pay-phone",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5676,18 +5827,19 @@
    "floor.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/inmate-pay-phone",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    6602,
    1773,
    767,
    380
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/main-power-door": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/main-power-door",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5732,18 +5884,19 @@
    "flange.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/main-power-door",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    11802,
    4747,
    2199,
    668
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/picture-frames": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/picture-frames",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5787,18 +5940,19 @@
    "seal.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/picture-frames",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    198,
    128,
    72,
    64
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/police-bench": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/police-bench",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5832,18 +5986,19 @@
    "middle.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/police-bench",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1028,
    308,
    172,
    132
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/prison-bar-stool": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/prison-bar-stool",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5875,18 +6030,19 @@
    "seat.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/prison-bar-stool",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    1988,
    636,
    276,
    244
-  ]
+  ],
+  "unproven": true
  },
  "9-security-and-visitors/visitor-counter-with-glass": {
   "by": "Bowling4Kleers",
   "folder": "remakes/9-security-and-visitors/visitor-counter-with-glass",
-  "note": "",
+  "note": "Not every part has been compared with a photo of the real one yet.",
   "pictures": [
    "lod1_front.webp",
    "lod2_front.webp",
@@ -5922,12 +6078,13 @@
    "pull.webp"
   ],
   "scripts": "remakes/9-security-and-visitors/visitor-counter-with-glass",
-  "status": "finished",
+  "status": "fixes",
   "tris": [
    2507,
    863,
    410,
    254
-  ]
+  ],
+  "unproven": true
  }
 }

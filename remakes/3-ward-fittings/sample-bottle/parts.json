@@ -1,0 +1,80 @@
+{
+ "compared": "2026-12-26",
+ "passed": true,
+ "shape": "0bbdf7eeb73270e2",
+ "documents": [
+  {
+   "kind": "dimension drawing",
+   "title": "32 oz F-style bottle, 33-400 neck, drawing 61-0011",
+   "source": "https://www.comar.com/catalog/packers/32-oz-f-style-handleware-bottle-33-400-hdpe"
+  },
+  {
+   "kind": "dimension drawing",
+   "title": "4 oz white HDPE cylinder bottle, size lines",
+   "source": "https://www.thecarycompany.com/4-oz-white-hdpe-plastic-cylinder-bottle-24mm"
+  }
+ ],
+ "parts": [
+  {
+   "part": "bottle",
+   "number": "none: one blown piece, 4 oz white HDPE with 20-410 neck",
+   "photo": "https://www.thecarycompany.com/4-oz-white-hdpe-plastic-cylinder-bottle-24mm",
+   "shows": "whole white 4 oz bottle",
+   "same": [
+    "bead below the cap",
+    "soft shoulder",
+    "rolled edge at the foot"
+   ],
+   "differs": [
+    {
+     "what": "body is a cone, the real one is straight",
+     "why": "form kept from the game model"
+    }
+   ]
+  },
+  {
+   "part": "screw cap",
+   "number": "none: standard 20-410 ribbed closure",
+   "photo": "https://www.comar.com/catalog/packers/32-oz-f-style-handleware-bottle-33-400-hdpe",
+   "shows": "cap alone, close up",
+   "same": [
+    "smooth band below that stands out",
+    "fine upright ribs that run out below the crown",
+    "well rounded crown"
+   ],
+   "differs": [
+    {
+     "what": "higher in proportion than the photographed cap",
+     "why": "height kept from the game model"
+    },
+    {
+     "what": "no arrow between the words",
+     "why": "left out so that the words stay readable at this size"
+    }
+   ]
+  },
+  {
+   "part": "write-on label",
+   "number": "none: printed for the product",
+   "photo": "https://commons.wikimedia.org/wiki/File:Nalgene_bottles.jpg",
+   "shows": "printed label on a used laboratory bottle",
+   "same": [
+    "printed field on the front",
+    "large name on top",
+    "small print round it"
+   ],
+   "differs": [
+    {
+     "what": "fields to write on instead of a hazard diamond",
+     "why": "a specimen label is filled in by hand"
+    }
+   ]
+  },
+  {
+   "part": "sealing tape",
+   "number": "none: cut from a roll of clear tape, 12 mm",
+   "hidden": "added for the ward, no photo shows this strip; it follows the measured cap and shoulder"
+  }
+ ],
+ "no_parts_list": "{\"looked\": [\"httpown copy, caps sold separately\", \"httpown copy\", \"httpown copy\"], \"used\": \"bottle and cap as sold separately by the bottle makers\"}"
+}

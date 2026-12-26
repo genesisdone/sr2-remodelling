@@ -4,6 +4,7 @@
 """
 import datetime as dt,json,os,re,sys,urllib.request
 from pathlib import Path
+from proof import holds,NOTE
 R=Path(__file__).resolve().parent.parent;D=R/'data';DAYS=21;MOST=5;LONG=2000
 OWNER='genesisdone and Claude'
 def load(n,e):
@@ -28,6 +29,7 @@ def progress(plans):
             P[k]=dict(status=s['status'],note=str(s.get('note',''))[:400],by=str(s.get('by',''))[:60],folder=f.parent.relative_to(R).as_posix(),pictures=[str(x)[:120] for x in s.get('pictures',[]) if re.fullmatch(r'[\w.-]+\.(webp|jpg|png)',str(x))][:70],**({'tris':s['triangles']} if isinstance(s.get('triangles'),list) and len(s['triangles'])==4 and all(type(x) is int for x in s['triangles']) else {}))
     for k,q in P.items():
         if any((R/'remakes'/k).glob('*.py')):q['scripts']=f'remakes/{k}'
+        if q['status']=='finished' and holds(R/'remakes'/k):q.update(status='fixes',note=NOTE,unproven=True) # nobody's word is enough, ours neither
     return P
 def held(k,plans,P,C,of):
     """Why this cannot be claimed, or None."""
