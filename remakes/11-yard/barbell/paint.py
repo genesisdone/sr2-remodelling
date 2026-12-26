@@ -5,7 +5,12 @@ ga=lambda a,b:np.exp(-(a/b)**2)
 def full(p,c):return np.broadcast_to(np.array(c,'f'),(*p.shape,3)).copy()
 @lru_cache(20)
 def noise(seed):t=cv.GaussianBlur(np.random.default_rng(seed).standard_normal((512,512),dtype='f'),(0,0),1.1);return t/t.std()
-def flat(seed,x,z,mm):return cv.remap(noise(seed),np.float32((x/mm*2+230)%510),np.float32((z/mm*2+230)%510),cv.INTER_LINEAR)
+def flat(seed,x,z,mm):
+ "Patches with finer ones on top, so rust gets a broken edge."
+ o,t=0.,0.
+ for i,(k,f) in enumerate(((1.,1.),(.42,.45),(.18,.27),(.08,.16))):o=o+f*flat_(seed+700*i,x,z,mm*k);t+=f*f
+ return o/t**.5
+def flat_(seed,x,z,mm):return cv.remap(noise(seed),np.float32((x/mm*2+230)%510),np.float32((z/mm*2+230)%510),cv.INTER_LINEAR)
 @lru_cache(1)
 def words():
  "BARBELL three times round a plate of radius 1; tops outward."
