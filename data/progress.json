@@ -104,8 +104,8 @@
   "note": "end caps, rail and the maker's name now stay at every distance; name is darker and sharper"
  },
  "2-ward-equipment/diagnostic-station": {
-  "status": "fixes",
-  "note": "More triangles than today’s limit."
+  "status": "finished",
+  "note": "Rebuilt from the maker's manual and parts list: real coiled cords that stay coiled farther away, cleaner chrome, readable labels, parts measured against their own photos"
  },
  "2-ward-equipment/examination-lamp": {
   "status": "fixes",

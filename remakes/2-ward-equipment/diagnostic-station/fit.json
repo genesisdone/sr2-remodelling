@@ -1,0 +1,79 @@
+{
+ "hollow": [
+  {
+   "at": [
+    0,
+    -0.01,
+    0.171
+   ],
+   "within": 0.45,
+   "why": "The flat rear of the panel lies against the wall and is never seen; its rear skin is left out on purpose."
+  }
+ ],
+ "finish": {
+  "Body": {
+   "is": "smooth",
+   "why": "enamelled steel, plated fittings and moulded plastic"
+  },
+  "Soft": {
+   "is": "textured",
+   "why": "woven cuff cloth, rubber bulb and coiled cords"
+  },
+  "Lamp": {
+   "plain": "lit lamp behind its cover"
+  },
+  "Clear": {
+   "plain": "clear plastic or glass"
+  }
+ },
+ "plugged": [],
+ "away": [
+  {
+   "side": "back",
+   "why": "the board is screwed flat to the wall"
+  }
+ ],
+ "facets": [],
+ "prints": [
+  {
+   "name": "pressure dial",
+   "at": [
+    -0.308,
+    -0.104,
+    0.214
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    -0.014,
+    0,
+    1
+   ],
+   "size": [
+    0.13,
+    0.13
+   ],
+   "covered": "the needle stands over the scale, as on every aneroid gauge",
+   "why": "millimetres of mercury scale of a wall gauge"
+  }
+ ],
+ "moving": [],
+ "seated": {
+  "basket_screw*": "driven before the cuff is laid in the basket, the board lies on a bench then"
+ },
+ "still": {
+  "needle": "moves over the dial on the spot, 3 mm of air to the glass",
+  "eye_wheel": "turns on the spot inside its slot in the head",
+  "valve_wheel": "turns on the spot on its thread",
+  "dimmer*": "turns on the spot round the handle",
+  "switch_key": "rocks by a few degrees in its well"
+ },
+ "unlit": {
+  "bulb*": "rubber hand bulb, no lamp",
+  "ear_cone": "manual page 3: the lamp goes out when the handle hangs in its cradle",
+  "aperture": "manual page 3: the lamp goes out when the handle hangs in its cradle"
+ }
+}
