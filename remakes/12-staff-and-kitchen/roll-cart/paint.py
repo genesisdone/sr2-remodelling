@@ -17,10 +17,10 @@ def brushed(p,w,tone,rough,k=5.,deg=.9):
  a=p.S('Metal009','Color',k,11,True);a=a.mean(2) if a.ndim==3 else a;a=n(a) if False else np.clip((a-a[p.on].mean())/(a[p.on].std()+1e-6),-3,3);b=sc1(p,'Metal055A','Roughness',2.6,12)
  return full(p,tone)*(1+.022*a)[...,None],rough+.015*a+.025*b,np.ones(p.shape,'f'),.55+.01*a,p.slope('Metal009',k,deg,11,True)
 def steel(p,w):
- c,r,m,h,s=brushed(p,w,(178,177,173),.33);G0,G1,G2,G3,G4=G_(p)
+ c,r,m,h,s=brushed(p,w,(206,205,201),.36);G0,G1,G2,G3,G4=G_(p)
  if not w:return c,r,m,h,s
  p.ao=np.maximum(p.ao,.4);q=soil(p);top=p.N[...,2]>.8;leg=('leg' in p.key) or ('rail' in p.key);riv='rivet' in p.key;wall=(p.N[...,2]<.5)&(p.z>Z0)&(not leg)&(not riv)
- c=mix(c,.32*step(G0+.5*G1,-.3,1.5),(150,150,149));c=mix(c,.28*step(-G0+.6*G1,.1,1.6),(188,186,180));r=r+.08*step(G0+.4*G2,-.2,1.5) # clouds where the finish is dulled
+ c=mix(c,.32*step(G0+.5*G1,-.3,1.5),(184,184,182));c=mix(c,.28*step(-G0+.6*G1,.1,1.6),(214,212,207));r=r+.08*step(G0+.4*G2,-.2,1.5) # clouds where the finish is dulled
  k=step(q.scr,.45,.95);c=mix(c,.30*k,(200,199,195));r=r+.10*k
  # wiping leaves arcs, disinfectant leaves dull runs
  if top.any():
@@ -43,14 +43,14 @@ def steel(p,w):
  k=riv*step(.6*G2+.6*G3,-.2,1.);c=mix(c,.4*k,(122,100,82));r=r+.12*k
  return dirt(p,q,c,sat(np.clip(r,.2,.95)),sat(m),h,s,grime=(58,52,46),dust=(146,141,131))
 def inner(p,w):
- c,r,m,h,s=brushed(p,w,(166,165,161),.40);G0,G1,G2,G3,G4=G_(p)
+ c,r,m,h,s=brushed(p,w,(198,197,193),.42);G0,G1,G2,G3,G4=G_(p)
  if w:
-  q=soil(p);up=step(p.N[...,2],.6,.95);c=mix(c,.3*step(G0+.5*G1,-.3,1.5),(128,127,124));k=step(q.scr,.4,.9)*(.5+.5*up);c=mix(c,.4*k,(188,187,183));r=r+.09*k
+  q=soil(p);up=step(p.N[...,2],.6,.95);c=mix(c,.3*step(G0+.5*G1,-.3,1.5),(166,165,161));k=step(q.scr,.4,.9)*(.5+.5*up);c=mix(c,.4*k,(188,187,183));r=r+.09*k
   k=up*step(np.sin(p.y*.021+1.3*G1)+.7*G2,.4,1.6);c=mix(c,.36*k,(112,105,95));r=r+.12*k;k=up*step(-p.x,205,214)*step(G2+.8,-.5,1.);c=mix(c,.4*k,(192,190,186));r=r-.08*k
   return dirt(p,q,c,sat(np.clip(r,.2,.95)),m,h,s,grime=(54,48,42),dust=(140,134,123))
  return c,r,m,h,s
 def polish(p,w):
- c,r,m,h,s=brushed(p,w,(182,180,174),.26,3.,1.5);_,G1,G2,G3,G4=G_(p)
+ c,r,m,h,s=brushed(p,w,(212,210,205),.26,3.,1.5);_,G1,G2,G3,G4=G_(p)
  if w:
   c=mix(c,.35*step(G2+.6*G3,-.1,1.5),(146,142,134));r=r+.13*step(G2+.5*G3,-.3,1.4);w0=step(18-np.abs(np.abs(p.y)-344),0,14) if 'handle' in p.key else 0*r;c=mix(c,.55*w0*step(G3+.8,-.5,1.),(116,98,84));r=r+.14*w0
   return dirt(p,soil(p),c,sat(np.clip(r,.15,.9)),m,h,s,grime=(54,48,41),dust=(144,138,127))
