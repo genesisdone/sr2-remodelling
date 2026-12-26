@@ -8,5 +8,52 @@
  "joints": [],
  "facets": [],
  "plugged": [],
- "prints": []
+ "prints": [],
+ "open_ends": [
+  {
+   "at": [
+    -0.323,
+    -0.051,
+    0.089
+   ],
+   "within": 0.014,
+   "why": "free tip of a coat hook, ends in the air on the real hook too"
+  },
+  {
+   "at": [
+    -0.1635,
+    -0.051,
+    0.089
+   ],
+   "within": 0.014,
+   "why": "free tip of a coat hook, ends in the air on the real hook too"
+  },
+  {
+   "at": [
+    0.0015,
+    -0.051,
+    0.089
+   ],
+   "within": 0.014,
+   "why": "free tip of a coat hook, ends in the air on the real hook too"
+  },
+  {
+   "at": [
+    0.163,
+    -0.051,
+    0.089
+   ],
+   "within": 0.014,
+   "why": "free tip of a coat hook, ends in the air on the real hook too"
+  },
+  {
+   "at": [
+    0.3145,
+    -0.051,
+    0.089
+   ],
+   "within": 0.014,
+   "why": "free tip of a coat hook, ends in the air on the real hook too"
+  }
+ ]
 }

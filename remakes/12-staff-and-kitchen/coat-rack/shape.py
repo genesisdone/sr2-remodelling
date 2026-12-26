@@ -45,9 +45,9 @@ def hook(i,x):
 def strap(i,x):
  y=44.7;b=.6 if lod==0 else 0;H=54/2;T=1.5
  sec=[(-H+b,-T),(H-b,-T),(H,-T+b),(H,T-b),(H-b,T),(-H+b,T),(-H,T-b),(-H,-T+b),(-H+b,-T)] if lod==0 else [(-H,-T),(H,-T),(H,T),(-H,T),(-H,-T)]
- z0=(34,34,112,112)[lod];c=3.4;arc=[(y+c-c*np.cos(a),210.5-c+c*np.sin(a)) for a in np.linspace(0,pi,(9,4,3,2)[lod])]
+ z0=34;c=3.4;arc=[(y+c-c*np.cos(a),210.5-c+c*np.sin(a)) for a in np.linspace(0,pi,(9,4,3,2)[lod])]
  path=[(y,z0)]+arc+[(y+2*c,186)] if lod<3 else [(y+1.4,z0),(y+1.4,212)]
- if lod==3:sec=[(-H,-3.2),(H,-3.2),(H,6.8),(-H,6.8),(-H,-3.2)]
+ if lod==3:sec=[(-H,-3.2),(H,-3.2),(H,1.6),(-H,1.6),(-H,-3.2)]
  pt=[(x,a,z) for a,z in path];q=np.array(sec);s=[0.];[s.append(s[-1]+float(np.linalg.norm(A(*pt[k+1])-A(*pt[k])))) for k in range(len(pt)-1)];s=np.array(s)
  with part(f'strap{i}',3,share='strap'):
   R=[]
@@ -55,9 +55,12 @@ def strap(i,x):
    a=unit(A(*pt[min(k+1,len(pt)-1)])-A(*pt[max(k-1,0)]));o=np.cross(A(1,0,0),a);R.append(A(*pt[k])+q[:,:1]*A(1,0,0)+q[:,1:]*(-o))
   m=len(q);top=212.-34 # texture runs by height on the way up and by length after the bend
   sv=np.where(np.arange(len(pt))==0,z0-34,s+z0-34);wd=np.concatenate([[0],np.linalg.norm(np.diff(q,axis=0),axis=1).cumsum()]);wd=wd/wd[-1]*114
-  key=island('s',114,212,'steel','v',.9,M0);add(np.concatenate(R),[(a*m+b,a*m+b+1,a*m+m+b+1,a*m+m+b) for a in range(len(R)-1) for b in range(m-1)],[(w,min(212.,v)) for v in sv for w in wd],key)
+  key=island('s',114,212,'steel','v',.9,M0);add(np.concatenate(R),[(a*m+b,a*m+b+1,a*m+m+b+1,a*m+m+b) for a in range(len(R)-1) for b in range(m-1) if lod<3 or b!=2],[(w,min(212.,v)) for v in sv for w in wd],key)
+  if lod==3: # from behind one looks at the lip that hangs down over the top, not at the shaded steel under it
+   e=lambda z:[(x+H,y+3.,z),(x-H,y+3.,z)]
+   add(A(*e(z0),*e(186),*e(186),*e(212)),[(0,1,3,2),(4,5,7,6)],[(wd[2],0),(wd[3],0),(wd[2],186-34),(wd[3],186-34),(wd[1],208),(wd[0],208),(wd[1],187),(wd[0],187)],key)
   for nm,r in(('ea',R[0]),('eb',R[-1])):key=island(nm,54,3 if lod<3 else 10,'steel','u',.9,M0) ;add(r[:-1],[tuple(range(m-1))],np.clip(q[:-1]+A(H,T),0,(54,3)),key)
- if 1:
+ if lod<3:
   for j,(dx,z) in enumerate(((-14,48),(14,96))):screw(f'back{i}{j}',Fr((x+dx,y+T-.1,z),(-1,0,0),(0,0,1)),4.4,2.6,'steel')
 def model():
  board()
