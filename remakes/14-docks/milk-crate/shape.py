@@ -17,6 +17,7 @@ def bar(name,f,a,b,w,h,z0,soft):
  a,b=A(*a),A(*b);t=unit(b-a);n=A(-t[1],t[0]);w/=2;L=float(np.linalg.norm(b-a))
  s=[(-w-.5,-.5),(-w,h-.9),(-w+.9,h),(w-.9,h),(w,h-.9),(w+.5,-.5)] if soft else [(-w-.5,-.5),(-w,h),(w,h),(w+.5,-.5)];F6=[(-w-.5,-.5),(-w,h-.9),(-w+.9,h),(w-.9,h),(w,h-.9),(w+.5,-.5)]
  e=lambda q:np.concatenate([[0],np.hypot(*np.diff(np.array(q),axis=0).T).cumsum()]);full=e(F6);v=full if soft else np.array([0,(full[1]+full[2])/2,(full[3]+full[4])/2,full[5]])
+ if lod>1:s,v=[(-w-.5,-.5),(0,h),(w+.5,-.5)],np.array([0,full[5]/2,full[5]]) # far away a rib is a plain ridge
  pts=[];uv=[]
  for k,p in((0,a),(L,b)):
   for (o,z),y in zip(s,v):c=p+n*o;pts.append(f(c[0],c[1],z0+z));uv.append((k,y))
@@ -32,18 +33,18 @@ def side(k):
    poly('p','plastic',f(R[:,0],R[:,1],c),full,[(f(g[:,0],g[:,1],c),g)])
  with part(f'wall{k}hole',3,share='hole',face=f.z):
   if far:prof=[(0,IN),(.8,fc)]
-  elif lod==2:prof=[(0,IN),(0,148.4),(3.6,148.4),(3.8,141.5)]
+  elif lod==2:prof=[(0,IN),(0,148.4),(3.8,141.5)]
   else:prof=[(0,IN),(0,147.5),(.9,148.4),(3.,148.4),(3.6,147.8),(3.8,141.5)] if lod==0 else [(0,IN),(.2,148.2),(3.4,148.2),(3.8,141.5)]
   P=[];uv=[];n=len(H);d=np.concatenate([[0],np.linalg.norm(nx-H,axis=1).cumsum()]);d=d/d[-1]*470;v=np.concatenate([[0],np.hypot(*np.diff(np.array(prof),axis=0).T).cumsum()]);v=v/v[-1]*(21. if not far else 9.)
   for (o,c),y in zip(prof,v):
    g=grow(o);P+=list(f(np.append(g[:,0],g[0,0]),np.append(g[:,1],g[0,1]),c));uv+=[(a,y) for a in d]
   w=n+1;key=island('lining',470.,21.,'plastic','u',1.,M0);add(P,[(i*w+j,i*w+j+1,i*w+w+j+1,i*w+w+j) for i in range(len(prof)-1) for j in range(n)],uv,key)
  for nm,a,b,w,h,up in ribs():
-  with part(f'wall{k}{nm}',up,share='rib'+nm,face=f.z):bar('b',f,a,b,w,h,FACE,lod==0)
+  with part(f'wall{k}{nm}',up,share='rib'+nm,face=f.z):bar('b',f,a,b,w,h,FACE,lod==0 or lod==1 and nm[0] in 'hv')
 def post(k):
  "Corner post between foot and rim, its outer edge rounded."
  a=k*90;f=W.at(0,0,0,a);r=3.
- with part(f'post{k}',2,share='post',face=f.x-f.y):
+ with part(f'post{k}',3,share='post',face=f.x-f.y):
   c=[(141.5,149.3),(149.3-r,149.3),(149.3-r+r*.707,149.3-r+r*.707),(149.3,149.3-r),(149.3,141.5)] if lod<2 else [(141.5,149.3),(149.3,149.3),(149.3,141.5)]
   v=[0,4.8,7.2,9.5,14.4] if lod<2 else [0,7.2,14.4];P=[];uv=[]
   for z in(3.,293.):
