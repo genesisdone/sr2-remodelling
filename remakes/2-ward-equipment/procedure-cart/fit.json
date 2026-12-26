@@ -1,0 +1,612 @@
+{
+ "loose": [
+  {
+   "at": [
+    0,
+    -0.283,
+    0.299
+   ],
+   "within": 0.05,
+   "why": "Closed drawer front: hangs on its drawer and slides inside the closed case, 2 mm gap all round as on the photographed cart"
+  },
+  {
+   "at": [
+    0,
+    -0.283,
+    0.522
+   ],
+   "within": 0.05,
+   "why": "Closed drawer front: hangs on its drawer and slides inside the closed case, 2 mm gap all round as on the photographed cart"
+  }
+ ],
+ "finish": {
+  "Body": {
+   "is": "smooth",
+   "why": "enamelled steel, plated fittings and moulded plastic"
+  },
+  "Parts": {
+   "is": "smooth",
+   "why": "moulded plastic, rubber and plated steel fittings"
+  }
+ },
+ "plugged": [],
+ "facets": [
+  {
+   "at": [
+    0.1508,
+    0.1218,
+    0.254
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2292,
+    0.1218,
+    0.254
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2292,
+    0.1218,
+    0.194
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1508,
+    0.1218,
+    0.194
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2205,
+    0.05,
+    0.263
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1652,
+    0.05,
+    0.2668
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2292,
+    0.1218,
+    0.254
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1508,
+    0.1218,
+    0.254
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1508,
+    0.1218,
+    0.194
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2292,
+    0.1218,
+    0.194
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1645,
+    0.05,
+    0.2664
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2198,
+    0.05,
+    0.2635
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1508,
+    0.1218,
+    -0.192
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2292,
+    0.1218,
+    -0.192
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2292,
+    0.1218,
+    -0.252
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1508,
+    0.1218,
+    -0.252
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2231,
+    0.05,
+    -0.1853
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.1683,
+    0.05,
+    -0.1775
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2292,
+    0.1218,
+    -0.192
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1508,
+    0.1218,
+    -0.192
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1508,
+    0.1218,
+    -0.252
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2292,
+    0.1218,
+    -0.252
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.1667,
+    0.05,
+    -0.1783
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2218,
+    0.05,
+    -0.1841
+   ],
+   "within": 0.0052,
+   "photo": "g2-utility-cart-upside",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "prints": [
+  {
+   "name": "name plate",
+   "at": [
+    0.0,
+    -0.2708,
+    0.84
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.04,
+    0.015
+   ],
+   "why": "plate with the maker's name in the middle of the front, as in g2-procedure-cart-sand"
+  },
+  {
+   "name": "drawer label 1",
+   "at": [
+    -0.161,
+    -0.27235,
+    0.767
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.081,
+    0.0162
+   ],
+   "why": "card saying what is in the drawer, as every ward cart carries"
+  },
+  {
+   "name": "drawer label 2",
+   "at": [
+    -0.161,
+    -0.33235,
+    0.664
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.081,
+    0.0162
+   ],
+   "why": "card saying what is in the drawer, as every ward cart carries"
+  },
+  {
+   "name": "drawer label 3",
+   "at": [
+    -0.146,
+    -0.27235,
+    0.522
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.108,
+    0.0162
+   ],
+   "why": "card saying what is in the drawer, as every ward cart carries"
+  },
+  {
+   "name": "drawer label 4",
+   "at": [
+    -0.161,
+    -0.27235,
+    0.377
+   ],
+   "normal": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.081,
+    0.0162
+   ],
+   "why": "card saying what is in the drawer, as every ward cart carries"
+  },
+  {
+   "name": "property label",
+   "at": [
+    -0.15,
+    0.27175,
+    0.8
+   ],
+   "normal": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.045,
+    0.018
+   ],
+   "why": "property number on the back sheet, where the maker plate sits in g2-procedure-cart-back"
+  },
+  {
+   "name": "form on the clipboard",
+   "at": [
+    -0.09687240000000001,
+    -0.1288648,
+    0.8896
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    -0.0558,
+    0.9984,
+    0.0
+   ],
+   "size": [
+    0.175,
+    0.205
+   ],
+   "why": "printed form clipped to the board",
+   "covered": "the ball pen lies on the sheet, as left there by a nurse"
+  },
+  {
+   "name": "front of the gauze box",
+   "at": [
+    0.14943,
+    0.03416,
+    0.9346
+   ],
+   "normal": [
+    0.2419,
+    -0.9703,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.0976,
+    0.0776
+   ],
+   "why": "name, size and count as on the Curity 3033 box"
+  },
+  {
+   "name": "key tag",
+   "at": [
+    0.19845,
+    -0.30195,
+    0.80658
+   ],
+   "normal": [
+    0.5,
+    -0.866,
+    0.0
+   ],
+   "up": [
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.0108,
+    0.0204
+   ],
+   "why": "number of the cart on the tag"
+  }
+ ],
+ "tucked": [
+  {
+   "at": [
+    -0.208,
+    -0.177,
+    0.646
+   ],
+   "within": 0.09,
+   "why": "inner rail of the ball slide runs inside the lips of the outer rail, as the section in the Accuride sheet shows"
+  },
+  {
+   "at": [
+    -0.208,
+    -0.274,
+    0.646
+   ],
+   "within": 0.09,
+   "why": "inner rail of the ball slide runs inside the lips of the outer rail, as the section in the Accuride sheet shows"
+  },
+  {
+   "at": [
+    0.208,
+    -0.177,
+    0.646
+   ],
+   "within": 0.09,
+   "why": "inner rail of the ball slide runs inside the lips of the outer rail, as the section in the Accuride sheet shows"
+  },
+  {
+   "at": [
+    0.208,
+    -0.274,
+    0.646
+   ],
+   "within": 0.09,
+   "why": "inner rail of the ball slide runs inside the lips of the outer rail, as the section in the Accuride sheet shows"
+  },
+  {
+   "at": [
+    -0.16,
+    -0.27,
+    0.866
+   ],
+   "within": 0.07,
+   "why": "the rim of the tray hangs down over the upper edge of the front strip, as on the photo"
+  },
+  {
+   "at": [
+    -0.05,
+    -0.27,
+    0.866
+   ],
+   "within": 0.07,
+   "why": "the rim of the tray hangs down over the upper edge of the front strip, as on the photo"
+  },
+  {
+   "at": [
+    0.05,
+    -0.27,
+    0.866
+   ],
+   "within": 0.07,
+   "why": "the rim of the tray hangs down over the upper edge of the front strip, as on the photo"
+  },
+  {
+   "at": [
+    0.16,
+    -0.27,
+    0.866
+   ],
+   "within": 0.07,
+   "why": "the rim of the tray hangs down over the upper edge of the front strip, as on the photo"
+  },
+  {
+   "at": [
+    -0.15,
+    0.039,
+    0.891
+   ],
+   "within": 0.012,
+   "why": "the rivet washers stand on the clip"
+  }
+ ],
+ "joined": [
+  {
+   "at": [
+    -0.069,
+    0.886,
+    -0.179
+   ],
+   "within": 0.16,
+   "why": "the underside of the kidney dish lies on the tray, nobody can see that edge"
+  }
+ ],
+ "moving": [],
+ "still": {
+  "key": "turns on the spot in the lock, its bow stands free in front of the strip",
+  "key2": "hangs on the ring and swings freely in front of the drawer",
+  "lever*": "rocks on the spot by a few degrees inside its slot",
+  "slide_in*": "runs inside the outer rail over its whole length, nothing in its way",
+  "slide_out*": "screwed to the cabinet, only the inner rail runs",
+  "wheel*": "turns on the spot, 4 mm of air to the fork on every side"
+ }
+}
