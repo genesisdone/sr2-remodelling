@@ -11,6 +11,13 @@ def grain(p,seed,mm,tall=1.):
  o=np.zeros(p.shape,'f')
  for ax in range(3):a,b,k=[(p.y,p.z,tall),(p.x,p.z,tall),(p.x,p.y,1.)][ax];o+=np.abs(p.N[...,ax])*soft(seed+1000*ax,a/mm,b/mm/k) # own pattern per direction: a shared one lines up into fur on sloped faces
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def runs(p,seed,wide,tall):
  "Streaks that hang down, by real position."
  return soft(seed,np.where(np.abs(p.N[...,0])>.6,p.y+700,p.x)/wide,p.z/tall)*(np.abs(p.N[...,2])<.6)
