@@ -13,23 +13,24 @@ def dent(a,z):
  return d
 HOOP=[(-26,0),(-19,2.2),(-11,8.),(-4,11.6),(4,11.6),(11,8.),(19,2.2),(26,0)]
 #      radius, height, levels that keep it
-LOW=[(344.5,16,3),(344.8,6.5,0),(346.3,2.3,1),(348.7,0,0),(351.3,0,3),(353.7,2.3,0),(355.3,6.5,1),(354.8,11.5,0),(352,15.5,0),(347.5,18.5,2)]
-MID=[(349.8,142,0)]+[(347.5+k,287+d,2 if abs(d)==4 and d<0 else 1 if abs(d) in(26,11) else 0) for d,k in HOOP]+[(350.2,435,0)]+[(347.5+k,582+d,2 if abs(d)==4 and d<0 else 1 if abs(d) in(26,11) else 0) for d,k in HOOP]+[(350.,742,0)]
+LOW=[(344.5,16,3),(344.8,6.5,0),(346.3,2.3,1),(348.7,0,0),(351.3,0,3),(353.7,2.3,0),(355.3,6.5,1),(354.8,11.5,0),(352,15.5,0),(347.5,18.5,3)]
+MID=[(349.8,142,0)]+[(347.5+k,287+d,3 if abs(d) in(4,26) else 1 if abs(d)==11 else 0) for d,k in HOOP]+[(350.2,435,0)]+[(347.5+k,582+d,3 if abs(d) in(4,26) else 1 if abs(d)==11 else 0) for d,k in HOOP]+[(350.,742,0)]
 SIDE=LOW+MID+[(r,895-z,l) for r,z,l in LOW[::-1]]
 HEAD=[(344.5,16,3),(338,16.5,0),(322,15.5,0),(314,12.5,0),(306,15.5,0),(200,17.5,0)]
-HALF=(range(0,37),range(0,37,2),range(0,37,6),(0,7,14,22,29,36)) # steps of half the round, per level
+HALF=(range(0,37),range(0,37,2),range(0,37,3),(0,4,8,15,22,29,36)) # steps of half the round, per level
+COL=lambda h:[i if h==0 else 72-i for i in (HALF[lod] if h==0 else tuple(HALF[lod])[::-1])] # closer together at the front, where the label sits
 def side():
  q=np.array([(r,z) for r,z,_ in SIDE],float);R,Z=q[:,:1]*np.ones(M+1),q[:,1:]*np.ones(M+1)
- k=(1,1.004,1.012,1.012)[lod];D=np.where((R>340)&(Z>30)&(Z<865),dent(Q[None]*np.ones_like(R),Z),0) if lod<2 else 0*R;R=(R-D)*k;P=np.stack([R*np.cos(Q),R*np.sin(Q),Z],-1)
+ k=(1,1.004,1.004,1.006)[lod];D=np.where((R>340)&(Z>30)&(Z<865),dent(Q[None]*np.ones_like(R),Z),0) if lod<2 else 0*R;R=(R-D)*k;P=np.stack([R*np.cos(Q),R*np.sin(Q),Z],-1)
  v=np.concatenate([[0],np.linalg.norm(np.diff(q,axis=0),axis=1).cumsum()]);uv=np.stack(np.meshgrid((Q-Q[0])*350,v),-1);r=[i for i,s in enumerate(SIDE) if s[2]>=lod]
- for h in(0,36):lay(f'wall{h}','drum',P,uv,r,[h+i for i in HALF[lod]])
+ for h in(0,36):lay(f'wall{h}','drum',P,uv,r,COL(h))
 def head(name,up):
- q=np.array([(r,z) for r,z,_ in HEAD],float);k=(1,1.004,1.012,1.012)[lod];X,Y=q[:,:1]*k*np.cos(Q),q[:,:1]*k*np.sin(Q);Z=q[:,1:]*np.ones(M+1);P=np.stack([X,Y,895-Z if up else Z],-1)
- r=[i for i,s in enumerate(HEAD) if s[2]>=lod and(up or s[2]>0 or i==len(HEAD)-1)];c=[*HALF[lod],*[36+i for i in HALF[lod]][1:]];o=np.stack([X,Y],-1).reshape(-1,2).min(0);lay(name,'drum',P,np.stack([X,Y],-1),r,c)
+ q=np.array([(r,z) for r,z,_ in HEAD],float);k=(1,1.004,1.004,1.006)[lod];X,Y=q[:,:1]*k*np.cos(Q),q[:,:1]*k*np.sin(Q);Z=q[:,1:]*np.ones(M+1);P=np.stack([X,Y,895-Z if up else Z],-1)
+ r=[i for i,s in enumerate(HEAD) if s[2]>=lod and(up or s[2]>0 or i==len(HEAD)-1)];c=[*COL(0),*COL(36)[1:]];o=np.stack([X,Y],-1).reshape(-1,2).min(0);lay(name,'drum',P,np.stack([X,Y],-1),r,c)
  c=list(c)[:-1];j=r[-1];add(P[j][c],[tuple(range(len(c)))],np.stack([X,Y],-1)[j][c]-o,cur['share']+'/'+name)
 def plug(name,x,y,r,turned):
  f=Fr((x,y,878.4),(1,0,0),(0,1,0)).at(0,0,0,turned)
- with part(name,3):turn('ring','steel',[(r+5,-1),(r+4,6),(r-2,7.5),(r-5,6),(r-6,2.5),(0,2.5)],f,n=32)
+ with part(name,3):turn('ring','steel',[(r+5,-1),(r+4,6),(r-2,7.5),(r-5,6),(r-6,2.5),(0,2.5)] if lod<3 else [(r+4.6,-1),(r+4,6),(0,6)],f,n=32,**({} if lod<3 else dict(tol=.2,least=8)))
  for i in(0,1):
   with part(f'{name}lug{i}',0):
    a=r-9;w=r*.11;L=[(-a,-w),(a,-w),(a,w),(-a,w),(-a,-w)];plate('lug','steel',L,4.6 if i else 4.4,f.at(0,0,2.,90*i),.8)
