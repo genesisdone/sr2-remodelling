@@ -1,0 +1,105 @@
+{
+ "loose": [],
+ "hollow": [
+  {
+   "at": [
+    -0.32,
+    0.026,
+    0.828
+   ],
+   "within": 0.03,
+   "why": "far level: the lever slot closes to a 106 mm2 dark spot"
+  }
+ ],
+ "flat": [],
+ "moving": [],
+ "finish": {
+  "Frame": {
+   "is": "smooth",
+   "why": "enamelled steel tube and castings"
+  },
+  "Top": {
+   "is": "smooth",
+   "why": "melamine table top with a moulded edge"
+  },
+  "Clear": {
+   "plain": "clear plastic or glass"
+  }
+ },
+ "plugged": [],
+ "facets": [
+  {
+   "at": [
+    -0.301,
+    0.0513,
+    0.0
+   ],
+   "within": 0.0062,
+   "photo": "g1-desk-under",
+   "why": "six real flats of a hexagon bolt head"
+  },
+  {
+   "at": [
+    -0.34,
+    0.0513,
+    0.0
+   ],
+   "within": 0.0062,
+   "photo": "g1-desk-under",
+   "why": "six real flats of a hexagon bolt head"
+  }
+ ],
+ "prints": [
+  {
+   "name": "height scale",
+   "at": [
+    -0.3542,
+    0,
+    0.722
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.028,
+    0.046
+   ],
+   "why": "height label on the narrow side of the mast, as on the photo"
+  },
+  {
+   "name": "maker foil",
+   "at": [
+    -0.322,
+    -0.0195,
+    0.752
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.048,
+    0.014
+   ],
+   "why": "maker foil on the broad side of the mast"
+  }
+ ],
+ "still": {
+  "lever": "lifts 12 mm inside the bracket, room is there",
+  "wheel*": "turns on its own axle inside the hood",
+  "lock*": "foot brake at rest"
+ }
+}
