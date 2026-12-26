@@ -1,10 +1,10 @@
 """One-piece PVC road cone with two reflective collars. Millimetres, floor at z 0, cone on the z axis, collar overlap at the back.
 Outline, foot, cut corners and band heights are measured on the old model; lip, hole, fillet, ribs and collars follow the photos."""
-N=48;T=np.linspace(0,2*pi,N+1)+pi/2 # every surface of revolution shares these columns, so all edges meet
+N=30;T=np.linspace(0,2*pi,N+1)+pi/2 # every surface of revolution shares these columns, so all edges meet
 R0,Z0,R1,Z1=131.5,32.,22.6,549. # straight wall, foot end and top end
 SL=(R0-R1)/(Z1-Z0);BANDS=((352.,403.),(429.,492.))
 rad=lambda z:R0-(z-Z0)*SL
-cols=lambda:np.arange(0,N+1,(1,2,3,4)[lod])
+cols=lambda:np.arange(0,N+1,(1,2,3,3)[lod])
 def lay(name,kind,P,uv,r,c,dens=1.):
  "Grid of points with given flat places; keeps rows r and columns c."
  uv=uv-uv.reshape(-1,2).min(0);w=len(c);key=island(name,*uv.reshape(-1,2).max(0),kind,'u',dens,M0);i=np.ix_(r,c)
@@ -33,7 +33,7 @@ def body():
  with part('body'):
   fan('wall','orange',[(R1,Z1)]+FILLET,(range(5),(0,1,2,4),(0,4),(0,4))[lod])
   er=(range(7),(0,2,3,5,6),(0,2,3),(0,3))[lod];strip('edge','orange',P,list(er),lc)
-  t=P[0][lc[:-1]];h=ring3(142.,20.5);poly('foot','orange',t,t[:,:2],[(h,h[:,:2])],dens=1.)
+  t=P[0][lc[:-1]];h=ring3(142.,20.5);poly('foot','orange',t,t[:,:2],[(h,h[:,:2]*(1/np.cos(pi/len(c)) if lod else 1))],dens=1.) # few sides cut inside the painted ring: their texture places move out onto it
   if lod<3:
    disc('lip','orange',LIP,(range(5),(0,2,4),(0,4))[lod]);strip('hole','inside',round_(HOLE),((0,1,2),(0,2),(0,2))[lod],cols());fan('inner','inside',INNER,(0,1) if lod<2 else (0,2))
    u=P[er[-1]][lc[:-1]];h=ring3(*INNER[1 if lod<2 else 2]);poly('under','under',u,u[:,:2],[(h,h[:,:2])])
@@ -41,7 +41,7 @@ def body():
    h=ring3(R1,Z1+7);poly('cap','orange',h,h[:,:2]);u=P[3][lc[:-1]];poly('under','under',u,u[:,:2])
 def bands():
  for i,(a,b) in enumerate(BANDS):
-  with part(f'band{i}',1):fan(f's','sheeting',[(rad(b)-.4,b),(rad(b)+.6,b-.15),(rad(a)+.6,a+.15),(rad(a)-.4,a)],range(4))
+  with part(f'band{i}',1):fan(f's','sheeting',[(rad(b)-.4,b),(rad(b)+.6,b-.15),(rad(a)+.6,a+.15),(rad(a)-.4,a)],range(3) if lod<1 else (1,2)) # farther off the edges are thinner than a hair
 def ribs():
  # corners first, then two along every side
  J=[((sx*98.,sy*98.),(sx*150.,sy*155.)) for sx in(-1,1) for sy in(-1,1)]+[((sx*122.,sy*62.),(sx*166.,sy*70.)) for sx in(-1,1) for sy in(-1,1)]+[((sx*62.,sy*122.),(sx*70.,sy*173.)) for sx in(-1,1) for sy in(-1,1)]

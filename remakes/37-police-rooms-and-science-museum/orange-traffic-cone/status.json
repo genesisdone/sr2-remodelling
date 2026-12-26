@@ -4,20 +4,20 @@
  "by": "Bowling4Kleers",
  "class": "simple",
  "triangles": [
-  2198,
-  752,
-  208,
-  76
+  1430,
+  500,
+  308,
+  68
  ],
  "pictures": [
+  "latest_front.webp",
+  "latest_back.webp",
+  "latest_side.webp",
   "front.webp",
   "rear.webp",
-  "compare_front.webp",
-  "compare_underside.webp",
   "top.webp",
   "bandv.webp",
-  "below.webp",
-  "levels.webp"
+  "below.webp"
  ],
  "note": "",
  "files": ""
