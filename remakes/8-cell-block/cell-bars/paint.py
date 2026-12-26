@@ -8,6 +8,13 @@ def grain(p,seed,mm):
  for ax in range(3):
   t=cv.GaussianBlur(g.standard_normal((512,512),dtype='f'),(0,0),1.1);t/=t.std();a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*cv.remap(t,np.float32((a/mm*2+256)%510),np.float32((b/mm*2+256)%510),cv.INTER_LINEAR)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def rusted(p,G2,G3,G4):c=full(p,(88,63,49))*(1+.08*G3+.05*G4)[...,None];c=mix(c,.4*step(G2+.5*G4,.2,1.6),(124,83,55));return mix(c,.4*step(-G2+.6*G3,.3,1.6),(58,45,39))
 def sc1(p,name,kind,k,i):
  a=p.S(name,kind,k,i);return n(a.mean(2) if a.ndim==3 else a)
@@ -42,6 +49,9 @@ def coat(p,w,lost,seed,big=False):
  c=c*(1-gone)[...,None]+rst*gone[...,None];r=r+(.36+.05*G4)*gone;H=H-.38*gone+.05*T3*gone+.12*edge;h=h-.18*gone
  sc_=step(q.scr,.42,.9)*(1-gone);c=mix(c,.24*sc_,(140,134,122))
  return c,r,m,h,s0*(1-.5*gone[...,None])+folds(p,H),gone,(G1,G2,G3,G4),q
+def iron(p,c,r,gone,G2,G3,G4,tone=(62,52,46)):
+ "The bare bars of the game: dark old iron with flat brown rust and a few leftovers of paint."
+ k=full(p,tone)*(1+.07*G3+.05*G4)[...,None];k=mix(k,.55*step(G2+.6*G3+.3*G4,.4,1.3),(88,60,44));k=mix(k,.45*step(-G2+.5*G4,.4,1.5),(42,38,36));k=mix(k,.35*step(G4+.5*G3,1.2,1.9),(112,78,54));return c*(1-gone)[...,None]+k*gone[...,None],r-.10*gone*step(-G2+.4*G3,-.2,1.2)
 def paint(p,w):
  k=p.key.split('/')[0];bar=k.startswith(('long','top'));import zlib
  sd=zlib.crc32(k.encode())%5000;z,x=p.z,p.x;up=step(p.N[...,2],.5,.9);lost=np.zeros(p.shape,'f')
@@ -53,9 +63,12 @@ def paint(p,w):
   if k.startswith('cross'):lost=lost+.42+.40*up+.5*ga(np.min([np.abs(x-v) for v in(-1897.5,-1677,-1456.5,-1240,-1020,-799.5,-579.5,1170.5,1391,1611.5,1831.5)],0),15)
   else:lost=lost+.05+.5*step(160-z,0,150)+.35*ga(z-1050,320)*k.startswith(('inner','strikepost'))
   lost=lost+.75*p.crest
+ bare=bar or k.startswith('cross')
+ if bare:lost=np.maximum(lost,0)*.35+1.75 # the game's bars are bare dark iron, only the frame is white
  R_=coat(p,w,lost,sd)
  if not w:return R_
  c,r,m,h,s,gone,(G1,G2,G3,G4),q=R_
+ if bare:c,r=iron(p,c,r,gone,G2,G3,G4)
  if bar: # polished by hands
   rub=ga(z-1330,240)*step(-p.N[...,1],.0,.7)*step(G2+.4,-.4,1.2);c=mix(c,.45*rub*gone,(120,104,92));r=r-.22*rub*gone;m=m+.5*rub*gone;c=mix(c,.25*rub*(1-gone),(150,142,124));r=r-.08*rub
  else:run=step(1-np.abs(p.N[...,2]),.4,.8)*step(tight(p,sd+9,9)*.3+soft(sd+8,x/9+p.y/9,z/150),1.1,2.);c=mix(c,.45*run,(140,92,58));r=r+.1*run
