@@ -18,7 +18,7 @@ def coat(p,w,base=(200,210,195),chip=1.,low_dirt=1.):
  if '_weld' in p.key:h=h+.10*np.sin(2*np.pi*(p.gv if p.t['h']>p.t['w'] else p.gu)/3.1);p.crease=p.crease*.15;p.ao=sat(.55+.45*p.ao) # stacked ripples of a hand-run weld under the enamel
  if not w:return c,r,m,h,s
  q=soil(p);k0=p.key.split('/')[0];far=n(p.S('SurfaceImperfections008',k=.45,i=81));q.film=q.film*.7
- c=c*(1+.022*q.cloud+.02*far)[...,None];ye=sat(.55+.32*far+.45*step(p.x,900,1480));c=c*(1-ye[...,None]*np.array([.015,.045,.13],'f')) # aged, more at the head end
+ c=c*(1+.022*q.cloud+.02*far)[...,None];ye=sat(.55+.32*far+.45*step(p.x,900,1480));c=c*(1-ye[...,None]*np.array([.015,.045,.13],'f')) ; r=r+.045*q.cloud+.05*far # aged, more at the head end; cleaner has dulled the enamel in patches
  # chips on folds and corners: grey primer, then steel, a little rust
  bias=1.3*p.crest*(.5+.38*q.cloud)*chip+.30*np.exp(-np.maximum(0,p.z-235)/30)
  e=spots(p,11,4.2,.5)*.30;ch=step(bias+e-.92,0,.10);deep=step(spots(p,12,2.6,.45),-.1,.5)*ch;ru=step(spots(p,14,3.4,.35),0,.4)*deep
@@ -86,7 +86,7 @@ def red(p,w):
  if p.key.startswith('number'):
   c=full(p,(140,30,28));a=n(p.S('Plastic012A','Roughness',6,3));r=.4+.03*a;m=np.zeros(p.shape,'f');h=np.full(p.shape,.5,'f');s=p.slope('Plastic010',6,3.,4)
   if p.key.endswith('n_top'):
-   im=Image.new('L',(1240,480),0);d=ImageDraw.Draw(im);d.text((620,240),'INF-04',font=font('arialbd.ttf',250),fill=255,anchor='mm');t=stamp(p,im,p.t['w'],p.t['h'])/255;c=mix(c,t,(214,209,196));h=h-.12*t;r=r+.15*t
+   im=Image.new('L',(2030,480),0);d=ImageDraw.Draw(im);d.text((1015,240),'INF-04',font=font('arialbd.ttf',250),fill=255,anchor='mm');t=stamp(p,im,p.t['w'],p.t['h'])/255;c=mix(c,t,(214,209,196));h=h-.12*t;r=r+.15*t
    if w:c=mix(c,.4*t*sat(.4+.4*n(p.S('SurfaceImperfections014',k=6,i=1))),(120,104,84))
   if w:q=soil(p);k=sat(q.scr*1.1);c=mix(c,.35*k,(190,120,112));c=c*(1+.05*q.cloud)[...,None];r=r+.12*q.film;return dirt(p,q,c,r,m,h,s)
   return c,r,m,h,s
@@ -109,8 +109,8 @@ def wordmark(col,W,H,bg,share=.62):
 def foil(p,w):
  im=wordmark((214,210,198),p.t['w'],p.t['h'],(30,31,33),.6);c,r,m,h,s=paperlike(p,im,w,(150,149,145),.34);return c,r,m,h,s
 def caution(p,w):
- im=Image.new('RGB',(1600,620),(33,33,34));d=ImageDraw.Draw(im);d.rectangle((0,0,1600,190),fill=(196,120,30));d.text((800,97),'CAUTION',font=font('arialbd.ttf',150),fill=(22,20,18),anchor='mm')
- for i,t in enumerate(('KEEP HANDS CLEAR','WHEN LOWERING BED')):d.text((800,300+i*170),t,font=font('arialbd.ttf',128),fill=(216,212,200),anchor='mm')
+ im=Image.new('RGB',(2720,600),(33,33,34));d=ImageDraw.Draw(im);d.rectangle((0,0,2720,190),fill=(196,120,30));d.text((1360,97),'CAUTION',font=font('arialbd.ttf',150),fill=(22,20,18),anchor='mm')
+ for i,t in enumerate(('KEEP HANDS CLEAR','WHEN LOWERING BED')):d.text((1360,295+i*170),t,font=font('arialbd.ttf',128),fill=(216,212,200),anchor='mm')
  return paperlike(p,im,w,(150,149,145),.36)
 def push(p,w):
  im=Image.new('RGB',(920,300),(30,30,31));d=ImageDraw.Draw(im);d.text((460,150),'PUSH',font=font('arialbd.ttf',210),fill=(212,208,196),anchor='mm');return paperlike(p,im,w,(120,119,115),.36)
@@ -174,7 +174,7 @@ def cloth(p,w):
   q=soil(p);far=n(p.S('SurfaceImperfections008',k=.35,i=41));c=c*(1+.018*q.cloud+.022*far)[...,None]
   if pil:X,Y=p.x-1106,p.y-60;body=np.exp(-(X/120)**2-(Y/160)**2)*sat(p.N[...,2]*1.5)
   else:body=np.exp(-((p.x-300)/620)**2-((p.y+20)/270)**2)*sat(p.N[...,2])
-  ye=sat(.26+.14*far+.85*body*(.75+.3*q.cloud));c=c*(1-ye[...,None]*np.array([.075,.115,.25],'f'));body*=1
+  ye=sat(.26+.14*far+.85*body*(.75+.3*q.cloud));c=c*(1-ye[...,None]*np.array([.075,.115,.25],'f'));r=r-.23*sat(.22+.75*body+.22*q.cloud+.20*far) # cotton that has been lain on for years is flattened and slightly greasy, the rest stays dull
   # washed-out rims of old stains
   for x0,y0,R,t_ in(((1070,-40,52,.8),(1160,150,30,.6)) if pil else ((452,140,76,.9),(505,196,44,.8),(250,-250,108,.65),(-420,90,62,.5),(700,-330,40,.8),(660,210,56,.6),(-960,-300,84,.4),(1010,430,48,.6))):
    d=np.hypot(p.x-x0,(p.y-y0)*1.15)+.12*R*n(p.S('SurfaceImperfections008',k=2.6,i=int(R)))+.05*R*np.sin(np.arctan2(p.y-y0,p.x-x0)*5+R);up=sat(p.N[...,2]*2);c=mix(c,.60*t_*ga(d-R,2.6)*up,(148,112,66));c=mix(c,.15*t_*step(d,R,R*.55)*up,(164,134,88))

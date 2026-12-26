@@ -64,14 +64,14 @@ def stub(k,f,z0,z1,dens=1.,weld=None):
  with part(f'stub{k}'):turn('p','rusty',w+[(114,z1)],f,48,tol=1.)
  grate(k,f.at(0,0,z1))
 def ends():
- for k,(s,y,face,x) in enumerate(((-1,15,5139,4996),(1,14,5612,5484))):
+ for k,(s,y,face,x) in enumerate(((-1,15,5139,4905),(1,14,5612,5383))):
   f=Fr((0,y,407),(0,s,0),(0,0,1));c0=4740 if k<1 else 5220 # c runs outward
-  with part(f'pipe{k}'):turn('p','rusty',[(178,c0-60),(178,face-64)],f,48,tol=1.)
-  with part(f'flange{k}'):turn('f','rusty',[(178,face-64),(197,face-64),(197,face),(0,face)],f,48,tol=1.)
+  with part(f'pipe{k}'):turn('p','rusty',[(160,c0-60),(160,face-64)],f,48,tol=1.)
+  with part(f'flange{k}'):turn('f','rusty',[(160,face-64),(197,face-64),(197,face),(0,face)],f,48,tol=1.)
   if k:
    with part('blind'):turn('b','rusty',[(150,face-.2),(150,face+14),(0,face+14)],f,48,tol=1.)
   for i in range(8):
-   a=i*pi/4+pi/8;head(f'fb{k}{i}',f.at(174*cos(a),174*sin(a),face-.2,degrees(a)),11.,13.);b=Fr(tuple(f(187*cos(a),187*sin(a),face-63.8)),tuple(f.x),tuple(-f.y));head(f'fc{k}{i}',b,9.,13.)
+   a=i*pi/4+pi/8;head(f'fb{k}{i}',f.at(179*cos(a),179*sin(a),face-.2,degrees(a)),11.,13.);b=Fr(tuple(f(179*cos(a),179*sin(a),face-63.8)),tuple(f.x),tuple(-f.y));head(f'fc{k}{i}',b,11.,13.)
   stub(k,Fr((s*x,y+(4 if k<1 else -4),0),(1,0,0),(0,1,0)),500,725)
  f=Fr((0,20,371),(0,-1,0),(0,0,1))
  with part('neckx'):turn('n','rusty',[(116,5138.8),(93,5166),(93,5530)],f,32,tol=1.2)

@@ -10,6 +10,13 @@ def tile(seed):t=np.random.default_rng(seed).standard_normal((512,512),dtype='f'
 def soft(seed,u,v):return cv.remap(tile(seed),np.float32((u*2+256)%512),np.float32((v*2+256)%512),cv.INTER_LINEAR)
 def grain(p,seed,mm,up=1.):
  nx,ny,nz=[np.abs(p.N[...,k]) for k in range(3)];return nx*soft(seed,p.y/mm,p.z/mm/up)+ny*soft(seed+500,p.x/mm,p.z/mm/up)+nz*soft(seed+900,p.x/mm,p.y/mm)
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def folds(p,H):gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.6));return np.stack([-gx,gy],-1)*p.s
 def end(p,c,r,m,h,s,dust=.3,ao=.42,grime=(46,45,40)):
  p.ao=np.maximum(p.ao,ao);q=soil(p);q.dust=dust*q.dust;q.grime=.75*q.grime;return dirt(p,q,c,sat(np.clip(r,.25,.95)),sat(m),h,s,grime=grime,dust=(128,126,116))

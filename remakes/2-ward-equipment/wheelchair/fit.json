@@ -1,0 +1,318 @@
+{
+ "finish": {
+  "Vinyl": {
+   "is": "textured",
+   "why": "grained vinyl cloth"
+  },
+  "Frame": {
+   "is": "smooth",
+   "why": "enamelled steel tube and castings"
+  },
+  "Wheels": {
+   "is": "smooth",
+   "why": "rubber tyres, plated rims and spokes"
+  }
+ },
+ "plugged": [],
+ "facets": [
+  {
+   "at": [
+    0.2883,
+    0.262,
+    -0.4793
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2883,
+    0.262,
+    -0.4793
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0,
+    0.4227,
+    -0.037
+   ],
+   "within": 0.0059,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.0,
+    0.4227,
+    0.0301
+   ],
+   "within": 0.0072,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2999,
+    0.564,
+    -0.1275
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2999,
+    0.5663,
+    -0.171
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2999,
+    0.564,
+    -0.1275
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2999,
+    0.5663,
+    -0.171
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2417,
+    0.3715,
+    0.2566
+   ],
+   "within": 0.008,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2417,
+    0.3715,
+    0.2566
+   ],
+   "within": 0.008,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.2713,
+    0.1216,
+    -0.3392
+   ],
+   "within": 0.0058,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.339,
+    0.1216,
+    -0.3273
+   ],
+   "within": 0.0058,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.3521,
+    0.1216,
+    -0.3058
+   ],
+   "within": 0.0058,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.2958,
+    0.1216,
+    -0.3452
+   ],
+   "within": 0.0058,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "prints": [
+  {
+   "name": "maker badge left",
+   "at": [
+    -0.26625,
+    0.193,
+    0.6537
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.056,
+    0.06
+   ],
+   "why": "maker name on the side plate"
+  },
+  {
+   "name": "maker badge right",
+   "at": [
+    0.26625,
+    0.193,
+    0.6537
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.056,
+    0.06
+   ],
+   "why": "maker name on the side plate"
+  },
+  {
+   "name": "rating label",
+   "at": [
+    -0.2507,
+    0.085,
+    0.2932
+   ],
+   "normal": [
+    1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.04,
+    0.007
+   ],
+   "why": "load and serial number"
+  }
+ ],
+ "cushions": [
+  {
+   "name": "seat",
+   "at": [
+    0,
+    0.0,
+    0.53
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "back",
+   "at": [
+    0,
+    -0.33,
+    0.8
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ]
+  },
+  {
+   "name": "pad_l",
+   "at": [
+    -0.2655,
+    -0.07,
+    0.848
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "pad_r",
+   "at": [
+    0.2655,
+    -0.07,
+    0.848
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "still": {
+  "lever_*": "swings forward by 60 degrees along the side plate, free air in front of it and 30 mm to the wheel"
+ },
+ "not_fasteners": {
+  "washer": "spacer ring between both arms of the cross brace",
+  "seat_screwl0": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwl1": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwl2": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwl3": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwr0": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwr1": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwr2": "pressed cup washer, its screw is a piece of its own",
+  "seat_screwr3": "pressed cup washer, its screw is a piece of its own",
+  "back_screwl0": "pressed cup washer, its screw is a piece of its own",
+  "back_screwl1": "pressed cup washer, its screw is a piece of its own",
+  "back_screwl2": "pressed cup washer, its screw is a piece of its own",
+  "back_screwr0": "pressed cup washer, its screw is a piece of its own",
+  "back_screwr1": "pressed cup washer, its screw is a piece of its own",
+  "back_screwr2": "pressed cup washer, its screw is a piece of its own"
+ }
+}

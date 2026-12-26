@@ -164,8 +164,8 @@
   "note": "Handset sticker keeps its shape at every distance"
  },
  "2-ward-equipment/wheelchair": {
-  "status": "fixes",
-  "note": "More triangles than today’s limit."
+  "status": "finished",
+  "note": "wheels cast as one piece with ribs, brake, hinges and clamps shaped after the maker's drawings, all checks passed"
  },
  "2-ward-equipment/x-ray-illuminator": {
   "status": "finished",
