@@ -8,5 +8,9 @@
  "joints": [],
  "facets": [],
  "plugged": [],
- "prints": []
+ "prints": [],
+ "unseen": {
+  "ridge": "flat cover strip 6 mm high: at the far level one flat face for each leg, and each leg is counted by itself",
+  "grip": "thin bar of the handle: at the far level a flat painted strip"
+ }
 }
