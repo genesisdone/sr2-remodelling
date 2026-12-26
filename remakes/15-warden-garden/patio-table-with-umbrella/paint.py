@@ -11,6 +11,13 @@ def grain(p,seed,mm):
  o=np.zeros(p.shape,'f')
  for ax in range(3):a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*soft(seed,a/mm,b/mm)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def folds(p,H):
  "Relief of a height field in millimetres."
  gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.6));return np.stack([-gx,gy],-1)*p.s
@@ -63,11 +70,12 @@ def tile(p,w):
  C=np.array([[c or (150,124,114) for c in row] for row in GRID],'f');c=C[j+4,i+4];rg=np.random.default_rng(5);R=rg.uniform(-1,1,(9,9,6)).astype('f')[j+4,i+4]
  q=np.abs(np.stack([u,v],-1))-(77.5-7);e=-(np.hypot(*np.moveaxis(np.maximum(q,0),-1,0))+np.minimum(q.max(-1),0)-7)+.5*G[3] # mm in from the tile's own edge
  rim=697-np.hypot(p.x,p.y);e=np.minimum(e,rim-4+.4*G[3]);on=step(e,-.4,.8)
+ c=c*(c.mean(-1,keepdims=True)/150)**.55*.90
  cl=soft(340,(p.x+R[...,3]*400)/55,(p.y+R[...,4]*400)/55);f=soft(341,(p.x+R[...,4]*400)/13,(p.y+R[...,5]*400)/13)
  c=c*(1+.05*R[...,0]+.055*cl+.04*f+.012*G[4]+.02*(u*R[...,1]+v*R[...,2])/80)[...,None];pal=step(c.sum(-1),470,560)
  c=mix(c,.32*step(ga(e,9),.2,1.),(118,90,80));H=1.7*on*(1-.45*ga(e,3.2))+.09*cl*on+.05*f*on
  net=ga(np.abs(soft(342,(p.x+R[...,3]*300)/16,(p.y+R[...,5]*300)/16)),.045)*pal*step(cl,-.3,1.);c=mix(c,.22*net*on,(146,112,94))
- jo=full(p,(108,87,78))*(1+.05*G[2]+.06*G[3]+.05*G[4])[...,None];c=mix(jo,on,c);H=H+(1-on)*(.12*G[3]+.10*G[4]);r=.88-(.38+.05*cl)*on;s=folds(p,H)
+ jo=full(p,(108,87,78))*(1+.05*G[2]+.06*G[3]+.05*G[4])[...,None];c=mix(jo,on,c);H=H+(1-on)*(.12*G[3]+.10*G[4]);r=.90-(.20+.05*cl)*on;s=folds(p,H)
  if not w:return c,r,0*r,.5+.1*H,s
  p.ao=np.maximum(p.ao,.6);c=mix(c,.45*(1-on)*step(G[1]+.4*G[2],-.6,1.2),(82,66,60))
  k=step(soft(343,p.x/20,p.y/20)+.35*G[3]-e/7.,1.75,2.0)*on;c=mix(c,.8*k,(190,164,146));H=H-1.1*k;r=r+.35*k # chipped edges
