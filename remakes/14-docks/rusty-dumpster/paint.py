@@ -11,6 +11,13 @@ def grain(p,seed,mm):
  o=np.zeros(p.shape,'f')
  for ax in range(3):a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*soft(seed,a/mm,b/mm)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def folds(p,H):
  "Relief of a height field in millimetres."
  gy,gx=np.gradient(cv.GaussianBlur(H.astype('f'),(0,0),.7));return np.stack([-gx,gy],-1)*p.s
@@ -38,10 +45,10 @@ def coat(p,w,tone):
  r=r+(.04*G1+.03*G2)*(1-.65*flat)+.015*G3+.13*flat
  # rain runs: dark film, then rust from the rim in tongues of uneven length
  v=soft(13,l/48,p.z/1900)+.35*soft(14,l/17,p.z/900);c=mix(c,.30*side*step(v,.3,1.8)*np.exp(-dn/1100),(50,52,48))
- t=soft(21,l/120,dn/3600)+.55*soft(22,l/34,dn/2200)+.16*G3;reach=260+520*sat(.5+.6*soft(23,l/150,0*l));run=side*step(t,.35,1.5)*np.exp(-(dn/reach)**1.4);c=mix(c,.66*sat(run),(92,58,46));c=mix(c,.5*step(run,.4,.95),(62,42,36));r=r+.17*run
+ t=soft(21,l/120,dn/3600)+.55*soft(22,l/34,dn/2200)+.16*G3;reach=260+520*sat(.5+.6*soft(23,l/150,0*l));run=side*step(t,.35,1.5)*np.exp(-(dn/reach)**1.4);c=mix(c,.82*sat(run),(98,60,44));c=mix(c,.5*step(run,.4,.95),(62,42,36));r=r+.17*run
  # bare spots: edges, the bottom band, dents' ridges, fork height beside the pockets
  fork=(np.abs(p.N[...,0])>.6)*ga(p.y+690,120)*ga(p.z-900,190);low=side*ga(p.z-40,70);hit=sat(-cv.GaussianBlur(D,(0,0),2.)/20.)
- e=1.0*p.crest+.46*G2+.34*G3+.24*G4+.42*G1+.8*low+.75*fork+.45*hit*step(G2,-.4,.8)+.35*W+.75*sat(run);gone=step(e,1.62,1.78);halo=sat(cv.GaussianBlur(gone,(0,0),max(1.,4*p.s))*1.5)*(1-gone)
+ e=1.0*p.crest+.46*G2+.34*G3+.24*G4+.42*G1+.8*low+.75*fork+.45*hit*step(G2,-.4,.8)+.35*W+.75*sat(run);gone=step(e,1.22,1.36);halo=sat(cv.GaussianBlur(gone,(0,0),max(1.,4*p.s))*1.5)*(1-gone)
  k,kr,K3,K4=rust(p);c=mix(c,.42*halo,(86,62,50));c=c*(1-gone)[...,None]+k*gone[...,None];r=r*(1-gone)+kr*gone;h=h-.12*gone;s=s+folds(p,-.45*gone+.10*K4*gone)
  sc=p.S('Scratches003',i=5,k=1.6);z=step(sc,.42,.9)*step(G1+.9*fork+.3*flat,.0,1.3)*(1-gone);c=mix(c,.42*z,(112,116,106));r=r+.05*z
  g=soft(31,l/300,p.z/7.)+.4*soft(32,l/90,p.z/3.5);z=side*step(g,1.35,1.75)*(1.1*fork+.35*hit)*(1-gone);c=mix(c,.7*sat(z),(120,116,108));m=np.maximum(m,.5*sat(z)) # fork scrapes, level
