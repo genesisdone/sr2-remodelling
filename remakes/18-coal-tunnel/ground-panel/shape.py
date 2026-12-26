@@ -193,7 +193,7 @@ def places_():
  _p.extend(o);return _p
 def stones():
  L=places_();conc=[i for i in range(len(L)) if i in(1,3,4,7,9,12) or 14<=i<30 and i%2];st=[i for i in range(len(L)) if i not in conc]
- for name,I,kind,mat,n in(('stones',st,'stone','Bed',(200,30,9)),('crumbs',conc,'crumb','Slab',(200,12,6))):
+ for name,I,kind,mat,n in(('stones',st,'stone','Bed',(200,55,18)),('crumbs',conc,'crumb','Slab',(200,16,9))):
   with part(name,2):
    for i in I[:n[min(lod,2)]]:x,y,r,t,b,h=L[i];rock(f's{i}_',(x,y,bedtop(x,y)+r*h*(.35 if lod<2 else .15)),(r,r*b,r*h),t,400+i,8 if r>30 else 7,kind,mat)
 def wires():
@@ -213,6 +213,6 @@ def wires():
     R_.append([*(p+d*l*t+w*l*b1*t*t),z+l*b2*t*t])
    R_=np.array(R_);R_[0]=[*(p-d*45),z];R_[0,2]=float(TOPS[s](*(p-d*45)))-(24 if s=='main' else 34)
    for q in R_[2:]:q[2]=max(q[2],float(ground(q[0],q[1]))+7)
-   along(f'w_{s}{ax}{k}','iron',circle(2.6,n=(5,3,3,3)[lod]),R_,(0,0,1),caps=True,tol=.001,least=(len(R_),(6,4,4,4)[lod]),dens=1.1)
+   along(f'w_{s}{ax}{k}','iron',circle(2.6,n=(8,5,4,3)[lod]),R_,(0,0,1),caps=True,tol=.001,least=(len(R_),(9,6,5,4)[lod]),dens=1.1)
 def model():
  slabs();bed();stones();wires()

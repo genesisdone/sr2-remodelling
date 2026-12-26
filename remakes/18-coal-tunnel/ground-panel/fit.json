@@ -1,1 +1,127 @@
-{"loose":[],"hollow":[],"flat":[],"moving":[],"cushions":[],"lit":[],"joints":[],"facets":[],"plugged":[],"prints":[]}
+{
+ "loose": [],
+ "hollow": [],
+ "flat": [],
+ "moving": [],
+ "cushions": [],
+ "lit": [],
+ "joints": [],
+ "facets": [
+  {
+   "at": [
+    0.3137,
+    0.0543,
+    -0.4902
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    0.3475,
+    0.0415,
+    -0.2286
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    0.5758,
+    0.1289,
+    -0.5475
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    0.6184,
+    0.0378,
+    -0.0407
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    0.8929,
+    0.0562,
+    -0.8727
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    0.9115,
+    0.063,
+    -0.299
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    0.9156,
+    0.0586,
+    -0.5223
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    1.2565,
+    0.0062,
+    -0.4389
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    1.2606,
+    0.0091,
+    0.2931
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    1.3275,
+    -0.0072,
+    -0.2666
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  },
+  {
+   "at": [
+    1.3499,
+    -0.0175,
+    -0.3871
+   ],
+   "within": 0.004,
+   "why": "broken face of a loose stone or crumb of concrete, not a round hole",
+   "photo": "g29-cr-stonefill"
+  }
+ ],
+ "plugged": [],
+ "prints": [],
+ "unseen": {
+  "stones": "single stones of a hand width lying about: far away only the biggest ones stay",
+  "crumbs": "crumbs of concrete: far away only the biggest ones stay"
+ }
+}
