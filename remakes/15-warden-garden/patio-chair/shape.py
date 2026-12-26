@@ -18,19 +18,19 @@ def slat(n,L):
 def cushion():
  R=[(0,-298),(98,-291),(190,-284),(246,-275),(271,-261),(279,-234),(278,-165),(272,-94),(263,0),(251,80),(236,128),(212,160),(170,176),(90,181),(0,182)];R=np.array(R,float);W=np.vstack([R,(R[1:-1]*[-1,1])[::-1]]);k=len(W);S=np.vstack([W[-3:],W,W[:4]]);s=smooth(np.c_[S,np.zeros(len(S))],1400)[:,:2]
  a,b=[np.linalg.norm(s-q,axis=1) for q in(W[0],W[0])];i0=a[:700].argmin();i1=700+b[700:].argmin();s=s[i0:i1+1] # one full turn from the front middle
- c=[np.linalg.norm(s-W[j],axis=1).argmin() for j in(4,11,k-11,k-4)];n,m=17,13
+ c=[np.linalg.norm(s-W[j],axis=1).argmin() for j in(4,11,k-11,k-4)];n,m=25,17
  def cut(i,j,n):
   q=s[i:j+1] if j>i else np.vstack([s[i:-1],s[:j+1]]);d_=np.diff(q,axis=0);l_=np.linalg.norm(d_,axis=1);an=np.unwrap(np.arctan2(d_[:,1],d_[:,0]));k_=np.abs(np.gradient(an))/np.maximum(l_,1e-6);L=np.r_[0,(l_*(1+200*np.sqrt(cv_(k_)))).cumsum()];e=np.linspace(0,L[-1],n);return np.stack([np.interp(e,L,q[:,d]) for d in(0,1)],1)
  fr_,rt,bk,lf=cut(c[3],c[0],n),cut(c[0],c[1],m),cut(c[1],c[2],n)[::-1],cut(c[2],c[3],m)[::-1]
  B=np.vstack([fr_[:-1],rt[:-1],bk[::-1][:-1],lf[::-1][:-1]]);T=np.roll(B,-1,0)-np.roll(B,1,0);T/=np.linalg.norm(T,axis=1)[:,None];N=np.stack([T[:,1],-T[:,0]],1)
- sec=[(-10,479),(-1,480.5),(1.6,485),(-.4,489.5),(1.6,500.5),(-.4,511.5),(1.6,516),(-.5,520),(-6,522)]
+ sec=[(-10,479),(-4.2,479.5),(-1,480.7),(1,482.6),(1.6,485),(1.1,487.4),(-.4,489.5),(1.1,495),(1.6,500.5),(1.1,506),(-.4,511.5),(1.1,513.6),(1.6,516),(1,518.4),(-1,520.3),(-6,522)]
  ringp=np.array([[(*(B[j]+N[j]*(o+2)),z) for j in list(range(len(B)))+[0]] for o,z in sec])
  top=ringp[-1][:-1];nn=n-1;mm=m-1;f_=top[:n];r_=top[nn:nn+m];b_=top[nn+mm:nn+mm+n][::-1];l_=np.vstack([top[2*nn+mm:],top[:1]])[::-1];U=np.linspace(0,1,n)[None,:,None];V=np.linspace(0,1,m)[:,None,None]
  G=(1-V)*f_[None]+V*b_[None]+(1-U)*l_[:,None]+U*r_[:,None]-((1-U)*(1-V)*f_[0]+U*(1-V)*f_[-1]+(1-U)*V*b_[0]+U*V*b_[-1])
  e=(4*U[...,0]*(1-U[...,0]))**.8*(4*V[...,0]*(1-V[...,0]))**.8;G[...,2]+=13*e
  for x,y in BUT if lod<1 else ():G[...,2]-=14*np.exp(-((G[...,0]-x)**2+(G[...,1]-y)**2)/50**2)
  with part('cushion'):
-  st=(1,2,4,6)[lod];cu=list(range(0,n,(1,2,4,8)[lod]));cv=list(range(0,m,st));co=cu+[nn+v for v in cv[1:]]+[2*nn+mm-u for u in cu[::-1][1:]]+[2*(nn+mm)-v for v in cv[::-1][1:]];sheet('side','cloth',ringp,grain='u',tol=.9,even=True,cols=co);sheet('top','cloth',G,flat=G[...,:2],rows=cv,cols=cu)
+  st=(1,2,4,8)[lod];cu=list(range(0,n,(1,2,4,8)[lod]));cv=list(range(0,m,st));co=cu+[nn+v for v in cv[1:]]+[2*nn+mm-u for u in cu[::-1][1:]]+[2*(nn+mm)-v for v in cv[::-1][1:]];sheet('side','cloth',ringp,grain='u',tol=(.2,.9,.9,.9)[lod],even=True,cols=co);sheet('top','cloth',G,flat=G[...,:2],rows=cv,cols=cu)
   q=ringp[0][co[:-1]][::-1];poly('low','cloth',q,q[:,:2]*[-1,1],dens=.5)
 def cv_(k):return np.convolve(np.pad(k,10,'edge'),np.ones(21)/21,'valid')
 BUT=((-107,-105),(107,-105),(-104,38),(104,38))
