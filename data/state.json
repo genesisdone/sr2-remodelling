@@ -4439,8 +4439,9 @@
   "status": "older"
  },
  "3-ward-fittings/beaker-c": {
-  "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
-  "status": "older"
+  "note": "Rebuilt from scratch after the A866-2000 specification sheet: rolled rim, creased spout, raised floor, pressed volume lines.",
+  "scripts": "remakes/3-ward-fittings/beaker-c",
+  "status": "finished"
  },
  "3-ward-fittings/blood-decal": {
   "note": "An earlier remake exists. It is from before today’s rules and will be rebuilt from the plan.",
