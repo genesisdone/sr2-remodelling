@@ -1,0 +1,153 @@
+{
+ "loose": [
+  {
+   "at": [
+    -0.06,
+    0.035,
+    0.72
+   ],
+   "within": 0.1,
+   "why": "status tag on its string, hangs loose round the valve neck"
+  }
+ ],
+ "finish": {
+  "Body": {
+   "is": "smooth",
+   "why": "enamelled steel, plated fittings and moulded plastic"
+  }
+ },
+ "plugged": [],
+ "facets": [
+  {
+   "at": [
+    0,
+    0.85,
+    -0.0
+   ],
+   "within": 0.0125,
+   "photo": "g2-oxygen-trolley-valve",
+   "why": "six real flats of a hexagon nut"
+  },
+  {
+   "at": [
+    0,
+    0.796,
+    -0.0145
+   ],
+   "within": 0.006,
+   "photo": "g2-oxygen-trolley-valve",
+   "why": "six real flats of a hexagon plug"
+  }
+ ],
+ "prints": [
+  {
+   "name": "oxidizer label",
+   "at": [
+    -0.0664,
+    0.0465,
+    0.448
+   ],
+   "normal": [
+    -0.8192,
+    0.5736,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.02,
+    0.092
+   ],
+   "why": "the oxidizer label every oxygen cylinder carries",
+   "whole": [
+    0.07,
+    0.096
+   ]
+  },
+  {
+   "name": "contents label",
+   "at": [
+    0.025,
+    -0.077,
+    0.446
+   ],
+   "normal": [
+    0.309,
+    -0.9511,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.024,
+    0.06
+   ],
+   "why": "the gas name and handling text of a real cylinder label",
+   "whole": [
+    0.1,
+    0.064
+   ]
+  },
+  {
+   "name": "status tag",
+   "at": [
+    -0.06966,
+    0.04021,
+    0.70924
+   ],
+   "normal": [
+    -0.8435,
+    0.487,
+    0.228
+   ],
+   "up": [
+    0.1975,
+    -0.114,
+    0.974
+   ],
+   "size": [
+    0.056,
+    0.084
+   ],
+   "why": "empty and in service, FULL torn off, as sold by safetysign.com"
+  },
+  {
+   "name": "maker plate",
+   "at": [
+    0,
+    0.1114,
+    0.43
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.0145,
+    0.054
+   ],
+   "why": "maker plate on the back of the cart post"
+  }
+ ],
+ "moving": [],
+ "still": {
+  "key_field": "raised field of the wrench itself, one moulding with it",
+  "key": "hangs on its hook, swings away from the post",
+  "knob": "turns on the spot, 14 mm free to the ring",
+  "snap_button": "pressed in by hand, sinks into the hollow post",
+  "stem": "turned by the wrench on the spot",
+  "bail": "welded"
+ }
+}
