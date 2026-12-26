@@ -11,6 +11,13 @@ def grain(p,seed,mm,up=1.):
  u,v,nu,nv=lay(p);o=np.zeros(p.shape,'f')
  for ax,(n_,a,b) in enumerate(((nu,v,p.z/up),(nv,u,p.z/up),(p.N[...,2],u,v))):o+=np.abs(n_)*soft(seed+1000*ax,a/mm,b/mm)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 @lru_cache(1)
 def cells():
  "Zinc crystals: a repeating picture of cells, each with its own two random values."
