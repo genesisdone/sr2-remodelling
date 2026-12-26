@@ -76,7 +76,7 @@ def hood(p,w):
 def dark(p,w):
  G=grain(p,31,30);c=full(p,(26,27,25))*(1+.08*G)[...,None];r=.8+.03*G;s=folds(p,.04*grain(p,32,6));return (c,r,np.zeros(p.shape,'f'),.5+0*r,s) if not w else end(p,c,r,np.zeros(p.shape,'f'),.5+0*r,s,.6,.5)
 def pipe(p,w):
- G=[grain(p,i,g) for i,g in((41,300),(42,100),(43,34),(44,12),(45,4.2),(46,1.6))];c=full(p,(74,64,56))*(1+.05*G[1]+.06*G[2]+.06*G[3]+.04*G[4])[...,None];r=.74+.03*G[2]+.03*G[4];m=np.full(p.shape,.08,'f');H=.10*G[2]+.10*G[3]+.09*G[4]+.05*G[5]
+ G=[grain(p,i,g) for i,g in((41,300),(42,100),(43,34),(44,12),(45,4.2),(46,1.6))];c=full(p,(74,64,56))*(1+.05*G[1]+.06*G[2]+.06*G[3]+.04*G[4])[...,None];r=.74+.03*G[2]+.03*G[4];m=np.full(p.shape,.08,'f');H=.03*G[2]+.04*G[3]+.06*G[4]+.06*G[5]
  if not w:return c,r,m,.5+.02*G[4],folds(p,H)
  c=mix(c,.55*step(.7*G[1]+.6*G[2]+.3*G[3],.2,1.8),(94,71,54));c=mix(c,.50*step(-.7*G[1]+.6*G[2]+.3*G[3],.3,1.8),(50,46,43));k=step(.4*G[1]+.6*G[2]+.6*G[3]+.35*G[4],1.5,1.7);c=mix(c,.6*k,(46,42,40));H=H-.30*k # scale that fell off
  k=step(G[3]+.7*G[4]+.3*G[2],1.5,2.2);c=mix(c,.45*k,(124,84,56));f=np.exp(-np.maximum(p.z,0)/60.);c=mix(c,.35*f,(46,42,38))

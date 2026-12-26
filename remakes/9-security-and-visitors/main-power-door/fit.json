@@ -6,7 +6,168 @@
  "cushions": [],
  "lit": [],
  "joints": [],
- "facets": [],
+ "facets": [
+  {
+   "at": [
+    -1.194,
+    0.076,
+    0.227
+   ],
+   "within": 0.135,
+   "why": "the six flats of the flange nuts",
+   "photo": "g9-wall-boxes"
+  },
+  {
+   "at": [
+    -1.194,
+    0.076,
+    -0.262
+   ],
+   "within": 0.135,
+   "why": "the six flats of the flange nuts",
+   "photo": "g9-wall-boxes"
+  },
+  {
+   "at": [
+    1.194,
+    0.076,
+    0.235
+   ],
+   "within": 0.135,
+   "why": "the six flats of the flange nuts",
+   "photo": "g9-wall-boxes"
+  },
+  {
+   "at": [
+    1.194,
+    0.076,
+    -0.254
+   ],
+   "within": 0.135,
+   "why": "the six flats of the flange nuts",
+   "photo": "g9-wall-boxes"
+  },
+  {
+   "at": [
+    0.647,
+    0.8987,
+    0.06
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    0.647,
+    0.8987,
+    -0.18
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    0.647,
+    0.8987,
+    -0.42
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    0.647,
+    0.5704,
+    0.4119
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    0.647,
+    0.3404,
+    0.4431
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    0.647,
+    0.1104,
+    0.4743
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    -0.731,
+    0.8987,
+    0.06
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    -0.731,
+    0.8987,
+    -0.18
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    -0.731,
+    0.8987,
+    -0.42
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    -0.731,
+    0.5704,
+    0.4119
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    -0.731,
+    0.3404,
+    0.4431
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  },
+  {
+   "at": [
+    -0.731,
+    0.1104,
+    0.4743
+   ],
+   "within": 0.004,
+   "why": "six flats of a hexagon cover screw",
+   "photo": "g9-hood-side"
+  }
+ ],
  "plugged": [],
  "prints": [
   {

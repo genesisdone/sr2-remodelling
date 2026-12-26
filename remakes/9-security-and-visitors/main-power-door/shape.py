@@ -43,7 +43,7 @@ def grille(name,fr,w,h,b,t,n):
   with part(f'{name}_blade{i}',3,share=name+'_blade'):along('b','hood',S,np.array([fr(-x,o,0),fr(x,o,0)]),fr.y,caps=False,least=(2,len(S)+1),tol=.01)
 def head(name,fr,w=19.,h=10.,share='head',upto=1):
  with part(name,upto,share=share):
-  n=4;a=np.linspace(0,2*pi,n+1)+.4;R=w/2/cos(pi/n);plate('n','bolt',np.stack([R*np.cos(a),R*np.sin(a)],1),h,fr,0)
+  n=6;stamp_(name,fr,w/2,'bolt');a=np.linspace(0,2*pi,n+1)+.4;R=w/2/cos(pi/n);plate('n','bolt',np.stack([R*np.cos(a),R*np.sin(a)],1),h,fr,1.5 if lod<1 and share=='nut' else 0)
 def front(x,z,u=0.):
  "Frame on the slanted front at height z."
  t=z/DS[2];n=A(0,-DS[2],DS[1]);return Fr(A(x,-486.5,0)+DS*t-n*(IN-u),(1,0,0),tuple(DS))
@@ -64,8 +64,8 @@ def pipes():
   C.append(A(s*1194,y,70.));T.append(A(0,0,-1.));m=len(C)
   with part(f'pipe{i}',share='pipe'+'lr'[i//2]):tube('t',C,T,A(0,1.,0),RP,[list(range(m)),[0]+list(range(1,n+2,2))+[m-1],[0,1,5,10,15,m-1],[0,1,8,15,m-1]][lod])
   with part(f'collar{i}',2,share='collar'):turn('c','pipe',[(126,-2),(126,11),(117,13),(103,23)] if lod<1 else [(126,-2),(126,12),(103,22)],Fr(((XL if s<0 else XR)-s*9.,y,PZ),(0,1,0),(0,0,s)),48,tol=2.)
-  with part(f'flange{i}',share='flange'):turn('f','pipe',[(86,-97),(117,-71),(135,-70),(135,-40),(127,-38),(127,-34),(135,-32),(133.5,0)]+[(0,0)]*(lod!=1),Fr((s*1194.,y,0.),(cos(.2),sin(.2),0),(sin(.2),-cos(.2),0)),48,tol=(2.,2.,3.2,2.2)[lod]);foot(s*1194.,y) # upside down, so its foot closes
-  for j in range(8):a=2*pi*(j+.5)/8;head(f'nut{i}{j}_sq',Fr((s*1194+123.5*cos(a),y+123.5*sin(a),70.5),(cos(a),sin(a),0),(-sin(a),cos(a),0)),17.,12.,'nut')
+  with part(f'flange{i}',share='flange'):turn('f','pipe',[(86,-97),(106,-72),(135,-70),(135,-40),(127,-36),(135,-32),(133.5,0)]+[(0,0)]*(lod!=1),Fr((s*1194.,y,0.),(cos(.2),sin(.2),0),(sin(.2),-cos(.2),0)),48,tol=(2.,2.,3.2,2.2)[lod]);foot(s*1194.,y) # upside down, so its foot closes
+  for j in range(8):a=2*pi*(j+.5)/8;head(f'nut{i}{j}',Fr((s*1194+122.*cos(a),y+122.*sin(a),70.2),(cos(a),sin(a),0),(-sin(a),cos(a),0)).at(0,0,0,17*j+9*i),19.,12.,'nut')
 NX,NY,NW,NH=-318.,135.,486.,440. # notice plate
 MX,MY,MW,MH=433.,3.,311.,167. # meter
 def top():
@@ -75,8 +75,8 @@ def top():
  with part('meter',3):frame('m',Fr((MX,MY,z)),MW,MH,[(0,-1),(0,19),(4,23),(11,23),(14,20),(14,13)],9.,'dial','rim',1.6)
  for i,(a,b) in enumerate(((-1,-1),(1,-1),(1,1),(-1,1))):
   for k,(x) in enumerate((XL+25,XR-25)):
-   if i<3:head(f'top{k}{i}_sq',Fr((x,-60.+240*i,895.5)),16.,8.,'frame')
-   if i<3:f=front(x,110.+230*i,IN-.5);head(f'front{k}{i}_sq',f,16.,8.,'frame')
+   if i<3:head(f'top{k}{i}',Fr((x,-60.+240*i,895.7)).at(0,0,0,23*i+11*k),13.,6.,'frame')
+   if i<3:f=front(x,110.+230*i,IN-.5);head(f'front{k}{i}',f.at(0,0,.2,19*i+7*k),13.,6.,'frame')
 def model():
  body();grille('grille',front(-17.,332.),811.,462.,46.,30.,8)
  grille('ventl',Fr((XL+9,66.,661.),(0,-1,0),(0,0,1)),350.,214.,24.,13.,4);grille('ventr',Fr((XR-9,46.,661.),(0,1,0),(0,0,1)),350.,214.,24.,13.,4)
