@@ -10,6 +10,13 @@ def grain(p,seed,mm):
  for ax in range(3):
   t=cv.GaussianBlur(g.standard_normal((256,256),dtype='f'),(0,0),1.1);t/=t.std();a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*cv.remap(t,np.float32((a/mm*2+130)%255),np.float32((b/mm*2+130)%255),cv.INTER_LINEAR)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def runs(p,seed,wide,tall):
  "Streaks that hang down, by real position."
  t=cv.GaussianBlur(np.random.default_rng(seed).standard_normal((256,256),dtype='f'),(0,0),1.1);t/=t.std();a=np.where(np.abs(p.N[...,0])>.6,p.y+300,p.x);return cv.remap(t,np.float32((a/wide*2+130)%255),np.float32((p.z/tall*2+30)%255),cv.INTER_LINEAR)*(np.abs(p.N[...,2])<.6)
