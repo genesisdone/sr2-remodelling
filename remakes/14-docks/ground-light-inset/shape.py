@@ -18,8 +18,8 @@ def model():
   pass
  if 1:
   for s,k in((-1,'l'),(1,'r')):
-   with part('boss'+k,3,share='boss'):turn('b','cast',[(12.6,-14.),(12.6,-1.),(11.6,0.),(0,0.)] if lod<1 else [(12.6,-14.),(12.6,0.),(0,0.)],Fr((s*100.,0,87.6),(s,0,0),(0,s,0)),24,tol=.9,dens=1.1)
-   bolt('bolt'+k,Fr((s*100.,0,87.6),(s,0,0),(0,s,0)).at(0,0,0,20+s*9),af=17.,h=6.4,washer=False,kind='bolt',upto=2)
+   with part('boss'+k,3,share='boss'):turn('b','cast',[(12.6,-14.),(12.6,-1.),(11.6,0.),(0,0.)] if lod<1 else [(12.6,-14.),(12.6,0.),(0,0.)],Fr((s*101.,0,89.6),(s,0,0),(0,s,0)),24,tol=.9,dens=1.1)
+   bolt('bolt'+k,Fr((s*101.,0,89.6),(s,0,0),(0,s,0)).at(0,0,0,20+s*9),af=17.,h=6.4,washer=False,kind='bolt',upto=2)
  if 0:
   for s,k in((-1,'l'),(1,'r')):
    with part('boss'+k,share='boss'):t=np.linspace(0,2*pi,6)+.3;plate('b','bolt',np.stack([10.5*np.cos(t),10.5*np.sin(t)],1),20.,Fr((s*100.,0,74.),(1,0,0),(0,1,0)))
