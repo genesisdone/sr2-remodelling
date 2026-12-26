@@ -9,6 +9,13 @@ def grain(p,seed,mm):
  for ax in range(3):
   t=cv.GaussianBlur(g.standard_normal((256,256),dtype='f'),(0,0),1.1);t/=t.std();a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*cv.remap(t,np.float32((a/mm*2+130)%255),np.float32((b/mm*2+130)%255),cv.INTER_LINEAR)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def concrete(p):
  a=n(p.S('Concrete047A','Color',2.2,3).mean(2) if p.S('Concrete047A','Color',2.2,3).ndim==3 else p.S('Concrete047A','Color',2.2,3));b=n(p.S('Concrete034','Color',1.6,4));G3=grain(p,8,9);G4=grain(p,9,3.4)
  c=full(p,(132,126,115))*(1+.13*a+.05*b)[...,None];st=step(.8*G4+.5*G3+.4*a,1.1,1.8);c=mix(c,.45*st,(164,157,146));dk=step(-.8*G4+.4*G3,1.2,1.9);c=mix(c,.5*dk,(74,69,61));return c,.88+.03*a,.40+.035*a+.05*st-.07*dk,p.slope('Concrete047A',2.2,20.,3)
