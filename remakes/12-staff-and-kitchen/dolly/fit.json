@@ -8,5 +8,16 @@
  "joints": [],
  "facets": [],
  "plugged": [],
- "prints": []
+ "prints": [],
+ "far": [
+  {
+   "at": [
+    0.139,
+    -0.12,
+    0.009
+   ],
+   "within": 0.03,
+   "why": "a paint chip 1 mm high on the bevelled edge of the toe plate; the far plate has no bevel, the chip on its side stays"
+  }
+ ]
 }
