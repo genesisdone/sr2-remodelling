@@ -52,7 +52,7 @@ def dome(name,kind,f,r,h,n):
  if lod>1:q=circle(r,n=4)[:-1];poly(name+'_f',kind,f(q[:,0],q[:,1],.0),q);return
  k=n[lod];q=circle(r,n=k);i=q*.62;sheet(name+'_e',kind,np.array([f(a[:,0],a[:,1],z) for a,z in((q,-.6),(q,h*.35),(i,h))][0 if lod<1 else 0:]),grain='u',tol=.001,rows=(0,1,2) if lod<1 else (0,2),cols=range(k+1),even=True);poly(name+'_t',kind,f(i[:-1,0],i[:-1,1],h),i[:-1])
 def screws():
- for j,(y,u) in enumerate(((-235.,2.4),(22.,2.4),(235.,0.),(668.,0.))):
+ for j,(y,u) in enumerate(((-235.,2.4),(22.,2.4),(235.,0.),(668.,-.9))):
   g=(crest(y+1)-crest(y-1))/2
   for i,k in enumerate((1,5,10,14,18)):
    f=fr((-XR+PI_*(k+.5),y,crest(y)+u-(.3 if lod<2 else DEEP-(DEEP+_z[2])-.2 if lod<3 else -.2)),(1,0,0),(0,1,g)).at(turn=17+(53*(5*j+i))%60);n=f'screw{j}{i}';stamp_(n,f,9.,'lead')
