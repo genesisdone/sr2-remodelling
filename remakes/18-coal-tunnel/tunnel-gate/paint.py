@@ -30,7 +30,7 @@ def iron(p,w):
  q=soil(p);k=p.crest*step(G[1]+.5*G[2],-.2,1.2);c=mix(c,.34*k,(118,106,90));r=r-.05*k # edges rubbed smooth
  if k_ in('postlow','posthigh','lockbar'):k=np.exp(-cut/9.);c=mix(c,.45*k,(52,42,33));H=H+.10*k*G[4] # burnt and torn ends
  k=sat(p.N[...,2])*step(G[2]+.5*G[3]+1.2,-.6,1.6);c=mix(c,.30*k,(88,75,59));r=r+.06*k # coal and rust dust on ledges
- q.dust=.3*q.dust;q.grime=.7*q.grime;return dirt(p,q,c,sat(np.clip(r,.64,.96)),sat(m),h,folds(p,H),grime=(40,34,26),dust=(108,96,80))
+ q.dust=.3*q.dust;q.grime=.7*q.grime;o=dirt(p,q,c*.80,sat(np.clip(r,.64,.96)),sat(m),h,folds(p,H),grime=(34,29,23),dust=(100,89,75));return o # the game's gate is darker than plain rust
 def pin(p,w):
  "Rivets share one picture: everything by p.u and p.v."
  G=[np.zeros(p.shape,'f')]+[soft(50+i,(p.u+90)/g,(p.v+90)/g) for i,g in enumerate((26,14,7,3.6))];F=soft(61,(p.u+90)/1.9,(p.v+90)/1.9);f=soft(62,(p.u+90)/1.1,(p.v+90)/1.1);G[1]=.4*G[1]
