@@ -10,7 +10,7 @@ def solid(name,kind,R,w,h,r,cx=0.,cy=0.,low=True,top=True,dens=1.,ld=.6):
  "Upright box from (inset, height) rows, closed below and above."
  P=np.array([loop(w,h,i,r,z,cx,cy) for i,z in R]);n=CN[lod];_,c=sheet(name,kind,P,tol=.01,rows=range(len(P)),grain='u',split=CUT(n) if n else (),dens=dens)
  for on,k,m,d in((low,0,'low',ld),(top,-1,'top',1.)):
-  if on:q=P[k][c[:-1]];poly(name+m,kind,q,q[:,:2]*A(1,1),dens=d)
+  if on:q=P[k][c[:-1]][::1 if k else -1];poly(name+m,kind,q,q[:,:2]*A(1,1),dens=d)
 def frame():
  for i,(sx,sy) in enumerate(((-1,-1),(-1,1),(1,-1),(1,1))):
   sec=ring(37,37,3 if lod<2 else 0,(2,1,0,0)[lod] or 1)

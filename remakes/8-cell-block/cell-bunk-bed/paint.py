@@ -8,6 +8,13 @@ def grain(p,seed,mm):
  for ax in range(3):
   t=cv.GaussianBlur(g.standard_normal((512,512),dtype='f'),(0,0),1.1);t/=t.std();a,b=[(p.y,p.z),(p.x,p.z),(p.x,p.y)][ax];o+=np.abs(p.N[...,ax])*cv.remap(t,np.float32((a/mm*2+256)%510),np.float32((b/mm*2+256)%510),cv.INTER_LINEAR)
  return o
+_grain0=grain
+def grain(p,seed,mm,*a):
+ "The soft patches with finer and finer ones on top: a stain or a chip gets a broken edge like a real one."
+ o=_grain0(p,seed,mm,*a);t=1.
+ for i,(k,f) in enumerate(((.42,.45),(.17,.27),(.07,.16))):
+  if mm*k*p.s>2.5:o=o+f*_grain0(p,seed+700+i,mm*k,*a);t+=f*f
+ return o/t**.5
 def rusted(p,G2,G3,G4):c=full(p,(88,63,49))*(1+.08*G3+.05*G4)[...,None];c=mix(c,.4*step(G2+.5*G4,.2,1.6),(124,83,55));return mix(c,.4*step(-G2+.6*G3,.3,1.6),(58,45,39))
 def sc1(p,name,kind,k,i):
  a=p.S(name,kind,k,i);return n(a.mean(2) if a.ndim==3 else a)
@@ -24,16 +31,16 @@ def crease(x,y,a,b,w,bend=0.):
  "One soft fold from a to b: a rounded ridge that thins out at both ends."
  a,b=np.array(a,float),np.array(b,float);l=np.linalg.norm(b-a);d=(b-a)/l;t=((x-a[0])*d[0]+(y-a[1])*d[1])/l;q=(x-a[0])*-d[1]+(y-a[1])*d[0]-bend*4*t*(1-t);k=np.clip(4*t*(1-t),0,1)**.6;return ga(q,w*(.55+.45*k))*k
 def enamel(p,w):
- a=n(p.S('PaintedMetal014','Roughness',5,61));G0,G1,G2,G3,G4=G_(p);k=p.key.split('/')[0];c=full(p,(98,107,111))*(1+.025*a)[...,None];r=.47+.05*a;m=np.zeros(p.shape,'f');h=.6+.02*a+.008*G4;s=p.slope('PaintedMetal009',3.,5.,64)
+ a=n(p.S('PaintedMetal014','Roughness',5,61));G0,G1,G2,G3,G4=G_(p);k=p.key.split('/')[0];c=full(p,(103,105,103))*(1+.025*a)[...,None];r=.47+.05*a;m=np.zeros(p.shape,'f');h=.6+.02*a+.008*G4;s=p.slope('PaintedMetal009',3.,5.,64)
  if not w:return c,r,m,h,s
  p.ao=np.maximum(p.ao,.4);q=soil(p);c=mix(c,.36*step(.7*G0+.6*G1,-.3,1.5),(80,88,90));c=mix(c,.30*step(-G1+.5*G2,.3,1.6),(122,127,124))
  deck=k.startswith('deck');up=step(p.N[...,2],.5,.9);dn=step(-p.N[...,2],.5,.9);post=k.startswith('post');rail=k.startswith('rail')
  # hands and shoes: posts between knee and chest, tops of the climbing rails, long edge of the deck
  use=.45*(post*(ga(p.z-1250,260)+.9*step(330-p.z,0,240)))+.55*rail*up+.55*(deck*step(np.abs(p.N[...,1]),.6,.9)*ga(p.x-150,700));e=.62*G2+.62*G3+.40*G4+1.15*p.crest+use+.35*step(.75-p.ao,0,.4)
- chip=step(e,1.42,1.56);thin=step(e,.95,1.4)*(1-chip);c=mix(c,.35*thin,(128,130,124));R=rusted(p,G2,G3,G4);c=c*(1-.95*chip)[...,None]+R*.95*chip[...,None];r=r+.30*chip;h=h-.16*chip
+ chip=step(e,.72,.86);thin=step(e,.45,.7)*(1-chip);c=mix(c,.35*thin,(128,130,124));R=rusted(p,G2,G3,G4);c=c*(1-.95*chip)[...,None]+R*.95*chip[...,None];r=r+.30*chip;h=h-.16*chip
  lip=sat(cv.GaussianBlur(chip,(0,0),max(1.,.7*p.s))*1.7)*(1-chip);c=mix(c,.35*lip,(148,150,143))
  bare=chip*step(use+.7*p.crest+.3*G3,.55,1.2);c=mix(c,.6*bare,(128,124,116));r=r-.24*bare;m=m+.75*bare
- halo=sat(cv.GaussianBlur(chip,(0,0),max(1.,4*p.s))*1.5)*(1-chip);c=mix(c,.34*halo,(116,84,58))
+ halo=sat(cv.GaussianBlur(chip,(0,0),max(1.,4*p.s))*1.5)*(1-chip);c=mix(c,.5*halo,(116,84,58))
  if deck:
   run=step(soft(71,p.x/9.+p.y/9.,p.z/120)+.5*G1,.8,1.9)*(1-up)*(1-dn);c=mix(c,.42*run,(108,74,48));r=r+.10*run
   for j in(-430.,430.):c=mix(c,.35*dn*ga(np.abs(np.abs(p.x-j)-31),5.)*step(G2,-.6,1.),(92,60,40)) # rust along the stiffener welds
