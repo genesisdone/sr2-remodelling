@@ -176,9 +176,9 @@
   "scripts": "remakes/10-prison-services/cast-iron-radiator",
   "status": "finished",
   "tris": [
-   11444,
-   4842,
-   2080,
+   11684,
+   4786,
+   2112,
    1020
   ]
  },
@@ -1479,9 +1479,9 @@
   "scripts": "remakes/12-staff-and-kitchen/large-plant",
   "status": "finished",
   "tris": [
-   5670,
+   5926,
    1646,
-   658,
+   730,
    328
   ]
  },
