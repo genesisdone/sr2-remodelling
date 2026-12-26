@@ -4382,8 +4382,9 @@
   "status": "finished"
  },
  "2-ward-equipment/procedure-cart": {
-  "note": "More triangles than today’s limit.",
-  "status": "fixes"
+  "note": "Rebuilt from maker's sheets: rail on strap posts, strap pulls, full-length drawer slides, total-lock casters, real keys, gauze box, clipboard and dish; far level keeps every visible part",
+  "scripts": "remakes/2-ward-equipment/procedure-cart",
+  "status": "finished"
  },
  "2-ward-equipment/reading-light": {
   "note": "label no longer stretched and present at every distance; cords, tag and knobs whole far away",
