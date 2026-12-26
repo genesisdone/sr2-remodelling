@@ -45,7 +45,7 @@ def model():
  with part('hub'):turn('h','steel',HULL,h,48,tol=1.7);turn('d','steel',DEEP,h,48,tol=1.32,dens=.5)
  with part('cap'):turn('c','steel',CAP,h,48,tol=1.4)
  for i in range(12):
-  t=radians(30*i+8);q=np.linspace(0,2*pi,5);b=Fr(h(797*cos(t),797*sin(t),636.),(cos(t+i),sin(t+i),0),(-sin(t+i),cos(t+i),0))
+  t=radians(30*i+8);q=np.linspace(0,2*pi,5);b=Fr(h(797*cos(t),797*sin(t),639.6),(cos(t+i),sin(t+i),0),(-sin(t+i),cos(t+i),0))
   stamp_(f'bolt{i}',Fr(b(0,0,0),b.x,b.y),37,'bolt')
   with part(f'bolt{i}',2,share='bolt'):plate('b','bolt',np.stack([42*np.cos(q),42*np.sin(q)],1),34.,b,5.,tol=.3,dens=1.5)
  for i in range(3):blade(i)
