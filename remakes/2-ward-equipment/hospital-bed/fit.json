@@ -1,0 +1,951 @@
+{
+ "loose": [],
+ "flat": [],
+ "moving": [],
+ "hollow": [
+  {
+   "at": [
+    0.759,
+    0.643,
+    0.791
+   ],
+   "within": 0.09,
+   "why": "farthest level only: the hanging hem of the turned down sheet stands a finger off the mattress, its back is seen from below"
+  },
+  {
+   "at": [
+    1.339,
+    0.585,
+    0.736
+   ],
+   "within": 0.09,
+   "why": "far levels only: the rounded lower corner of the mattress ends on the deck; the slit between them is seen only from under the bed"
+  },
+  {
+   "at": [
+    -1.341,
+    -0.584,
+    0.65
+   ],
+   "within": 0.09,
+   "why": "far levels only: the rounded lower corner of the mattress ends on the deck; the slit between them is seen only from under the bed"
+  },
+  {
+   "at": [
+    1.341,
+    -0.585,
+    0.736
+   ],
+   "within": 0.09,
+   "why": "far levels only: the rounded lower corner of the mattress ends on the deck; the slit between them is seen only from under the bed"
+  },
+  {
+   "at": [
+    -1.329,
+    0.574,
+    0.646
+   ],
+   "within": 0.09,
+   "why": "far levels only: the rounded lower corner of the mattress ends on the deck; the slit between them is seen only from under the bed"
+  }
+ ],
+ "finish": {
+  "Parts": {
+   "is": "smooth",
+   "why": "moulded plastic, rubber and plated steel fittings"
+  },
+  "Frame": {
+   "is": "smooth",
+   "why": "enamelled steel tube and castings"
+  },
+  "Boards": {
+   "is": "smooth",
+   "why": "melamine faced boards with plastic edges"
+  },
+  "Cloth": {
+   "is": "textured",
+   "why": "woven cotton sheet and pillow case"
+  }
+ },
+ "plugged": [],
+ "facets": [
+  {
+   "at": [
+    1.4016,
+    0.8709,
+    0.6226
+   ],
+   "within": 0.03,
+   "photo": "g2-hospital-bed-sheet",
+   "why": "cloth: folds and pulled corners of the sheet are soft bends of uneven width, no turned curve"
+  },
+  {
+   "at": [
+    0.8237,
+    0.8879,
+    -0.6494
+   ],
+   "within": 0.03,
+   "photo": "g2-hospital-bed-sheet",
+   "why": "cloth: folds and pulled corners of the sheet are soft bends of uneven width, no turned curve"
+  },
+  {
+   "at": [
+    1.4053,
+    0.7547,
+    -0.604
+   ],
+   "within": 0.03,
+   "photo": "g2-hospital-bed-sheet",
+   "why": "cloth: folds and pulled corners of the sheet are soft bends of uneven width, no turned curve"
+  },
+  {
+   "at": [
+    1.3974,
+    0.7541,
+    -0.6184
+   ],
+   "within": 0.03,
+   "photo": "g2-hospital-bed-sheet",
+   "why": "cloth: folds and pulled corners of the sheet are soft bends of uneven width, no turned curve"
+  },
+  {
+   "at": [
+    0.8881,
+    0.923,
+    -0.045
+   ],
+   "within": 0.03,
+   "photo": "g2-hospital-bed-sheet",
+   "why": "cloth: folds and pulled corners of the sheet are soft bends of uneven width, no turned curve"
+  },
+  {
+   "at": [
+    0.5958,
+    0.8699,
+    0.6368
+   ],
+   "within": 0.03,
+   "photo": "g2-hospital-bed-sheet",
+   "why": "cloth: folds and pulled corners of the sheet are soft bends of uneven width, no turned curve"
+  },
+  {
+   "at": [
+    -0.9132,
+    0.0975,
+    0.4566
+   ],
+   "within": 0.0076,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8926,
+    0.0975,
+    0.5283
+   ],
+   "within": 0.0084,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.8966,
+    0.0975,
+    -0.5312
+   ],
+   "within": 0.0076,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.9083,
+    0.0975,
+    -0.4576
+   ],
+   "within": 0.0084,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.8624,
+    0.0975,
+    0.5396
+   ],
+   "within": 0.0076,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.852,
+    0.0975,
+    0.4658
+   ],
+   "within": 0.0084,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.9083,
+    0.0975,
+    -0.5392
+   ],
+   "within": 0.0076,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.9174,
+    0.0975,
+    -0.4652
+   ],
+   "within": 0.0084,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.482,
+    0.52,
+    0.6476
+   ],
+   "within": 0.0068,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.482,
+    0.52,
+    -0.6476
+   ],
+   "within": 0.0068,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -1.26,
+    0.5812,
+    0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.84,
+    0.5812,
+    0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.42,
+    0.5812,
+    0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.44,
+    0.5812,
+    0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.88,
+    0.5812,
+    0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.31,
+    0.5812,
+    0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -1.26,
+    0.5812,
+    -0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.84,
+    0.5812,
+    -0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.42,
+    0.5812,
+    -0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.44,
+    0.5812,
+    -0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.88,
+    0.5812,
+    -0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.31,
+    0.5812,
+    -0.578
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.026,
+    0.5796,
+    0.3
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.026,
+    0.5796,
+    -0.3
+   ],
+   "within": 0.0032,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -1.4889,
+    0.6556,
+    0.504
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -1.4889,
+    0.6556,
+    0.556
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -1.4889,
+    0.6556,
+    -0.556
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -1.4889,
+    0.6556,
+    -0.504
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.5139,
+    0.8126,
+    0.556
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.5139,
+    0.8126,
+    0.504
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.5139,
+    0.8126,
+    -0.504
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    1.5139,
+    0.8126,
+    -0.556
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7695,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7395,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.4755,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.4455,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.513,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.543,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.807,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.837,
+    0.568,
+    0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7395,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.7695,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.4455,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    -0.4755,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.546,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.516,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.84,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.81,
+    0.568,
+    -0.5684
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.684,
+    0.564,
+    0.1256
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.788,
+    0.564,
+    0.1256
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.684,
+    0.564,
+    -0.1256
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  },
+  {
+   "at": [
+    0.788,
+    0.564,
+    -0.1256
+   ],
+   "within": 0.004,
+   "photo": "ward-castor0",
+   "why": "six real flats of a hexagon bolt head or nut",
+   "auto": "hex"
+  }
+ ],
+ "prints": [
+  {
+   "name": "bed number",
+   "at": [
+    -1.48098,
+    0.02,
+    0.691
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.044,
+    0.02
+   ],
+   "why": "number of the bed in the ward"
+  },
+  {
+   "name": "maker name",
+   "at": [
+    -1.47986,
+    0.215,
+    0.691
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.112,
+    0.015
+   ],
+   "why": "ULTOR foil in the place of the maker name on the photo"
+  },
+  {
+   "name": "caution label",
+   "at": [
+    -1.4795800000000001,
+    -0.118,
+    0.691
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.13,
+    0.027
+   ],
+   "why": "warning about hands under the bed"
+  },
+  {
+   "name": "property tag",
+   "at": [
+    -1.3,
+    -0.5592,
+    0.4705
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.066,
+    0.027
+   ],
+   "why": "owner and inventory number"
+  },
+  {
+   "name": "motor label",
+   "at": [
+    0.63373,
+    0,
+    0.41
+   ],
+   "normal": [
+    -1,
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.072,
+    0.046
+   ],
+   "why": "type plate of the drive"
+  },
+  {
+   "name": "push sign foot0",
+   "at": [
+    -0.4085,
+    -0.5466,
+    0.512
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.043,
+    0.0135
+   ],
+   "why": "shows which way the latch knob is pushed"
+  },
+  {
+   "name": "push sign head1",
+   "at": [
+    0.874,
+    -0.5466,
+    0.512
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.043,
+    0.0135
+   ],
+   "why": "shows which way the latch knob is pushed"
+  },
+  {
+   "name": "push sign foot2",
+   "at": [
+    -0.4085,
+    0.5466,
+    0.512
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.043,
+    0.0135
+   ],
+   "why": "shows which way the latch knob is pushed"
+  },
+  {
+   "name": "push sign head3",
+   "at": [
+    0.874,
+    0.5466,
+    0.512
+   ],
+   "normal": [
+    0,
+    1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.043,
+    0.0135
+   ],
+   "why": "shows which way the latch knob is pushed"
+  }
+ ],
+ "still": {
+  "latch_knob*": "is pulled out by 8 mm along its rod, free air in front of it",
+  "pedal_bar*": "rocks by 20 degrees on its shaft, 20 mm in front of the beam and 290 mm above the floor"
+ },
+ "cushions": [
+  {
+   "name": "mattress",
+   "at": [
+    -0.6,
+    0.2,
+    0.86
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "pillow",
+   "at": [
+    1.118,
+    0.028,
+    1.033
+   ],
+   "normal": [
+    0,
+    0,
+    1
+   ]
+  }
+ ],
+ "unpadded": {
+  "mattress_side": "upright wall of the mattress, its crown and hollow are measured on the top",
+  "pillow_seam": "cord round the pillow"
+ },
+ "not_padded": []
+}

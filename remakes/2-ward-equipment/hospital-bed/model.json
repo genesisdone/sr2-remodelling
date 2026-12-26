@@ -1,0 +1,403 @@
+{
+ "name": "Bed",
+ "sheets": {
+  "Parts": 2048,
+  "Frame": 4096,
+  "Boards": 2048,
+  "Cloth": 4096
+ },
+ "density": {
+  "zinc": 1.0,
+  "rubber": 0.8,
+  "hub": 0.8,
+  "pan": 0.55,
+  "dark": 0.4,
+  "motor": 0.6
+ },
+ "shade_reach": 0.2,
+ "views": {
+  "front": [
+   [
+    -0.8,
+    -1,
+    0.55
+   ],
+   [
+    0,
+    0,
+    0.55
+   ],
+   3.3,
+   1400,
+   1000
+  ],
+  "rear": [
+   [
+    0.8,
+    1,
+    0.45
+   ],
+   [
+    0,
+    0,
+    0.55
+   ],
+   3.3,
+   1400,
+   1000
+  ],
+  "side": [
+   [
+    0,
+    -1,
+    0.04
+   ],
+   [
+    0,
+    0,
+    0.62
+   ],
+   3.3,
+   1500,
+   700
+  ],
+  "top": [
+   [
+    0,
+    -0.02,
+    1
+   ],
+   [
+    0,
+    0,
+    0.6
+   ],
+   3.3,
+   1500,
+   800
+  ],
+  "head": [
+   [
+    1,
+    0.25,
+    0.2
+   ],
+   [
+    1.5,
+    0,
+    0.75
+   ],
+   1.6,
+   1300,
+   1100
+  ],
+  "foot": [
+   [
+    -1,
+    -0.12,
+    0.12
+   ],
+   [
+    -1.5,
+    0,
+    0.7
+   ],
+   1.6,
+   1300,
+   1000
+  ],
+  "signs": [
+   [
+    -1,
+    -0.1,
+    0.15
+   ],
+   [
+    -1.48,
+    0.08,
+    0.69
+   ],
+   0.42,
+   1300,
+   560
+  ],
+  "rail": [
+   [
+    -0.3,
+    -1,
+    0.35
+   ],
+   [
+    0.67,
+    -0.68,
+    0.8
+   ],
+   1.1,
+   1300,
+   900
+  ],
+  "railarm": [
+   [
+    -0.6,
+    -1,
+    0.5
+   ],
+   [
+    0.85,
+    -0.62,
+    0.6
+   ],
+   0.3,
+   1000,
+   900
+  ],
+  "low": [
+   [
+    -0.2,
+    1,
+    0.2
+   ],
+   [
+    0.7,
+    0.68,
+    0.45
+   ],
+   1.3,
+   1300,
+   900
+  ],
+  "caster": [
+   [
+    -0.6,
+    -1,
+    0.2
+   ],
+   [
+    -0.93,
+    -0.5,
+    0.17
+   ],
+   0.5,
+   1000,
+   1100
+  ],
+  "pillow": [
+   [
+    -0.4,
+    -0.7,
+    0.9
+   ],
+   [
+    1.05,
+    0,
+    0.93
+   ],
+   1.3,
+   1300,
+   1000
+  ],
+  "cloth": [
+   [
+    -0.3,
+    -0.5,
+    1
+   ],
+   [
+    0.5,
+    -0.35,
+    0.88
+   ],
+   0.45,
+   1200,
+   1000
+  ],
+  "under": [
+   [
+    -0.35,
+    -0.6,
+    -1
+   ],
+   [
+    0,
+    0,
+    0.45
+   ],
+   3.3,
+   1500,
+   1000
+  ],
+  "motor": [
+   [
+    -0.8,
+    -0.6,
+    -0.6
+   ],
+   [
+    0.55,
+    0,
+    0.46
+   ],
+   1.0,
+   1300,
+   1000
+  ],
+  "pedal": [
+   [
+    0.2,
+    -1,
+    0.35
+   ],
+   [
+    0,
+    -0.56,
+    0.34
+   ],
+   0.6,
+   1200,
+   800
+  ],
+  "lift": [
+   [
+    -0.5,
+    -1,
+    -0.1
+   ],
+   [
+    -0.55,
+    -0.48,
+    0.42
+   ],
+   0.7,
+   1200,
+   800
+  ],
+  "post": [
+   [
+    1,
+    -0.5,
+    0.3
+   ],
+   [
+    1.49,
+    -0.53,
+    0.8
+   ],
+   0.3,
+   1000,
+   1000
+  ],
+  "gap": [
+   [
+    -0.3,
+    -1,
+    0.02
+   ],
+   [
+    1.1,
+    -0.6,
+    0.66
+   ],
+   0.9,
+   1300,
+   600
+  ],
+  "weld": [
+   [
+    -0.4,
+    -1,
+    0.15
+   ],
+   [
+    -0.8,
+    -0.5,
+    0.33
+   ],
+   0.3,
+   1100,
+   900
+  ],
+  "plump": [
+   [
+    -0.75,
+    -0.9,
+    0.35
+   ],
+   [
+    1.1,
+    0.03,
+    0.95
+   ],
+   0.95,
+   1200,
+   800
+  ]
+ },
+ "tolerance": [
+  0.8,
+  1.9,
+  5.2,
+  10
+ ],
+ "share": [
+  "axle",
+  "nut",
+  "tire",
+  "hub",
+  "guard",
+  "stem",
+  "crown",
+  "fork",
+  "brake",
+  "pan_screw",
+  "footboard_cupscrew",
+  "headboard_cupscrew",
+  "footboard_cup",
+  "headboard_cup",
+  "footboard_clampbolt",
+  "headboard_clampbolt",
+  "footboard_clamp",
+  "headboard_clamp",
+  "pin_head",
+  "pin_clip",
+  "pin",
+  "sleeve_low",
+  "sleeve_high",
+  "lift_weld",
+  "cross_weld",
+  "beam_weld",
+  "foot_weld",
+  "bumper_bolt",
+  "bumper",
+  "collar",
+  "post",
+  "rail_weld",
+  "rail_plate",
+  "rail_boss",
+  "rail_bolt",
+  "latch_rod",
+  "latch_knob",
+  "latch_foot",
+  "latch_head",
+  "arrow",
+  "vent",
+  "strap_bolt",
+  "clevis_pin",
+  "clevis",
+  "actuator_rod",
+  "actuator",
+  "tie",
+  "pad_rib-",
+  "pad_rib",
+  "number_rivet",
+  "door_screw",
+  "hinge",
+  "riser",
+  "crank",
+  "footboard_weld",
+  "headboard_weld"
+ ],
+ "class": "complex",
+ "budget_why": "two metre hospital bed: jointed frame, four braked casters, side rails, cranks, head and foot boards, mattress",
+ "hex_photo": "ward-castor0",
+ "plan": "HOME/Desktop/coding brah/PrisonNext/Plans/2-ward-equipment/hospital-bed/plan.json"
+}
