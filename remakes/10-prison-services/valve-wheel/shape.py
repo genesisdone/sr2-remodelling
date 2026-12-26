@@ -16,11 +16,12 @@ def rev(name,kind,q,r,step,dens=1.,like=None):
  lay(name,kind,P,uv,r,range(0,M+1,step),dens)
 def oval(w,h,e=.94):c,s=np.cos(Q),np.sin(Q);return w/2*np.sign(c)*np.abs(c)**e,h/2*np.sign(s)*np.abs(s)**e
 SEC=lambda n=3:range(0,M+1,(n,4,8,12)[lod])
+def arc(x,y,r,a,b,n=4):return [(x+r*cos(radians(t)),y+r*sin(radians(t))) for t in np.linspace(a,b,n)] # part of a circle in an outline
 def rim():
- N=32;t=np.linspace(0,2*pi,N+1);a,b=oval(23,28);R=153.5+a
- P=S0(R[:,None]*np.cos(t),R[:,None]*np.sin(t),(111.5+b)[:,None]);u=np.stack(np.meshgrid(t*153.5,np.concatenate([[0],np.hypot(np.diff(a),np.diff(b)).cumsum()])),-1);s=(1,2,2,2)[lod]
+ N=64;t=np.linspace(0,2*pi,N+1);a,b=oval(23,28);R=153.5+a
+ P=S0(R[:,None]*np.cos(t),R[:,None]*np.sin(t),(111.5+b)[:,None]);u=np.stack(np.meshgrid(t*153.5,np.concatenate([[0],np.hypot(np.diff(a),np.diff(b)).cumsum()])),-1);s=(1,2,4,4)[lod]
  with part('rim'):
-  for i in(0,16):lay(f'r{i}','iron',P,u,SEC(4),range(i,i+17,s))
+  for i in(0,32):lay(f'r{i}','iron',P,u,SEC(3),range(i,i+33,s))
 def spokes():
  for i in(0,1):
   f=S0.at(0,0,0,52.6+180*i);x=np.r_[9.,np.linspace(29,147,10)];w=24+7*np.exp(-((x-26)/17)**2)+15*np.exp(-((x-147)/13)**2);h=14+5.6*np.exp(-((x-26)/18)**2)+3*np.exp(-((x-147)/12)**2);m=117-4*(x-9)/138
@@ -28,20 +29,20 @@ def spokes():
   for X,wi,hi,mi in zip(x,w,h,m):
    a,b=oval(wi,hi,.7);b=b-5.*np.exp(-(a/4.6)**2)*(np.sin(Q)<0);rows.append(f(np.full(M+1,X),a,mi+b))
   P=np.array(rows)
-  with part(f'spoke{i}'):lay('s','iron',P,flat(P),((0,2,5,8,10),(0,2,6,10),(0,5,10),(0,10))[lod],SEC(4))
+  with part(f'spoke{i}'):lay('s','iron',P,flat(P),((0,1,2,4,6,8,9,10),(0,2,6,10),(0,5,10),(0,10))[lod],SEC(3))
 def hub():
- full=q=[(12.,91),(26,91.5),(30,96),(30,128),(26.5,135.6),(12.,136.4)]
- with part('hub'):rev('h','iron',q,((0,1,2,3,5),(0,1,2,3,5),(0,1,2,3,5),(0,2,3,5))[lod],(3,4,6,8)[lod])
+ q=[(12.,91),*arc(26.5,95,3.8,-86,0,4),(30.,126),*arc(24.4,130.2,5.6,-10,80,5),(12.,136.4)];n=len(q) # cast hub: soft edges as on g10-vw-wall
+ with part('hub'):rev('h','iron',q,(range(n),(0,1,3,5,8,10,11),(0,1,5,8,10,11),(0,3,5,10,11))[lod],(1,3,6,8)[lod])
  bolt('nut',S0.at(0,0,136.3,17),41,16,False,'bronze',3)
 def stem():
- z=153.5;q=[(12.7,40. if lod<3 else 31.),(12.7,z)]
- while z<172:q+=[(10.6,z+3.5),(12.7,z+7.)];z+=7
+ z=153.5;q=[(12.7,40. if lod<2 else 31.),(12.7,z)]
+ while z<172:q+=[(10.4,z+2.5),(12.7,z+5.)];z+=5
  q=[p for p in q if p[1]<174.6]+[(11.4,175.4),(0.,177.)];q=[q[0]]+sorted(q[1:],key=lambda p:p[1]);n=len(q)
  r=(range(n),(0,n-2,n-1),(0,n-2,n-1),(0,n-2,n-1))[lod]
- with part('stem'):rev('s','thread',q,r,(4,8,8,12)[lod])
+ with part('stem'):rev('s','thread',q,r,(2,6,8,12)[lod])
 def bonnet():
- full=q=[(33,0),(33,24),(31.6,29.5),(29,32),(12.,33)]
+ q=[(33,0),*arc(29,26.5,4.,0,75,5),(12.,33)];n=len(q)
  with part('bonnet'):
-  rev('b','iron',q,((0,1,3,4),(0,1,3,4),(0,1,3,4),(0,1,3,4))[lod],(3,4,4,8)[lod]);c=np.arange(0,M,(3,4,4,8)[lod]);poly('u','iron',S0(33*np.cos(Q[c]),33*np.sin(Q[c]),0.),np.stack([33*np.cos(Q[c]),33*np.sin(Q[c])],1),dens=.5)
- bolt('packing',S0.at(0,0,31.4,41),50,22,False,'iron',3)
+  rev('b','iron',q,(range(n),(0,1,3,5,6),(0,2,5,6),(0,2,5,6))[lod],(1,3,6,8)[lod]);c=np.arange(0,M,(1,3,6,8)[lod]);poly('u','iron',S0(33*np.cos(Q[c]),33*np.sin(Q[c]),0.),np.stack([33*np.cos(Q[c]),33*np.sin(Q[c])],1),dens=.5)
+ bolt('packing',S0.at(0,0,29.6,41),50,23.8,False,'iron',3)
 def model():rim();spokes();hub();stem();bonnet()
