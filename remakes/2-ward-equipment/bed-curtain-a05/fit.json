@@ -1,0 +1,256 @@
+{
+ "finish": {
+  "Vinyl": {
+   "is": "textured",
+   "why": "grained vinyl cloth"
+  },
+  "Metal": {
+   "is": "smooth",
+   "why": "anodised aluminium and enamelled steel"
+  }
+ },
+ "plugged": [],
+ "prints": [
+  {
+   "name": "maker's foil",
+   "at": [
+    -0.847,
+    -0.0394,
+    1.65
+   ],
+   "normal": [
+    0,
+    -1,
+    0
+   ],
+   "up": [
+    0,
+    0,
+    1
+   ],
+   "size": [
+    0.02,
+    0.062
+   ],
+   "why": "maker's foil on the side of the lead post, as on the photographed partition"
+  }
+ ],
+ "tucked": [
+  {
+   "at": [
+    -0.857,
+    0,
+    1.12
+   ],
+   "within": 0.06,
+   "why": "the steel catch stands in the slot of its own latch plate; it is no belt"
+  }
+ ],
+ "facets": [
+  {
+   "at": [
+    -0.748,
+    2.375,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.748,
+    2.375,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.748,
+    2.15,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.748,
+    2.15,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.248,
+    2.375,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.248,
+    2.375,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.248,
+    2.15,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    -0.248,
+    2.15,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.252,
+    2.375,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.252,
+    2.375,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.252,
+    2.15,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.252,
+    2.15,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.752,
+    2.375,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.752,
+    2.375,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.752,
+    2.15,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    0.752,
+    2.15,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    1.252,
+    2.375,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    1.252,
+    2.375,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    1.252,
+    2.15,
+    -0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  },
+  {
+   "at": [
+    1.252,
+    2.15,
+    0.028
+   ],
+   "within": 0.36,
+   "photo": "g2-bed-curtain-cutaway",
+   "why": "the pleats are flat strips with a bend between them, the rubber strip follows them"
+  }
+ ],
+ "moving": [],
+ "still": {
+  "pull_release*": "latch bar at rest, it is pressed in by hand and has its slot under it",
+  "lock_plug*": "lock cylinder, turns inside its own ring without moving out"
+ }
+}
