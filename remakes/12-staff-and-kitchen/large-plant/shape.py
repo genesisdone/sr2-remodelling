@@ -25,18 +25,18 @@ def outline(k):
  return l,r,tip
 def leaf(k):
  "One closed blade: front with a middle fold, back 3 mm behind it, edges 1 mm thin."
- l,r,tip=outline(k);n=25;m=spline([(a+b)/2 for a,b in zip(l,r)]+[tip],n);h=spline([(a-b)/2 for a,b in zip(l,r)]+[(l[-1]-r[-1])*.02],n)
+ l,r,tip=outline(k);n=61;m=spline([(a+b)/2 for a,b in zip(l,r)]+[tip],n);h=spline([(a-b)/2 for a,b in zip(l,r)]+[(l[-1]-r[-1])*.02],n)
  # the old blades run straight to the tip: a little fuller below it
  w=np.linalg.norm(h,axis=1);side=h/w[:,None];go=np.gradient(m,axis=0);go/=np.linalg.norm(go,axis=1)[:,None];nn=np.cross(side,go);nn/=np.linalg.norm(nn,axis=1)[:,None]
  in_=(C+A(0,0,1400.))-m;nn=nn if (nn*in_).sum()>0 else -nn # the hollow side looks to the middle and up
  d=np.minimum(w*.24,13.)[:,None];t=np.minimum(3.,w*.2)[:,None];H=h
- P=np.stack([m-nn*(d+t),m+H,m+H*.5-nn*d*.45,m-nn*d,m-H*.5-nn*d*.45,m-H,m-nn*(d+t)],1)
+ P=np.stack([m-nn*(d+t),m+H,m+H*.5-nn*d*.5,m-nn*d,m-H*.5-nn*d*.5,m-H,m-nn*(d+t)],1)
  z0=.35 if k<len(EDGES) else 1.;P[0]=m[0]+(P[0]-m[0])*z0;P[-1]=tip
  # texture places: across from the fold, along the blade
  s=np.r_[0,np.linalg.norm(np.diff(m,axis=0),axis=1).cumsum()];a=np.r_[0,1.03,.52,0,-.52,-1.03,0];x=np.stack([-2.07*w,-1.03*w,-.52*w,0*w,.52*w,1.03*w,2.07*w],1);x[0]*=z0;x[-1]=0;F=np.stack([x+140,np.repeat(s[:,None],7,1)],-1)
  with part(f'leaf{k}'):
-  sheet('b','leaf',P,'Leaf',flat=F,tol=(.8,1.4,1.7,1.6)[lod],cols=(range(7),[0,1,3,5,6],[0,1,3,5,6],[0,1,5,6])[lod],least=(4,2))
-  co=list((range(6),[0,1,3,5],[0,1,3,5],[0,1,5])[lod]);q=P[0][co];poly('foot','leaf',q,np.stack([(q-m[0])@side[0],(q-m[0])@nn[0]],1),mat='Leaf')
+  sheet('b','leaf',P,'Leaf',flat=F,tol=(.35,1.4,1.7,1.6)[lod],cols=([0,1,3,5,6],[0,1,3,5,6],[0,1,3,5,6],[0,1,5,6])[lod],least=(4,2))
+  co=list(([0,1,3,5],[0,1,3,5],[0,1,3,5],[0,1,5])[lod]);q=P[0][co];poly('foot','leaf',q,np.stack([(q-m[0])@side[0],(q-m[0])@nn[0]],1),mat='Leaf')
 def vase():
  K=[(91,5),(101,12),(103,22),(99,40),(93,80),(104,125),(123,173),(136,225),(140,283),(136,325),(125,356)];sp=spline(K,34)
  prof=[(0,9),(78,9),(82,0),(88,0)]+[tuple(q) for q in sp]+[(116,372),(98,404),(85,424),(82.5,431),(79,435),(75,434.5),(72.5,431),(72,425),(72,352)]
