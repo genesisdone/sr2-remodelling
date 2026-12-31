@@ -1,0 +1,425 @@
+{
+ "object": "coffee mug (CupCoffeeA07) of the glass bar entry",
+ "slug": "glass-bar",
+ "file": "none yet",
+ "original": {
+  "size_mm": [
+   94,
+   119,
+   94
+  ],
+  "game_triangles": 68,
+  "game_mesh": [
+   "CupCoffeeA07"
+  ],
+  "features": [
+   "six-sided straight mug, 94 mm over the corners, 94 mm high",
+   "wall 7 mm, inner bottom 16 mm above the table",
+   "angular handle 14 mm wide at the back, from 18 to 85 mm high",
+   "ochre brown texture with lighter lines below the rim and above the foot",
+   "empty, no print"
+  ],
+  "places": [
+   "98 copies, in 8 map parts, SR2-14521"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "counterpart": {
+  "variant": "Straight 12 oz C-handle mug, Tuxton DuraTux BSM-1202, saffron",
+  "why": "A straight round body, a thick rounded rim, a C-shaped strap handle and one even yellow brown glaze: the round version of what the six-sided game mug shows.",
+  "sources": [
+   "https://www.webstaurantstore.com/tuxton-bsm-1202-duratux-12-oz-saffron-china-c-handle-mug-case/303CHM12YE.html",
+   "https://www.webstaurantstore.com/documents/specsheets/232_mug_s_1.pdf",
+   "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/"
+  ],
+  "period": {
+   "introduced": "generic",
+   "source": "https://www.tuxton.com/pages/the-tuxton-story",
+   "note": "Straight mugs with a C handle have been ordinary restaurant ware for decades; the maker of the one compared sells to restaurants since 1999, its list with this mug is of 2018."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "width of the body",
+   "mm": 89,
+   "from": "between the 82 mm over the flats and 94 mm over the corners of the game mesh"
+  },
+  {
+   "what": "height",
+   "mm": 94,
+   "from": "game mesh measured"
+  },
+  {
+   "what": "handle",
+   "mm": [
+    14,
+    34,
+    63
+   ],
+   "from": "game mesh measured"
+  },
+  {
+   "what": "wall",
+   "mm": 5.9,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ wall 4 to 7 mm; game mesh 7 mm"
+  },
+  {
+   "what": "handle section at the middle",
+   "mm": [
+    13.4,
+    8.4
+   ],
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ handle section 8 to 12 mm; width from above on photo mug-inside"
+  },
+  {
+   "what": "handle stands out",
+   "mm": 32,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ 30 to 38 mm; game mesh 119 mm over all"
+  },
+  {
+   "what": "wall",
+   "mm": 5.9,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ wall 4 to 7 mm; game mesh 7 mm"
+  },
+  {
+   "what": "handle section at the middle",
+   "mm": [
+    13.4,
+    8.4
+   ],
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ handle section 8 to 12 mm; width from above on photo mug-inside"
+  },
+  {
+   "what": "handle stands out",
+   "mm": 32,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ 30 to 38 mm; game mesh 119 mm over all"
+  },
+  {
+   "what": "wall",
+   "mm": 5.9,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ wall 4 to 7 mm; game mesh 7 mm"
+  },
+  {
+   "what": "handle section at the middle",
+   "mm": [
+    13.4,
+    8.4
+   ],
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ handle section 8 to 12 mm; width from above on photo mug-inside"
+  },
+  {
+   "what": "handle stands out",
+   "mm": 32,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ 30 to 38 mm; game mesh 119 mm over all"
+  },
+  {
+   "what": "wall",
+   "mm": 5.9,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ wall 4 to 7 mm; game mesh 7 mm"
+  },
+  {
+   "what": "handle section at the middle",
+   "mm": [
+    13.4,
+    8.4
+   ],
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ handle section 8 to 12 mm; width from above on photo mug-inside"
+  },
+  {
+   "what": "handle stands out",
+   "mm": 32,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ 30 to 38 mm; game mesh 119 mm over all"
+  },
+  {
+   "what": "wall",
+   "mm": 5.9,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ wall 4 to 7 mm; game mesh 7 mm"
+  },
+  {
+   "what": "handle section at the middle",
+   "mm": [
+    13.4,
+    8.4
+   ],
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ handle section 8 to 12 mm; width from above on photo mug-inside"
+  },
+  {
+   "what": "handle stands out",
+   "mm": 32,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ 30 to 38 mm; game mesh 119 mm over all"
+  },
+  {
+   "what": "wall",
+   "mm": 5.9,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ wall 4 to 7 mm; game mesh 7 mm"
+  },
+  {
+   "what": "handle section at the middle",
+   "mm": [
+    13.4,
+    8.4
+   ],
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ handle section 8 to 12 mm; width from above on photo mug-inside"
+  },
+  {
+   "what": "handle stands out",
+   "mm": 32,
+   "from": "https://kmceramic.company/en/ceramic-mug-specifications-data-reference/ 30 to 38 mm; game mesh 119 mm over all"
+  }
+ ],
+ "views": {
+  "front": [
+   "mug-spoon",
+   "mug-side"
+  ],
+  "back": [
+   "mug-side",
+   "mug-handle"
+  ],
+  "side": [
+   "mug-side",
+   "mug-handle"
+  ],
+  "top": [
+   "mug-inside",
+   "mug-spoon"
+  ],
+  "underside": [
+   "mug-under",
+   "mug-handle"
+  ]
+ },
+ "parts": [
+  {
+   "id": "mug",
+   "shape": "Turned body 89 mm across and 94 mm high with straight sides, 5 mm wall, half-round rim of 2.5 mm radius, inner bottom 12 mm above the table with a round inner corner, and a foot ring with a hollow 3.2 mm deep below.",
+   "size_mm": [
+    89,
+    89,
+    94
+   ],
+   "joins": "One closed piece; carries the handle at the back",
+   "photos": [
+    "mug-side",
+    "mug-under"
+   ],
+   "material": "Ochre stoneware",
+   "details": [
+    "smooth, even glaze",
+    "foot ring about 3 mm wide",
+    "inner bottom flat over 57 mm"
+   ]
+  },
+  {
+   "id": "handle",
+   "shape": "Strap handle in one curve from 81 to 22 mm high, oval section about 13 by 8 mm in the middle, wider and thicker at both ends.",
+   "size_mm": [
+    19,
+    34,
+    68
+   ],
+   "joins": "Both ends sit 1.3 mm inside the wall of the mug",
+   "photos": [
+    "mug-handle",
+    "mug-side"
+   ],
+   "material": "Ochre stoneware",
+   "details": [
+    "seam of the texture on the inner side"
+   ]
+  }
+ ],
+ "fasteners": [],
+ "marks": [],
+ "materials": [
+  {
+   "name": "Ochre stoneware",
+   "scan": [
+    "SurfaceImperfections008"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    181,
+    137,
+    80
+   ],
+   "roughness": [
+    0.2,
+    0.8
+   ],
+   "uv": "Side unrolled round the mug, bottom and foot flat, handle as strips; about 6.5 px per mm. Glaze and clay are drawn by the paint script.",
+   "wear": [
+    {
+     "what": "thin brown glaze",
+     "where": "rim",
+     "how": "slightly darker, no runs"
+    },
+    {
+     "what": "bare clay",
+     "where": "only the thin ring the mug stands on",
+     "how": "pale, dull, unglazed"
+    },
+    {
+     "what": "fine dull traces of washing",
+     "where": "all over the glaze",
+     "how": "small changes of the shine only, no marks to see: Evan wants a clean mug"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "mug",
+   "handle"
+  ],
+  "labels and print": {
+   "absent": "The game mug has no print"
+  },
+  "seams and panel gaps": {
+   "absent": "Thrown and glazed in one"
+  },
+  "vents and grilles": {
+   "absent": "A mug has no openings but its mouth"
+  },
+  "hinges and latches": {
+   "absent": "One rigid piece"
+  },
+  "feet and casters": [
+   "mug"
+  ],
+  "cables and strain relief": {
+   "absent": "No wires on a mug"
+  },
+  "welds": {
+   "absent": "Pottery, fired in one piece; no metal on it"
+  },
+  "screens and lights": {
+   "absent": "Gives no light"
+  },
+  "back": [
+   "handle"
+  ],
+  "underside": [
+   "mug"
+  ]
+ },
+ "lods": [
+  {
+   "level": "LOD0",
+   "triangles": 1488,
+   "keeps": "32 sides, half-round rim, inner corner, foot ring, handle in 14 steps"
+  },
+  {
+   "level": "LOD1",
+   "triangles": 526,
+   "keeps": "16 sides, simpler rim and foot, handle in 9 steps"
+  },
+  {
+   "level": "LOD2",
+   "triangles": 218,
+   "keeps": "16 sides, thin rim, handle in 5 steps"
+  },
+  {
+   "level": "LOD3",
+   "triangles": 78,
+   "keeps": "8 sides, thin rim, handle in 4 steps"
+  }
+ ],
+ "simple": true,
+ "steps": [
+  "Measure body, height, inner bottom and handle bends on the game mesh; compare with the real mug.",
+  "Turn the body from one outline: hollow below, foot ring, wall, rim, inside.",
+  "Carry an oval section along the handle curve and let both ends sink 1.3 mm into the wall.",
+  "Let the same outline thin itself for the far levels.",
+  "Paint the plain glaze by angle and height so it closes round the mug.",
+  "Slightly darker glaze at the rim, bare clay at the foot ring. No stains."
+ ],
+ "proof": [
+  "Beside the game picture from the same angles",
+  "Inside from above",
+  "Rim close up",
+  "Handle and its upper joint",
+  "Foot from below",
+  "All four levels"
+ ],
+ "decisions": [
+  {
+   "question": "Which object of this entry",
+   "chosen": "The coffee mug CupCoffeeA07",
+   "why": "98 copies in the game; the tumbler GlassBarB03 has one and stays for later. GlassBarB03, the square tumbler, is a later prop of its own. GlassBarB03, the square tumbler, is a later prop of its own. GlassBarB03, the square tumbler, is a later prop of its own. GlassBarB03, the square tumbler, is a later prop of its own"
+  },
+  {
+   "question": "How wide is a round mug in place of a hexagon",
+   "chosen": "89 mm across, a round body",
+   "why": "Between 82 mm over the flats and 94 mm over the corners"
+  },
+  {
+   "question": "Height of the inner bottom",
+   "chosen": "12 mm instead of 16 mm",
+   "why": "Fits the thinner real wall; not visible in the outline"
+  },
+  {
+   "question": "Print or maker",
+   "chosen": "No print and no maker name",
+   "why": "The game mug is plain; the name under the real one is left out on purpose"
+  }
+ ],
+ "current": {
+  "faults": [
+   "no remake yet"
+  ],
+  "keep": "nothing to keep; the original game mesh is the guide"
+ },
+ "open": [],
+ "reuse": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "moving": [],
+ "photo_sources": {},
+ "remake": "13-operating-room-and-evidence/glass-bar",
+ "class": "simple",
+ "limits": [
+  {
+   "feature": "body",
+   "original": "A prism of six flat sides.",
+   "real": "A round straight body.",
+   "photos": [
+    "mug-side",
+    "mug-spoon"
+   ],
+   "build": "32 sides near, 16 and 8 far away."
+  },
+  {
+   "feature": "handle",
+   "original": "A bent box of five straight pieces.",
+   "real": "A C-shaped strap with an oval section and widened joints.",
+   "photos": [
+    "mug-handle",
+    "mug-side"
+   ],
+   "build": "One smooth curve with an oval section, wider at both ends."
+  },
+  {
+   "feature": "rim and foot",
+   "original": "Flat sharp edges, a closed bottom plate.",
+   "real": "Rounded rim, bare foot ring round a sunken glazed middle.",
+   "photos": [
+    "mug-under",
+    "mug-inside"
+   ],
+   "build": "Rounded rim, foot ring, hollow below, painted bare clay."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of a mug exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "8 parts of the map, 98 copies of the same mesh SR2-14521",
+   "offices, kitchens and staff rooms"
+  ]
+ }
+}
