@@ -1,0 +1,465 @@
+{
+ "object": "magazine file with a dark blue book in it (file_holder_A); pen cup, pencils and pen of the group plan are other models, later",
+ "slug": "desk-papers",
+ "file": "SR2 pen_bucket_A 1229, file_holder_A 1227, PencilA 1079 and 1245, PenA 1080 and 1246 in sr2_intsrmisprison. NotepadA 127 and 234 is built from 3-ward-fittings/ward-log. (no remake file yet)",
+ "original": {
+  "size_mm": [
+   256,
+   81,
+   361
+  ],
+  "features": [
+   "magazine file 256 x 81 x 361 mm: grey white board, front 169 mm high, slanted cut up to 337 mm, flat top over the rear 97 mm, paper block inside standing 24 mm above the box",
+   "dark blue book cover open to the front, leaning a little",
+   "cream pages inside it"
+  ],
+  "places": [
+   "desks in the prison office and staff room"
+  ],
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "no remake exists yet, the game shows only the low SR2 mesh with small tinted textures"
+  ],
+  "keep": [
+   "outer size, place and turn of the original"
+  ]
+ },
+ "counterpart": {
+  "variant": "Folded board magazine file, Esselte 493222 class, with a cloth covered book",
+  "why": "Same outer size within 2 mm in width and depth, low front, straight slanted sides and a level top at the rear; US D500,802 of 2004 shows the same side view with the level bit at the front.",
+  "sources": [
+   "https://www.esselte.com/en-nu/products/archive-boxes--storing/archive-magazine-files/magazine-file-card-a4",
+   "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D500802"
+  ],
+  "period": {
+   "introduced": "by 2004",
+   "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D500802",
+   "note": "Design patent filed on 11 March 2004, published 11 January 2005; boards of this kind are older."
+  }
+ },
+ "fasteners": [],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [
+  {
+   "id": "file-label",
+   "symbol": "blank label with a thin red frame and two lines",
+   "source": "US D500,802 figure 4, label on the front",
+   "size_mm": [
+    52,
+    36
+   ],
+   "place": "front of the file",
+   "sits": "flat printed paper label",
+   "only_here": false
+  }
+ ],
+ "reuse": [],
+ "open": [],
+ "dimensions": [
+  {
+   "what": "file",
+   "mm": [
+    256,
+    81,
+    361
+   ],
+   "from": "original mesh turned back by 26 degrees"
+  },
+  {
+   "what": "file box height",
+   "mm": 337,
+   "from": "original mesh, box without the paper"
+  },
+  {
+   "what": "file front height",
+   "mm": 169,
+   "from": "original mesh"
+  },
+  {
+   "what": "file paper block",
+   "mm": [
+    239,
+    36,
+    357
+   ],
+   "from": "original mesh"
+  },
+  {
+   "what": "real file, width x height x depth",
+   "mm": [
+    80,
+    322,
+    254
+   ],
+   "from": "https://www.esselte.com/en-nu/products/archive-boxes--storing/archive-magazine-files/magazine-file-card-a4"
+  },
+  {
+   "what": "hardcover",
+   "mm": [
+    244,
+    47,
+    356
+   ],
+   "from": "original mesh"
+  }
+ ],
+ "views": {
+  "front": [
+   "file-front",
+   "file-esselte-front"
+  ],
+  "back": [
+   "file-rear",
+   "file-esselte"
+  ],
+  "side": [
+   "file-esselte",
+   "covers-unibind"
+  ],
+  "top": [
+   "file-rear",
+   "block-a4"
+  ],
+  "underside": {
+   "none": "no shop picture shows the foot of a board magazine file from below",
+   "tried": [
+    "https://www.thewarehouse.co.nz/p/ws-flat-magazine-file-2-pack-white/R3013187.html",
+    "https://www.esselte.com/en-nu/products/archive-boxes--storing/archive-magazine-files/magazine-file-card-a4",
+    "https://www.paperplus.co.nz/shop/stationery-tech/magazine-file-esselte-cardboard-white",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/D500802"
+   ],
+   "instead": "US D500,802 figure 6 draws a flat floor inside the walls; it stands on the desk and is never seen"
+  }
+ },
+ "parts": [
+  {
+   "id": "file-box",
+   "shape": "Folded board 4 mm thick with rounded corner folds, open down to the floor; front 169 mm high, level bit, straight slanted cut to 318 mm, small step, level top at 337 mm.",
+   "size_mm": [
+    256,
+    81,
+    337
+   ],
+   "joins": "one folded sheet, nothing loose",
+   "photos": [
+    "file-front",
+    "file-rear",
+    "file-esselte"
+   ],
+   "material": "Gray board",
+   "details": [
+    "cut edges browner than the face",
+    "soiled at the foot",
+    "blank printed label on the front"
+   ]
+  },
+  {
+   "id": "book-cover",
+   "shape": "Cloth covered boards 2.6 mm thick, front, round spine and rear in one; the right one leans over by 10 mm at the top.",
+   "size_mm": [
+    244,
+    47,
+    356
+   ],
+   "joins": "stands on the floor of the file",
+   "photos": [
+    "covers-unibind"
+   ],
+   "material": "Book cloth",
+   "details": [
+    "groove beside the spine",
+    "edges rubbed pale"
+   ]
+  },
+  {
+   "id": "pages",
+   "shape": "One solid of pages, lines between the leaves painted on the cut edges.",
+   "size_mm": [
+    229,
+    42,
+    348
+   ],
+   "joins": "inside the hardcover, edges 8 mm under the boards",
+   "photos": [
+    "block-a4"
+   ],
+   "material": "Old paper",
+   "details": [
+    "fine leaf lines",
+    "two darker lines between stacks"
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "Gray board",
+   "scan": [
+    "Paper004",
+    "SurfaceImperfections008"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.31,
+    0.28,
+    0.22
+   ],
+   "roughness": [
+    0.66,
+    0.86
+   ],
+   "wear": [
+    {
+     "what": "soil",
+     "where": "foot",
+     "how": "browner over the lowest 20 mm"
+    },
+    {
+     "what": "rubbed",
+     "where": "corner folds",
+     "how": "paler"
+    },
+    {
+     "what": "dust line",
+     "where": "upper edges",
+     "how": "brown along the cut"
+    }
+   ],
+   "uv": "outer walls as one strip, inside and floor extra, about 2 px per mm"
+  },
+  {
+   "name": "Book cloth",
+   "scan": [
+    "SurfaceImperfections008",
+    "Paper004"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.02,
+    0.02,
+    0.04
+   ],
+   "roughness": [
+    0.45,
+    0.7
+   ],
+   "wear": [
+    {
+     "what": "rubbed",
+     "where": "upper edge",
+     "how": "gray, broken line"
+    },
+    {
+     "what": "rubbed",
+     "where": "front edges",
+     "how": "gray"
+    },
+    {
+     "what": "faded",
+     "where": "sides",
+     "how": "soft patches"
+    }
+   ],
+   "uv": "cover as one strip round the book, about 2 px per mm"
+  },
+  {
+   "name": "Old paper",
+   "scan": [
+    "Paper004",
+    "Paper001"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.63,
+    0.6,
+    0.5
+   ],
+   "roughness": [
+    0.75,
+    0.88
+   ],
+   "wear": [
+    {
+     "what": "yellowed",
+     "where": "edges",
+     "how": "soft patches"
+    },
+    {
+     "what": "dirt",
+     "where": "single leaves",
+     "how": "darker lines"
+    },
+    {
+     "what": "gaps",
+     "where": "between stacks",
+     "how": "two dark lines"
+    }
+   ],
+   "uv": "each side of the pages flat by itself, about 2 px per mm"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Gray board",
+   "Book cloth",
+   "Old paper"
+  ],
+  "labels and print": [
+   "file-box"
+  ],
+  "seams and panel gaps": [
+   "book-cover"
+  ],
+  "vents and grilles": {
+   "absent": "a folded board box has none"
+  },
+  "hinges and latches": {
+   "absent": "nothing to close"
+  },
+  "feet and casters": {
+   "absent": "stands flat on its floor"
+  },
+  "cables and strain relief": {
+   "absent": "no wiring"
+  },
+  "welds": {
+   "absent": "no metal"
+  },
+  "screens and lights": {
+   "absent": "nothing lights up"
+  },
+  "back": [
+   "file-box"
+  ],
+  "underside": [
+   "file-box"
+  ]
+ },
+ "lods": [
+  {
+   "triangles": 334,
+   "keeps": "round folds and spine"
+  },
+  {
+   "triangles": 175,
+   "keeps": "fewer steps in the folds"
+  },
+  {
+   "triangles": 134,
+   "keeps": "chamfered folds"
+  },
+  {
+   "triangles": 101,
+   "keeps": "outline with step"
+  }
+ ],
+ "steps": [
+  "Fold the box wall with round corners and the cut of the original.",
+  "Cut both sides through and close the rim at 4 mm.",
+  "Bend the hardcover round the pages, right side leaning.",
+  "Set the pages 8 mm under the boards.",
+  "Paint board, cloth and leaves, then edges and soil.",
+  "Make the four levels and compare."
+ ],
+ "proof": [
+  "Front beside the original",
+  "Rear",
+  "Label close",
+  "Pages from above",
+  "Rim close",
+  "Foot close"
+ ],
+ "decisions": [
+  {
+   "question": "The pencil is 206 mm, real new ones are 190.",
+   "chosen": "Keep 206 mm",
+   "why": "The original length wins, difference is hardly seen."
+  },
+  {
+   "question": "Cup material?",
+   "chosen": "Turned red-brown wood",
+   "why": "The original texture has fine horizontal brown grain; a leather cup was considered but shows no seam."
+  }
+ ],
+ "photo_sources": {
+  "file-rear": {
+   "object": "magazine file",
+   "source": "https://www.thewarehouse.co.nz/p/ws-flat-magazine-file-2-pack-white/R3013187.html",
+   "license": "unstated, reference use only"
+  },
+  "file-front": {
+   "object": "magazine file",
+   "source": "https://www.thewarehouse.co.nz/p/ws-flat-magazine-file-2-pack-white/R3013187.html",
+   "license": "unstated, reference use only"
+  },
+  "file-esselte": {
+   "object": "magazine file",
+   "source": "https://www.esselte.com/en-nu/products/archive-boxes--storing/archive-magazine-files/magazine-file-card-a4",
+   "license": "unstated, reference use only"
+  },
+  "file-esselte-front": {
+   "object": "magazine file",
+   "source": "https://www.paperplus.co.nz/shop/stationery-tech/magazine-file-esselte-cardboard-white",
+   "license": "unstated, reference use only"
+  },
+  "covers-unibind": {
+   "object": "magazine file",
+   "source": "https://filing.com/unibind-covers/unibind-standard-hard-covers-portrait-optional-window-8-colors-10-box/",
+   "license": "unstated, reference use only"
+  },
+  "block-a4": {
+   "object": "magazine file",
+   "source": "https://modulor.de/en/blank-book-block.html",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "12-staff-and-kitchen/desk-papers",
+ "class": "simple",
+ "earlier": {
+  "none": "No earlier remake of this file exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison office desks",
+   "staff room",
+   "other offices of the city"
+  ]
+ },
+ "limits": [
+  {
+   "feature": "board walls",
+   "original": "Walls with flat strips and sharp corners.",
+   "real": "One folded board with rounded folds and a brown cut edge.",
+   "photos": [
+    "file-front",
+    "file-esselte"
+   ],
+   "build": "Folded wall with round corners and its real thickness, open inside."
+  },
+  {
+   "feature": "book cover",
+   "original": "Four flat faces with a kinked spine.",
+   "real": "Cloth covered boards of even thickness with a groove beside the spine.",
+   "photos": [
+    "covers-unibind"
+   ],
+   "build": "One bent cover 2.6 mm thick with a round spine and painted groove."
+  },
+  {
+   "feature": "pages",
+   "original": "A blurry striped picture.",
+   "real": "Trimmed leaves with fine lines at the edges.",
+   "photos": [
+    "block-a4"
+   ],
+   "build": "Slab with sharp painted leaf lines."
+  }
+ ],
+ "simple": "three separate pieces only: folded board file, hardcover, pages"
+}
