@@ -1,0 +1,548 @@
+{
+ "object": "Wide steel pan stair, one flight of 19 steps with concrete treads",
+ "slug": "steel-stairs",
+ "file": "none, built new from this plan",
+ "original": {
+  "size_mm": [
+   6731,
+   2860,
+   5116
+  ],
+  "features": [
+   "19 closed steps: blue-gray steel risers and nosings, concrete treads",
+   "flat plate closes the underside",
+   "one thick round rail with bent ends on seven posts, left side only"
+  ],
+  "places": [
+   "SR2-52430 PI_VKP_Stairs14"
+  ],
+  "frame": "x up the flight, y across, z up; origin at the front edge of the first tread, middle of the width",
+  "pictures": [
+   "original/original.webp"
+  ]
+ },
+ "current": {
+  "faults": [
+   "thin sheets, uneven steps, box beams without profile, open slots at foot and head"
+  ],
+  "keep": [
+   "size, beams, steps, rail line, posts, colors"
+  ]
+ },
+ "counterpart": {
+  "variant": "Closed riser steel pan stair, pans type 3C, concrete filled, channel stringers, welded pipe rail",
+  "why": "The old model has concrete treads between steel risers and a closed underside.",
+  "sources": [
+   "https://stairpans.com/app/uploads/2025/08/SCS-STAIRS-Reference-Manual-2025-R1.pdf (stair parts, order forms, terms)",
+   "https://stairpans.com/product/stairpan-type-3/ (photos of the pan alone and filled)",
+   "https://www.steelsupplylp.com/structural-steel/steel-supply-store (channel, bar, pipe, plate)",
+   "https://commons.wikimedia.org/wiki/Category:Prison_cell_blocks (prison wing stair and galleries)"
+  ],
+  "year": "type in use since the 1930s",
+  "period": {
+   "introduced": "1931",
+   "source": "https://patents.google.com/patent/US1789969A/en",
+   "note": "Channel stringers and sheet metal steps whose treads are filled level with a cementitious mixture are described in US1789969; the pan type 3C sold today stands for that kind."
+  }
+ },
+ "dimensions": [
+  {
+   "what": "step height",
+   "mm": 201.76,
+   "from": "original mesh PI_VKP_Stairs14, evened out"
+  },
+  {
+   "what": "step depth",
+   "mm": 336.7,
+   "from": "original mesh PI_VKP_Stairs14, evened out"
+  },
+  {
+   "what": "width between beams",
+   "mm": 2638.5,
+   "from": "original 2580.5, widened by the narrower real flanges, outer width kept"
+  },
+  {
+   "what": "beam height, upright",
+   "mm": 408,
+   "from": "original mesh PI_VKP_Stairs14"
+  },
+  {
+   "what": "beam width",
+   "mm": 100,
+   "from": "UPN 350 table, original 129"
+  },
+  {
+   "what": "nosing width",
+   "mm": 62,
+   "from": "original mesh, 50 to 73 there; cap of pan type 3C"
+  },
+  {
+   "what": "post",
+   "mm": [
+    31.75,
+    31.75
+   ],
+   "from": "square bar 1.25 in; original 31 x 24"
+  },
+  {
+   "what": "rail pipe",
+   "mm": 88.9,
+   "from": "pipe 3 in schedule 40; original 83"
+  }
+ ],
+ "views": {
+  "front": [
+   "g10-st-prison",
+   "g10-st-boiler"
+  ],
+  "back": [
+   "g10-st-side",
+   "g10-st-under"
+  ],
+  "side": [
+   "g10-st-open",
+   "g10-st-side",
+   "g10-st-block"
+  ],
+  "top": [
+   "g10-st-down",
+   "g10-gr-landing",
+   "g10-st-rails"
+  ],
+  "underside": [
+   "g10-st-under"
+  ]
+ },
+ "parts": [
+  {
+   "id": "S1-side-beam",
+   "shape": "Channel 350 deep, 129 wide, open side outward, web 14, flanges 16; a plate closes both ends",
+   "size_mm": [
+    7533,
+    129,
+    350
+   ],
+   "joins": "end plates stand on the floor and against the landing",
+   "photos": [
+    "g10-st-boiler",
+    "g10-st-side",
+    "ssl-c15"
+   ],
+   "material": "Worn blue-gray steel",
+   "details": [
+    "weld along every step",
+    "dirt line on the lower flange"
+   ],
+   "count": 2
+  },
+  {
+   "id": "S2-step",
+   "shape": "Stair pan type 3C: riser leaning 25 back, bent cap 62 wide with a lip 24 down; concrete fill 3 lower than the cap",
+   "size_mm": [
+    337,
+    2582,
+    202
+   ],
+   "joins": "welded to the beam webs, seen as a bead",
+   "photos": [
+    "scs-3c",
+    "scs-fill"
+   ],
+   "material": "Worn blue-gray steel",
+   "details": [
+    "cap paler in the walking lanes",
+    "concrete with pores and old mop marks",
+    "dirt at the back",
+    "starter riser with a 32 foot"
+   ],
+   "count": 19
+  },
+  {
+   "id": "S4-bottom-plate",
+   "shape": "Flat plate in four lengths, butt welded, that closes the stair below",
+   "size_mm": [
+    7470,
+    2582,
+    8
+   ],
+   "joins": "welded between the beam webs",
+   "photos": [
+    "g10-st-under",
+    "ssl-plate"
+   ],
+   "material": "Worn blue-gray steel",
+   "details": [
+    "weld seams",
+    "duller, never touched"
+   ]
+  },
+  {
+   "id": "S6-hand-rail",
+   "shape": "Pipe 80 across on the left side, both ends bent outward to the wall with a 70 radius",
+   "size_mm": [
+    6731,
+    174,
+    3941
+   ],
+   "joins": "welded on the post heads",
+   "photos": [
+    "g10-st-boiler",
+    "g10-st-rails",
+    "ssl-pipe3"
+   ],
+   "material": "Worn blue-gray steel",
+   "details": [
+    "welds at the posts",
+    "rubbed on top"
+   ]
+  },
+  {
+   "id": "S7-post",
+   "shape": "Square bar post 31.75, about 750 high, welded on the beam flange",
+   "size_mm": [
+    32,
+    32,
+    780
+   ],
+   "joins": "weld at the beam, weld at the rail",
+   "photos": [
+    "g10-st-rails",
+    "ssl-sq125"
+   ],
+   "material": "Worn blue-gray steel",
+   "details": [
+    "weld beads"
+   ],
+   "count": 7
+  }
+ ],
+ "fasteners": [],
+ "materials": [
+  {
+   "name": "Worn blue-gray steel",
+   "scan": [
+    "PaintedMetal009",
+    "PaintedMetal012",
+    "Rust004",
+    "Metal009"
+   ],
+   "finish": "smooth",
+   "rgb": [
+    0.34,
+    0.37,
+    0.4
+   ],
+   "roughness": [
+    0.34,
+    0.75
+   ],
+   "wear": [
+    {
+     "what": "rust chips",
+     "where": "loose groups, more at the feet",
+     "how": "small crisp spots with a thin brown film"
+    },
+    {
+     "what": "polish",
+     "where": "nosings in the walking lanes, top of the rail",
+     "how": "paler and smoother"
+    },
+    {
+     "what": "shoe scuffs",
+     "where": "risers",
+     "how": "soft dark strokes"
+    },
+    {
+     "what": "dirt",
+     "where": "step corners and lower flange",
+     "how": "dark line"
+    }
+   ],
+   "uv": "1 px per mm on the beams, 1.3 to 1.5 on rail and posts",
+   "scan_use": "paint grain only faint, colour from the original"
+  },
+  {
+   "name": "Step concrete",
+   "scan": [
+    "Concrete034"
+   ],
+   "finish": "textured",
+   "rgb": [
+    0.46,
+    0.455,
+    0.43
+   ],
+   "roughness": [
+    0.6,
+    0.95
+   ],
+   "wear": [
+    {
+     "what": "pores",
+     "where": "all over",
+     "how": "small dark holes"
+    },
+    {
+     "what": "polish",
+     "where": "walking lanes",
+     "how": "paler"
+    },
+    {
+     "what": "dirt",
+     "where": "back edge and ends",
+     "how": "dark soft band"
+    }
+   ],
+   "uv": "flat over the whole tread, 1.5 px per mm, four different treads shared by nineteen steps",
+   "scan_use": "pore size compared by eye with the photo of dry stair concrete, colour from the original"
+  }
+ ],
+ "coverage": {
+  "materials and aging": [
+   "Worn blue-gray steel",
+   "Step concrete"
+  ],
+  "labels and print": {
+   "absent": "the original stairs carry no sign and none is added"
+  },
+  "seams and panel gaps": [
+   "S4-bottom-plate",
+   "S2-step"
+  ],
+  "vents and grilles": {
+   "absent": "open steelwork without any vent"
+  },
+  "hinges and latches": {
+   "absent": "no opening part on the stairs"
+  },
+  "feet and casters": {
+   "absent": "the closed ends of the channels stand on the floor, as on the original"
+  },
+  "cables and strain relief": {
+   "absent": "no cable runs on the stairs"
+  },
+  "welds": [
+   "S6-hand-rail",
+   "S7-post"
+  ],
+  "screens and lights": {
+   "absent": "nothing on the stairs lights up"
+  },
+  "back": [
+   "S1-side-beam"
+  ],
+  "underside": [
+   "S4-bottom-plate"
+  ],
+  "bolts and screws": {
+   "absent": "the stair is welded, as the maker manual asks"
+  }
+ },
+ "kit_table": {
+  "pieces": {
+   "S1": "side-beam",
+   "S2": "step",
+   "S4": "bottom-plate",
+   "S6": "hand-rail",
+   "S7": "post"
+  },
+  "originals": {
+   "417": "this flight"
+  }
+ },
+ "lods": [
+  {
+   "triangles": 2400,
+   "keeps": "everything"
+  },
+  {
+   "triangles": 1280,
+   "keeps": "round cap, 16-sided rail"
+  },
+  {
+   "triangles": 700,
+   "keeps": "bevelled cap, 12-sided rail, plain plates at the channel ends"
+  },
+  {
+   "triangles": 370,
+   "keeps": "steps, channels, posts, 6-sided rail"
+  }
+ ],
+ "steps": [
+  "Take the even step grid and the outer size from the old levels",
+  "Channels UPN 350 with end plates between the flanges",
+  "Nineteen pans type 3C with cap and fill, starter riser with its foot",
+  "Bottom plate in four welded lengths and plate at the top",
+  "Square posts and bent pipe rail",
+  "Paint every part after its photo, bake, export four levels"
+ ],
+ "proof": [
+  "Whole flight beside the original, same outline and colors",
+  "Cap, fill and riser of one step in the walking lane",
+  "Bottom plate with its weld seams from below",
+  "Rail end, bend and foot of a post on the channel",
+  "Foot of the flight with the starter riser and channel end",
+  "All four levels side by side"
+ ],
+ "reuse": [
+  "Pan type 3C with fill for other pan stairs of the prison"
+ ],
+ "decisions": [
+  {
+   "question": "Add a rail on the second side of flights 417 and 443?",
+   "chosen": "Keep it on one side",
+   "why": "The other side stands against a wall in the game and the original has one rail."
+  },
+  {
+   "question": "Checker plate or concrete treads?",
+   "chosen": "Concrete fill in steel pans",
+   "why": "The old texture of the treads is porous concrete. It stays as the game shows it."
+  },
+  {
+   "question": "Open or closed below?",
+   "chosen": "Closed by a flat plate",
+   "why": "The old model has one flat plate below. It stays as the game shows it."
+  }
+ ],
+ "moving": [],
+ "cushions": [],
+ "glow": [],
+ "sockets": [],
+ "marks": [],
+ "open": [],
+ "photo_sources": {
+  "g10-st-prison": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_(4692413655).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-boiler": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Chaudi%C3%A8re_COMPTE.R.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-side": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-under": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-open": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-block": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Prison_cell_block.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-down": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-landing": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rails": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-st-rust": {
+   "object": "steel stairs",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+   "license": "unstated, reference use only"
+  },
+  "g10-gr-plate": {
+   "object": "floor grating",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+   "license": "unstated, reference use only"
+  },
+  "scs-3c": {
+   "object": "stair pan type 3C",
+   "source": "https://stairpans.com/app/uploads/2021/02/Stairpan-Type-3C.jpg",
+   "license": "unstated, reference use only"
+  },
+  "scs-fill": {
+   "object": "stair pans being filled",
+   "source": "https://stairpans.com/app/uploads/2021/02/Stairpans-Concrete-Fill.jpg",
+   "license": "unstated, reference use only"
+  },
+  "ssl-c15": {
+   "object": "steel channel",
+   "source": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/channel/channel-carbon-steel",
+   "license": "unstated, reference use only"
+  },
+  "ssl-pipe3": {
+   "object": "steel pipe",
+   "source": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/ss-pipe/black-erw",
+   "license": "unstated, reference use only"
+  },
+  "ssl-sq125": {
+   "object": "square bar",
+   "source": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/square-bar/hot-rolled-square-bar",
+   "license": "unstated, reference use only"
+  },
+  "ssl-flat12": {
+   "object": "flat bar",
+   "source": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/flat/flat-carbon-steel",
+   "license": "unstated, reference use only"
+  },
+  "ssl-plate": {
+   "object": "steel plate",
+   "source": "https://www.steelsupplylp.com/structural-steel/plate-sheet",
+   "license": "unstated, reference use only"
+  }
+ },
+ "remake": "10-prison-services/steel-stairs",
+ "class": "furniture",
+ "limits": [
+  {
+   "feature": "steps",
+   "original": "Risers and treads are bare flat strips of uneven height.",
+   "real": "A bent pan with leaning riser, a rounded cap over its edge and concrete struck off level in it.",
+   "photos": [
+    "scs-3c",
+    "scs-fill"
+   ],
+   "build": "Pan type 3C with cap and fill on every step."
+  },
+  {
+   "feature": "side beams",
+   "original": "Plain boxes without any profile.",
+   "real": "Rolled channels with web and flanges, a plate welded in at the ends.",
+   "photos": [
+    "ssl-c15",
+    "scs-fill"
+   ],
+   "build": "Channel UPN 350 with its rounded inner corners and visible section at the ends."
+  },
+  {
+   "feature": "rail",
+   "original": "A pipe with few sides and broken bends.",
+   "real": "Round pipe with even bends to the wall.",
+   "photos": [
+    "ssl-pipe3",
+    "g10-st-rails"
+   ],
+   "build": "32 sides, smooth bends, closed ends."
+  }
+ ],
+ "earlier": {
+  "none": "No earlier remake of this stair exists in the group list."
+ },
+ "shared": {
+  "places": [
+   "prison island cell hall SR2-52430",
+   "flights 417 and 443 of the prison"
+  ]
+ }
+}
